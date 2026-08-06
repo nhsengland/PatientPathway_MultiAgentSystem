@@ -1,0 +1,150 @@
+{
+  "case_id": "809feecf-2e71-4f27-9c65-2d43ddf9add7",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Clare Jill Watkins",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "44Y3318N"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU: 02/04/26",
+        "admission_date": "2036-03-14",
+        "source": "amb Background cognition: mild cognitive impairment (diagnosed 2023) Ethnicity: not clearly documented Marital status: not clearly documented GP: details not in notes"
+      }
+    },
+    "patient_information": {
+      "name": "Lisa Doreen Hayes DOB: 14/03/36 (age 88) Gender: F NHS no: 377173518 Admission date/time to AMU: 02/04/26",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1936-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home (exact living arrangements not clearly documented",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute confusion, reduced oral intake and increased agitation over 24 hours",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute confusion, reduced oral intake and increased agitation over 24 hours",
+        "site": "Not stated",
+        "onset": "History obtained from ED notes and limited patient account due to confusion Onset of confusion approx 24 hours prior to ED attendance per collateral",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History obtained from ED notes and limited patient account due to confusion",
+          "Onset of confusion approx 24 hours prior to ED attendance per collateral",
+          "Family/GP records (via ED) indicate baseline mild forgetfulness but normally oriented at home and able to hold conversation"
+        ],
+        "timing": "Not stated",
+        "exacerbating_factors": [],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "reports feeling \"tired\" and wanting to sleep; no clear wt loss history; no night sweats volunteered no sore throat, no rhinorrhoea, no ear pain no easy bruising or bleeding symptoms volunteered",
+        "cardiovascular": "denies chest pain, palpitations, orthopnoea or PND when asked",
+        "respiratory": "denies shortness of breath, cough, wheeze, haemoptysis",
+        "gastrointestinal": "no N/V; no abdominal pain other than vague lower abdominal \"pressure\"; no diarrhoea or constipation history obtainable beyond \"bowels ok\"; no PR bleeding or melaena reported",
+        "genitourinary": "feels some lower abdominal discomfort; denies frank dysuria or visible haematuria; no flank pain; incontinent episodes not clearly esatblished due to confusion",
+        "gynaecological": "Not stated",
+        "neurological": "no subjective limb weakness, numbness, visual disturbance, dysarthria or seizures reported; feels \"woozy\" and disoriented",
+        "musculoskeletal": "Not stated",
+        "dermatological": "no new rashes or pruritus reported",
+        "endocrine": "no polyuria, polydipsia or heat/cold intolerance reported",
+        "psychiatric": "no hallucinations described when asked; mood difficult to assess due to delirium but appears irritable rather than low"
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hyperlipidaemia",
+        "OA of knes and hips",
+        "Mild cognitive impairment, dx 2023",
+        "Osteoporosis",
+        "History of TIA 2018",
+        "Recurrent UTIs",
+        "No known History of DM",
+        "No known chronic lung disease",
+        "No known chronic liver disease",
+        "No known CKD documented prior to this admission",
+        "No major surgeries documented in available records"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD",
+        "Simvastatin 20 mg ON",
+        "Aspirin 75 mg OD",
+        "Calcium/Vitamin D supplement BD",
+        "Paracetamol 1 g up to QDS PRN for pain"
+      ],
+      "allergy_history": "NKDA documented No food or latex allergies documented",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home (exact living arrangements not clearly documented; appears to have some support at home via family/community services per ED collateral)",
+        "functional_status": "Baseline mobility: ambulates with aid (likely stick or frame) due to OA; independent over short distances indoors, requires assistance for longer distances ADLs: requires some help with heavier IADLs (shopping, cleaning); largely independent with basic ADLs at baseline but needs prompting due to mild cognitive impairment",
+        "occupation": "Not stated",
+        "smoking": "Smoking: ex-smoker or non-smoker (not clearly specified in ED documentation)",
+        "alcohol": "Alcohol: denies current alcohol use when asked; no history of harmful use recorded",
+        "recreational_drugs": "No redcreational drug use reported",
+        "travel_and_admissions": "No recent long-hauul travel documented"
+      },
+      "family_history": [
+        "Limited due to confusion and lack of collateral at bedside",
+        "No strong FH of premature CVD recorded",
+        "No known FH of dementia or neur odegenerative disease documented",
+        "No known familial cancer syndromes documented"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "elderly frail woman, drowsy but rousable to voice, appears dehydrated, intermittently irritable when examined",
+        "airway": "Not stated",
+        "breathing": "chest expansion symmetrical, trachea central, percussion resonant throughout, vesicular breath sounds bilaterally with no aded sounds, no wheeze or crackles",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "soft, non-distended, mild suprapubic tenderness on deep palpation, no guarding or rebound, no RUQ or epigastric tenderness, no CVA tenderness, no palpable masses, no hepatosplenomegaly, bowel sounds present and normal",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "94 bpm",
+        "blood_pressure": "146/80 mmHg",
+        "respiratory_rate": "18 br/min",
+        "temperature": "37.4",
+        "oxygen_saturation": "96% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT head (performed in ED): no acute intracranial pathology reported",
+          "CXR (performed in ED): no consolidation, no pulmonary oedema"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.2 x10^9/L",
+            "neutrophils": "11.8 x10^9/L",
+            "haemoglobin": "121 g/L",
+            "platelets": "310 x10^9/L"
+          },
+          "crp": "58 mg/L",
+          "urea_and_electrolytes": "urea 10.8 mmol/L, creatinine 125 µmol/L (baseline 90 µmol/L), eGFR ~38 mL/min/1.73m², Na 137 mmol/L, K 4.3 mmol/L",
+          "liver_function_tests": "samples sent; no significant abnormalities reported in ED handover",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.39, lactate 1.4 mmol/L",
+          "pending_tests": "No ECG available yet on AMU; ECG to be obtained prior to or soon after any use of haloperidol No other imaging requested at time of clefking Test Results Daily U&E and CRP requested from tomorrow for monitoring of AKI and inflammatory markers",
+          "coag_ed": "sent; no abnormal values highlighted in ED handover",
+          "blood_cultures": "taken in ED, results pending",
+          "urine_dipstick_ed": "nitrite positive, +++ leukocytes, trace blood; apearance cloudy",
+          "msu": "sent fkor microscopy, culture and sensitivity; results pending"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Delirium secondary to probable lower UTI with dehydration and mild AKI"
+    ]
+  }
+}

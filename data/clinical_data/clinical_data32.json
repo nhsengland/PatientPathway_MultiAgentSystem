@@ -1,0 +1,154 @@
+{
+  "case_id": "7217a568-1d4d-42e8-88fe-ea82ac3f3790",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Andrea Eileen Barrett (FY2",
+        "role": "General Surgery)"
+      },
+      "triage_nurse": {
+        "name": "Nurse Manjit Singh",
+        "role": "ED Triage Nurse",
+        "nmc_number": "91J2433K"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "SAU: 20/04/26",
+        "admission_date": "2074-03-18",
+        "source": "Not stated"
+      }
+    },
+    "patient_information": {
+      "name": "Stephen Gordon Francis DOB: 18/03/74 (age 50) Gender: Male NHS number: 4240052543 Admission date/time to SAU: 20/04/26",
+      "sex": "Male",
+      "age": "Not stated",
+      "date_of_birth": "1974-03-18",
+      "occupation": "an office-based role Ex-smoker, stopped 2018",
+      "marital_status": "Lives at home with partner Independent in all ADLs Mobilises independently without aids Works in an office-based role Ex-smoker, stopped 2018",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "12-hr history of worsening R lower abdominal pain with nausea and reduced appetite",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "12-hr history of worsening R lower abdominal pain with nausea and reduced appetite",
+        "site": "Initially central around the tummy button, now mainly in the lower right side of the tummy",
+        "onset": "Started yesterday evening, gradually worsening over about 12 hours before coming to hospital",
+        "character": "Constant, sharp, aching pain",
+        "radiation": "Does not spread elsewhere, stays in the right lower tummy",
+        "associated_symptoms": [
+          "Nausea",
+          "poor appetite",
+          "feels generally off colour",
+          "no vomiting",
+          "no change in bowel habit",
+          "no burning or stinging when passing urine",
+          "no blood in stool or urine"
+        ],
+        "timing": "Constant since onset, worse over the night and early morning, now steady but still present",
+        "exacerbating_factors": [
+          "Worse when moving",
+          "walking",
+          "foughing",
+          "or when the area is pressed",
+          "slightly worse when lying flat"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "At worst 8/10 overnight; currently about 5/10 after analgesia in ED Additional symptom history (pre-ED): No fevers or rigors noticed at home, but felt mildly shivery No chest pain, palpitations, or shortness of breath prior to arrival No previous similar episodes of right-sided abdominal pain No recent diarrhoea or constipation before this episode No recent foreign travel, sick contacts, or suspicious food intake recalled No recent trauma to the abdomen"
+      },
+      "review_of_systems": {
+        "general": "No unintentional weight loss; no night sweats; feels fatigued since pain started No easy bruising or bleerding tendency reported",
+        "cardiovascular": "No chest pain, no exertional shortness of breath, no orthopnoea, no PND, no palpitations, no ankle swelling",
+        "respiratory": "No cough, no sputum, no haemoptysis, no wheeze, no pleuritic chest pain",
+        "gastrointestinal": "RIF abdominal pain as above; nausea; no vomiting; no haematemesis; no melaena; no PR bleeding; no jaundice; no dysphagia; baseline GORD symptoms controlled on omeprazole",
+        "genitourinary": "No dysuria, frequency, urgency, haematuria, or flank pain; no loin-to-groin pain",
+        "gynaecological": "Not stated",
+        "neurological": "No headaches, visual disturbance, focal weakness, or sensory loss",
+        "musculoskeletal": "No new back pain, no joint swelling",
+        "dermatological": "No rashes noted",
+        "endocrine": "No polyuria, polydipsia, heat or cold intolerance reported",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hypercholesterolaemia",
+        "GORD",
+        "Ex-smoker (quit 2018)",
+        "BMI 29 kg/m² (overweight)",
+        "No known history of IHD, stroke, DM, CKD, or chronic lung disease",
+        "No previous abdominal surgery reported",
+        "No previous anaesthetic complications reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON",
+        "Omeprazole 20 mg OD",
+        "Paracetamol 1 g up to QDS PRN for pain"
+      ],
+      "allergy_history": "Penicillin reaction not fully characterised by patient; advised to avoid penicillin-class antibiotics",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home with partner",
+        "functional_status": "Independent in all ADLs Mobilises independently without aids Drives, no home care package",
+        "occupation": "an office-based role Ex-smoker, stopped 2018",
+        "smoking": "Ex-smoker, stopped 2018; previously ~10 cigarettes/day",
+        "alcohol": "Allcohol: drinks socially, ~8–10 units/week, no binges",
+        "recreational_drugs": "Denies recreational drug use",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "Father: HTN, MI in 60s",
+        "Mother: hypercholesterolaemia",
+        "No known family history of IBD, colorectal cancer, or inflammatory arthropathy",
+        "No known family history of anaesthetic complications"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, lying comfortably but appears mildly uncomfortable; non-toxic; speaking in full sentences",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "98",
+        "blood_pressure": "126/80",
+        "respiratory_rate": "18",
+        "temperature": "37.9",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Abdominal USS (20/04/26, ED): 8 mm non-compressible blind-ending tubular structure in RIF with surrounding fat stranding; no free fluid; no abscess; appearances consistent with uncomplicated acute appendicitis",
+          "No CXR or other imaging performed to date"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.2 x10^9/L",
+            "neutrophils": "11.5 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "46 mg/L",
+          "urea_and_electrolytes": "WNL (per ED report)",
+          "liver_function_tests": "WNL",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No ECG performed to date (patient currently haemodynamically stable without cardiac symptoms) Test Results No BCs sent (no systemic sepsis features at present)",
+          "coagulation_profile": "Normal",
+          "g_s": "Sample on file",
+          "urine_dip_ed": "Clear, no blood, nitrites, or leucocytes"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute uncomplicated appendicitis in a haemodynamically stable 50-year-old male with penicillin allergy, suitable for same-day lap appendicectomy pending senior review and theatre availability"
+    ]
+  }
+}

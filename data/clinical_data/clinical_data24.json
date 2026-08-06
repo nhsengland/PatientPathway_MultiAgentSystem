@@ -1,0 +1,149 @@
+{
+  "case_id": "1ff2b0c9-cc61-406f-aadf-d316cc521812",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Clara Minnie Kent",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "95L1761U"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "bed as normal",
+        "admission_date": "2093-11-14",
+        "source": "nasal ccannula"
+      }
+    },
+    "patient_information": {
+      "name": "Osian Pritchard DOB: 14/11/93 (32 years) Gender: Male NHS no: 299980797 Occupation: Office",
+      "sex": "Male",
+      "age": "Not stated",
+      "date_of_birth": "1993-11-14",
+      "occupation": "office-based IT support (indoor, low physical exertion) Drives but has not driven today",
+      "marital_status": "Lives alone in rented flat, independent with all ADLs Ethnicity: White British Registered with GP No known LD or cognitive impairment Lives alone in a first-floor flat, independent with all ADLs Normally fuly mobile, walks unaided, no mobility aids Commutes to work by public transport and short walks Non-smoker (never smoked) Alcohol: social drinking at weekends, ~6–8 units/week, no binge pattern No recreational drug use No recent long-haul travel No recent overseas travel Has central heating at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and wheeze since early hours of this morning",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and wheeze since early hours of this morning",
+        "site": "Not stated",
+        "onset": "Woke in early hours (~03:00) with sudden onset tight chest and difficulty getting air in and out On history of similar severity of breathlessness previously, though has had milder asthma flare-ups",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "Well yesterday evening, went to bed as normal",
+          "Woke in early hours (~03:00) with sudden onset tight chest and difficulty getting air in and out",
+          "Noted loud wheezing when breathing out",
+          "Breathlessness worse when walking to bathroom or talking for long periods",
+          "Tried salbutamol inhaler multiple times overnight with only partial and short-lived improvement",
+          "Needed to sit upright in bed due to feeling more breathless lying flat",
+          "No associated chest pain",
+          "No coughing up blod",
+          "Reports mild dry cough but no significant phlegm",
+          "No fevers, chills or sweats"
+        ],
+        "timing": "Well yesterday evening, went to bed as normal Breathlessness worse when walking to bathroom or talking for long periods Tried salbutamol inhaler multiple times overnight with only partial and short-lived improvement",
+        "exacerbating_factors": [
+          "Breathlessness worse when walking to bathroom or talking for long periods",
+          "Needed to sit upright in bed due to feeling more breathless lying flat",
+          "Reports mild dry cough but no significant phlegm"
+        ],
+        "relieving_factors": "Tried salbutamol inhaler multiple times overnight with only partial and short-lived improvement",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No recent URTI symptoms, no sinus pain, no ear pain",
+        "cardiovascular": "No chest pain, no palpitations, no syncope, no ankle swelling, no known heart disease",
+        "respiratory": "shortness of breath on exertion and talking, wheeze, chest tightness; mild dry cough; no haemoptysis; no orthopnoea beyond needing to sit up during episode; no PND",
+        "gastrointestinal": "No nausea, vomiting, abdominal pain, diarrhoea or constipation; no reflux symptoms",
+        "genitourinary": "No dysuria, frequency, haematuria or lon pain",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, visual disturbance, focal weakness, numbness or seizures",
+        "musculoskeletal": "No new joint pains, no muscle weakness, no recent trauma or long immobility",
+        "dermatological": "No new rashes or urticaria",
+        "endocrine": "No polyuria, polydipsia, weight loss or heat/cold intolerance",
+        "psychiatric": "Reports feling anxious when breathless but no history of depression or severe anxiety disorder"
+      },
+      "past_medical_history": [
+        "Childhood-onset asthma – usually mild, managed in primary care",
+        "Seasonal allergic rhinitis",
+        "No previous hospital admissions for asthma",
+        "No previous ITU or HDU admisions",
+        "No history of COPD, cardiac disease or thromboembolic disease",
+        "No previous major surgery"
+      ],
+      "medication_history": [
+        "Salbutamol 100 microgrmas inhaler: 2 puffs PRN up to every 4–6 hours",
+        "Beclometasone 100 micrograms inhaler: 2 puffs BD (admits poor adherence over past few months)"
+      ],
+      "allergy_history": "NKDA Reports hay fever in pollen season (not currently symptomatic)",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in a first-floor flat, independent with all ADLs",
+        "functional_status": "Lives alone in a first-floor flat, independent with all ADLs Normally fuly mobile, walks unaided, no mobility aids Commutes to work by public transport and short walks Drives but has not driven today",
+        "occupation": "office-based IT support (indoor, low physical exertion) Drives but has not driven today",
+        "smoking": "Non-smoker (never smoked)",
+        "alcohol": "Alcohol: social drinking at weekends, ~6–8 units/week, no binge pattern",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "No recent long-haul travel No recent overseas travel"
+      },
+      "family_history": [
+        "Father: hay fever, possible mild asthma in youth",
+        "Mother: HTN",
+        "No known family history of early MI, stroke, PE, DVT or sudden cardiac death",
+        "No known family history of atopy-related hospitalisations"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, speaking in full sentences but visibly breathless on exertion and when talking at length",
+        "airway": "Patent, voice normal, no stridor Respiratory system – inspection: Chest wall normal in shape, no deformity, symmetrical movement Respiratory system – palpation: Chest expansion mildly reduced but symmetrical; trachea central; no tenderness over chest wall Respiratory system – percussion: Rdesonant throughout, no focal dullness or hyperresonance Respiratory system – auscultation: Widespread bilateral expiratory wheeze throughout lung fields; slightly reduced air entry bilaterally but no focal crackles; no added inspiratory noises",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended, normal bowel sounds, no organomegaly Neurological (screen): Moving all four limbs normally, no focal deficits on brief screen",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102 bpm",
+        "blood_pressure": "130/76 mmHg",
+        "respiratory_rate": "22 br/min",
+        "temperature": "36.8",
+        "oxygen_saturation": "94% on 2 L O2 via nasal ccannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED): Normal lung fields, no consolidation, no PTX, no collapse, normal heart size"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "12.1 x10^9/L",
+            "neutrophils": "8.0 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "4 mg/L",
+          "urea_and_electrolytes": "Na within normal range, K within normal range, creatinine 78 µmol/L, urea 4.5 mmol/L",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No ECG abnormalities reported in ED (no ECG indicated from history and notes) No further imaging requested at present; will consider CTPA only if clinical picture changes to suggest PE No sputum samples sent Ho blood cultures taken (no sepsis features) No additional bloods required immediately; will repeat FBC and U&E if clinically indicated",
+          "peak_flow_chart": "Initial values in ED <50% predicted with modest improvement after nebs; currently ~45–50% predicted on arrival to ward; ongoing serial measurements planned",
+          "abg_on_air_ed": "pH 7.47, PaCO2 4.0–4.1 kPa, PaO2 10.2–10.5 kPa, HCO3- 23 mmol/L, lactate 1.1 mmol/L – mild resp alkalosis, no CO2 retention"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute severe asthma exacerbation, likely precipitated by poor adherence to inhaled corticosteroid, with no evidence of PNA, sepsis or life-threatening features"
+    ]
+  }
+}

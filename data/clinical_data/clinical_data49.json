@@ -1,0 +1,145 @@
+{
+  "case_id": "d66eac4e-aa76-4f0c-970e-62690190aaf1",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Jacqueline Norah Marshall (FY2",
+        "role": "General Surgery)"
+      },
+      "triage_nurse": {
+        "name": "Nurse Cai Hopkins",
+        "role": "ED Triage Nurse",
+        "nmc_number": "69M3120L"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2086-03-14",
+        "source": "IV"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "39 years",
+      "date_of_birth": "1986-03-14",
+      "occupation": "an office-based role Non-smoker Drinks alcohol socially (approx 6–8 units/week) No recreational drug use Normally mobile without aids, walks daily for exercse Drives, no recent foreign travel",
+      "marital_status": "Lives indep",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Right lower abdominal pain with nausea.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Right lower abdominal pain with nausea.",
+        "site": "Started central, now mainly in the RIF.",
+        "onset": "Came on over yesterday afternoon, gradually worsening.",
+        "character": "Described as constant, sharp, with ocasional cramping.",
+        "radiation": "Does not spread elsewhere.",
+        "associated_symptoms": [
+          "Nausea",
+          "loss of appetite. No vomiting",
+          "diarrhoea",
+          "constipation",
+          "urinary symptoms",
+          "PV discharge or bleeding"
+        ],
+        "timing": "Continuous since onset, worse over the evening.",
+        "exacerbating_factors": [
+          "Worse on movement",
+          "coughing",
+          "going over bumps when travelling",
+          "and when lying flat. Slightly eased when knees drawn up"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Currently 6/10, was up to 8/10 at worst before analgesia."
+      },
+      "review_of_systems": {
+        "general": "No wt loss, no night sweats, no recent travel, no sick contacts.",
+        "cardiovascular": "No chest pain, palpitations, orthopnoea or ankle swelling.",
+        "respiratory": "No cough, sputum, wheeze or shortness of breath.",
+        "gastrointestinal": "No haematemesis, no jaundice, no change in bowel habit, no PR bleeding, no melaena.",
+        "genitourinary": "No dysuria, frequency, urgency, haematuria or flank pain.",
+        "gynaecological": "Regular periods, LMP 2 weeks ago, no intermenstrual or postcoital bleeding, no PV discharge, no dyspareunia.",
+        "neurological": "No headaches, focal weakness, sensory loss or visual disturbance.",
+        "musculoskeletal": "No new joint pains or back pain.",
+        "dermatological": "No rashes or new skin changes.",
+        "endocrine": "No oolyuria, polydipsia, heat or cold intolerance.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Mild childhood asthma, no current inhaler use",
+        "aparoscopic cholecystectomy 2014",
+        "No known CVD",
+        "No DM",
+        "No previous VTE"
+      ],
+      "medication_history": [
+        "COCP, 1 tablet OD",
+        "Occasional ibuprofen 400 mg PO PRN pain (not taken today since arrival)",
+        "Analgesia and IV fluids as prescribed in ED (paracetamol and morphine via IV, 0.9% sodium chloride infusion)"
+      ],
+      "allergy_history": "Penicillin – childhood urticarial rash (no history of anaphylaxis or airway compromise).",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in a flat, fully independent with ADLs",
+        "functional_status": "Lives alone in a flat, fully independent with ADLs Normally mobile without aids, walks daily for exercse Drives, no recent foreign travel",
+        "occupation": "an office-based role Non-smoker Drinks alcohol socially (approx 6–8 units/week) No recreational drug use Normally mobile without aids, walks daily for exercse Drives, no recent foreign travel",
+        "smoking": "Non-smoker",
+        "alcohol": "Drinks alcohol socially (approx 6–8 units/week)",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "Drives, no recent foreign travel"
+      },
+      "family_history": [
+        "No known FHx of IBD, colorectal Ca or gynae malignancy.",
+        "No known familial thrombophilia or premature CVD."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, comfortable at rest but appears in mild distress with movement. Well hydrated, no pallor, no jaundice.",
+        "airway": "Airway patent, speaking full sentences, no stridor or hoarseness.",
+        "breathing": "Chest expansioon symmetrical, normal resp effort, clear vesicular breath suonds bilateral ly, no added sounds.",
+        "circulation": "Warm peripheries, CRT <2 s, normal heart sounds, no murmurs, peripheral pulses palpable, no peripheral oedema.",
+        "disability": "GCS 15/15, orientated x3, PERL, moves all four limbs spontaneously, gross power and sensation intact in all limbs.",
+        "exposure_abdomen": "Flat, no scars other than healed lap port sites. Localised maximal tenderness in RIF with localised guarding and rebound tenderness. No generalised peritonism. No palpable masses, no organomegaly. Bowel sounds present and normal. No suprapubic or flank tenderness. No hernias palpable.",
+        "pelvic_examination": "Speculum and bimanual exam not performed at this time as history and exam strongly suggest appendicitis and no gynae red flags reported; will reconsider if atypical course."
+      },
+      "vital_signs": {
+        "heart_rate": "92",
+        "blood_pressure": "118/74",
+        "respiratory_rate": "16",
+        "temperature": "37.6",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Plan for urgent pree-op imaging only if clinical picture changes or if reg requests (e.g. USS abdominal/pelvis or CT abdominal/pelvis)."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "131 g/L",
+            "platelets": "298 x10^9/L"
+          },
+          "crp": "78 mg/L.",
+          "urea_and_electrolytes": "Na 138 mmol/L, K 3.7 mmol/L, urea 4.8 mmol/L, creatinine 72 µmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Negative for nitrites, leucocytes and blood.",
+          "venous_blood_gas": "Mild metabolic acidosis with pH 7.34, lactate 1.8 mmol/L; no significant derangement.",
+          "pending_tests": "No imaging performed yet.",
+          "from_ed_and_ward_review_today_28_04_26": "From ED and ward review today 28/04/26:",
+          "clotting": "Within normal limits.",
+          "urine_hcg": "Negative."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute uncomplicated appendicitis in a haemodynamically stable 39-year-old woman, suitable for urgent lap appendicectomy on am emergency list. Penicillin allergy (urticarial rash) noted."
+    ]
+  }
+}

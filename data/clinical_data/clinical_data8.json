@@ -1,0 +1,161 @@
+{
+  "case_id": "f3c25eb8-1688-4133-b860-9f09f0c1fc71",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Imogen Amelia Booth",
+        "role": "FY1 Doctor"
+      },
+      "triage_nurse": {
+        "name": "Nurse Runako Dzawo",
+        "role": "ED Triage Nurse",
+        "nmc_number": "09O8661T"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "A&E: 28/05/26 at 02:30 via A&E Admission date/time to ward: 28/05/26 at 05:00 via A&E Ward: Resp Ward",
+        "admission_date": "2026-05-28",
+        "source": "A&E Admission date/time to ward: 28/05/26 at 05:00 via A&E Ward: Resp Ward"
+      }
+    },
+    "patient_information": {
+      "name": "Diane Ruth Dawson DOB: 14/ 03/59 (65 years) Gender: F NHS no: 752157626 Admission date/time to A&E: 28/05/26 at 02:30 via A&E Admission date/time to ward: 28/05/26 at 05:00 via A&E Ward: Resp Ward",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "2026-05-28",
+      "occupation": "an office administrator, now retired No recent foreign travel Has local social support from friends/neighbours but no one living with her No pets at home Home has gas central heating, no known damp or mould issues",
+      "marital_status": "Lives independently (per history), retired office worker (self-reported), drives own car No known LD or communication barriers Right-handed Lives alone in a ground-floor flat Independent with all ADLs including washing, dressing, cooking and shopping Mobilises independently indoors and outdoors",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "3 days of worsening shortness of breath with productive green cough, worse overnight, now shortness of breath at rest",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "3 days of worsening shortness of breath with productive green cough, worse overnight, now shortness of breath at rest",
+        "site": "Not stated",
+        "onset": "3-day history of feeling increasingly shortness of breath Cough productive of thick green phlegm throughout the day, worse in the mornings Appetite slightly reduced over last 2/7 but still managing PO intake",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "3-day history of feeling increasingly shortness of breath",
+          "Initially only shortness of breath on exertion (e.gg. walking up stairs), now shortness of breath at rest",
+          "Cough productive of thick green phlegm throughout the day, worse in the mornings",
+          "Noticed R-sided chest discomfort when taking a deep breath or coughing",
+          "Denies central chest heaviness, pressure or tightness",
+          "Denies coughing up blood",
+          "Denies waking up at night gasping for airprior to this illness",
+          "Denies recent URTI symptoms such as sore throat or runny nose",
+          "No recent vomiting or choking episodes",
+          "No known contact with unwell individuals with similar symptoms"
+        ],
+        "timing": "Initially only shortness of breath on exertion (e.gg. walking up stairs), now shortness of breath at rest Cough productive of thick green phlegm throughout the day, worse in the mornings",
+        "exacerbating_factors": [
+          "Initially only shortness of breath on exertion (e.gg. walking up stairs), now shortness of breath at rest",
+          "Cough productive of thick green phlegm throughout the day, worse in the mornings"
+        ],
+        "relieving_factors": "Has been using salbutamol inhaler more frequently over last 2/7 with only partial relief",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Mild nasal congestion consistent with usual seasonal symptoms, no ear pain, no sore throat. No easy bruising or bleeding, no History of DVT/PE. Feels feverish with chills, generalised malaise and fatigue over last 3 days, no drenching night sweats.",
+        "cardiovascular": "No central chest pain, no palpitations, no syncope or presyncope, no known History of heart failure, no claudication.",
+        "respiratory": "Breathlessness at rest and on exertion, productive green sputum, R-sided pleuritic chest discomfort. No haemoptysis. No wheeze at baseline beyond known mild COPD, no orthopnoea or PND reported.",
+        "gastrointestinal": "No nausea or vomiting, no abdominal pain, no diarrhoea or constipation, no melaena or PR bleeding.",
+        "genitourinary": "No dysuria, frequency, urgency or haematuria, no loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No headaches, no visuual disturbance, no limb weakness, no facial asymmetry, no speech disturbance, no seizures.",
+        "musculoskeletal": "Chronic bilateral knee pain due to OA, no new joint swelling or redness.",
+        "dermatological": "No new rashes, no skin breaks.",
+        "endocrine": "No polyuria, polydipsia or heat/cold intolerance reported.",
+        "psychiatric": "Background anxiety, fels slightly more anxious due to breathlessness but no suicidal ideation."
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hyperlipidaemia",
+        "Mild COPD ex-smoker, 20 pack-years",
+        "Seasonal allergic rhinitis",
+        "GAD",
+        "OA of knees",
+        "No known IHD",
+        "No known DM",
+        "No prior thromboembolic disease",
+        "No major past surgeries reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON",
+        "Salbutamol inhaaler 100 micrograms 2 puffs PRN",
+        "Beclometasone inhaler 100 micrograms 2 puffs BD",
+        "Sertraline 50 mg OD",
+        "Paracetamol 1 g up to QDS PRN",
+        "IV co-amoxiclav 1.2 g (first dose given in ED for current illness)"
+      ],
+      "allergy_history": "Sulfonamides (reaction nature not clearly recalled by pt, advised to avoid)",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in a ground-floor flat",
+        "functional_status": "Independent with all ADLs including washing, dressing, cooking and shopping Mobilises independently indoors and outdoors; uses handrails on stairs when out but no walking aids at home Drives own car for local journeys",
+        "occupation": "an office administrator, now retired No recent foreign travel Has local social support from friends/neighbours but no one living with her No pets at home Home has gas central heating, no known damp or mould issues",
+        "smoking": "Ex-smoker: 20 pack-year history, stopped ~10 years ago",
+        "alcohol": "Alcohol: drinks 1–2 glasses of wine at weekends, no binge drinking",
+        "recreational_drugs": "No recreational drug us e",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "Father: died in 70s from MI, history of HTN",
+        "Mother: alive in 80s with osteoarthritis and HTN",
+        "Siblings: one brother with T2DM",
+        "No known family history of asthma, COPD, thromboembolic disease or early sudden cardiac death",
+        "No known family history of inherited clotting or bleeding disorders"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented to person, place and time, looks unwell but not toxic, speaking in full sentences, mildly breathless at rest",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended, no organomegaly, no palpable masses, normal BS Neuro (screen): Normal speech, facial symmetry preserved, moving all four limbs spontaneously and to cpmmand, no gross focal deficits",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "98 bpm",
+        "blood_pressure": "136/80 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "38.1",
+        "oxygen_saturation": "93% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED, 28/05/26): RLL consolidation, no pleural effusion, no PTX, CTR within normal limits"
+        ],
+        "ecg": "ECG (ED, 28/05/26): Sinus tachycardia, no ischaemic changes, normal intervals",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.4 x10^9/L",
+            "neutrophils": "12.8 x10^9/L",
+            "haemoglobin": "131 g/L",
+            "platelets": "380 x10^9/L"
+          },
+          "crp": "142 mg/L",
+          "urea_and_electrolytes": "Na 137 mmol/L, K 4.3 mmol/L, urea 5.8 mmol/L, creatinine 78 micromol/L (baseline), eGFR >60 mL/min/1.73m²",
+          "liver_function_tests": "Not yet reported",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pO2 8.1 kPa, pCO2 5.3 kPa, pH 7.41, HCO3- 24 mmol/L, lactate 1.1 mmol/L",
+          "pending_tests": "Not stated",
+          "microbiology": "Two sets of peripheral blood cultures sent prior to antibiotics – results pending Sputum sample sent for microscooy, culture and sensitivity – results pending",
+          "coagulation_profile": "Not yet requested",
+          "blood_cultures": "Pending",
+          "sputum_mc_s": "Pending"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Community-acquired RLL pneumonia with mild type 1 resp failure on background of mild COPD",
+      "No current evidence of sepsis or COPD exacerbation requiring systemic steroids"
+    ]
+  }
+}

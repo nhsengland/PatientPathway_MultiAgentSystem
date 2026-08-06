@@ -1,0 +1,158 @@
+{
+  "case_id": "9d32f6fb-380c-42e6-b177-d1b70c6af3d8",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Colm Colm",
+        "role": "FY"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "27P0305W"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "SAU: 05/02/26",
+        "admission_date": "2087-03-14",
+        "source": "ED to SAU Marital status: Lives with partner (reported) Occupation: Office-based administrative role (zsedentary) Ethnicity: White British (reported) Registered with GP in local area"
+      }
+    },
+    "patient_information": {
+      "name": "Heidi Lesley Fisher DOB: 14/03/87 (age 38) Gender: Female NHS no.: 377165042 Admission date/time to SAU: 05/02/26",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1987-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives with partner (reported) Occupation: Office-based administrative role (zsedentary) Ethnicity: White British (reported) Registered with GP in local area Lives with partner in a flat, independent Independent with all ADLs, no carers Works FT in office-based admin role Non-smoker Alcohol: Social sdrinking, ~4–6 units/week, no binges reported No recreational drug use Normally fully mobile, walks short distances daily, no mobility aids Drives own car No recent long-haul travel No known safeguarding concerns",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Sudden onset R lower abdominal pain with nausea",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Sudden onset R lower abdominal pain with nausea",
+        "site": "Started peri-umbilical then localised to RIF",
+        "onset": "Began suddenly around 18:00 on 04/02/26, progressively worsening over a few hours",
+        "character": "Described as sharp, stabbing, with some cramping component",
+        "radiation": "Does not radiate to back, groin or shoulder",
+        "associated_symptoms": [
+          "Felt nauseated",
+          "reduced appetite",
+          "no vomiting at home",
+          "no diarrhoea",
+          "no constipation behond usual",
+          "no urinary burning",
+          "no PV bleeding"
+        ],
+        "timing": "Constant pain since onset, gradually worsening, no complete pain-free intervals",
+        "exacerbating_factors": [
+          "Worse on movement",
+          "coughing",
+          "walking",
+          "and when lying flat",
+          "prefers to lie still with knees flexed"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Reported as 8/10 at worst prior to coming to hospital"
+      },
+      "review_of_systems": {
+        "general": "No recent wt loss, no night sweats, no fevers or rigors at home No easy bruising, no known bleeding tendency",
+        "cardiovascular": "No chest pain, no palpitations, no orthopnoea, no PND, no peripheral oedema",
+        "respiratory": "No cough, no sputum, no wheeze currently, no pleuritic chest pain, no haemoptysis",
+        "gastrointestinal": "Not stated",
+        "genitourinary": "No dysuria, no frequency, no urgency, no haematuria, no flank pain, no incontinence",
+        "gynaecological": "Regular periods, LMP ~2/52 ago, denies intermenstrual or postcoital bleeding, no abnormal PV discharge, no known history of ovarian cysts, no dyspareunia",
+        "neurological": "No headaches beyond occasional mild tension-type, no visual changes, no limb weakness or numbness, no speech di sturbance, no seizures",
+        "musculoskeletal": "No recent falls, no new jt pain or swelling, no back trauma",
+        "dermatological": "No new rashes, no pruritus, no skin lesions noted by pt",
+        "endocrine": "No polyuria, polydipsia, or heat/cold intolerance reported",
+        "psychiatric": "Reports feeling anxious due to pain, no low mood, no suicidality"
+      },
+      "past_medical_history": [
+        "Mild asthma in childhood, no recent exacerbations, no regular inhaler use",
+        "No known CVD",
+        "No known DM",
+        "No known HTN",
+        "No previous abdominal surgery",
+        "No previous gynae surgery",
+        "No pr evious thromboembolic disease",
+        "No history of PUD",
+        "Meds",
+        "COCP – 1 tablet once daily",
+        "Ibuprofen 400 mg PO PRN for headache (taken occasionally, none taken today prior to admission)",
+        "In hospital (newly prescribed): Co-amoxiclav 1.2 g IV TDS as pre-op antibiotic cover; first dose administered in SAU",
+        "In hospital (supportive): 0.9% sodium chloride IV maintenande fluids while NBM (patient has been NBM since ED)"
+      ],
+      "medication_history": [],
+      "allergy_history": "NKDA No known food or latex allergies reported",
+      "personal_and_social_history": {
+        "living_situation": "Lives with partner in a flat, independent",
+        "functional_status": "Lives with partner in a flat, independent Independent with all ADLs, no carers Normally fully mobile, walks short distances daily, no mobility aids Drives own car",
+        "occupation": "Works FT in office-based admin role",
+        "smoking": "Non-smoker",
+        "alcohol": "Alcohol: Social sdrinking, ~4–6 units/week, no binges reported",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "No recent long-haul travel"
+      },
+      "family_history": [
+        "No known FH of inflammatory bowel disease",
+        "No known FH of colorectal cancer",
+        "No known FH of gnae malignancy",
+        "No known FH of premature CVD",
+        "No known hereditary bleeding or clotting disorders"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, appears uncomfortable but not in acute distress, lying still with knees slightly flexed, speaking in full sentences; reports current abdominal pain 6/10 with ongoing nausea but no vomiting since receiving antiemetic in ED",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "118/74",
+        "respiratory_rate": "16",
+        "temperature": "37.3",
+        "oxygen_saturation": "99% on rom air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Abdominal USS (05/02/26, 07:10): Non-compressible, thickened tubular structure in RIF consistent with inflamed apendix; no free fluid, no abscess; appearances in keeping with uncomplicated acute appendicitis",
+          "No CT imaging performed to date"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "131 g/L",
+            "platelets": "312 x10^9/L"
+          },
+          "crp": "62 mg/L",
+          "urea_and_electrolytes": "4.8 mmol/L",
+          "liver_function_tests": "Within normal limits",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Negative for blood, nitrites and leukocytes",
+          "venous_blood_gas": "Lactate 1.2 mol/L, no significant acid–base disturbance reported",
+          "pending_tests": "No ECG performed to date; not clinically indicated at present No other imaging currently pending Test Results",
+          "cr": "72 µmol/L",
+          "egfr": ">90 mL/min/1.73 m²",
+          "na": "139 mmol/L",
+          "k": "4.1 mmol/L",
+          "urine_pregnancy_test": "Negative"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute uncomplicated appendicitis requiring emergency surgical management",
+      "Haemodynamically stable with no current evidence of sepsis or perf"
+    ]
+  }
+}

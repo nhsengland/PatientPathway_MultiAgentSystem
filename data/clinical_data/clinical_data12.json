@@ -1,0 +1,144 @@
+{
+  "case_id": "cad78644-3810-434c-9b40-e988593d7dba",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Martin Andrew Ahmad",
+        "role": "StR in General Surgery"
+      },
+      "triage_nurse": {
+        "name": "Nurse Pamela Mary Simmons",
+        "role": "ED Triage Nurse",
+        "nmc_number": "67U7152G"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2086-03-14",
+        "source": "now in preparation for surgery"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "39 years",
+      "date_of_birth": "1986-03-14",
+      "occupation": "an office-based role",
+      "marital_status": "Lives at home with family",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "24-hr history of worsening R lower abdominal pain with nausea and reduced appetite.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "24-hr history of worsening R lower abdominal pain with nausea and reduced appetite.",
+        "site": "Not stated",
+        "onset": "Started yesterday afternoon, gradually came on and has steadily worsened over 24 hours.",
+        "character": "Now sharp and constant, previously more of a dull ache.",
+        "radiation": "No spread of pain; stays in RIF.",
+        "associated_symptoms": [
+          "Nausea",
+          "poor appetite",
+          "feels mmildly feverish",
+          "no vomiting",
+          "no change in bowel habit",
+          "no burning or pain when passing urine",
+          "no blood in urine",
+          "no vaginal bleeding or discharge"
+        ],
+        "timing": "Constant since onset, worse over the last 12 hours.",
+        "exacerbating_factors": [
+          "Worse with movement",
+          "coughing",
+          "and when lying on right side",
+          "slightly worse when she tries to eat"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Currently 6/10, was 8/10 at worst before analgesia."
+      },
+      "review_of_systems": {
+        "general": "No unintentional wt loss, no night sweats, no recent travel, no knoqwn sick contacts.",
+        "cardiovascular": "No chest pain, no palpitations, no orthopnoea, no PND, no ankle swelling.",
+        "respiratory": "No cough, no sputum, no haemoptysis, no shortness of breath, no pleuritic pain.",
+        "gastrointestinal": "No dysphagia, no heartburn, no jaundice, no haematemesis, no melaena, no PR bleeding, bowels opening normally.",
+        "genitourinary": "No dysuria, frequency, urgency or flank pain. No haematuria.",
+        "gynaecological": "Regular periods, LMP ~2 weeks ago, no IMB or PCB, no PV discharge, no pelvic pain outside this episode, no dyspareunia. Denies possibility of pregnancy; pregnancy test negative earlier today.",
+        "neurological": "No headaches, no visual disturbance, no limb weakness, no numbness, no seizures.",
+        "musculoskeletal": "No joint pain or swelling, nno recent trauma.",
+        "dermatological": "No new rashes or skin lesions.",
+        "endocrine": "No heat/cold intolerance, no polyuria or polydipsia.",
+        "psychiatric": "No low mood, no anxiety symptoms impacting function."
+      },
+      "past_medical_history": [
+        "Mild seasonal allergic rhinitis.",
+        "Two previous uncomplicated vaginal deliveries.",
+        "No previous abdominal surgery.",
+        "No known CVD.",
+        "No known resp disesae.",
+        "No known endocrine disease."
+      ],
+      "medication_history": [
+        "COCP (ethinylestradiol/levonorgestrel) 1 tablet once daily.",
+        "Occasional ibuprofen 400 mg PO PRN for headache (not taken today)."
+      ],
+      "allergy_history": "Pollen (causes hay fever symptoms). NKDA reported.",
+      "personal_and_social_history": {
+        "living_situation": "Lives with husband and chuildren in own home.",
+        "functional_status": "Independent with mobility; walks unaided, no aids, active with children. Drives, no recent long-haul travel.",
+        "occupation": "an office-based role",
+        "smoking": "Never smoker.",
+        "alcohol": "Drinks alcohol socially (approx 4–6 u/week), no binges.",
+        "recreational_drugs": "Denies recreational drug use.",
+        "travel_and_admissions": "Drives, no recent long-haul travel."
+      },
+      "family_history": [
+        "No known FH of IBD, colorectal ca, gynae cancers, or premature CVD. Parents alive with no major chronic illneses reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, mildly uncomfortable, lying still in bed, speaking in full sentences. No obvious pallor or jaundice. Appears mildly distressed with movement of abdomen.",
+        "airway": "Airway patent, talking in full sentences, no stridor or upper airway noise.",
+        "breathing": "Chest wall normal on inspection, no deformity. Trachea central. Chest expanison symmetrical. Percussion note resonant throughout. Vesicular breath sounds throughout, no wheeze, crackles or bronchial breathing.",
+        "circulation": "JVP not elevated n inspection. Peripheral pulses paolpable and regular in both radial arteries. No radio-radial delay. Heart sounds dual, no murmurs, rubs or gallops. No sacral or ankle oedema.",
+        "disability": "GCS 15, PERL, grossly non-focal neurology in limbs, no neck stiffness.",
+        "exposure_abdomen": "Soft overall but localised guarding in RIF. Maximal tenderness in RIF with clear rebound tenderness. Positive Rovsing’s sign. No generalised peritonism, no rigidity elsewhere. No palpable masses, no organomegaly. No hernias palpable in groins on brief check. Bowel sounds present and normal. No CVA tenderness on either side.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "118/72",
+        "respiratory_rate": "18",
+        "temperature": "37.8",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Not stated",
+            "neutrophils": "Not stated",
+            "haemoglobin": "132 g/L",
+            "platelets": "Not stated"
+          },
+          "crp": "86 mg/L.",
+          "urea_and_electrolytes": "Cr 71 µmol/L, urea 4.3 mmol/L, Na and K within normal limits.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Negative for nitrites, leukocytes, and blood.",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No imaging performed yet. No ECG performed. Plan for imaging only if atypical features or if dx remains uncertainafter surgical review. Test Results",
+          "ed_bloods_reviewed": "ED bloods reviewed:",
+          "serum_urine_preg_test": "Negative."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Likely uncomplicated acute appendiicitis in a fit 39-year-old woman.",
+      "Differentials (less likely): Mesenteric adenitis, right-sided ovarian pathology, non-specific RIF pain."
+    ]
+  }
+}

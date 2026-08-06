@@ -1,0 +1,53 @@
+{
+  "rows": [
+    {
+      "bidirectional": true,
+      "edge_id": "edge:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:DGH_THEATRE_EMERGENCY_01",
+      "from_resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "porter_required": true,
+      "to_resource_id": "DGH_THEATRE_EMERGENCY_01",
+      "travel_minutes": 8
+    },
+    {
+      "bidirectional": true,
+      "edge_id": "edge:DGH_THEATRE_EMERGENCY_01:DGH_PACU_MAIN",
+      "from_resource_id": "DGH_THEATRE_EMERGENCY_01",
+      "porter_required": true,
+      "to_resource_id": "DGH_PACU_MAIN",
+      "travel_minutes": 3
+    },
+    {
+      "bidirectional": true,
+      "edge_id": "edge:DGH_PACU_MAIN:DGH_WARD_GENERAL_SURGERY_WARD_01",
+      "from_resource_id": "DGH_PACU_MAIN",
+      "porter_required": true,
+      "to_resource_id": "DGH_WARD_GENERAL_SURGERY_WARD_01",
+      "travel_minutes": 7
+    },
+    {
+      "bidirectional": true,
+      "edge_id": "edge:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:DGH_CT_01",
+      "from_resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "porter_required": true,
+      "to_resource_id": "DGH_CT_01",
+      "travel_minutes": 6
+    },
+    {
+      "bidirectional": true,
+      "edge_id": "edge:DGH_WARD_GENERAL_SURGERY_WARD_01:DGH_CT_02",
+      "from_resource_id": "DGH_WARD_GENERAL_SURGERY_WARD_01",
+      "porter_required": true,
+      "to_resource_id": "DGH_CT_02",
+      "travel_minutes": 9
+    },
+    {
+      "bidirectional": true,
+      "edge_id": "edge:DGH_WARD_GENERAL_MEDICAL_01:DGH_WARD_MEDICAL_ESCALATION_FLEX_WARD_01",
+      "from_resource_id": "DGH_WARD_GENERAL_MEDICAL_01",
+      "porter_required": true,
+      "to_resource_id": "DGH_WARD_MEDICAL_ESCALATION_FLEX_WARD_01",
+      "travel_minutes": 5
+    }
+  ],
+  "schema_version": "2.0.0"
+}

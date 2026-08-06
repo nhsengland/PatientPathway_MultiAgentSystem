@@ -1,0 +1,146 @@
+{
+  "case_id": "8291fa63-b6d5-455f-a2bd-9142a89425da",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Neil Ivor Berry",
+        "role": "FY"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "14E0716D"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "1966-03-14",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "58 years",
+      "date_of_birth": "1966-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath with productive cough and fevers.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath with productive cough and fevers.",
+        "site": "Not stated",
+        "onset": "2-day history of feeling increasingly shortness of breath, initially on exertion (e.g. walking around house) and now also at rest when talking for longer periods. Describes needing to pause for breath when walking up a ingle flight of stairs, which is new for her. Feels generally tired and washed out with reduced appetite over the last 2 days. Drinking less than usual.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "2-day history of feeling increasingly shortness of breath, initially on exertion (e.g. walking around house) and now also at rest when talking for longer periods. Describes needing to pause for breath when walking up a ingle flight of stairs, which is new for her.",
+          "Cough developed at the same time as breathlessness, bringing up yellow, thick sputum. No blood seen in sputum. Reports a dry sore feeling in the chest with coughing but no sharp chest pain.",
+          "Reports feeling feverish with chills and sweats, particularly at night, and needing extra blankets. Has not measured temperature at home.",
+          "Feels generally tired and washed out with reduced appetite over the last 2 days. Drinking less than usual.",
+          "Denies wheeze at home but felt \"tight\" in the chest and has used salbutamol inhaler slightly more often than usual with only mild relief.",
+          "Denies chest pain, palpitations, syncope, leg swelling, calf pain, or recent long travel.",
+          "No recent sick contacts that she is aware of and no recent hospital admissions."
+        ],
+        "timing": "2-day history of feeling increasingly shortness of breath, initially on exertion (e.g. walking around house) and now also at rest when talking for longer periods. Describes needing to pause for breath when walking up a ingle flight of stairs, which is new for her.",
+        "exacerbating_factors": [
+          "2-day history of feeling increasingly shortness of breath, initially on exertion (e.g. walking around house) and now also at rest when talking for longer periods. Describes needing to pause for breath when walking up a ingle flight of stairs, which is new for her.",
+          "Cough developed at the same time as breathlessness, bringing up yellow, thick sputum. No blood seen in sputum. Reports a dry sore feeling in the chest with coughing but no sharp chest pain."
+        ],
+        "relieving_factors": "Denies wheeze at home but felt \"tight\" in the chest and has used salbutamol inhaler slightly more often than usual with only mild relief.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain, mild nasal congestion only. Feels feverish with chills, fatigue, reduced appetite, no unintentional weight loss reported.",
+        "cardiovascular": "No central chest pain, no palpitations, no syncope or presyncpoe, no ankle swelling, no known claudication.",
+        "respiratory": "shortness of breath on exertion and at rest, productive yellow cough, no haemoptysis, no pleuritic chest pain, no orthopnoea, no PND.",
+        "gastrointestinal": "No abdominal painn, no nausea or vomiting, no diarrhoea or constipation, no PR bleeding, normal bowel habit prior to admission.",
+        "genitourinary": "Passing urine normally, no dysuria, no frequency, no visible haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No new headache, no focal weakness, no speech or visual disturbance, no seizures.",
+        "musculoskeletal": "No new joint pains, no muscle aches beyond general malaise.",
+        "dermatological": "No rash, no new skin lesions.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN diagnosed 2015, well controlled on ramipril",
+        "Hyperlipidaemia diagnosed 2018",
+        "Mild asthma since childhood, no preivous ITU or recent hospital admissions",
+        "No known previous major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON",
+        "Salbutamol inhaler 100 mcg, 2 puffs PRN (usually za few times per week)",
+        "IV co-amoxiclav 1.2 g given in ED (first dose of treatment course)",
+        "PO doxycycline 200 mg loading dose given in ED (to be followed by 100 mg OD)"
+      ],
+      "allergy_history": "No known drug allergies reported.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, appears to live independently, manages own ADLs",
+        "functional_status": "Lives at home, appears to live independently, manages own ADLs Ambulates independently without aids at baseline",
+        "occupation": "Previously employed in office-based work; currently not working due to early retirement",
+        "smoking": "Ex-smoker, stopped 2016, ~20 pack-year history",
+        "alcohol": "Drinks alcohol socially only, no history suggestive of dependence",
+        "recreational_drugs": "No recreational drug use reportted",
+        "travel_and_admissions": "No recent foreign travel reported"
+      },
+      "family_history": [
+        "No known FHx of premature IHD or CVA/TIA.",
+        "No known FHx of asthma or COPD.",
+        "No known familial Ca reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, sitting up in bed, speaking in full sentences but mildly breathless. Appears mildly unwell but not toxic.",
+        "airway": "AW patent, speaking clearly, no stridor or upper AW noise.",
+        "breathing": "Mildlyy increased work of breathing, RR elevated, symmetrical chest expansion, reduced air entry and coarse crackles over RLL zone, no wheeez, no use of accessory muscles at rest.",
+        "circulation": "Warm peripheries, CRT <2 s, peripheral pulses palpable and regular, normal heart sounds with no added sounds, no peripheral oedema, JVP not elevated.",
+        "disability": "GCS 15, pupils equal and reactive, moving all four limbs, no focal neuro deficit, no confusion.",
+        "exposure_abdomen": "Skin warm and well perfused, no rash, abdomen soft, non-tender, no organomegaly, no guarding or rebound, no flank or suprapubic tenderness.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "130/76",
+        "respiratory_rate": "22",
+        "temperature": "37.8",
+        "oxygen_saturation": "95% on 2 L/min via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (14/04/26): RLL patchy consolidation, no pleural effusion, no cardiomegaly, appearances consistent with CAP."
+        ],
+        "ecg": "ECG (ED): SR, no acute ischaemic changes, no arrhythmia.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "13.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "96 mg/L.",
+          "urea_and_electrolytes": "Urea and creatinine within normal limits, electrolytes unremarkable.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.47, pCO2 4.1 kPa, lactate 1.2 mmol/L, consistent with mild resp alkalosis.",
+          "pending_tests": "Additional routine bloods from ED otherwise unremarkable.",
+          "sputum_culture": "Sample requested, pending collection/results.",
+          "blood_cultures": "Taken in ED, results pending. Pending.",
+          "sputum_microbiology": "Pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Moderate-severity CAP affecting RLL in a 58-year-old woman with background mild asthma, HTN and hyperlipidaemia."
+    ]
+  }
+}

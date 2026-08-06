@@ -1,0 +1,164 @@
+{
+  "case_id": "947a03e5-c088-4125-9eea-eb8888037e0c",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Anita Wendy Nash",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "80I0425Z"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2055-03-14",
+        "source": "A&E (triage category 3 - urgent) Admitted under:Resp Med / Acute Gen Med (consultant: Dr"
+      }
+    },
+    "patient_information": {
+      "name": "Paramjit Devi DOB: 14/03/55 (69 years) Gender: Female NHS number: 735136961 AMU arrival date/time: 11/03/26",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1955-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home with family (reports living with relatives, independent in most ADLs) Lives with family in a house, has support at home Independent in personal ADLs, needs occasional help with heavier housework due to knee OA Mobilises with some difficulty on staris because of knee pain, no walking aids routinely Ex-smoker, approx",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath with productive cough and fever for 2 days",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath with productive cough and fever for 2 days",
+        "site": "Not stated",
+        "onset": "2-day History of increasing breathlessness, initially on exertion, now on minimal exertion Appetite reeduced over last 1–2 days, drinking slightly less than usual",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "2-day History of increasing breathlessness, initially on exertion, now on minimal exertion",
+          "Describes feeling more \"puffed\" than usual when walking around the house",
+          "Breathlessness improves somewhat at rest but not fully back to baseline",
+          "New cough over same period, bringing up yellow phlegm",
+          "Reports feeling hot and cold with shivers at home, thinks she has had a fever",
+          "Mild R-sided chest discomfort only on deep breathing and coughing, not present at rest",
+          "Denies central crushing chest pain",
+          "Denies coughing up blood",
+          "Denies wheeze noticed by herself, but feels \"tight\" in the chest when very short of breath",
+          "No recent long-distance travel or prolonged immobility"
+        ],
+        "timing": "2-day History of increasing breathlessness, initially on exertion, now on minimal exertion",
+        "exacerbating_factors": [
+          "2-day History of increasing breathlessness, initially on exertion, now on minimal exertion",
+          "Describes feeling more \"puffed\" than usual when walking around the house",
+          "New cough over same period, bringing up yellow phlegm"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain, mild nasal congestion only No easy bruising, no history of clots, no night sweats beyond current febrile illness",
+        "cardiovascular": "No chest pain at rest, no palpitations, no syncope, no new ankle swelling, no known history of MI or angina",
+        "respiratory": "Breathlessness on minimal exertion, productive yellow sputum, pleuritic-type discomfort on deep inspiration/cough, no haemoptysis, no acutewheeze reported by patient, no chest rtightness at rest",
+        "gastrointestinal": "No abdominal pain, no nausea or vomiting, bowels opening normally, no PR bleeding or melaena",
+        "genitourinary": "Passing urine as normal, no dysuria, no haematuria, no flank pain",
+        "gynaecological": "Not stated",
+        "neurological": "No new weakness, no facial asymmetry, no speech disturbance, no seizures, no headache",
+        "musculoskeletal": "Background knee pain from OA, no new joint swelling, no calf pain",
+        "dermatological": "No new rashes, no leg ulcers",
+        "endocrine": "Known T2DM, no polyuria or polydipsia beyond baseline, no weight loss reported",
+        "psychiatric": "Mood stable, no confusion, no hallucinations"
+      },
+      "past_medical_history": [
+        "HTN (dx ~2010)",
+        "T2DM, diet and oral-agent controlled (dx ~2015)",
+        "Hyperlipidaemia",
+        "Mild COPD (ex-smoker, 20 pack-year history, quit 2012)",
+        "OA of knees",
+        "No previous ICU admissions",
+        "No known IHD reported",
+        "No previous CVA reported",
+        "No major past surgeries reported"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD",
+        "Ramipril 5 mg OD",
+        "Metformin 500 mg BD with meals",
+        "Simvastatin 20 mg ON",
+        "Salbutamol inhaleer 100 mcg, 2 puffs PRN for wheeze/shortness of breath",
+        "In hospital (from ED): IV amoxicillin 1 g TDS",
+        "In hospital (from ED): IV clarithromycin 500 mg BD",
+        "In hospital (from ED): Paracetamol 1 g PO PRN for fever/chest discomfort",
+        "In hospital (from ED): Salbutamol neb 2.5 mg PRN for breathlessness/bronchospasm"
+      ],
+      "allergy_history": "NKDA No known food or latex allergies reported",
+      "personal_and_social_history": {
+        "living_situation": "Lives with family in a house, has support at home",
+        "functional_status": "Independent in personal ADLs, needs occasional help with heavier housework due to knee OA Mobilises with some difficulty on staris because of knee pain, no walking aids routinely",
+        "occupation": "Independent in personal ADLs, needs occasional help with heavier housework due to knee OA",
+        "smoking": "Ex-smoker, approx. 20 pack-year history, stopped 2012",
+        "alcohol": "Denies current EtOH use or recreational drug use",
+        "recreational_drugs": "Denies current EtOH use or recreational drug use",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FHx of premature IHD",
+        "No known FHx of stroke",
+        "Some FHx of T2DM (siblings) per patient",
+        "No known FHx of asthma or COPD",
+        "No known familial caners reported"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, comfortable at rest in bed, speaking in full sentences, mild resp distress on minimal exertion (e.g. changing position)",
+        "airway": "Patent, nostridodr, normal voice",
+        "breathing": "Not stated",
+        "circulation": "JVP not elevated, heart sounds dual and normal, no added sounds or murmurs, peripheral pulses present and symmetrical, cap refill <2 seconds in peripheries,no peripheral oedema",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended, no organomegaly palpable, normal bowel sounds Neuro (screen): Moving all 4 limbs spontaneously and to command, no focal neuro deficit on gross exam",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "100 bpm",
+        "blood_pressure": "130/76 mmHg",
+        "respiratory_rate": "22 br/min",
+        "temperature": "37.9",
+        "oxygen_saturation": "94% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (11/03/26, ED): RLL consolidation consistent with CAP; no pleural effusion, no PTX, cardiac silhouette N"
+        ],
+        "ecg": "ECG (11/03/26, ED): Sinus tachycardia ~100 bpm, no acute ischaemic changes reported",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "142 mg/L",
+          "urea_and_electrolytes": "Urea and electrolytes within normal limits",
+          "liver_function_tests": "Within normal limits per ED report",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.46, pCO2 4.2 kPa, HCO3 23 mmol/L, lactate 1.3 mol/L",
+          "pending_tests": "Not stated",
+          "covid_19_pcr_swab": "Pending",
+          "influenza_swab": "Pending",
+          "coagulation_screen": "No significant abnormality reported",
+          "blood_cultures": "Taken in ED, results pending",
+          "sputum_c_s": "Sample sent, results pending"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Community-acquired pneumonia with RLL consolidation, moderate severity (CURB-65 = 1) in a patient with mild COPD, currently stable with no indication for higher-level care or ITU reeferral",
+      "Differentials (less likely): Viral LRTI, early COPD exacerbation without significant bronchospasm"
+    ]
+  }
+}

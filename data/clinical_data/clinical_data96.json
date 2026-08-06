@@ -1,0 +1,152 @@
+{
+  "case_id": "1739af13-a9d2-42d8-98c0-7111a2e8bbd3",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Orthopaedics Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Gul Nawaz",
+        "role": "FY2 Doctor"
+      },
+      "triage_nurse": {
+        "name": "Nurse Charlotte Ellen Ford",
+        "role": "Not stated",
+        "nmc_number": "68I2272G"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "roll in bed",
+        "admission_date": "2043-02-17",
+        "source": "a mechanical fall at home this morning"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "81 years",
+      "date_of_birth": "1943-02-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home (reports independent living) Ex-smoker No known LD or cognitive impairment reported Right-hand dominant Lives alone in own home (bungalow) with level access Independent with personal care and most ADLs Uses a stick intermittently outdoors, normally mobilises independently indoors No formal carers",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe L hip pwain and inability to WB following a mechanical fall at home this morning",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe L hip pwain and inability to WB following a mechanical fall at home this morning",
+        "site": "Pain over L hip/groin region",
+        "onset": "Sudden onset this morning after slipping and falling from standing height at home",
+        "character": "Describes pain as very sharp and deep in the L hip",
+        "radiation": "No radiation down the leg or to the back",
+        "associated_symptoms": [
+          "Unable to stand or walk after the fall Denies head strike",
+          "LOC or blackout No chest pain",
+          "palpitations or shortness of breath at the time No dizziness",
+          "visual disturbance",
+          "or limb weakness beforehand No preceding hip pain beyond usual mild ache from arthruitis"
+        ],
+        "timing": "Constant since the fall, present at rest and markedly worse with any attempted movement",
+        "exacerbating_factors": [
+          "Any attempt to move the L leg or change position Worse when trying to roll in bed"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Rates pain currently 8/10 despite analgesia given so far"
+      },
+      "review_of_systems": {
+        "general": "Not stated",
+        "cardiovascular": "denies chest pain, palpitations, orthopnoea, PND, peripheral oedema",
+        "respiratory": "denies dyspnoea, cough, sputum, wheeze, haemoptysis",
+        "gastrointestinal": "denies abdominal pain, nausea, vomiting, diarrhoea, constipation, melaena or PR bleeding",
+        "genitourinary": "denies dysuria, frequency, haematuria, flank pain, urinary retention or incontinence",
+        "gynaecological": "Not stated",
+        "neurological": "denies loss of consciousness, seizures, focal weakness, numbnes, speech or visual disturbance",
+        "musculoskeletal": "usual background knee and hip stiffness from arthritis, no recent trauma prior to this event, no back pain",
+        "dermatological": "Not stated",
+        "endocrine": "denies polyuria, polydipsia, recent weight loss, heat or cold intolerance",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (diet and oral agents controlled)",
+        "Hyperlipidaemia",
+        "OA of knes and hips",
+        "Mild CKD stage 2",
+        "Previous TIA in 2018 (no residual deficit)",
+        "History of smoking (now ex-smoker)",
+        "No known history of IHD, HF or arrhythmia",
+        "No known previous fractures or osteoporosis diagnosis",
+        "No previous major surgery reported",
+        "Meds",
+        "Ramipril 5 mg OD",
+        "Simvastatin 20 mg ON",
+        "Metformin 500 mg BD",
+        "Paracetamol 1 g up to QDS PRN for pain",
+        "Omeprazole 20 mg OD",
+        "In ED today: IV paracetamol gi ven",
+        "On orthopaedic review today: IV morphine 2 mg every 2–4 hours PRN prescribed for severe pain, with naloxone available as per protocol",
+        "On orthopaedic review today: dalteparin 5000 units SC OD prescribed for VTE prophylaxis to commence this evening",
+        "On orthopaedic review today: single pre-op dose IV cefuroxime 1.5 g prescribed to be given in theatre at induction"
+      ],
+      "medication_history": [],
+      "allergy_history": "Aspirin (reaction not fully characterised by pt; advised to avoid) No other drug or food allergies reported",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in own home (bungalow) with level access",
+        "functional_status": "Independent with personal care and most ADLs Uses a stick intermittently outdoors, normally mobilises independently indoors Normally able to manage stairs slowly if req; currently completely unable to WB on L leg Drives short distances locally but not on motorways",
+        "occupation": "Retired (prev worked in manual/technical job per pt report)",
+        "smoking": "Ex-smoker; stopped several years ago",
+        "alcohol": "Drinks small amounts of EtOH socially, within recomended limits",
+        "recreational_drugs": "Denies recreational drug use",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known FH of hip fractures or osteoporosis",
+        "Positive FH of HTN",
+        "Possible FH of T2DM in first-degree relative",
+        "No konwn strong FH of premature IHD or stroke reported"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "elderly male lying on trolley, appears uncomfortable, holding left hip still, in obvious pain with movement but not in resp distress",
+        "airway": "patent, speaking in full sentences",
+        "breathing": "chest expansion symmetrical, no uuse of accessory muscles",
+        "circulation": "peripheries warm, capillary refill <2 seconds in upper limbs Left hip and lower limb (inspection): left leg held in slight flexion, appears shortened and externally rotated compared to right Left hip and lower limb (palpation): marked tenderness over left groin and lateral hip region; no obvious bruising or open wwounds; no crepitus appreciated due to limited handling",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "84 bpm",
+        "blood_pressure": "148/76 mmHg",
+        "respiratory_rate": "16 br/min",
+        "temperature": "36.6",
+        "oxygen_saturation": "97% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "9.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "118 g/L",
+            "platelets": "Not stated"
+          },
+          "crp": "Not stated",
+          "urea_and_electrolytes": "Cr 151 µmol/L, eGFR ~55 mL/min/1.73m², urea 8.9 mmol/L, Na 137 mmol/L, K 4.7 mmol/L",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Test Results No CRP or other inflammatory markers significantly abnormal reported at this stage",
+          "xr_ap_pelvis_and_lat_l_hip_ed": "closed displaced intracapsular",
+          "coag": "INR 1.0, APTT within range",
+          "g_s": "sample processed and stored; no Ab issues reported"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Displaced intracapsular"
+    ]
+  }
+}

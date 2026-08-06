@@ -1,0 +1,140 @@
+{
+  "case_id": "c6106cd4-1a55-4599-9154-8fa382c032df",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Kofi Adjei",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Nurse Emily Sheila Carter",
+        "role": "ED Nurse",
+        "nmc_number": "64B5497F"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "the SAU",
+        "admission_date": "2081-03-14",
+        "source": "Not stated"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "4 years",
+      "date_of_birth": "1981-03-14",
+      "occupation": "an office-based job",
+      "marital_status": "Lives at home with partner",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "RIF pain with nausea.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "RIF pain with nausea.",
+        "site": "Pain is in the RIF.",
+        "onset": "Started about 12–24 hours ago prior to ED atendance, gradually worsening.",
+        "character": "Described as sharp and constant.",
+        "radiation": "Does not spread anywhere else.",
+        "associated_symptoms": [
+          "Nausea and poor appetite. No vomiting. No diarrhoea. No urinary symptoms"
+        ],
+        "timing": "Pain has been continuous since onset and worsening.",
+        "exacerbating_factors": [
+          "Worse on movement",
+          "walking",
+          "coughing"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Currently 6/10 despite earlier analgesia."
+      },
+      "review_of_systems": {
+        "general": "No rigors. No night sweats. Fels generally unwell but has been able to mobilise.",
+        "cardiovascular": "No chest pain. No palpitations. No syncope.",
+        "respiratory": "No shortness of breath. No cough. No pleuritic pain.",
+        "gastrointestinal": "No haematemesis. No jaundice. No change in bowel habit. Last opened bowels yesterday, normal. No PR bleeding.",
+        "genitourinary": "No dysuria. No frequency. No haematuria. No loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No focal weakness. No headache. No visual disturbance.",
+        "musculoskeletal": "No recent trauma. No back pain.",
+        "dermatological": "No new rashes.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Seasonal allergic rhinitis",
+        "Mild GORD",
+        "No previous abdominal surgery",
+        "No known CVS, resp, renal or diabetic disease reported"
+      ],
+      "medication_history": [
+        "Regular meds:",
+        "Ibuprofen 400 mg PO PRN for pain.",
+        "Cetirizine 10 mg PO OD during allergy season.",
+        "During this admission:",
+        "IV morphine and IV ondansetron given as stat doses in ED for analgesia and nausea.",
+        "On arrival to SAU, IV cefuroxime was withheld due to penicillin allergy.",
+        "IV ciprofloxacin 400 mg 12-hourly and IV metronidazoole 500 mg 8-hourly prescribed as penicillin-sparing peri-op antibiotics."
+      ],
+      "allergy_history": "Pollen. Penicillin (reaction not fully characterised by pt, reports rash as a child).",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home with partner. Independent in all ADLs.",
+        "functional_status": "Lives at home with partner. Independent in all ADLs. Mobilises independently without aids. No recent falls.",
+        "occupation": "an office-based job",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks alcohol socially, 5–10 units per week.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel or hospital admissions."
+      },
+      "family_history": [
+        "No known FH of IBD, colorectal cancer, or anaesthetic complications. Parents alive with HTN only."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert and orientated. Looks uncomfortable but not toxic. Speaking in full sentences. Hydration adequate. No jaundice. No pallor.",
+        "airway": "Not stated",
+        "breathing": "Chest wall normal. Trachea central. Symmetrical chest expansion. Percussion resonant throughout. Breath sounds vesicular bilaterally. No wheeze or crackles.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Abdomen flat, no scars or hernias. Localised tenderness in RIF. Guarding in RIF. No rebound tenderness. No generalised peritonism. No palpable masses. No organomegaly. Bowel sounds present and normal. No abdominal distension. No suoprapubic tenderndess. No renal angle tenderness.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "Not stated",
+        "blood_pressure": "Not stated",
+        "respiratory_rate": "18",
+        "temperature": "Not stated",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "No imaging performed yet.Plan for abdominal USS or CT abdominal/pelvis if diagnostic uncertainty post-assessment by senior surgeon. No ECG indicated currently."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "62 mg/L.",
+          "urea_and_electrolytes": "Cr 78 µmol/L. eGFR >90 mL/min/1.73m². Other lytes within normal limits.",
+          "liver_function_tests": "ALT 24 U/L. ALP 72 U/L. Bili 10 µmol/L.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Test Results Further pre-op G&S and clotting screen to be sent (results pending).",
+          "urine_dipstick": "Neg for blood, nitrites, and leukocytes.",
+          "other": "Serum preg test N/A in this male pt."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Suspected acute appendicitis in a haemodynamically stable pt with localised RIF peritonism. For emergency lap appendicectomy later today."
+    ]
+  }
+}

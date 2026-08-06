@@ -1,0 +1,155 @@
+{
+  "case_id": "c6adce77-5bdb-41d1-86a8-be989e437141",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Kevin Richard Martin",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Nurse Lili Llywelyn",
+        "role": "ED triage nurse",
+        "nmc_number": "03L6093R"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU (bed A09) under Acute Medicine for Older People",
+        "admission_date": "2037-03-14",
+        "source": "A&E on 27/01/2026 to AMU (bed A09) under Acute Medicine for Older People"
+      }
+    },
+    "patient_information": {
+      "name": "Yvonne Emma Walker. 87",
+      "sex": "Female",
+      "age": "87 years",
+      "date_of_birth": "1937-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives independently at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute confusion and agitation with urinary symptoms.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute confusion and agitation with urinary symptoms.",
+        "site": "Not stated",
+        "onset": "History mainly from daughter due to confusion. Three days of stinging when passing urine. Passing urine more often in day and at night.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History mainly from daughter due to confusion.",
+          "Normally mildly forgetful but manages at home.",
+          "Three days of stinging when passing urine.",
+          "Passing urine more often in day and at night.",
+          "No visible blood in urine reported.",
+          "Reports lower abdominal discomfort over last 2–3 days, not severe.",
+          "Poor oral intake for 3 days, mainly tea and small sips of water.",
+          "Felt more tired and drowsy over same period.",
+          "No reported falls.",
+          "No new headache, visual change, limb weakness, slurred speech or eeizures."
+        ],
+        "timing": "Not stated",
+        "exacerbating_factors": [
+          "No cough or sputum."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No rigors reported. No unintentional wt loss. Feels generally weak and tired. No sore throat. No ear pain.",
+        "cardiovascular": "No chest pain. No palpitations. No orthopnoea or PND. No ankle swelling beyond usual mild evening swelling.",
+        "respiratory": "No shortness of breath at rest or on exertion beyond baseline. No cough. No haemoptysis.",
+        "gastrointestinal": "Mild lower abdominal discomfort. No N&V. No diarrhoea or constipation beyond usual. No melaena or haematochezia.",
+        "genitourinary": "Dysuria. Frequency and nocturia. No frank haematuria. No lpin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "Acute confusion. No focal weakness, numbness, speech disturbance or visual loss reported. No seizures or LOC.",
+        "musculoskeletal": "Chronic knee and hip pain. No new joint swelling or trauma.",
+        "dermatological": "No new rash or skin breaks reported.",
+        "endocrine": "Not stated",
+        "psychiatric": "No known hallucinations or low mood prior to this episode."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (diet and oral agents controlled)",
+        "Hyperlipidaemia",
+        "OA of knees and hips",
+        "Mild cognitive impairment (diagnosed 2023)",
+        "GORD",
+        "Recurrent UTI (last episode 2024)",
+        "Cataract surgery both eyes (2018)"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Amldoipine 5 mg OD.",
+        "Metformin 500 mg BD with meals.",
+        "Atorvastatin 20 mg ON.",
+        "Aspirin 75 mg OD.",
+        "Omeprazole 20 mg OD.",
+        "Paracetamol 1 g up to QDS PRN for pain."
+      ],
+      "allergy_history": "Pollen. Macrolides (drug allergy).",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in own home. Previously independent with basic ADLs.",
+        "functional_status": "Lives alone in own home. Previously independent with basic ADLs. Mobilises with a stick outdoors. No indoor aid usually.",
+        "occupation": "Not stated",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks small amounts of EtOH occasionally, none in last week.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known FH of premature CVD.",
+        "No known familial DM or renal disease reported.",
+        "No known dementia in first-degree relatives."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly woman in bed. Drowsy but rousable to voice. Intermittently agitated and pulling at cannula. Disoriented to time and place. Recognises own name.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetrical. Trachea central. Normal percussion note throughout. Vesicular breath sounds bilaterally. No added sounds.",
+        "circulation": "Not stated",
+        "disability": "GCS 14 (E4 V4 M6 approximately). No facial asymmetry. CNs grossly intact. Power 4+/5 globally, limited by cooperation but symmetrical. Tone normal. Reflexes present and symmetricwal. Plantars flexor bilaterally. No limb drift. Sensation to LT grossly intact. No cerebelalr signs elicitable.",
+        "exposure_abdomen": "Soft and non-distended. Mild suprapubic tenderness on palpation. No guarding or rebound. No organomegaly. No palpable masses. No flank or costovertebral angle tenderness.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "144/80",
+        "respiratory_rate": "18",
+        "temperature": "37.7",
+        "oxygen_saturation": "97% on air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR: Clear lung fields. No consolidation. No pulmonary oedema. No cardiomegaly. No acute thoracic pathology.",
+          "No CT brain performed at present."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "13.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "68 mg/L.",
+          "urea_and_electrolytes": "Creatinine 102 µmol/L (baseline 80 µmol/L). Na 133 mmol/L. Other electrolytes acceptable.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Cloudy, malodorous urine. Nitrites positive. Leukocyte esterase 3+. Protein 1+. Trace blood.",
+          "venous_blood_gas": "pH 7.40. Lactate 1.4 mmol/L. K 4.1 mmol/L.",
+          "pending_tests": "Not stated",
+          "12_lead_ecg": "Sinus rhythm ~92 bpm. Normal axis. No acute ischaemic changes. QTc within normal limits.",
+          "blood_cultures": "Sent in ED, results pending.",
+          "urine_mcs": "Sent, results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Delirium secondary to lower UTI with mild pre-renal AKI in an older adult with mild cognitive imapirment."
+    ]
+  }
+}

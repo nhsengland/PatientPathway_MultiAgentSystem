@@ -1,0 +1,139 @@
+{
+  "case_id": "806ac1ac-1de3-4d85-8b4c-8231948dfddb",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Clara Minnie Kent",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Nurse Rebecca Pamela Kaur",
+        "role": "ED Triage Nurse",
+        "nmc_number": "04G9772W"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp ward (B00)",
+        "admission_date": "2095-03-18",
+        "source": "ED to Resp ward (B00)"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "29 years",
+      "date_of_birth": "1995-03-18",
+      "occupation": "office-based IT role",
+      "marital_status": "Lives in rented flat with partner, independent in all ADLs",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acutr shortness of breath + chest tightness since early am.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acutr shortness of breath + chest tightness since early am.",
+        "site": "Not stated",
+        "onset": "Well yesterday. Woke ~04:30 with sudden tight chest andd wheeze. Marked shortness of breath at rest, struggled to finish sentences initially. Used own salbutamol inhaler x4 puffs via spacer with only slight relief, repeated twice over ~1 h. No chest pain. No cough with sputum, no haemoptysis. No fever/rigors. No URTI symptoms apart from mild runny nose over lsat 2–3 d. No palps, no syncope, no leg swelling, no pleuritic pain. No recent long travel/immobilisation. No known trigger other than high pollen last few days. No previous ICU/ITU or intubation for asthma. Never needed NIV. Usually uses inhalers once–twice/wk only.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "Well yesterday. Woke ~04:30 with sudden tight chest andd wheeze. Marked shortness of breath at rest, struggled to finish sentences initially. Used own salbutamol inhaler x4 puffs via spacer with only slight relief, repeated twice over ~1 h. No chest pain. No cough with sputum, no haemoptysis. No fever/rigors. No URTI symptoms apart from mild runny nose over lsat 2–3 d. No palps, no syncope, no leg swelling, no pleuritic pain. No recent long travel/immobilisation. No known trigger other than high pollen last few days. No previous ICU/ITU or intubation for asthma. Never needed NIV. Usually uses inhalers once–twice/wk only."
+        ],
+        "timing": "Well yesterday. Woke ~04:30 with sudden tight chest andd wheeze. Marked shortness of breath at rest, struggled to finish sentences initially. Used own salbutamol inhaler x4 puffs via spacer with only slight relief, repeated twice over ~1 h. No chest pain. No cough with sputum, no haemoptysis. No fever/rigors. No URTI symptoms apart from mild runny nose over lsat 2–3 d. No palps, no syncope, no leg swelling, no pleuritic pain. No recent long travel/immobilisation. No known trigger other than high pollen last few days. No previous ICU/ITU or intubation for asthma. Never needed NIV. Usually uses inhalers once–twice/wk only.",
+        "exacerbating_factors": [
+          "Well yesterday. Woke ~04:30 with sudden tight chest andd wheeze. Marked shortness of breath at rest, struggled to finish sentences initially. Used own salbutamol inhaler x4 puffs via spacer with only slight relief, repeated twice over ~1 h. No chest pain. No cough with sputum, no haemoptysis. No fever/rigors. No URTI symptoms apart from mild runny nose over lsat 2–3 d. No palps, no syncope, no leg swelling, no pleuritic pain. No recent long travel/immobilisation. No known trigger other than high pollen last few days. No previous ICU/ITU or intubation for asthma. Never needed NIV. Usually uses inhalers once–twice/wk only."
+        ],
+        "relieving_factors": "Well yesterday. Woke ~04:30 with sudden tight chest andd wheeze. Marked shortness of breath at rest, struggled to finish sentences initially. Used own salbutamol inhaler x4 puffs via spacer with only slight relief, repeated twice over ~1 h. No chest pain. No cough with sputum, no haemoptysis. No fever/rigors. No URTI symptoms apart from mild runny nose over lsat 2–3 d. No palps, no syncope, no leg swelling, no pleuritic pain. No recent long travel/immobilisation. No known trigger other than high pollen last few days. No previous ICU/ITU or intubation for asthma. Never needed NIV. Usually uses inhalers once–twice/wk only.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Mild rhinorhoea, itchy eyes in pollen season. No sore throat.",
+        "cardiovascular": "No central chest pain, no palps, no syncope, no ankle swelling.",
+        "respiratory": "shortness of breath + wheeze as above. No pleuritic chest pain, no haemoptysis, no orthopnoea/PND.",
+        "gastrointestinal": "No abdominal pain, N/V, diarrhoea, PR bleed, melaena.",
+        "genitourinary": "No dysuria, frequency, haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No focal weakness, no spech/visual disturbance, no seizures.",
+        "musculoskeletal": "No calf pain/swelling, no recent trauma.",
+        "dermatological": "No rash, no new urticaria/angio-oedema.",
+        "endocrine": "Not stated",
+        "psychiatric": "No anxiety/panic preceding onset reported."
+      },
+      "past_medical_history": [
+        "Asthma dx age 12 – no prev ICU/HDU, no intuhbation",
+        "Seasonal allergic rhinitis",
+        "No known cardiac disease",
+        "No COPD",
+        "No major surg reported"
+      ],
+      "medication_history": [
+        "Salbutamol 100 mcg inhaler 2 puffs PRN up to 4-hourly.",
+        "Beclometasone 100 mcg inhaler 2 puffs BD.",
+        "Montelukast 10 mg nocte."
+      ],
+      "allergy_history": "Sulfonamides – documented drug allergy. No prior exposure recalled this admission.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in rented flat with partner, independent in all ADLs.",
+        "functional_status": "Lives in rented flat with partner, independent in all ADLs. Mobilises independently, no aids.",
+        "occupation": "office-based IT role",
+        "smoking": "Never smoker (incl. vaping).",
+        "alcohol": "Alcohol: occasional, ~4–6 units/week, no binges.",
+        "recreational_drugs": "No illicit drugs.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "Mother: asthma, hayfever.",
+        "Father: HTN, alive.",
+        "No known IHD, VTE, or sudden cardiac death at young age.",
+        "No known inherited lung disease."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, orientated, talking in full sentences but pauses for breath. Mild resp distress, able to lie at 45°. No cyanosis.",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Peripheries warm, CRT <2 s. HS I+II, no murmurs, no rub. No peripheral oedema. JVP not elevated.",
+        "disability": "Grossly NAD, mvoing all limbs.",
+        "exposure_abdomen": "Soft, NT, ND, no organomegaly.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "105 bpm",
+        "blood_pressure": "128/76 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "37.2",
+        "oxygen_saturation": "95% on 2 L/min via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (portable, ED): Clear lung fields, no consolidation, collapse or PTX, normal mediastinum."
+        ],
+        "ecg": "ECG (ED): Sinus tachy, no ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "11.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "148 g/L",
+            "platelets": "320 x10^9/L"
+          },
+          "crp": "9 mg/L.",
+          "urea_and_electrolytes": "Na 138 mmol/L, K 3.4 mmol/L, Urea 4.6 mmol/L, Cr 78 µnol/L.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.39, pCO2 4.8 kPa,HCO3 23, lactate 1.7 – no hypercapnia or acidosis.",
+          "pending_tests": "No further imaging requested currently. Test Results",
+          "trop": "within normal range.",
+          "d_dimer": "negative.",
+          "repeat_u_e_incl_k_requested_for_18": "00 – pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute severe asthma exacerbation, improving post ED Rx, sitll requiring frequent nebs and O2. Likely trigger: seasonal allergen/viral URTI. No evidence of PTX, PNA, ACS or PE."
+    ]
+  }
+}

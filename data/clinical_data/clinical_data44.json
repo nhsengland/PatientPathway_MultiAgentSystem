@@ -1,0 +1,149 @@
+{
+  "case_id": "647a4acf-b935-4d2f-a50e-fa9d72bbc00c",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Nigel Clifford Walton",
+        "role": "FY2 Doctor"
+      },
+      "triage_nurse": {
+        "name": "Nurse Jennifer Jemma Hussein",
+        "role": "ED Nurse",
+        "nmc_number": "41K9016P"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "the SAU (bed B03)",
+        "admission_date": "2088-03-14",
+        "source": "A&E on 19/02/26 at 04:25 under Gen Surg (Consultant: Dr Ann Anne Baldwin) to the SAU (bed B03)"
+      }
+    },
+    "patient_information": {
+      "name": "Ivy Elsie Baker. 36",
+      "sex": "Female",
+      "age": "36 years",
+      "date_of_birth": "1988-03-14",
+      "occupation": "an office-based role Non-smoker Drinks alcohol socially (approx 4–6 u/week), no binges Denies recreational drug use Normally physically actie (walks regularly, light exercise) Drives, no safeguarding concerns disclosed",
+      "marital_status": "Lives independently in own home, no carers Fully independent with all ADLs, mobilises without aids Works in an office-based role Non-smoker Drinks alcohol socially (approx 4–6 u/week), no binges Denies recreational drug use Normally physically actie (walks regularly, light exercise) Drives, no safeguarding concerns disclosed",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Sudden onset RIF pain with nausea.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Sudden onset RIF pain with nausea.",
+        "site": "Pain in RIF.",
+        "onset": "Started suddenly yesterday evening, around 18:00–20:00 on 18/02/26.",
+        "character": "Sharp, constant pain, getting worse overnight.",
+        "radiation": "Does not spread anywhere else.",
+        "associated_symptoms": [
+          "Nausea",
+          "poor appetite. No vomiting",
+          "no diarrhoea",
+          "no constipation",
+          "no urinary burning or frequency",
+          "no PV bleeding or discharge"
+        ],
+        "timing": "Constant since onset, worse with movement and coughing. Has remained NBW since early morning of 19/02/26.",
+        "exacerbating_factors": [
+          "Movement",
+          "walking",
+          "coughing",
+          "lying on right side. Slightly eased when lying still with knees bent"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Currently 7/10, was about 5/10 when it started."
+      },
+      "review_of_systems": {
+        "general": "No wt loss, no night sweats, no recent travel, no sick contacts.",
+        "cardiovascular": "No chest pain, palpitations, or exertional shortness of breath.",
+        "respiratory": "No cough, sputum, haemoptysis, or pleuritic pain.",
+        "gastrointestinal": "No haematemesis, no melaena, no jaundice, no change in bowel habit.",
+        "genitourinary": "No dysuria, frequency, haematuria, flank pain, or loin-to-groin pain.",
+        "gynaecological": "Regular periods, last period ~2 weeks ago, no IMB or PCB, no PV discharge, no pelvic pain different from current RIF pain, denies possibility of current pregnancy; no history of PID or ectopic.",
+        "neurological": "No headache, focal weakness, or sensory change.",
+        "musculoskeletal": "No recent trauuma, no back pain.",
+        "dermatological": "No rash.",
+        "endocrine": "No polydipsia, polyuria, heat or cold intolerance.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Mild seasonal allergic rhinitis",
+        "No known CVD",
+        "No known respiratory disease",
+        "No known endocrine disease",
+        "No previous abdominal surgery",
+        "No previous anaesthetic complications reported"
+      ],
+      "medication_history": [
+        "COCP, 1 tablet PO OD",
+        "Ibuprofen 400 mg PO PRN for headaches (taken occasionally, none in last 24 hours)",
+        "IV paracetamol 1 g QDS given in ED and on ward (acute prescription; first ward dose already administered)",
+        "IV cefuroxime 1.5 g TDS (pre-op antibiotics; first ward dose already administered)",
+        "IV metronidazole 500 mg TDS (pre-op antibiotics; first ward dose already administered)"
+      ],
+      "allergy_history": "Pollen (causes sneezing and itchy eyes). NKDA.",
+      "personal_and_social_history": {
+        "living_situation": "Lives independently in own home, no carers",
+        "functional_status": "Lives independently in own home, no carers Fully independent with all ADLs, mobilises without aids Normally physically actie (walks regularly, light exercise) Drives, no safeguarding concerns disclosed",
+        "occupation": "an office-based role Non-smoker Drinks alcohol socially (approx 4–6 u/week), no binges Denies recreational drug use Normally physically actie (walks regularly, light exercise) Drives, no safeguarding concerns disclosed",
+        "smoking": "Non-smoker",
+        "alcohol": "Drinks alcohol socially (approx 4–6 u/week), no binges",
+        "recreational_drugs": "Denies recreational drug use",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known FH of IBD, colorectal Ca, or gynae malignancy.",
+        "No known FH of premature IHD or CVA.",
+        "No known FH of clotting disorders."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, mildly uncomfortable, lying still, guarding RIF when moving in bed, looks otherwise well perfused, no obvious jaundice or pallor.",
+        "airway": "Airway patent, speaking full sentences, no stridor or hoarseness.",
+        "breathing": "Chest clear to auscultation bilaterally, equal air entry, no added sounds, normal chest expansion.",
+        "circulation": "HS I+II, no murmurs, peripheral pulses palpable, CRT <2 s, no peripheral oedema.",
+        "disability": "GCS 15, pupils equal and reactive, no focal neurology, moving all limbs spontaneously.",
+        "exposure_abdomen": "Flat, no distension, no scars or hernias. Localised maximal tenderness in RIF with mild voluntary guarding. No rebound tenderness, no generalised peritonism. No palpable masses. No organomegaly. Bowel sounds present and normal.",
+        "pelvic_examination": "Pelvic exam considered; deferred as clear working diagnosis of uncomplicated appendicitis, recent serum hCG negative, no gynae red-flag symptoms reported."
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "118/72",
+        "respiratory_rate": "18",
+        "temperature": "37.8",
+        "oxygen_saturation": "98% on air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Abdominal USS (ED, 19/02/26 early AM): Non-compressible blind-ending tubular structure in RIF, approx 8 mm diameter, with surrounding inflammatory fat changes. No free fluid, no abscess, appearances consistent with uncomplicated acute appendicitis. No biliary pathology noted.",
+          "No CXR or CT performed to date."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Not stated",
+            "neutrophils": "Not stated",
+            "haemoglobin": "131 g/L",
+            "platelets": "Not stated"
+          },
+          "crp": "46mg/L.",
+          "urea_and_electrolytes": "Na 139 mmol/L, K 4.1 mmol/L, urea 4.6 mmol/L, creat 72 µmol/L.",
+          "liver_function_tests": "WNL.",
+          "amylase": "WNL.",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No further imaging requested at present; for theatre list for lap appy. Test Results",
+          "serum_hcg": "Neg.",
+          "urinalysis_ed": "Clear, neg for nitrites, leucocytes, and blood."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Uncomplicated acute appendicitis, likely suitable for lap appendicectomy today."
+    ]
+  }
+}

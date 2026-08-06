@@ -1,0 +1,152 @@
+{
+  "case_id": "8ea7e2b3-aea9-480e-beea-85d46ed8a766",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Orthopaedics Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Harry Gregory Barton",
+        "role": "Orthopaedic SpR"
+      },
+      "triage_nurse": {
+        "name": "Nurse Nicola Dorothy George",
+        "role": "Not stated",
+        "nmc_number": "03E0245K"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2026-03-02",
+        "source": "floor"
+      }
+    },
+    "patient_information": {
+      "name": "Lives at home",
+      "sex": "Male",
+      "age": "84 years",
+      "date_of_birth": "Not stated",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe L hip pain and inability to WB after fall at home.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe L hip pain and inability to WB after fall at home.",
+        "site": "Left hip and groin.",
+        "onset": "Sudden at time of fall earlier tonight.",
+        "character": "Severe, sharp pain.",
+        "radiation": "Does not spread down the leg or to the back.",
+        "associated_symptoms": [
+          "No numbness",
+          "no tingling",
+          "no headache",
+          "no visual change",
+          "no chest pain",
+          "no shortness of breath",
+          "no palpitations",
+          "no nausea",
+          "no vomiting"
+        ],
+        "timing": "Constant since the fall.",
+        "exacerbating_factors": [
+          "Any movement of the left leg or trying to sit up or roll"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "9/10 at worst, currenrtly about 6/10 with analgesia."
+      },
+      "review_of_systems": {
+        "general": "No fever, no rigors, no night sweats, no recent wt loss. No easy bruising, no bleeding.",
+        "cardiovascular": "No chest pain, no palpitations, no orthopnoea, no PND, no ankle swelling.",
+        "respiratory": "No cough, no sputum, no haemoptysis, no wheeze, no pleuritic pain, no recent infective symptoms.",
+        "gastrointestinal": "No abdominal pain, no N, no V, bowels open normally, no PR bleeding, no melaena.",
+        "genitourinary": "Not stated",
+        "gynaecological": "Not stated",
+        "neurological": "No LOC, no diziness, no focal weakness, no speech disturbance, no visual loss.",
+        "musculoskeletal": "Severe L hip pain as above, no pain in other limbs, no back pain.",
+        "dermatological": "No rashes, no skin breaks reported apart from hip pain area.",
+        "endocrine": "Known T2DM, no polyuria, no polydipsia, no hypoglycaemic symptoms reported.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Hypertension",
+        "Type 2 diabetes mellitus (diet and oral agents controlled)",
+        "Hyperlipidaemia",
+        "Osteoarthritis of knees and hips",
+        "Mild COPD (ex-smoker)",
+        "Bilateral cataract surgery",
+        "No previous fragility fracturesreported",
+        "No known drug allergies"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Atorvastatin 20 mg ON.",
+        "Metformin 500 mg BD with meals.",
+        "Aspirin 75 mg OD.",
+        "Salbutamol inhaler 100 mcg, 2 puffs PRN.",
+        "Paracetamol 1 g up to QDS PRN pain."
+      ],
+      "allergy_history": "Pollen. NKDA.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own home, single-storey.",
+        "functional_status": "Previously independent with personal care and household tasks. Mobilised with a stick outdoors, no aid indoors. Drives short distances in daytime only.",
+        "occupation": "Not stated",
+        "smoking": "Ex-smoker, stopped several years ago.",
+        "alcohol": "Drinks alcohol rarely.",
+        "recreational_drugs": "No illicit drug use.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known FH of hip #. No known premature CVD reported. No known familial DM or Ca reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Seen on Ortho Trauma Ward at 03:10 on 02/03/26. Elderly M, lying supine, in mod distress with movement. Alert and orientated to person, place and time. Speaking in full sentences.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetric. No use of accessory muscles. Trachea central. Percussion resonant throughout. Breath sounds vesicular, no wheeze, no crackles.",
+        "circulation": "HS dual, no added sounds appreciated. No peripheral oedema. JVP not elevated. Peripheral perfusion good.",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No organomegaly felt. Bowel sounds present. Neuro (screen): CN grossly intact on conversation and observation. No facial asymmetry. Power N in upper limbs and right leg. Left leg powernot fully tdstable at hip due to pain but ankle and toes move against resistance.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "88",
+        "blood_pressure": "148/82",
+        "respiratory_rate": "18",
+        "temperature": "36.8",
+        "oxygen_saturation": "97% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR: Baseline pre-op film reported as no acute cardiopulmonary abnormality.",
+          "No CT imaging performed."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "8.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "118 g/L",
+            "platelets": "Not stated"
+          },
+          "crp": "Not stated",
+          "urea_and_electrolytes": "Na 138 mmol/L, K 4.2 mmol/L, urea 6.1 mmol/L, creat 82 µmol/L.",
+          "liver_function_tests": "WNL.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Test Results",
+          "pelvis_and_left_hip_xr": "Closed displaced intracapsular #NOF (left). No acetabular involvement.",
+          "12_lead_ecg": "SR88 bpm with occasional PVCs. No acute ischaemic changes.",
+          "coag_screen": "WNL.",
+          "g_s": "Sample accepted, results available in transfusion lab."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Closed displaced intracapsular #NOF following mechanical fall at hpme, in an elderly man with HTN, T2DM, hyperlipidaemia and mild COPD. Haemodynamically stable and suitable for urgent L hip hemiarthroplasty today."
+    ]
+  }
+}

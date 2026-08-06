@@ -1,0 +1,148 @@
+{
+  "case_id": "0c799ca9-1ca2-4562-a997-0525cd0631fb",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Douglas Stephen Foster",
+        "role": "SpR in General Surgery"
+      },
+      "triage_nurse": {
+        "name": "Hannah Freda Dixon",
+        "role": "ED Triage Nurse",
+        "nmc_number": "97R6459Z"
+      },
+      "admission_information": {
+        "admitted_under": "General Surgery",
+        "admission_location": "SAU bed C01",
+        "admission_date": "2026-02-13",
+        "source": "Following ED assessment"
+      }
+    },
+    "patient_information": {
+      "name": "Victoria Kathleen Hutchinson",
+      "sex": "Female",
+      "age": "38 years",
+      "date_of_birth": "1987-03-14",
+      "occupation": "Office-based administrative role",
+      "marital_status": "Lives with partner",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Sudden onset right iliac fossa abdominal pain with nausea.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Sudden onset RIF abdominal pain with nausea.",
+        "site": "Started centrally around the umbilicus then moved to the right iliac fossa, now mainly in the right lower abdomen.",
+        "onset": "Began this morning around 11:00, came on over one to two hours and gradually worsened through the day.",
+        "character": "Constant, sharp, stabbing pain with a dull background ache.",
+        "radiation": "Does not radiate to the back, groin, or other areas.",
+        "associated_symptoms": [
+          "Nausea",
+          "Loss of appetite",
+          "No vomiting",
+          "No diarrhoea",
+          "No constipation",
+          "No urinary burning or frequency",
+          "No per-vaginal bleeding or discharge"
+        ],
+        "timing": "Pain has been continuous for about 10–12 hours, worsening over the last few hours before hospital attendance.",
+        "exacerbating_factors": [
+          "Movement",
+          "Walking",
+          "Coughing",
+          "Pressing on the right lower abdomen"
+        ],
+        "relieving_factors": "Slightly eased when lying still with knees bent.",
+        "severity": "Worst pain 8/10 before analgesia; currently about 4/10 after pain relief."
+      },
+      "review_of_systems": {
+        "general": "No weight loss, no night sweats, feels mildly feverish today only.",
+        "cardiovascular": "No chest pain, palpitations, orthopnoea, or ankle swelling.",
+        "respiratory": "No cough, sputum, wheeze, or shortness of breath.",
+        "gastrointestinal": "RIF pain as described, nausea, no vomiting, no jaundice, bowels opened yesterday with normal stool, no PR bleeding.",
+        "genitourinary": "No dysuria, frequency, urgency, haematuria, or flank pain.",
+        "gynaecological": "Regular periods, LMP two weeks ago, no intermenstrual or postcoital bleeding, no PV discharge, no pelvic pain prior to this episode, no history of PID or ectopic pregnancy.",
+        "neurological": "No headaches, visual changes, limb weakness, or sensory loss.",
+        "musculoskeletal": "No recent trauma or joint pains.",
+        "dermatological": "No rashes.",
+        "endocrine": "No polyuria, polydipsia, or heat/cold intolerance.",
+        "psychiatric": "Feels anxious due to pain; no low mood or self-harm thoughts."
+      },
+      "past_medical_history": [
+        "Mild iron-deficiency anaemia in pregnancy, resolved.",
+        "Uncomplicated vaginal delivery x2.",
+        "No previous abdominal surgery.",
+        "No known cardiovascular disease.",
+        "No known respiratory disease.",
+        "No known endocrine disease.",
+        "No other chronic medical conditions reported."
+      ],
+      "medication_history": [
+        "Combined oral contraceptive pill: ethinylestradiol/levonorgestrel, 1 tablet once daily.",
+        "Occasional ibuprofen 400 mg as required for headache, not taken today."
+      ],
+      "allergy_history": "No known drug allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home with partner and two children in a house.",
+        "functional_status": "Independent with all activities of daily living, fully mobile, no walking aids, drives.",
+        "occupation": "Office-based administrative role.",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks alcohol socially, approximately 4–6 units per week, no binge drinking.",
+        "recreational_drugs": "Denies recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel or hospital admissions."
+      },
+      "family_history": [
+        "No known family history of inflammatory bowel disease, bowel cancer, or gynaecological malignancy.",
+        "Parents alive with hypertension.",
+        "No premature cardiovascular disease reported.",
+        "No known inherited clotting or bleeding disorders."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, orientated, appears mildly uncomfortable but not toxic, lying still on bed, hydrated, no obvious pallor or jaundice, localised abdominal guarding in the RIF.",
+        "airway": "Airway patent, speaking in full sentences, no stridor or hoarseness.",
+        "breathing": "Chest clear to auscultation bilaterally, equal air entry, normal chest expansion, no added sounds.",
+        "circulation": "Heart sounds I and II normal, no murmurs, capillary refill less than 2 seconds peripherally, warm peripheries, no peripheral oedema.",
+        "disability": "GCS 15, pupils equal and reactive, no focal neurological deficit, normal limb tone and power on gross assessment.",
+        "exposure_abdomen": "Abdomen soft overall, marked localised tenderness and mild voluntary guarding in the RIF maximal at McBurney's point, no rebound tenderness, no generalised peritonism, no palpable masses, no organomegaly, bowel sounds present and normal, no hernias on brief groin inspection, no CVA tenderness, skin intact with no rashes.",
+        "pelvic_examination": "Not clinically indicated at present given clear history, negative pregnancy test, and absence of gynaecological symptoms."
+      },
+      "vital_signs": {
+        "heart_rate": "96 beats/min",
+        "blood_pressure": "118/72 mmHg",
+        "respiratory_rate": "18 breaths/min",
+        "temperature": "37.8°C",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "No imaging performed yet.",
+          "Plan for abdominal ultrasound scan or CT abdomen/pelvis only if atypical course or poor response to treatment."
+        ],
+        "ecg": "No ECG indicated at present.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "13.4 × 10^9/L",
+            "neutrophils": "10.8 × 10^9/L",
+            "haemoglobin": "126 g/L",
+            "platelets": "312 × 10^9/L"
+          },
+          "crp": "46 mg/L",
+          "urea_and_electrolytes": "Within normal limits.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "42 U/L",
+          "serum_beta_hcg": "Negative.",
+          "urinalysis": "Clear, no blood, nitrites, leukocytes, or ketones.",
+          "venous_blood_gas": "Unremarkable in ED with normal lactate; pH and bicarbonate within normal range.",
+          "pending_tests": "No pending blood tests at time of clerking."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute uncomplicated appendicitis with localised right iliac fossa peritonism.",
+      "No evidence of perforation or sepsis."
+    ]
+  }
+}

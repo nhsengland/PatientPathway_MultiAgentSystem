@@ -1,0 +1,144 @@
+{
+  "case_id": "30bd3c01-9152-4a8c-b128-88aef6da519f",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Charlene Lauren Daniels",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Nurse Millicent Christine Fisher",
+        "role": "ED Triage Nurse",
+        "nmc_number": "10J2287O"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp ward bed B05",
+        "admission_date": "2065-03-14",
+        "source": "ED to Resp ward bed B05"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "59 years",
+      "date_of_birth": "1965-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives in UK",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and wheeze on background COPD.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and wheeze on background COPD.",
+        "site": "Not stated",
+        "onset": "2/7 History worsening breathlessness. Now shortness of breath at rest, worse on minimal exertion (few steps). M ore wheezy than usual. ↑ sputum volume, thicker and yellow vs usual white. No chest pain. No haemoptysis. No fevers or rigors noted at home. No palpitations, no syncope. No leg swelling. Usual inhalers and home nebs giving less relief than normal. No recent travel, no sick contacts. No recent steroid course.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "2/7 History worsening breathlessness. Now shortness of breath at rest, worse on minimal exertion (few steps). M ore wheezy than usual. ↑ sputum volume, thicker and yellow vs usual white. No chest pain. No haemoptysis. No fevers or rigors noted at home. No palpitations, no syncope. No leg swelling. Usual inhalers and home nebs giving less relief than normal. No recent travel, no sick contacts. No recent steroid course.",
+        "exacerbating_factors": [
+          "2/7 History worsening breathlessness. Now shortness of breath at rest, worse on minimal exertion (few steps). M ore wheezy than usual. ↑ sputum volume, thicker and yellow vs usual white. No chest pain. No haemoptysis. No fevers or rigors noted at home. No palpitations, no syncope. No leg swelling. Usual inhalers and home nebs giving less relief than normal. No recent travel, no sick contacts. No recent steroid course."
+        ],
+        "relieving_factors": "2/7 History worsening breathlessness. Now shortness of breath at rest, worse on minimal exertion (few steps). M ore wheezy than usual. ↑ sputum volume, thicker and yellow vs usual white. No chest pain. No haemoptysis. No fevers or rigors noted at home. No palpitations, no syncope. No leg swelling. Usual inhalers and home nebs giving less relief than normal. No recent travel, no sick contacts. No recent steroid course.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Seasonal rhinitis, no sore throat.",
+        "cardiovascular": "No chest pain, no orthopnoea, no PND, no palpitations, no ankle swelling.",
+        "respiratory": "shortness of breath as above, ↑ wheeze, ↑ purulent sputum. No pleuritic pain, no haemoptysis.",
+        "gastrointestinal": "Appetite slightly ↓, no abdominal pain, no N/V, bowels opening normally, no PR bleed.",
+        "genitourinary": "Passing urine normally, no dysuria, no haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No new focal weakness, no confusion, no headache.",
+        "musculoskeletal": "No new joint pains.",
+        "dermatological": "No new rashes.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "COPD GOLD II–III dx ~10+ yrs",
+        "40 pack-year smoker, current",
+        "HTN",
+        "Hyperlipidaemia",
+        "CAP 2022 requiring admission",
+        "Seasonal allergic rhinitis",
+        "Overweight BMI ~29",
+        "No previous major surgery reported"
+      ],
+      "medication_history": [
+        "Tiotropium inh 18 mcg OD",
+        "Salbutamol inh 100 mcg 2 puffs PRN (up to 4-hourly)",
+        "Budesonide/formoterol inh 160/4.5 mcg 2 puffs BD",
+        "Atorvastatin 20 mg nocte",
+        "Ramipril 5 mg OD",
+        "Salbutamol neb soln PRN via home neb",
+        "Paracetamol 1 g up to QDS PRN pain"
+      ],
+      "allergy_history": "Pollen – causes rhinitis. NKDA.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in house with partner (independent in ADLs at baseline)",
+        "functional_status": "Lives in house with partner (independent in ADLs at baseline) Mobilises independently; limited by exertional shortness of breath (canmanage 1 flight stairs slowly)",
+        "occupation": "Previously manual work; now light duties/part-time due to breathlessness",
+        "smoking": "Current smoker ~10 cig/day; no vaping",
+        "alcohol": "Alcohol: occasional, ~6–8 units/week",
+        "recreational_drugs": "No recreational drugs",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "Father: IHD in 60s, HTN.",
+        "Mother: T2DM, HTN.",
+        "No known familial lung disease."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, orientated, speaking in short phrases, mild-mod resp distress, using accessory muscles, no cyanosis on 28% Venturi.",
+        "airway": "Patent, voice N, no stridor, oropharynx clear, no tonsillar exudate.",
+        "breathing": "Chest hyperinflated, ↓ chest expansion bilat, trachea central, no focal chest wall tenderness. Percussion: gen hyperresonant, no focal dullness. TVF ↓ bilat. Ausc: widespread exp wheeze, prolonged exp phase, ↓ AE bilat, no focal creps.",
+        "circulation": "Peripheral pulses reg, vol adequate. JVP N. HS I+II, no added sounds, no murmurs. No sacral oedema.",
+        "disability": "GCS 15, no focal neuro deficit on gross exam, moves all limbs, able to protect airway.",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "100 bpm",
+        "blood_pressure": "142/82 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "37.4",
+        "oxygen_saturation": "91% on 28% Venturi"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR ED: Hyperinflated lung fields, flattened diaphragms, no focal consolidation, no effusion."
+        ],
+        "ecg": "ECG ED: Sinus tachy, no ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "11.2 x10^9/L",
+            "neutrophils": "8.5 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "48 mg/L.",
+          "urea_and_electrolytes": "Creat 82 µmol/L, Urea 6.1 mmol/L, Na/K within normal range.",
+          "liver_function_tests": "within normal range.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Not stated",
+          "abg_on_28_venturi_ed": "pH 7.35, PaCO2 6.8 kPa, PaO2 8.2 kPa, HCO3 28 mmol/L (partially compensated type 2 pifture).",
+          "sputum_culture": "sent in ED – result pending.",
+          "trop": "within normal range.",
+          "sputum_c_s": "pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute infective exacerbation of COPD with type 2 RF risk."
+    ]
+  }
+}

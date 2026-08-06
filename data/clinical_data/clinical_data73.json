@@ -1,0 +1,142 @@
+{
+  "case_id": "ad1fb873-7899-4ee5-be86-fbf805af4580",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Beryl Eleanor West",
+        "role": "SpR in Acute Medicine"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "22I8860I"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU (bed B06) under Acute Medicine for Older People",
+        "admission_date": "2046-03-18",
+        "source": "A&E to AMU (bed B06) under Acute Medicine for Older People"
+      }
+    },
+    "patient_information": {
+      "name": "Rachael Georgina Jordan. 78",
+      "sex": "Not stated",
+      "age": "78 years",
+      "date_of_birth": "1946-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home (details unclear, appears alone most of time)",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute confusion + agitation.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute confusion + agitation.",
+        "site": "Not stated",
+        "onset": "History rfom pt limited due to confusion. From what pt can recall, felt more muddled since yesterday evening, repeatedly asking where she is. Reports feeling \"not right in my head\" and some lower abdominal discomfort when passing urine over last day or so. No clear history of fall, head strike, focal weakness, chest pain, shortness of breath or new headache from pt. No vomiting. Eating/drinking less than usual yesterday. No travel, no new meds per pt recollection.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History rfom pt limited due to confusion. From what pt can recall, felt more muddled since yesterday evening, repeatedly asking where she is. Reports feeling \"not right in my head\" and some lower abdominal discomfort when passing urine over last day or so. No clear history of fall, head strike, focal weakness, chest pain, shortness of breath or new headache from pt. No vomiting. Eating/drinking less than usual yesterday. No travel, no new meds per pt recollection."
+        ],
+        "timing": "History rfom pt limited due to confusion. From what pt can recall, felt more muddled since yesterday evening, repeatedly asking where she is. Reports feeling \"not right in my head\" and some lower abdominal discomfort when passing urine over last day or so. No clear history of fall, head strike, focal weakness, chest pain, shortness of breath or new headache from pt. No vomiting. Eating/drinking less than usual yesterday. No travel, no new meds per pt recollection.",
+        "exacerbating_factors": [],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Feels hot/cold, no wt loss known.",
+        "cardiovascular": "No chest pain, palps, syncope reported.",
+        "respiratory": "No shortness of breath, no cough, no sputum, no pleuritic pain.",
+        "gastrointestinal": "↓ appetite, no N+V, no diarrhoea, no PR bleed, no abdominal colic.",
+        "genitourinary": "Reports dysuria and lower abdominal discomfort, ↑ frequency per pt, no frank haematuria, no flank pain volunteered.",
+        "gynaecological": "Not stated",
+        "neurological": "Not stated",
+        "musculoskeletal": "Baseline knee OA pain only.",
+        "dermatological": "Not stated",
+        "endocrine": "Not stated",
+        "psychiatric": "No hallucinations reported when asked, but very disorientated."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (diet + oral agents)",
+        "Hyperlipidaemia",
+        "Osteoporosis",
+        "Mild cognitive impairment (dx ~2 yrs ago)",
+        "OA of knees",
+        "Recurrent UTIs",
+        "No major surgery volunteered"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD",
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON",
+        "Metformin 500 mg BD with food",
+        "Aspirin 75 mg OD",
+        "Alendronic acid 70 mg once weekly",
+        "Adcal D3 one tab BD"
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home (details unclear, appears alone most of time).",
+        "functional_status": "Mobilises with stick outdoors, independent indoors per pt. Likely independent with most ADLs but some spuport for complex tasks (given MCI).",
+        "occupation": "Not stated",
+        "smoking": "Non-smoker (ex-smoker remote per pt), no ETOH or illicit drugs.",
+        "alcohol": "Non-smoker (ex-smoker remote per pt), no ETOH or illicit drugs.",
+        "recreational_drugs": "Non-smoker (ex-smoker remote per pt), no ETOH or illicit drugs.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "Non-contributory as far as pt aware (no strong FH dementia, IHD, CVA reported)."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Drowsy but rousable, agitated on stimulation, pulling at lines, asking repeatedly where she is. Looks mildly dehydrated, no resp distress.",
+        "airway": "Not stated",
+        "breathing": "Chestclear bilat, good AE, no wheeze/crackles.",
+        "circulation": "HS I+II, no added HS, JVP not elevated, peripheral perfusion good, no peripheral oedema.",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-distended. Mild suprapubic tenderness on palpation, no guarding/rebound. No RUQ or epigastric tenderness. No CVA tenderness. Bowel sounds present.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "100",
+        "blood_pressure": "148/82",
+        "respiratory_rate": "20",
+        "temperature": "38.0",
+        "oxygen_saturation": "96% RA"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT head (non-con, from ED): No acute intracranial haemorrhage or infarct. Chronic small vessel ischaemic change only."
+        ],
+        "ecg": "ECG: Sinus tachy ~102 bpm, no acute ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.6 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "122 g/L",
+            "platelets": "320 x10^9/L"
+          },
+          "crp": "92 mg/L.",
+          "urea_and_electrolytes": "Na 134 mmol/L, K 4.3 mmol/L, Urea 9.2 mmol/L, Cr 98 µmol/L (baseline ~80; mild AKI).",
+          "liver_function_tests": "WNL.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Nitrite +, leucocytes 3+, trace blood.",
+          "venous_blood_gas": "pH 7.39, lactate 1.4 mmol/L, glucose 9.1 mmol/L.",
+          "pending_tests": "Not stated",
+          "further_imaging": "None req at present.",
+          "clottimng": "WNL.",
+          "blood_cultures": "Sent in ED – pending.",
+          "urine_culture": "Sent – pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Delirium secondary to UTI with mild pre-renal AKI in a 78-year-old woman with mild cognitive impairment. No evidence of intracranial event or septic shock."
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "case_id": "9753d64f-a320-4275-b899-578fdbdb48ff",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Charlotte Ellen Ford",
+        "role": "SpR in General Surgery"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "84Q2472Y"
+      },
+      "admission_information": {
+        "admitted_under": "Gen Surg to SAU",
+        "admission_location": "SAU",
+        "admission_date": "2089-03-14",
+        "source": "existing cannula while NBM"
+      }
+    },
+    "patient_information": {
+      "name": "Martin Cecil Bell. 36",
+      "sex": "Male",
+      "age": "36 years",
+      "date_of_birth": "1989-03-14",
+      "occupation": "an office-based job",
+      "marital_status": "Lives at home with spouse",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Sudden onset R lower abdominal pain with nausea.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Sudden onset R lower abdominal pain with nausea.",
+        "site": "Pain started central then moved to the RIF.",
+        "onset": "Began yesterday evening, around 20:30 on 21/05/26. Came on suddenly.",
+        "character": "Sharp, constant ache with intermittent stabbing.",
+        "radiation": "Does not spread elsewhere.",
+        "associated_symptoms": [
+          "Nausea, ↓ appetite",
+          "feeling feverish. No vomiting. No diarrhoea or constipation. No urinary pain or frequency"
+        ],
+        "timing": "Constant since onset. Gradually worsening.",
+        "exacerbating_factors": [
+          "Worse on movement",
+          "coughing",
+          "and palpation. Slightly worse when lying flat"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Currently 7/10. Was 8/10 at worst pre-analgesia."
+      },
+      "review_of_systems": {
+        "general": "No wt loss. No night sweats. Felt hot and shivery before coming to hosp. No easy bruising or bleeding.",
+        "cardiovascular": "No chest pain, palpitations, or syncope. No exertional shortness of breath.",
+        "respiratory": "No cough, sputum, wheeze, or pleuritic pain.",
+        "gastrointestinal": "As in HPC. No jaundice. No haematemesis or melaena.",
+        "genitourinary": "No dysuria, haematuria, or loin pain. No testicular pain or swelling.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, visual change, limb weakness, or sensory loss.",
+        "musculoskeletal": "No recent trauma. No joint swelling.",
+        "dermatological": "No new rashes.",
+        "endocrine": "No polyuria, polydipsia, or heat/cold intolerance.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "GORD (diagnosed 2018)",
+        "No previous abdominal surgery",
+        "No known CVD",
+        "No known resp disease",
+        "No known DM or renal disease"
+      ],
+      "medication_history": [
+        "Paracetamol 500 mg tabs, 1–2 tabs up to QDS PRN for pain.",
+        "Omeprazole 20 mg OD for dyspepsia."
+      ],
+      "allergy_history": "No known drug allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home with spouse.",
+        "functional_status": "Independent with all ADLs. Mobilises without aids. Regular light exercise (walking, cycling at weekends).",
+        "occupation": "an office-based job",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks alcohol socially, approx. 8–10 units per week.",
+        "recreational_drugs": "Denies recreational drug use.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known FH of IBD, colorectal ca, or early CVD."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, conversing normally. Appears uncomfortable but not toxic. Well perfused. No clinical dehydration.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetrical. Trachea central. Percussion note resonant throughout. Breath sounds vesicular with no added sounds.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft overall. Localised tenderness in RIF. Mild guarding in RIF. No rebound tenderness elsewhere. No generalised peritonism. No palpable masses. No organomegaly. Bowel sounds present and normal. No visible abdominal distension or scars. No hernias palpable.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96 bpm",
+        "blood_pressure": "128/78 mmHg",
+        "respiratory_rate": "16 br/min",
+        "temperature": "37.9",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "No imaging performed yet. Plan for abdominal USS or CT only if atypical course or por response to treatment."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Not stated",
+            "neutrophils": "Not stated",
+            "haemoglobin": "145 g/L",
+            "platelets": "Not stated"
+          },
+          "crp": "78 mg/L.",
+          "urea_and_electrolytes": "Na 139 mmol/L, K 4.1 mmol/L, urea 5.2 mmol/L, creatinine 78 µmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Within normal limits.",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Negative for blood, nitrites, and leukocytes.",
+          "venous_blood_gas": "pH 7.39, lactate 1.6 mmol/L, bicarbonate 23 mmol/L, no acidosis.",
+          "pending_tests": "Not stated"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute uncomplicated appendicitis in a young, otherwise fit M."
+    ]
+  }
+}

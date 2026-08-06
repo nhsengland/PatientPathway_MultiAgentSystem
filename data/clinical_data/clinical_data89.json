@@ -1,0 +1,139 @@
+{
+  "case_id": "802d3eaf-e67a-459f-b868-881e616d1f7a",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Deborah Millicent Singh",
+        "role": "FY"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "44K1799W"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2056-03-14",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "68 years",
+      "date_of_birth": "1956-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath with productive cough and fever.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath with productive cough and fever.",
+        "site": "Not stated",
+        "onset": "2-day history of feeling increasingly shortness of breath. Initially noticed breathlesness on walking around the house, now gets shortness of breath walking a few steps and when lying flat. Reports chest feeling tight and heavy when she tries to take a deep breath. Has been coughing up thick yellow phlegm several times a day. Feels hot and shivery at home but has not measured temperature. Mild discomfort in right chest when taking a deep breath, not present at rest. No central crushing chest pain. Denies coughing up blood. No recent long-haul travel, immobility, or leg swelling. No confusion, headache, or visual changes. No abdominal pain, vomiting, or diarrhoea. No urinary symptoms. Has used salbutamol inhaler more frequently over last 2 days with only partial relief. No similar severity of breathlessness previously.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "2-day history of feeling increasingly shortness of breath. Initially noticed breathlesness on walking around the house, now gets shortness of breath walking a few steps and when lying flat. Reports chest feeling tight and heavy when she tries to take a deep breath. Has been coughing up thick yellow phlegm several times a day. Feels hot and shivery at home but has not measured temperature. Mild discomfort in right chest when taking a deep breath, not present at rest. No central crushing chest pain. Denies coughing up blood. No recent long-haul travel, immobility, or leg swelling. No confusion, headache, or visual changes. No abdominal pain, vomiting, or diarrhoea. No urinary symptoms. Has used salbutamol inhaler more frequently over last 2 days with only partial relief. No similar severity of breathlessness previously.",
+        "exacerbating_factors": [
+          "2-day history of feeling increasingly shortness of breath. Initially noticed breathlesness on walking around the house, now gets shortness of breath walking a few steps and when lying flat. Reports chest feeling tight and heavy when she tries to take a deep breath. Has been coughing up thick yellow phlegm several times a day. Feels hot and shivery at home but has not measured temperature. Mild discomfort in right chest when taking a deep breath, not present at rest. No central crushing chest pain. Denies coughing up blood. No recent long-haul travel, immobility, or leg swelling. No confusion, headache, or visual changes. No abdominal pain, vomiting, or diarrhoea. No urinary symptoms. Has used salbutamol inhaler more frequently over last 2 days with only partial relief. No similar severity of breathlessness previously."
+        ],
+        "relieving_factors": "2-day history of feeling increasingly shortness of breath. Initially noticed breathlesness on walking around the house, now gets shortness of breath walking a few steps and when lying flat. Reports chest feeling tight and heavy when she tries to take a deep breath. Has been coughing up thick yellow phlegm several times a day. Feels hot and shivery at home but has not measured temperature. Mild discomfort in right chest when taking a deep breath, not present at rest. No central crushing chest pain. Denies coughing up blood. No recent long-haul travel, immobility, or leg swelling. No confusion, headache, or visual changes. No abdominal pain, vomiting, or diarrhoea. No urinary symptoms. Has used salbutamol inhaler more frequently over last 2 days with only partial relief. No similar severity of breathlessness previously.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat or ear pain. Mild nasal congestion only.",
+        "cardiovascular": "No central chest pain at rest, no palpitations, no syncope or presyncope, no known ankle swelling.",
+        "respiratory": "shortness of breath on exertion and when lying flat, productive yellow sputum, pleuritic discomfort on deep inspiration. No wheeze at rest reported, no haemoptysis.",
+        "gastrointestinal": "No nausea, vomiting, abdominal pain, change in bowel habit, or jaundice.",
+        "genitourinary": "No dysuria, frequency, haematuria, or flank pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, limb weakness, speech disturbance, visual loss, or seizures.",
+        "musculoskeletal": "No calf pain, no joint swelling, no recent trauma.",
+        "dermatological": "No rash.",
+        "endocrine": "No polyuria, polydipsia, or weight loss.",
+        "psychiatric": "No low mood or acute anxiety symptoms reported."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (diet and oral medication controlled)",
+        "Hyperluipidaemia",
+        "Mild asthma (infrequent salbutamol use at baseline)",
+        "Previous LRTI requiring oral antibiotics (3 years ago)",
+        "No known previous thromboembolic disease",
+        "No major previous surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Amlodipine 5 mg OD",
+        "Metformin 500 mg BD with meals",
+        "Simvastatin 20 mg ON",
+        "Salbutamol inhaler 10 mcg, 2 puffs PRN for wheeze/shortness of breath"
+      ],
+      "allergy_history": "No known drug allergies (per records and pt report).",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home; appears to manage own ADLs, mobilises independently without aids at baseline.",
+        "functional_status": "Lives at home; appears to manage own ADLs, mobilises independently without aids at baseline. Walks short distances for exercise but less active recently due to breathlessness.",
+        "occupation": "No pets or occupational exposures of note reported.",
+        "smoking": "Non-smoker currently; no history of heavy tobacco use reported.",
+        "alcohol": "Denies ETOH or recreational drug use.",
+        "recreational_drugs": "Denies ETOH or recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel or known TB contacts."
+      },
+      "family_history": [
+        "No known FHx of premature IHD, CVA, or VTE. No known familial resp disease reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, orientated, sitting up in bed, speaking in full sentences but mildly shortness of breath at rest. On 2 L/min O2 via nasal cannula. No cyanosis, no obvious peripheral oedema.",
+        "airway": "Airway patent, patient phonating clearly, no stridor, no upper airway obstruction.",
+        "breathing": "R elevated with mild use of accessory muscles. Chest expansion slightly reduced on right. Percussion: dullness at right base, resonant elsewhere. Auscultation: reduced air entry an d coarse crackles at right base, scattered end-expiratory wheeze bilaterally, left lung otherwise clear. No tracheal deviation.",
+        "circulation": "Peripheries warm, capillary refill <2 s. JVP not elevated. Heart sounds dual, no added sounds or murmurs. No sacral or peripheral pitting oedema.",
+        "disability": "GCS 15/15. Pupils equal and reactive. No focal neurological deficit on gross assessment of limbs. Moves all four limbs spontaneously.",
+        "exposure_abdomen": "Afebrile to touch but flushed. Abdomen soft, non-tender, no guarding or organomegaly, normal bowel sounds. No calf tenderness or asymmetry. Skin intact, no rash.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102 bpm",
+        "blood_pressure": "126/74 mmHg",
+        "respiratory_rate": "22 br/min",
+        "temperature": "37.9",
+        "oxygen_saturation": "95% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (22/01/26): RLL patchy consolidation, no pleural effusion, no cardiomegaly, no radiological pulmonary oedema."
+        ],
+        "ecg": "ECG (ED, 22/01/26): Sinus tachy ~105 bpm, no ST-segment or T-wave changes suggestive of ischaemia.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "112 mg/L.",
+          "urea_and_electrolytes": "Within normal limits; no renal impairment.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Mild resp alkalosis (pH 7.46, pCO2 4.2 kPa, HCO3- 23 mmol/L). PaO2 not recorded on VBG.",
+          "pending_tests": "Test Results",
+          "bcx": "Taken in ED, results pending. Pending.",
+          "np_viral_swab_incl_influenza_rsv_covid": "Sent from ED, results pending.",
+          "lactate_v": "1.5 mmol/L.",
+          "viral_swab": "Pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Moderate-severity CAP affecting RLL, low suspicion of HF or PE."
+    ]
+  }
+}

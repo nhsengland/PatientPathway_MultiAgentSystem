@@ -1,0 +1,143 @@
+{
+  "case_id": "b41c945f-0012-42d4-98d1-e65f658ec7a6",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Roland Dominic Chambers",
+        "role": "SpR in Acute Medicine"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "27Y8108L"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "1962-03-14",
+        "source": "OA"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "62 years",
+      "date_of_birth": "1962-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath with productive cough and pleuritic right-sided chest pain.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath with productive cough and pleuritic right-sided chest pain.",
+        "site": "Right side of chest, lower area.",
+        "onset": "Started 3 days ago, gradually worse.",
+        "character": "Sharp pain.",
+        "radiation": "Does not spread.",
+        "associated_symptoms": [
+          "Worse when coughing or taking a deep breath",
+          "with shortness of breath"
+        ],
+        "timing": "Present most of the time, worse with movement and deep breaths.",
+        "exacerbating_factors": [
+          "Deep inspiration",
+          "coughing",
+          "lying on right side"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "6/10 at worst currently."
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain, mild nasal congestion consistent with usual hay fever.",
+        "cardiovascular": "No central chest tightness, no exertional angina history, no palpitations, no syncope, no orthopnoea, no PND, no ankle swelling.",
+        "respiratory": "shortness of breath on exertion and at rest, productive green sputum, pleuritic R chest pain. No haemoptysis. No night sweats reported beyond current illness.",
+        "gastrointestinal": "No abdominal pain, no N&V, bowels opening normally, no melaena or PR bleeding.",
+        "genitourinary": "Passing urine normally, no dysuria, no frequency, no loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No new limb weakness, no facial asymmetry,no speech disturbance, no seizures, no visual loss.",
+        "musculoskeletal": "Chronic knee pain from OA, no new joint swelling, nocalf pain.",
+        "dermatological": "No new rashes.",
+        "endocrine": "Not stated",
+        "psychiatric": "No low mood, no suicidal ideation."
+      },
+      "past_medical_history": [
+        "HTN (since ~2012)",
+        "Hyperlipidaemia",
+        "Mild COPD (ex-smoker, 30 pack-year, quit 2015)",
+        "GORD",
+        "OA of knees",
+        "Seasonal allergic rhinitis",
+        "No previous major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Amlodipine 5 mg OD.",
+        "Atorvastatin 20 mg ON.",
+        "Salbutamol inhaler 100 mcg, 2 puffs PRN up to 4-hourly.",
+        "Paracetamol 1 g up to QDS PRN for pain."
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in a house. Manages stairs independently.",
+        "functional_status": "Lives alone in a house. Manages stairs independently. Independent in all ADLs and personal care. Walks unaided outdoors. Limited by knee pain on longer distances.",
+        "occupation": "Previously worked in clerical/office role. Now semi-retired.",
+        "smoking": "Ex-smoker, 30 PY, stopped 2015.",
+        "alcohol": "Drinks alcohol socially, about 44–6 units per week.",
+        "recreational_drugs": "No illicit drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known premature IHD. No known familial hyperlipidaemia. No FH ocf early stroke. No known familial cancers reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert and oriented. Sitting up in bed. Speaking in full sentences. Mild resp distress with slightly increased WOB.",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "128/76",
+        "respiratory_rate": "22",
+        "temperature": "38.0",
+        "oxygen_saturation": "95% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (1/05/26): RLL consolidation. No pleural effusion. No PTX."
+        ],
+        "ecg": "ECG (11/05/26): Sinus tachy ~102 bpm. No acute ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "12.8 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "146 mg/L.",
+          "urea_and_electrolytes": "Within normal limits.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.42, pCO2 4.8 kPa, lactate 1.3 mmol/L, no acidosis.",
+          "pending_tests": "Not stated",
+          "coagulation_screen": "Within normal limits.",
+          "blood_cultures": "Samples sent, results pending.",
+          "respiratory_viral_pcr_including_covid_19": "Pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Right lower lobe community-acquired pneumonia on background of mild COPD, with pleuritic chest pain and initial hypoxia. Haemodynamically stable and suitable for ward-based care."
+    ]
+  }
+}

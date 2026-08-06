@@ -1,0 +1,138 @@
+{
+  "case_id": "6b47ac86-f02b-45c0-94ad-d1ca788faf76",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Marjorie Rosemary Hawkins",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Nurse Yang Mi",
+        "role": "ED Triage Nurse",
+        "nmc_number": "00R5451J"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp Ward (AMU step-down)",
+        "admission_date": "1955-03-14",
+        "source": "ED to Resp Ward (AMU step-down)"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "69 years",
+      "date_of_birth": "1955-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home (details not fully explored), independent with ADLs Mobilises with some difficulty due to knees",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "↑ shortness of breath 2–3/7 with productive cough and fevers.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "↑ shortness of breath 2–3/7 with productive cough and fevers.",
+        "site": "Not stated",
+        "onset": "2–3 days progressive shortness of breath on background of COPD. Initially on exertion, now at rest, worse o/n. Cough more frequent, bringing up yellow phlegm, no blood. Feels hot/cold with rigors o/n, poor sleep. No pleuritic chest pain, no central tightness, no palps, no dizziness/syncope. No recent travel, no sick contacts, no recent antibiotics or hosp. Eating/drinking ↓ las 24h due to fatigue.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "2–3 days progressive shortness of breath on background of COPD. Initially on exertion, now at rest, worse o/n. Cough more frequent, bringing up yellow phlegm, no blood. Feels hot/cold with rigors o/n, poor sleep. No pleuritic chest pain, no central tightness, no palps, no dizziness/syncope. No recent travel, no sick contacts, no recent antibiotics or hosp. Eating/drinking ↓ las 24h due to fatigue.",
+        "exacerbating_factors": [
+          "2–3 days progressive shortness of breath on background of COPD. Initially on exertion, now at rest, worse o/n. Cough more frequent, bringing up yellow phlegm, no blood. Feels hot/cold with rigors o/n, poor sleep. No pleuritic chest pain, no central tightness, no palps, no dizziness/syncope. No recent travel, no sick contacts, no recent antibiotics or hosp. Eating/drinking ↓ las 24h due to fatigue."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no nasal symptoms. Fevers/rigors, fatigue, no wt loss.",
+        "cardiovascular": "No chest pain, no palps, no orthopnoea/PND, no ankle swelling.",
+        "respiratory": "shortness of breath as above, no wheeze at baseline worse than usual, no haemoptysis, no pleuritic pain.",
+        "gastrointestinal": "Appetite ↓, no N/V, no abdominal pain, no diarrhoea, no PR bleed.",
+        "genitourinary": "Passing urine, no dysuria, no frequency, no loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No confusion, no focal weakness, no visual/speech disturbance, no falls.",
+        "musculoskeletal": "Baseline knee OA, no new joint pain.",
+        "dermatological": "No rash currently.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "COPD – mod (ex-smoker, 40 PY)",
+        "HTN",
+        "Hyperlipidaemia",
+        "GORD",
+        "OA knees",
+        "No known IHD, CVA, DM",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Simvastatin 20 mg ON",
+        "Salbutamol inhaler 100 mcg 2 puffs PRN",
+        "Tiotropium inhaler 18 mcg OD",
+        "Omeprazole 20 mg OD"
+      ],
+      "allergy_history": "Penicillin – gen. pruritic rash + facial swelling in 20s (likely IgE). Avoid all penicillin/Î²-lactams.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home (details not fully explored), independent with ADLs",
+        "functional_status": "Lives at home (details not fully explored), independent with ADLs Mobilises with some difficulty due to knees; no aids indoors reported",
+        "occupation": "Likely retired (not discussed fully)",
+        "smoking": "Ex-smoker, 40 PY, stopped several yrs ago",
+        "alcohol": "Alcohol: occasional, low",
+        "recreational_drugs": "No illicit drugs",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FH of IHD, CVA, DM or asthma/COPD (limited history)."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, GCS 15, orientated x3. Looks tired, mild resp distress, speaking short phrases. No cyanosis.",
+        "airway": "Airway patent. No tongue/facial/lip swelling. Oropharynx clear, no stridor.",
+        "breathing": "Chest expansion ↓ R base. Trachea midline. Palpation: normal chest wall, no tenderness, TVF ↑ RLL. Percussion: dull R base. Ausc: ↓ AE RLL with coarse crackles; scattered exp wheeze bilat, more on R; no pleural rub.",
+        "circulation": "HS I+II, no added sounds, no murmur. Reg rhythm. Peripheral pulses palpable, good volume. Peripheries warm, CRT <2s. No sacral/peripheral oedema. JVP not raised.",
+        "disability": "AOx3, CN grssly intact, no focal neuro deficit, normal tone/power in all limbs, gait not assessed (brreathless).",
+        "exposure_abdomen": "Soft, NT, ND, no masses, no organomegaly, BS+. No guarding/rebound.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102",
+        "blood_pressure": "128/76",
+        "respiratory_rate": "24",
+        "temperature": "37.9",
+        "oxygen_saturation": "94% on 2 L/min via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR ED: R lower zone consolidation, no effusion, no PTX."
+        ],
+        "ecg": "ECG ED: Sinus tachy ~100, no acute ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "132 mg/L.",
+          "urea_and_electrolytes": "Na 131 mmol/L (mild hypoNa), K WNL, urea mildly ↑ (per ED CURB calc), creatinine WNL.",
+          "liver_function_tests": "WNL.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Type 1 RF – pO2 8.1 kPa, pCO2 WNL, lactate 1.4 mmol/L.",
+          "pending_tests": "Not stated",
+          "resp_viral_covid_pcr": "sent – result pending.",
+          "sputum_mc_s": "sent – pending.",
+          "blod_cultures_x2": "taken in ED – pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Mod-severity CAP (RLL) on background of mod COPD causing type 1 RF. Pen allergy (probable IgE-mediated). Mild hypoNa likely due to acute infection."
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "case_id": "a50c21a3-863e-4721-ba95-731f3b440e76",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Sam Clive Clayton",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "46X6388V"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU: 06/05/26 at 06:30 Ward/bed: AMU",
+        "admission_date": "2037-02-14",
+        "source": "daughter via ED notes and GP summary as pt currently confused"
+      }
+    },
+    "patient_information": {
+      "name": "Fatima Akter DOB: 14/02/37 (88 years) Gender: Female NHS number: 471959885 Admission date/time to AMU: 06/05/26 at 06:30 Ward/bed: AMU",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1937-02-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home with family support (per GP summary) Independent with basic ADLs at baseline but needs propmting with meds and finances due to memory issues Mobilises with a stick indoors",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute confusion and agitation with urinary symptoms",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute confusion and agitation with urinary symptoms",
+        "site": "Not stated",
+        "onset": "History kbtained from daughter via ED notes and GP summary as pt currently confused 3-day history of passing urine more often than usual Described burning and discomfort when passing urine over the last few days",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History kbtained from daughter via ED notes and GP summary as pt currently confused",
+          "3-day history of passing urine more often than usual",
+          "Reports needing to rush to the toilet with occasional difficulty holding urine",
+          "Described burning and discomfort when passing urine over the last few days",
+          "Noted lower tummy discomfort/pressure when needing to pass urine",
+          "Eating and drinking much less than usual for 2–3 days",
+          "More sleepy and staying in bed during the day over last 2 rdays",
+          "Overnight before admission became suddenly much more muddled than usual",
+          "Talking to herself and not recognising where she was",
+          "Repeatedly trying to get out of bed and appeared frightened and agitated"
+        ],
+        "timing": "Overnight before admission became suddenly much more muddled than usual",
+        "exacerbating_factors": [],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "↓ oral intake, ↑ sleepiness, no unintentional recent wt loss reported, no night sweats reported no sore throat, no ear pain reported",
+        "cardiovascular": "no chest pain, no palpitations, no orthopnoea, no PND, no ankle swelling reported",
+        "respiratory": "no shortness of breath, no cough, no wheeze, no pleuritic chest pain",
+        "gastrointestinal": "poor appetite, no N&V, no abdominal pain apart from lower tummy discomfort with full bladder, no constipation reported, no diarrhoea, no PR bleeding reported",
+        "genitourinary": "3 days urinary frequency and urgency, dysuria, suprapubic discomfort, no visible frank haematuria reported, no loin pain reported, no incontine nce at baseline but some urgency-related leakage in last few days",
+        "gynaecological": "Not stated",
+        "neurological": "acute change in confusion and behaviour overnight, no reported seizures, no focal weakness, no speech disturbance, no visual loss",
+        "musculoskeletal": "chronic knee pain with walking, no new joint swelling or trauma",
+        "dermatological": "no new rashes or ulcers reported",
+        "endocrine": "known T2DM, no polydipsia beyond reduced intake, no heat/cold intolerance reported",
+        "psychiatric": "no known prior psychosis or major depression, baseline mild memory problems, acute agitation and fearfulness noted overnight"
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM diet and oral agents",
+        "Hyperlipidaemia",
+        "Osteoporosis",
+        "Mild cognitive impairment dx 2023",
+        "OA knees",
+        "Cataract surgery R eye 2019",
+        "Ex-smoker (stoped >20 years ago)",
+        "No known history of stroke, IHD, HF or CKD documented"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD",
+        "Ramipril 5 mg OD",
+        "Metformin 500 mg BD with meals",
+        "Atorvastatin 20 mg ON",
+        "Aspirin 75 mg OD",
+        "Alendronic acid 70 mg once weekly",
+        "Calcium carbonate/Vitamin D one tablet BD",
+        "In ED: co-amoxiclav 1.2 g IV first dose given; 500 mL 0.9% saline IV bolus; paracetamol 1 g PO"
+      ],
+      "allergy_history": "KNDA",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home with family support (per GP summary)",
+        "functional_status": "Independent with basic ADLs at baseline but needs propmting with meds and finances due to memory issues Mobilises with a stick indoors; uses rail support on stairs; limited community mobility due to knee OA",
+        "occupation": "Previously homemaker; now retired",
+        "smoking": "Ex-smoker, stopped >20 years ago",
+        "alcohol": "Denies EtOH use per GP summary",
+        "recreational_drugs": "No recreational drug use recorded",
+        "travel_and_admissions": "No recent foreign travel documented"
+      },
+      "family_history": [
+        "No known FHx of premature IHD or CVA",
+        "No known FHx of dementia reported",
+        "No known hereditary renal or endocrine disorders documented"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "elderly frail female, lying in bed, drowsy but rousable to voice, intermittently agitated when stimulated, picking at sheets, appears dehydrated, not in overt resp distress",
+        "airway": "Not stated",
+        "breathing": "trach ea central; chest expansion symmetrical; no use of accessory muscles; percussion resonant throughout; vesicular breath sounds bilaterally; no wheeze, crackles or bronchial breathing; no pleural rub",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "abdomen soft, non-distended; localised suprapubic tenderness to light palpation without guarding or rebound; no palpable masses; no organomegaly appreciated; bowel sounds present and normal; no RUQ or epigastric tenderness; no flank or costovertebral angle tenderness bilaterally",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "98",
+        "blood_pressure": "158/88",
+        "respiratory_rate": "18",
+        "temperature": "37.6",
+        "oxygen_saturation": "96% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED): clear lung fields, no consolidation, no pelural effusion, no pulmonary oedema, normal cardiomediastinal silhouette",
+          "No CT head performed at present; not currently indicated based on exam and absence of focal neurology"
+        ],
+        "ecg": "ECG (ED): sinus tachy, normal axis, no ischaemic changes, QTc within normal limits",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.2 x10^9/L",
+            "neutrophils": "12.0 x10^9/L",
+            "haemoglobin": "118 g/L",
+            "platelets": "320 x10^9/L"
+          },
+          "crp": "102 mg/L",
+          "urea_and_electrolytes": "urea 10.8 mmol/L, creat 135 µmol/L (baseline ~90 µmol/L), eGFR ~35 lM/min/1.73 m^2, Na 132 mmol/L, K 4.7 mmol/L",
+          "liver_function_tests": "within ref range",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.33, HCO3- 19 mmol/L, BE -4, lactate 1.6 mmol/L, no hypercapnia",
+          "pending_tests": "No further imaging requested yet; will consider renal tract US if atypical course or poor response to treatment No additional bloods taken yet on AMU beyond ED set; repeat U&E/creat and CRP planned to monitor AKI and response",
+          "random_serum_glucose_ed": "8.9 mmol/L",
+          "urinalysis_ed": "+ nitrites, strong LE, trace blood, cloudy malodorous urine",
+          "blood_cultures": "sent in ED, results pending",
+          "urine_culture": "sent in ED, results pending"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Delirium secondary to lower UTI with dehydration and mild AKI on background of mild cognitive impairment"
+    ]
+  }
+}

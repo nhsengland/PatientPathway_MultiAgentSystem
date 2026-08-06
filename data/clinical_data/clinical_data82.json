@@ -1,0 +1,161 @@
+{
+  "case_id": "30912fa2-704c-4de5-a265-761c828e31d5",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Mary Denise Alam",
+        "role": "Med SHO"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "50X6129G"
+      },
+      "admission_information": {
+        "admitted_under": "Acute Med / Infect Dis to AMU side-room (B05)",
+        "admission_location": "AMU from ED on 17/05/26 at 14:10 Admitted under Acute Med / Infect Dis to AMU side-room (B05)",
+        "admission_date": "2005-03-17",
+        "source": "ED on 17/05/26 at 14:10 Admitted under Acute Med / Infect Dis to AMU side-room (B05)"
+      }
+    },
+    "patient_information": {
+      "name": "Jadesola Daramola DOB: 17/03/05 (age 20) Gender: Female NHS no.: 612953054 Generally fit young adult Ethnicity: not formally documented (appears Black African) Brought to AMU from ED on 17/05/26 at 14:10 Admitted under Acute Med / Infect Dis to AMU side",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "2005-03-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives with parents in a house, independent in all ADLs FT university student Non-smoker Denies vaping Alcohol: occasional, social only, no binge drinking Denies recreational drug use Normally very active, walks and attends gym several times per week No recent foreign travel or known TB exposure No pets at home causing concern No recent contact with individuals known to have meningitis Mobilises independently without aids at baseline Currently mobilising cautiously due to headache and photophobia but no physical limitations otherwise",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe headache with fever and neck stiffness for 1 day",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe headache with fever and neck stiffness for 1 day",
+        "site": "generalised over whole head, slightly worse occipital",
+        "onset": "acute over 1–2 hours, has remained since",
+        "character": "throbbing, intense, \"pressure\" feeling",
+        "radiation": "no clear radiation to jaw/arms; some pain down back of neck",
+        "associated_symptoms": [
+          "feverish",
+          "shivery",
+          "photophobia",
+          "noise sensitivity",
+          "feels nauseated",
+          "reduced appetite",
+          "feels generally weak and \"washed out\" No vomiting before coming to hospital"
+        ],
+        "timing": "constant since onset, worse with movement and bright light, not episodic",
+        "exacerbating_factors": [
+          "bright light",
+          "sitting upright",
+          "head movement",
+          "trying to bend neck"
+        ],
+        "relieving_factors": "prefers to lie still in dark, paracetamol at home gave minimal relief",
+        "severity": "currently 8/10 despite earlier IV analg esia in ED Denies preceding coryzal symptoms, sore throat, cough or ear pain prior to onset Denies recent head injury or trauma No recent seizures, confusion, or collapse prior to attending ED No recent travel abroad in last 6 months No known sick contacts with meningitis-like illness No recent antibiotic use before ED attendance"
+      },
+      "review_of_systems": {
+        "general": "fevers and chills since esterday, feeling very unwell, no recent weight loss, no night sweats prior to this illness no sore throat, no ear pain, no sinus pain, no nasal discharge no history of easy bruising, no nosebleeds, no gum bleeding",
+        "cardiovascular": "no chest pain, no palpitations, no exertional shortness of breath prior to this illness, no orthopnoea, no PND, no ankle swelling",
+        "respiratory": "no cough, no sputum, no haemoptysis, no pleuritic chest pain, no shortness of breath at rest",
+        "gastrointestinal": "nausea yesterday and today, one episode of nausea in transit from ED but no vomiting since ED, no abdominal pain, no diarrhoea, no constipation, no blood in stool, no jaundice",
+        "genitourinary": "passing urine normally, no dysuria, no frequency, no haematuria, no loin pain, not currently on menstrual period, cycles regular, no PV discharge",
+        "gynaecological": "Not stated",
+        "neurological": "severe generalised headache and photophobia, neck stiffness, no visual loss, no double vision, no limb weakness, no numbness or tingling, no speech disturbance, no facial droop, no LOC, no seizures, no imbalance or ataxia reported",
+        "musculoskeletal": "generalised myalgia and malaise, no focal joint sweling or redness, no back trauma",
+        "dermatological": "no rash noticed by patient, no bruising, no recent insect or tick bites recalled",
+        "endocrine": "no polyuria, no polydipsia, no heat or cold intolerance",
+        "psychiatric": "anxious due to severity of symptoms, mood otherwise stable, no hallucinations, no suicidal ideation"
+      },
+      "past_medical_history": [
+        "Generally fit and well",
+        "No known chronic medical conditions",
+        "No previous hospital admissions",
+        "No history of epilepsy, migraines, or other neurological disease",
+        "No known immunodeficiency",
+        "No previous thromboembolic disease",
+        "No previous major surgery",
+        "Fully immunised in childhood including MenACWY per pt report"
+      ],
+      "medication_history": [
+        "Regular: Paracetamol 500 mg tabs, 1 g up to QDS PRN for pain/fever (self-medicated prior to ED)",
+        "In-hospital (from ED, to be continued on AMU):",
+        "IV ceftriaxone 2 g BD for acute bacterial meningitis",
+        "IV ampicillin 2 g QDS for acute bacterial meningitis",
+        "IV dexamethasone 10 mg 6-hourly as adjunctive therapy",
+        "IV paracetamol 1 g given in ED (not scheduled here)",
+        "IV ondansetron 4 mg given in ED (not scheduled here)"
+      ],
+      "allergy_history": "NKDA No known food or latex allergies reported",
+      "personal_and_social_history": {
+        "living_situation": "Lives with parents in a house, independent in all ADLs",
+        "functional_status": "Lives with parents in a house, independent in all ADLs Normally very active, walks and attends gym several times per week Mobilises independently without aids at baseline Currently mobilising cautiously due to headache and photophobia but no physical limitations otherwise",
+        "occupation": "Not stated",
+        "smoking": "Denies vaping",
+        "alcohol": "Alcohol: occasional, social only, no binge drinking",
+        "recreational_drugs": "Denies recreational drug use",
+        "travel_and_admissions": "No recent foreign travel or known TB exposure"
+      },
+      "family_history": [
+        "No FH of meningitis",
+        "No known familial neurological disorders",
+        "No known familial clotting or bleeding disorders",
+        "Parents reported to be generally well",
+        "No strong FH of early CVD or stroke"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "young woman lying in darkened sied-room, alert, oriented (person, place, time), appears distressed by pain, photophobic, prefers eyes closed",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102",
+        "blood_pressure": "112/68",
+        "respiratory_rate": "18",
+        "temperature": "38.4",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT head (non-contrast) 17/05/26: normal study, no intracranial haemorrhage, mass lesion, hydrocephalus or focal abnormality, no radiological contraindication to LP",
+          "No CXR performed to date"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "17.8 x10^9/L",
+            "neutrophils": "15.2 x10^9/L",
+            "haemoglobin": "131 g/L",
+            "platelets": "Not stated"
+          },
+          "crp": "146 mg/L (elevatdd)",
+          "urea_and_electrolytes": "Na 137 mmol/L, K 4.1 mmol/L, urea 4.3 mmol/L, Cr 62 µmol/L (earlier ED U&E showed Na 133 mmol/L, K 3.8 mmol/L, urea 5.2 mmol/L, Cr 72 µmol/L)",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "lactate 2.3 mmol/L on most recent sample in ED, trending down from initial 3.8 mmol/L then 2.4 mmol/L; pH and other parameters not concerning per ED notes",
+          "pending_tests": "Test Results No urine dip or MC&S results available yet",
+          "lp_17_05_26_in_ed": "elevated opening pressure documented at 32 cmH2O; CSF appearance cloudy/turbid; findings in ED confirmed acute bacterial meningitis; samples sent for cell count, protein, glucose, Gram stain, culture and PCR – microbiology speciation and sensitivities pending",
+          "bloods_from_ed_17_05_26": "Bloods from ED (17/05/26):",
+          "coag": "INR 1.0, APTT within normal limits",
+          "glucose": "within normal range on ED sampling",
+          "bcx": "two peripheral sets taken in ED prior to antibiotics – results pending",
+          "csf": "Gram stain, culture and PCR for organism identification and sensitivities – results pending"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute community-acquired bacterial meningtis with raised ICP in a previously well young adult, haemodynamically stable, no focal neurological deficit",
+      "No clinical or laboratory evidence of septic shock at present"
+    ]
+  }
+}

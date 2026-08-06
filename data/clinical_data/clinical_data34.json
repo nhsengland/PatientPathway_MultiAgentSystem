@@ -1,0 +1,156 @@
+{
+  "case_id": "b99120fe-e6aa-4fa2-b033-a5cba7c4917e",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Charlotte Ellen Ford",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Nurse Lynn Catherine Watson",
+        "role": "ED Triage Nurse",
+        "nmc_number": "48Z2705A"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "ward",
+        "admission_date": "2056-03-14",
+        "source": "A&E on 02/02/26 Ethnicity: White British (per pt report) Lives independently at home"
+      }
+    },
+    "patient_information": {
+      "name": "Hilary Teresa Chapman DOB: 14/03/56 (69 yesrs) Gender: F NHS no.: 772741744 Admitted under: Respiratory Med (admitting cons: Dr Hui Huang) Admission route: Emergency via A&E on 02/02/26 Ethnicity: White British (per pt report) Lives independently at home",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1956-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives independently at home Lives alone in own house Independent with all ADLs including washing, dressing, cooking, shopping Mobilises independently indoors and outdoors, no walking aids Retired office worker Ex-smoker: ~40 pack-year history, stopped 10 years ago, no vaping Alcohol: occasional wine, approx",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute worsening shortness of breath with productive cough and low-grade fever",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute worsening shortness of breath with productive cough and low-grade fever",
+        "site": "Not stated",
+        "onset": "2-day History of increasing shortness of breath on background of known COPD Cough longstanding but significantly worse over past 2 days Intermittent subjective fevers and chills over last 48 hours, no rigors",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "2-day History of increasing shortness of breath on background of known COPD",
+          "shortness of breath initially on exertion (walking o local shops), now present at rest",
+          "Reports feeling more “chesty” than usual with tightness in chest but no pleuritic pain",
+          "Cough longstanding but significantly worse over past 2 days",
+          "Sputum changed from usual clear/white to thick green, increased volume",
+          "Intermittent subjective fevers and chills over last 48 hours, no rigors",
+          "Feels geerally tired and “washed out” with reduced exercise tolerance",
+          "Mild reduction in appetite but still managing PO intake and fluids",
+          "No chest pain, no palpitations, no syncope or presyncope",
+          "No haemoptysis"
+        ],
+        "timing": "shortness of breath initially on exertion (walking o local shops), now present at rest Cough longstanding but significantly worse over past 2 days Attended ED today due to worsening shortness of breath at rest and concern about green sputum and fevers",
+        "exacerbating_factors": [
+          "shortness of breath initially on exertion (walking o local shops), now present at rest",
+          "Cough longstanding but significantly worse over past 2 days"
+        ],
+        "relieving_factors": "Has been using salbutamol inhaler more frequently over last 2 days with only partial relief",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, noear pain, mild nasal congestion only Subjective fevers and chills, fatigue, no night sweats, no unintentional weight loss",
+        "cardiovascular": "No chest pain, no exertional angina, no palpitations, no syncope, no known HF history",
+        "respiratory": "Worsening shortness of breath as above, increased wheeze, productive green sputum, no pleuritic chest pain, no haemoptysis",
+        "gastrointestinal": "No nausea or vomiting, no abdominal pain, no diarrhoea, bowels opening normally, no PR bleeding or melaena",
+        "genitourinary": "No dysuria, no ferequency, no urgency, no flank pain, no haematuria",
+        "gynaecological": "Not stated",
+        "neurological": "No new weakness, no numbness or tingling, no speech or visual distur bance, no seizures, no headaches beyond usual",
+        "musculoskeletal": "No new joint pains, no recent trauma, no back pain",
+        "dermatological": "No rashes, no new skin lesions",
+        "endocrine": "No polyuria, polydipsia or weight loss reported",
+        "psychiatric": "Mood “a bit low” with illness but no suicidal ideation, no hallucinations"
+      },
+      "past_medical_history": [
+        "Mild COPD with previous exacerbations (no home O2)",
+        "HTN",
+        "Hyperlipidaemia",
+        "GORD",
+        "Former heavy smoker (40 pack-years, quit ~10 years ago)",
+        "No known IHD or HF",
+        "No known DM",
+        "No known CKD or chronic liver disease",
+        "No previous major surgery reported",
+        "No previous ICU or NIV admissions for COPD exacerbations per patient recollection"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON",
+        "Saalbutamol inhaler 100 micrograms: 2 puffs PRN",
+        "Tiotropium inhaler 18 micrograms OD",
+        "Paracetamol 1 g up to QDS PRN",
+        "Omeprazole 20 mg OD"
+      ],
+      "allergy_history": "Pollen (hay fever symptoms) NKDA (confirmed on admission)",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in own house",
+        "functional_status": "Independent with all ADLs including washing, dressing, cooking, shopping Mobilises independently indoors and outdoors, no walking aids Drives short distances locally",
+        "occupation": "Retired office worker",
+        "smoking": "Ex-smoker: ~40 pack-year history, stopped 10 years ago, no vaping",
+        "alcohol": "Alcohol: occasional wine, approx. 4–6 units/week,no binges",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "Mother: HTN, died in 80s (CVA)",
+        "Father: COPD and IHD, died in 70s (MI)",
+        "No known FHx of asthma, early SCD, or inherited thrombophilia",
+        "No known FHx of DM or malignancy of note"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, sitting up in bed, speaking in full sentences but mildly shortness of breath at rest",
+        "airway": "Patent, voice normal, no stridor",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96 bpm",
+        "blood_pressure": "138/80 mmHg",
+        "respiratory_rate": "22 br/min",
+        "temperature": "37.7",
+        "oxygen_saturation": "90% on 2 L/min via nasal cannula (target 88–92% given COPD/type 2 physiology)"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (02/02/26, ED): Patchy R lower zone consolidation on background of hyperinflated lungs consistent with infective pneumonia in COPD; no pleural efusion; no PTX; CTR within normal limits"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "112 mg/L",
+          "urea_and_electrolytes": "Urea 6.1 mmol/L; creatinine 92 µmol/L; electrolytes otherwise within normal limits",
+          "liver_function_tests": "Within normal limits",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not yet performed on ward – to be checked",
+          "venous_blood_gas": "pH 7.36, pCO2 6.2 kPa, pO2 7.8 kPa, consistent with type 2 resp physiology without acidosis",
+          "pending_tests": "No ECG abnormalities reported; ECG not repeated on arrival to ward Sputum sample collected in ED and sent for MC&S – results pending No trop requested",
+          "coag_screen_02_02_26_ed": "No significant abnormality reported",
+          "blood_cultures_paired_02_02_26_ed": "Taken prior to antibiotics; culture results pending"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Community-acquired LRTI with RLL consolidation and infective exacerbation of COPD, associated type 2 respiratory physiology, CURB-65 = 2 (moderate severity)"
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "case_id": "ca5fc964-3102-4481-9f8a-7bb5fb9b85dd",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Elaine Brenda Parkinson",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "65J5565O"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU",
+        "admission_date": "2035-03-18",
+        "source": "A&E on 18/01/26 under Acute Med for Older People / Geriatric Med (consultant: Dr"
+      }
+    },
+    "patient_information": {
+      "name": "Anushka Paswan. 89",
+      "sex": "Not stated",
+      "age": "89 years",
+      "date_of_birth": "1935-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home (details of support unclear, appears to have carers involved)",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "24 hours of acute confusion and agitation with reduced oral intake and urinary frequency.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "24 hours of acute confusion and agitation with reduced oral intake and urinary frequency.",
+        "site": "Not stated",
+        "onset": "History obtined from accompanying carers and notes as patient is confused. Carers report that over the last day she has become more muddled than usual, talking to people who are not there and not knowing where she is. She has been more restless at home, especially overnight, trying to get up repeatedly. They have noticed she is going to the toilet much more often to pass urine and sometimes only small amounts come out. She has complained of a burning sensation when passing urine and some lower tummy discomfort. Appetite has been poor today and she has been drinking less thn usual. No reports of loin pain, vomiting, diarrhoea, cough, chestt pain or breathlessness prior to attendance. No recent falls or head injury reported. No recent travel or contact with unwell individuals. Due to worsening confusion and concern about dehydration, carers called ambulance and she was brought to A&E.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History obtined from accompanying carers and notes as patient is confused."
+        ],
+        "timing": "Carers report that over the last day she has become more muddled than usual, talking to people who are not there and not knowing where she is. She has been more restless at home, especially overnight, trying to get up repeatedly. They have noticed she is going to the toilet much more often to pass urine and sometimes only small amounts come out. She has complained of a burning sensation when passing urine and some lower tummy discomfort. Appetite has been poor today and she has been drinking less thn usual. No reports of loin pain, vomiting, diarrhoea, cough, chestt pain or breathlessness prior to attendance. No recent falls or head injury reported. No recent travel or contact with unwell individuals. Due to worsening confusion and concern about dehydration, carers called ambulance and she was brought to A&E.",
+        "exacerbating_factors": [
+          "Carers report that over the last day she has become more muddled than usual, talking to people who are not there and not knowing where she is. She has been more restless at home, especially overnight, trying to get up repeatedly. They have noticed she is going to the toilet much more often to pass urine and sometimes only small amounts come out. She has complained of a burning sensation when passing urine and some lower tummy discomfort. Appetite has been poor today and she has been drinking less thn usual. No reports of loin pain, vomiting, diarrhoea, cough, chestt pain or breathlessness prior to attendance. No recent falls or head injury reported. No recent travel or contact with unwell individuals. Due to worsening confusion and concern about dehydration, carers called ambulance and she was brought to A&E."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No known unintentional wt loss, no night sweats reported. Pyrexia not noted at home but felt warm to touch on day of admission.",
+        "cardiovascular": "No chest pain, palpitations, orthopnoea or PND reported. No newleg swelling.",
+        "respiratory": "No cough, sputum, haemoptysis or pleuritic chest pain.No reported wheeze.",
+        "gastrointestinal": "Poor appetite and reduced PO intake. No N/V/D, constipation, melaena or PR bleeding.",
+        "genitourinary": "Increased urinary frequency and urgency, dysuria, suprapubic discomfort. No visible haematuria reported. No flank pain or urinary incontinence beyond usual baseline.",
+        "gynaecological": "Not stated",
+        "neurological": "Acute confusion and agitation. No headache, visual loss, limb weakness, numbness, speech disturbance or seizures reported.",
+        "musculoskeletal": "Background jt pain in knees and hips, worse with activity, no acute jt swelling or redness.",
+        "dermatological": "No new rashes or wounds reported.",
+        "endocrine": "No polyuria or polydipsia beyond acute urinary symptoms. No heat/cold intolerance reported.",
+        "psychiatric": "No known History of depression or psychosis. No suicidal ideation reported."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM, diet and oral therapy controlled",
+        "Hyperlipidaemia",
+        "Osteoporosis",
+        "Mild OA of knees and hips",
+        "Previous TIA 5 years ago, no residual deficit",
+        "Presbycusis (a ge-related hearing loss)",
+        "S/P bilateral cataract surgery 8 years ago"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD",
+        "Ramipril 5 mg OD",
+        "Simvastatin 20 mg ON",
+        "Aspirin 765 mg OD",
+        "Metformin 500 mg BD with meals",
+        "Alendronic acid 70 mg once weekly",
+        "Calcium carbonate/Vitamin D one tablet BD",
+        "Paracetamol 1 g up to QDS PRN for pain"
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home (details of support unclear, appears to have carers involved); not currently in res care.",
+        "functional_status": "Likely independent with some ADLs at baseline but requires help with heavier tasks; exact baseline cognition unknown but no formal dementia dx recorded. Uses aids for kobility (likely stick/frame) due to OA; no recent falls reported. Hearing impaired (presbycusis); uses hearing aids.",
+        "occupation": "Not stated",
+        "smoking": "Non-smoker (per notes; no smoking History eocumented).",
+        "alcohol": "Alcohol: no documented regular use.",
+        "recreational_drugs": "No recreational drug use recorded.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "Limited information available. No known strong FH of premature CVD or DM documented. No known familial malignancies recorded."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly frail woman, drowsy but rousable to voice, intermittently agitated, disoriented to time and plcae, appears mildly dehydrated, no acute distress when settled.",
+        "airway": "Airway patent, speaking in short sentences when prompted, no stridor or added upper airway noises.",
+        "breathing": "Chest expansion symmetrical, normal WOB, trachea central, vesicular breath sounds bilaterally with no wheeze or crackles.",
+        "circulation": "Peripherally warm, CRT ~2 seconds, HS I+II normal with no murmurs, no peripheral oedema, peripheral pulses palpable and symmetrical.",
+        "disability": "GCS 14 (E4 V4 M6), confused, no focal neurological deficit, CN grossly intact, limb tone and power normal in all four limbs, reflexes symmetrical, sensation to light touch intact where assessable, coordination grossly normal in upper limbs; gait not tested due to confusion and falls risk.",
+        "exposure_abdomen": "Abdomen soft, mild suprapubic tenderness, no tguarding or rebound, no palpable masses, no organomegaly, no flank or CVA tenderness, bowel sounds present; skin intact with no rash or cellulitis, no obvious pressure areas, joints with mild reduced range of movement in knees/hips consistent with OA; JVP not elevated, mucous membranes dry, skin turgor slightly reduced.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102 bpm",
+        "blood_pressure": "132/74 mmHg",
+        "respiratory_rate": "10 br/min",
+        "temperature": "38.1",
+        "oxygen_saturation": "96% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT head (non-contrast) 18/01/26: No acute ICH or infarct. Age-related SVD and mild cerebral atrophy only.",
+          "No CXR performed or documented on admission."
+        ],
+        "ecg": "ECG: Not specifically documented at this time.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Not stated",
+            "neutrophils": "11.5 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "68 mg/L.",
+          "urea_and_electrolytes": "Urea 9.8 mmol/L, creatinine 104 µmol/L (baseline 82 µmol/L), sodium 134 mmol/L, potassium 4.3 mmol/L.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Awaiting formal radiology report confirmation in system but verbal report as above. Test Results",
+          "cbg": "6.2 mmol/L on arrival to AMU.",
+          "urine_dipstick_ed": "Cloudy urine, nitrites positive, leukocytes positive, trace blood.",
+          "urine_mc_s": "Sample sent from ED; culture and sensitivity pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Delirium secondary to sepsis from UTI with mild AKI in an elderly woman with multiple comorbidities."
+    ]
+  }
+}

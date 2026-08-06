@@ -1,0 +1,147 @@
+{
+  "case_id": "aedad7a2-88e5-4e29-8580-a0f2e5de9c67",
+  "note_subject": "Medical Clerking",
+  "note_type": "Cardiology Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Luke Christopher Simpson",
+        "role": "Cardiology SpR"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "16J2956O"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "be prescribed on drug chart)",
+        "admission_date": "2046-03-17",
+        "source": "onset for ~45 mins"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "78 years",
+      "date_of_birth": "1946-03-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home, ret",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Central chest pain with shortness of breath and sweating.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Central chest pain with shortness of breath and sweating.",
+        "site": "Middle of chest behind sternum.",
+        "onset": "Sudden onset ~09:30 today.",
+        "character": "Desribes as heavy/crushing, tight.",
+        "radiation": "To L arm, up into neck at peak.",
+        "associated_symptoms": [
+          "Breathless",
+          "sweaty",
+          "felt very anxious. No vomiting",
+          "no syncope",
+          "no palpitations",
+          "no pleuritic element",
+          "no cough"
+        ],
+        "timing": "Constant from onset for ~45 mins, now eased but still mild tightness.",
+        "exacerbating_factors": [
+          "Moving around makes it slightly worse",
+          "prefers to sit upright. No clear relation to breathing or palpation"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Max 9/10 at onset, now ~3/10."
+      },
+      "review_of_systems": {
+        "general": "No fever, no weight loss, no night sweats.",
+        "cardiovascular": "No orthopnoea, no PND, no palpitations, no recent ankle swelling, no known claudication.",
+        "respiratory": "No cough, no wheeze, no haemoptysis, no chest trauma.",
+        "gastrointestinal": "No abdominal pain, no dysphagia, no haematemesis, no melaena.",
+        "genitourinary": "No dysuria, no loin pain, no visible haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No focal weakness, no speech disturbance, no visual loss, no seizures.",
+        "musculoskeletal": "No chest wall trauma, no new limb pain.",
+        "dermatological": "Not stated",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hyperlipidaemia",
+        "T2DM",
+        "Stable ngina x3 yrs",
+        "Mild CKD stage 2",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Aspirin 75 mg OD",
+        "Atorvastatin 40 mg nocte (to be changed as below)",
+        "Ramipril 5 mg OD",
+        "Bisoprolol 2.5 mg OD",
+        "Metformin 500 mg BD"
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives with spouse in own home, independent ADLs, mobilises independently outdoors.",
+        "functional_status": "Lives with spouse in own home, independent ADLs, mobilises independently outdoors. Drives, good baseline exercise tolerance limited only by known stable angina on heavy exertion.",
+        "occupation": "Retired (prev manual/clerical work not specified).",
+        "smoking": "Ex-smoker, quit 10 yrs ago, ~40 apck-yrs.",
+        "alcohol": "ETOH: occasional, low intake.",
+        "recreational_drugs": "No recreational drugs.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known premature IHD, no SCD reported. No known FH of cradiomyopathy. Parents with HTN per pt."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly ♂ on trolley, comfortable at rest, not in obvious distress, talking in full sentences.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetrical. Trachea central. Percussion resonant throughout. Vesicular BS bilat, no wheeze, no crackles, no rub.",
+        "circulation": "JVP not elevated. HS dual, no added sounds, no murmurs, no rub. No heave/thrill. Peripheral pulses palpable and symmetrical, good volume, no R-R delay. Peripheries warm, CRT <2s.",
+        "disability": "Moving all 4 limbs, no focal deficit on gross exam.",
+        "exposure_abdomen": "Soft, non-tender, no guarding, no organomegaly, no pulsatile mass.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "92 bpm",
+        "blood_pressure": "142/86 mmHg",
+        "respiratory_rate": "18",
+        "temperature": "36.6",
+        "oxygen_saturation": "96% on 2 L/min via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (portable, ED): Clear lung fields, no consolidation, no PTX, no effusion, normal cardiac silhouette, no pulmonary oedema."
+        ],
+        "ecg": "ECG (ED, rechecked here): SR ~90–100 bpm. Subtle ST depression V4–V6, T wave inversion in inferior leads. No STE, no pathological Q waves.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "11.8 x10^9/L",
+            "neutrophils": "8.9 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "Not stated",
+          "urea_and_electrolytes": "Na 139 mmol/L, K 4.3 mmol/L, urea not significantly raisd, creatinine 94 µmol/L, eGFR ~68 mL/min/1.73 m².",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Not stated",
+          "planned": "Coronary angio within 24–48 hrs (request to be sent to cath lab).",
+          "lipids": "Total chol 5.9 mmol/L, LDL 3.7 mmol/L, HDL 0.9 mmol/L, TG 2.1 mmol/L.",
+          "cardiac_markers": "hs-TnI elevated at 58 ng/L (local 99th perccentile 16 ng/L).",
+          "further_hs_tn": "rpt at 3 hrs from first sample ordered, result pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "NSTEMI in high-risk pt (HTN, T2DM, hyperlipidaemia, ex-smoker) with typical ischaemic chest pain and elevated trop. No clinical CF or haemodynamic compromise."
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "case_id": "eac409e5-591a-41bc-afb1-38aa1a21ce2c",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Holly Eileen Perry",
+        "role": "ST3 Acute Med"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "00R1127L"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2052-04-09",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Scott Sean Hopkins. 72 y/o male. DoB 09/04/52. Lives at home. Indep with ADLs per pt. Ex",
+      "sex": "Male",
+      "age": "72 years",
+      "date_of_birth": "1952-04-09",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "3/7 fever, shortness of breath, ↑sputum; now septic with RLL pneumonia",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "3/7 fever, shortness of breath, ↑sputum; now septic with RLL pneumonia",
+        "site": "R lower chest",
+        "onset": "Gradual over last 2–3 days, worse tonight",
+        "character": "Sharp, stabbing",
+        "radiation": "Does not spread",
+        "associated_symptoms": [
+          "Worse with cough and deep breath",
+          "associated with shortness of breath and cough"
+        ],
+        "timing": "Intermittent, linked to breathing/coughing",
+        "exacerbating_factors": [
+          "Deep inspiration",
+          "coughing",
+          "lying on R side"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "~6/10 at worst"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain. Fevers, rigors, marked fatigue, ↓appetite, no wt loss reported.",
+        "cardiovascular": "No central chest tightness, no orthopnoea, no PND, no palps, no syncope.",
+        "respiratory": "shortness of breath on exertion, pleuritic R chest pain, productive yellow sputum. No haemoptysis, no wheeze at baseline above usual COPD.",
+        "gastrointestinal": "No abdominal pain, no N/V, no diarrhoea, bowels opening normally.",
+        "genitourinary": "↓urine vol last 24h, no dysuria, no frank haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No new focal weakness, no speech disturbance, no seizures, no headache.",
+        "musculoskeletal": "No new limb pain or swelling, background knee OA only.",
+        "dermatological": "No new rash.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (diet + metformin)",
+        "Hyperlipidaemia",
+        "Mild COPD (ex-smoker, ~30 PY)",
+        "Prev CAP (2019)",
+        "OA knees",
+        "No known IHD, no CVA/TIA",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD (held on admission due to sepsis/AKI)",
+        "Atorvastatin 20 mg ON",
+        "Metformin 500 mg BD",
+        "Aspirin 75 mg OD",
+        "Salbutamol inhaler 100 mcg, 2 puffs PRN"
+      ],
+      "allergy_history": "No known drug allergies",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, appears to manage own ADLs per history",
+        "functional_status": "Lives at home, appears to manage own ADLs per history Mobilises with some difficulty due to knee OA; no aids mentioned Drives short distances in daytime only",
+        "occupation": "Not stated",
+        "smoking": "Ex-smoker, ~30 pack-yrs, stopped several yrs ago",
+        "alcohol": "Alcohol: occasional, lowintake per pt",
+        "recreational_drugs": "No recreational drugs",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FHx of premature IHD, CVA, or inherited conditions. Non-contributory per pt."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly male,looks unwell, flushed and sweaty, tachypnoeic, speaking in full sentences but breathless on minimal exertion.",
+        "airway": "Not stated",
+        "breathing": "Mild use of accessory muscles. Chest expansion ↓ R base. Trachea central. Percussion dull R lower zone. Ausc: bronchial BS with coarse crackles and ↓air entry RLL; scattered exp wheeze bilat consistent with COPD. No stridor.",
+        "circulation": "HS I+II, no added sounds, no murmurs. Peripheries cool. Peripheral pulses palpable. CRT ~3s.",
+        "disability": "No focal deficit on gross exam, moves all limbs, normal speech.",
+        "exposure_abdomen": "Soft, NT, ND, no guarding or rebound, no masses, no organomegaly, BS N.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "108 bpm",
+        "blood_pressure": "100/64 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "38.7",
+        "oxygen_saturation": "93% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR ED: Dense RLL consolidation, no effusion, no PTX."
+        ],
+        "ecg": "ECG ED: Sinus tachycardia ~110 bpm, no ischaemic changes, no arrhythmia.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "17.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "210 mg/L.",
+          "urea_and_electrolytes": "Urea 12.4 mmol/L, Cr 128 µmol/L (baseline ~90), Na 133 mmol/L, K 4.6 mmol/L.",
+          "liver_function_tests": "ALT 58 U/L, ALP 145 U/L.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Lactate 2.6 mmol/L, pH 7.47, low-normal pCO2 (resp alkalosis).",
+          "pending_tests": "Test Results",
+          "further_imaging": "None requested currently.",
+          "coag": "WNL per ED.",
+          "urine_dip_ed": "Nitrite +, leukocytes 2+, trace protein, no blood, no ketones.",
+          "blood_cultyres": "Taken pre-antibiotics in ED, results pending.",
+          "sputum_culture": "Sent, pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Sepsis secondary to RLL CAP, CURB-65 = 2, with early AKI and underlying mild COPD."
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "case_id": "e48cdb3c-d111-453a-9ec5-8796da059818",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Folarin Babalola",
+        "role": "StR Gen Surg"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "52M0207P"
+      },
+      "admission_information": {
+        "admitted_under": "Gen Surg (Dr Tanvi Mishra) to SAU bed B09 on 21/04/26",
+        "admission_location": "SAU bed B09 on 21/04/26",
+        "admission_date": "2081-03-14",
+        "source": "RIF"
+      }
+    },
+    "patient_information": {
+      "name": "Min Song",
+      "sex": "Female",
+      "age": "43 years",
+      "date_of_birth": "1981-03-14",
+      "occupation": "office-based role Mobilises independently, no aids Non-smoker EtOH: social, ~4–6 units/week No recreational drugs Drives No recent foreign travel",
+      "marital_status": "Lives with partner, independent in all ADLs Works in office-based role Mobilises independently, no aids Non-smoker EtOH: social, ~4–6 units/week No recreational drugs Drives No recent foreign travel",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "RIF abdominal pain x ~12h with N&V, ↓ appetite.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "RIF abdominal pain x ~12h with N&V, ↓ appetite.",
+        "site": "Pain in RIF.",
+        "onset": "Came on over a few hours this morning, gradually worsened.",
+        "character": "Constant, sharp, worse on movement/cough.",
+        "radiation": "No clear radiation, stays in right lower side.",
+        "associated_symptoms": [
+          "Nausea",
+          "no vomiting. No diarrhoea or constipation. No urinary pain or frequency. No vaginal bleeding or discharge. No chest pain or shortness of breath"
+        ],
+        "timing": "Continuous since onset, getting worse through the day.",
+        "exacerbating_factors": [
+          "Worse when walking",
+          "coughing",
+          "moving",
+          "lying on left side. Slightly eased when lying still with knees up"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Now ~7/10. Earlier up to 8/10 before analgesia. No similar previous episodes. No recent trauma, no recent travel, no sick contacts, no suspicious food intake."
+      },
+      "review_of_systems": {
+        "general": "No recent wt loss, no night sweats. Felt mildly feverish this afternoon.",
+        "cardiovascular": "No chest pain, no palps, no syncope.",
+        "respiratory": "No cough, no sputum, no shortness of breath, no pleuritic pain.",
+        "gastrointestinal": "No haematemesis, no melaena, no PR bleeding, no jaundice, no change in bowel habit, passing flatus earlier today.",
+        "genitourinary": "No dysuria, no freq, no haematuria, no flank pain, no incontinence.",
+        "gynaecological": "Regular menses, LMP ~10 days ago, no PV bleed, no discharge, no dyspareunia, no known gynae dx.",
+        "neurological": "No focal weakness, no paraesthesia, no visual change, no speech disturbance.",
+        "musculoskeletal": "No new back pain, no joint pain.",
+        "dermatological": "No new rashes.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Mild intermittent asthma – salbutamol PRN only",
+        "Migraine without aura",
+        "No prev abdominal surgery",
+        "NKDA",
+        "Otherwise fit and well"
+      ],
+      "medication_history": [
+        "Paracetamol 500 mg tabs, 1–2 tabs up to QDS PRN pain OTC",
+        "COCP 1 tab OD",
+        "New in ED: co-amoxiclav 1.2 g IV started as empirical antibiotics therapy for suspected appendicitis.",
+        "On SAU (prescribed now): co-amoxiclav 1.2 g IV TDS, paracetamol 1 g IV QDS, morphine 2–5 mg IV PRN, ondansetron 4 mg IV PRN."
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives with partner, independent in all ADLs",
+        "functional_status": "Lives with partner, independent in all ADLs Mobilises independently, no aids Drives",
+        "occupation": "office-based role Mobilises independently, no aids Non-smoker EtOH: social, ~4–6 units/week No recreational drugs Drives No recent foreign travel",
+        "smoking": "Non-smoker",
+        "alcohol": "EtOH: social, ~4–6 units/week",
+        "recreational_drugs": "No recreational drugs",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No FHx IBD, bowel ca or gynae ca reported.",
+        "Parents alive with HTN; no known bleeding disorders."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, looks uncomfortable but not toxic. Lying still, guarding R side. No pallor or jaundice. Hydration adequate.",
+        "airway": "Not stated",
+        "breathing": "Chest clear to ausc bilat, vesicular breath soiunds, no added sounds. Good air entry, normal chest expansion, trachea central.",
+        "circulation": "HS I+II, no added sounds. JVP not elevated. Peripheries warm, CRT <2s, no pitting oedema.",
+        "disability": "GCS 15, CN grossly intact, moving all 4 limbs, normal speech.",
+        "exposure_abdomen": "Flat, no scars, no distension, no visible masses or hernias. BS present and normal. Palp: Max T and localised guarding RIF, +Rovsing. No rebound awqay from RIF, no gen peritonism. No palpable masses. No hepatosplenomegaly. Suprapubic non-tender. No epigastric or RUQ T. Percussion non-tender, no shifting dullness.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "92",
+        "blood_pressure": "118/72",
+        "respiratory_rate": "18",
+        "temperature": "37.6",
+        "oxygen_saturation": "98% RA"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "No CXR performed."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "312 x10^9/L"
+          },
+          "crp": "86–96 mg/L reported.",
+          "urea_and_electrolytes": "Na 139 mmol/L, K 4.1 mmol/L, Urea 4.3 mmol/L, Cr 72 µmol/L.",
+          "liver_function_tests": "WNL.",
+          "amylase": "48 U/L.",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "neg nitrites, neg leucocytes, neg blood.",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No imaging done – not indicated pre-op as per local appendicitis pathway. No ECG abnormalities reported. Test Results",
+          "coag": "INR 1.0.",
+          "serum_hcg": "neg.",
+          "urine_preg_test": "neg."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute uncomplicated appendicitis – likely catarrhal/suppurative, haemodynamically stable, no sepsis or peritonitis.",
+      "Plan for urgent lap appy tonight."
+    ]
+  }
+}

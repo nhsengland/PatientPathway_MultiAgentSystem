@@ -1,0 +1,154 @@
+{
+  "case_id": "c6ad1159-d19d-41f7-9a50-7763174c088b",
+  "note_subject": "Medical Clerking",
+  "note_type": "Cardiology Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Eira Meyrick",
+        "role": "Cardiology SHO"
+      },
+      "triage_nurse": {
+        "name": "Nurse Stuart George Davison",
+        "role": "Emergency Department Staff Nurse",
+        "nmc_number": "76F5017M"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "the L arm down towards the elbow",
+        "admission_date": "2049-03-18",
+        "source": "onset until arrival"
+      }
+    },
+    "patient_information": {
+      "name": "Jason Leslie Thorpe 76",
+      "sex": "Male",
+      "age": "76 years",
+      "date_of_birth": "1949-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home (details below in Soc",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Central chest pain at rest with L arm radiation and sweating",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Central chest pain at rest with L arm radiation and sweating",
+        "site": "Pain started centfrally in the chest, behind the sternum",
+        "onset": "Came on suddenly at rest about 45 mins before arriving at hospital",
+        "character": "Described as a tight, heavy, squeezing discomfort",
+        "radiation": "Spread into the L arm down towards the elbow, no radiation to jaw or back",
+        "associated_symptoms": [
+          "Felt very sweaty and clammy Felt shortness of breath during the episode No N/V reported No palpitations",
+          "no syncope",
+          "no pleuritic component"
+        ],
+        "timing": "Pain was continuous from onset until arrival, not coming and going",
+        "exacerbating_factors": [
+          "Not brought on by exertion on this occasion (started while sitting watching TV) No clear relief with change in position or breathing"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "At its worst rated 8/10 No similar severe episode at rest previously, although has had exertional chest tightness in the past consistent with angina"
+      },
+      "review_of_systems": {
+        "general": "Not stated",
+        "cardiovascular": "chest pain as above, no current palpitations, no syncope or presyncope, no orthopnoea, no PND, no known peripheral claudication",
+        "respiratory": "transient shortness of breath with pain, now settled; no cough, no sputum, no haemoptysis, no wheeze",
+        "gastrointestinal": "long-standing heartburn controlled with PPI; no dysphagia, no odynophagia, no abdominal pain, no melaena, no haematemesis, no change in bowel habit, no weight loss",
+        "genitourinary": "passes urine normally, no dysuria, no haematuria, no loin pain, no urinary retention",
+        "gynaecological": "Not stated",
+        "neurological": "history of TIA 2018 with complete recovery; currently no focal weakness, no speech disturbance, no visual loss, no headache",
+        "musculoskeletal": "no recent chezt wall trauma, no new joint pains, no calf pain",
+        "dermatological": "Not stated",
+        "endocrine": "no polyuria, no polydipsia, no heat/cold intolerance reported",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hypercholesterolaemia",
+        "Stable IHD with exertional angina",
+        "Previous TIA (2018), no residual deficit",
+        "GORD",
+        "Mild CKD (baseline creatinine ~110–115 µmol/L per patient recall/records)",
+        "Former smoker (40 pack-year history, stopped 2010)",
+        "No history of PUD",
+        "No history of major bleeding or anticoagulation-related complications",
+        "No previous cardiac interventions (no PCI, no CAGB) reported",
+        "No major non-cardiac surgery reported"
+      ],
+      "medication_history": [
+        "Aspirin 75 mg OD",
+        "Atorvastatin 40 mg ON",
+        "Bisoprolol 5 mg OD",
+        "Ramipril 5 mg OD",
+        "GTN spray 400 microgr ams SL PRN for chest pain",
+        "Omeprazole 20 mg OD"
+      ],
+      "allergy_history": "Pollen (causes hay fever) NKDA reported",
+      "personal_and_social_history": {
+        "living_situation": "Not stated",
+        "functional_status": "Lkives at home with spouse (independent dwelling) Independent with all ADLs Mobilises independently, walks unaided in the community, able to manage one flight of stairs but notes some exertional chest tightness on brisk walking Drives own car",
+        "occupation": "Not stated",
+        "smoking": "Ex-smoker: 40 pack-year history, quit 2010, no vaping",
+        "alcohol": "Alcohol: drinks socially, approx 6–8 units/week, no binge pattern",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "Father: died in early 60s from presumed MI",
+        "Mother: history of HTN and stroke in later life",
+        "No known familial hypercholesterolaemia diagnosed",
+        "No known premature sudden cardiac death in first-degree relatives"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "alert, oriented, comfortable at rest in bed on CCU No acute distress, currently reports chest discomfort 3/10, no diaphoresis now BMI appears overweight but not grossly obese",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "92",
+        "blood_pressure": "146/88",
+        "respiratory_rate": "18",
+        "temperature": "36.7",
+        "oxygen_saturation": "96% on air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR: requested in ED; report pending at time of clerking"
+        ],
+        "ecg": "ECG reviewed on CCU: unchanged ischaemic changes, persistent ST depression/T-wave inversion in lateral leads, no dynamic ST elevation, no arrhythmia",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "FBC (ED baseline):",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "Not stated",
+          "urea_and_electrolytes": "U&E (ED basrline):",
+          "liver_function_tests": "within normal limits",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Test Results Hb 137 g/L WCC 8.1–9.8 x10^9/L (two similar readings documented) Plt 245–248 x10^9/L Na 139 mmol/L K 4.3 mmol/L Urea 6.2–7.1 mmol/L Cr 112 µmol/L (slightly above reference, consistent with mild CKD)",
+          "12_lead_ecg_ed_22_20": "sinus tachy ~102 bpm, 1–1.5 mm horizontal ST depression and T-wave inversion in V4–V6, no ST elevation, cosistent with lateral ischaemia",
+          "coronary_angio": "planned within next 24 hrs (not yet performed)",
+          "coag": "INR 1.0, rest of coagulation profile within normal limits",
+          "hs_tni": "78 ng/L (elevated; local upper reference limit <14 ng/L)",
+          "lipid_profile": "taken in ED, formal result pending",
+          "hba1c": "taken in ED, result pending",
+          "repeat_hs_tn": "planned at 02:00, result pending"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute NSTEMI on background of known IHD, HTN, hypercholesterolaemia and milcd CKD"
+    ]
+  }
+}

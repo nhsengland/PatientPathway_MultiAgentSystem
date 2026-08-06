@@ -1,0 +1,139 @@
+{
+  "case_id": "3e22b5c1-356c-49d4-bda2-7412067ab49f",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Meera Shaikh",
+        "role": "FY1 Doctor"
+      },
+      "triage_nurse": {
+        "name": "Nurse Zainab Qureshi",
+        "role": "ED Triage Nurse",
+        "nmc_number": "82T6853X"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2069-03-14",
+        "source": "nasal cannulae"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "55 years",
+      "date_of_birth": "1969-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and productive cough.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and productive cough.",
+        "site": "Not stated",
+        "onset": "Three-day history of feeling increasingly shortness of breath. Initially on exertion, now on minimal exertion such as walking across a room. Feels more breathless when lying flat and uses extra pillows at night. Reports waking at night coughing. Cough has been present for three days, bringing up thick green phlegm. No chest pain. No haemoptysis. Feels feverish with chills. Reports reduced appetite and general fatigue. No leg swelling. No recent long-distance travel. No recent hospital admissions or antibiotic courses in the last three months.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "Three-day history of feeling increasingly shortness of breath. Initially on exertion, now on minimal exertion such as walking across a room. Feels more breathless when lying flat and uses extra pillows at night. Reports waking at night coughing. Cough has been present for three days, bringing up thick green phlegm. No chest pain. No haemoptysis. Feels feverish with chills. Reports reduced appetite and general fatigue. No leg swelling. No recent long-distance travel. No recent hospital admissions or antibiotic courses in the last three months."
+        ],
+        "timing": "Three-day history of feeling increasingly shortness of breath. Initially on exertion, now on minimal exertion such as walking across a room. Feels more breathless when lying flat and uses extra pillows at night. Reports waking at night coughing. Cough has been present for three days, bringing up thick green phlegm. No chest pain. No haemoptysis. Feels feverish with chills. Reports reduced appetite and general fatigue. No leg swelling. No recent long-distance travel. No recent hospital admissions or antibiotic courses in the last three months.",
+        "exacerbating_factors": [
+          "Three-day history of feeling increasingly shortness of breath. Initially on exertion, now on minimal exertion such as walking across a room. Feels more breathless when lying flat and uses extra pillows at night. Reports waking at night coughing. Cough has been present for three days, bringing up thick green phlegm. No chest pain. No haemoptysis. Feels feverish with chills. Reports reduced appetite and general fatigue. No leg swelling. No recent long-distance travel. No recent hospital admissions or antibiotic courses in the last three months."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, mild nasal congestion, no ear pain.",
+        "cardiovascular": "No chest pain, no palpitations, no syncope, no ankle swelling.",
+        "respiratory": "Worsening breathlessness, productive green sputum, no haemoptysis, no pleuritic chest pain, no night sweats, no weight loss.",
+        "gastrointestinal": "No abdominal pain, no nause or vomiting, no diarrhoea or constipation, no melaena or PR bleeding.",
+        "genitourinary": "No dysuria, no frequency, no haematuria, no flank pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No focal weakness, no numbness, no headache, no visual disturbance, no seizures.",
+        "musculoskeletal": "No joint swelling, no new muscle pains.",
+        "dermatological": "No new rashes.",
+        "endocrine": "Not stated",
+        "psychiatric": "No acute mood change, no confusion."
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hyperlipidaemia",
+        "Mild intermittent asthma",
+        "Seasonal allergic rhinitis",
+        "Ex-smoker, 20 pack-years, quit 8 years ago",
+        "No known previous COOPD diagnosis documented",
+        "No previous major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Atorvastatin 20 mg ON.",
+        "Salbutamol inhaler 100 micrograms, 2 puffs PRN.",
+        "Paracetamol 1 g up to QDS PRN."
+      ],
+      "allergy_history": "Pollen (causes rhinitis). NKDA.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own home, reports living with partner.",
+        "functional_status": "Independent with personal care, cooking, and shoppng. Mobilises independently indoors and outdoors, no walking aids.",
+        "occupation": "Not stated",
+        "smoking": "Ex-smoker, 20 PY, stopped 8 years ago, no vaping.",
+        "alcohol": "Drinks alcohol socially, 4–6 U per week, no binges.",
+        "recreational_drugs": "Denies illicit drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known FHx of premature CVD. No known FHx of asthma or COPD. No known familial Ca reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Sitting up in bed. Alert and oriented to person, place, and time. Speaking in full sentences. Mild resp distress with slightly increased WOB. No cyanosis.",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "JVP not elevated. HS I and II normal, no added sounds or murmurs. Peripheral pulses palpable and regular. CRT <2 seconds in peripheries. No perilheral coolness.",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No organomegaly. BS present.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "10",
+        "blood_pressure": "138/82",
+        "respiratory_rate": "24",
+        "temperature": "38.2",
+        "oxygen_saturation": "94% on 2 L/min O2 via nasal cannulae"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (05/03/26): Patchy R lower zone consolidation. No pleural effusion. Cardiac silhouette N."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "12.8 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "146 mg/L.",
+          "urea_and_electrolytes": "Urea 9.2 mol/L, creatinine 84 micromol/L, sodium 137 mmol/L, potassium 4.1 mmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.43, pCO2 4.7 kPa, pO2 7.8 kPa, lactate 1.3 mmol/L, consistent with mild type 1 resp failure.",
+          "pending_tests": "Test Results",
+          "blood_cultures": "Taken in ED, results pending. Pending.",
+          "sputum_culture": "Sample requested on admision, result pending. Pending.",
+          "coag": "Reported normal in ED."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Community-acquired LRTI with associated exacerbation of underlying COPD, causing mild type 1 respiratory failure."
+    ]
+  }
+}

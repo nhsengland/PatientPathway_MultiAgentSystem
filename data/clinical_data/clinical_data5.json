@@ -1,0 +1,145 @@
+{
+  "case_id": "c0f79ac6-45f0-4d7b-b61c-dab1819a040d",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Aisha Patel",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "98W1811Z"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "SAU: 31/01/26 at 04:30 Admitted under: Gen Surg (consultant: Dr",
+        "admission_date": "2079-03-14",
+        "source": "USS-confirmed appendicitis"
+      }
+    },
+    "patient_information": {
+      "name": "Kafthleen Iris Brooks DOB: 14/03/79 (age 45) Gender: F NHS no: 274055963 Admission date/time to SAU: 31/01/26 at 04:30 Admitted under: Gen Surg (consultant: Dr. Yang Mi) Ward/bed: SAU B06 Handed over from: ED majors following USS",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1979-03-14",
+      "occupation": "an office-based role Mobilises independently without aids No recent falls Non-smoker Alcohol: drinks socially, approx 4–6 unitss/week, no binge drinking Denies recreational drug use Drives No recent long-haul travel No known safeguarding or social support concerns",
+      "marital_status": "Lives at home with partner, independent in all ADLs Works in an office-based role Mobilises independently without aids No recent falls Non-smoker Alcohol: drinks socially, approx 4–6 unitss/week, no binge drinking Denies recreational drug use Drives No recent long-haul travel No known safeguarding or social support concerns",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "12-hr history of worsening R lower abdominal pain with nausea and loss of appetite",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "12-hr history of worsening R lower abdominal pain with nausea and loss of appetite",
+        "site": "Right lower abdomen, localised to RIF",
+        "onset": "Began ~16:00 yesterday, gradual onset then worsened over several hours",
+        "character": "Aching, sharp at times, worse on movement and coughing",
+        "radiation": "Does not radiate to back, groin, or shoulder",
+        "associated_symptoms": [
+          "Nausea",
+          "reduced appetite",
+          "no vomiting",
+          "no bowel or urinary changes"
+        ],
+        "timing": "Constant since onset, gradually worsening over 12 hours",
+        "exacerbating_factors": [
+          "Movement",
+          "coughing",
+          "lying flat",
+          "slightly eased by lying still with knees flexed"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Currently 7/10 despite earlier analgesia; was 8/10 at worst before pain relief"
+      },
+      "review_of_systems": {
+        "general": "No weight loss, no night sweats, feels feverish but no documented rigors prior to hosp No sore throat, no URTI symptoms No easy bruising or bleeding, no history of clots",
+        "cardiovascular": "No chest pain, palpitations, orthopnoea, or PND",
+        "respiratory": "No cough, no sputum, no shortness of breath, no pleuritic chest pain",
+        "gastrointestinal": "As per HOPC; no jaundice, no change in stool colour, no melaena, no haematemesis",
+        "genitourinary": "No dysuria, frequency, urgency, flank pain, or visible haematuria",
+        "gynaecological": "Regular menses, LMP ~2/52 ago, no IMB or PCB, no discharge, no pelvic pain separate from current RIF pain, denies preg",
+        "neurological": "No headaches beyond usual migraine pattern, no focal weakness, no sensory changes",
+        "musculoskeletal": "No limb swelling, no calf pain, no joint pains",
+        "dermatological": "No new rashes, no skin lesions",
+        "endocrine": "No polyuria, polydipsia, or heat/clod intolerance",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "GORD",
+        "Migraine without aura",
+        "No previous abdominal surgery",
+        "No history of IBD, gallstones, renal stones, or gynae disorders reported"
+      ],
+      "medication_history": [
+        "Paracetamol 500 mg tabs, 1–2 tabs up to QDS PRN for pain",
+        "Omeprazole 20 mg OD in the morning for dyspepsia"
+      ],
+      "allergy_history": "NKDA No known food or latex allergies rpeorted",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home with partner, independent in all ADLs",
+        "functional_status": "Lives at home with partner, independent in all ADLs Mobilises independently without aids Drives",
+        "occupation": "an office-based role Mobilises independently without aids No recent falls Non-smoker Alcohol: drinks socially, approx 4–6 unitss/week, no binge drinking Denies recreational drug use Drives No recent long-haul travel No known safeguarding or social support concerns",
+        "smoking": "Non-smoker",
+        "alcohol": "Alcohol: drinks socially, approx 4–6 unitss/week, no binge drinking",
+        "recreational_drugs": "Denies recreational drug use",
+        "travel_and_admissions": "No recent long-haul travel"
+      },
+      "family_history": [
+        "No known FHx of IBD, colorectal Ca, or gynae malignancy",
+        "No known FHx of premature CVD or VTE",
+        "Mother with History of migraine",
+        "Father with HTN"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented to person, place, time Lying still, appears uncomfortable but not acutely distressed Speaking in full sentences",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96 bpm",
+        "blood_pressure": "124/78 mmHg",
+        "respiratory_rate": "16 br/min",
+        "temperature": "37.9",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "USS abdomen (31/01/26, ~04:00): non-compressible blind-ending tubular structure in RIF, ~8 mm diameter, wall tthickening with surrounding fat stranding; appearances consistent with inflamed appendix; no free intra-abdominal fluid or abscess seen",
+          "No CXR or ECG performed to date; to request pre-op as per anaesthetic assessment if required",
+          "No CT abdominal performed or planned at present given clear USS findings"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "FBC (31/01/26):",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "CRP (31/01/26):",
+          "urea_and_electrolytes": "U&E (31/01/26):",
+          "liver_function_tests": "LFTs (31/01/26):",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "WCC 14.2 x10^9/L (neutrophil predominant) Neutrophils 11.8 x10^9/L Hb 129 g/L Platelets 310 x10^9/L Na 139 mmol/L K 4.1 mmol/L Urea 4.5 mmol/L Creatinine 68 µmol/L Within normal limits Normal 56 mg/L Negative for blood, nitrites, and leucocytes",
+          "coag_31_01_26": "Coag (31/01/26):",
+          "g_s": "sample sent, result pending in transfusion la",
+          "urine_dip_ed_31_01_26": "Urine dip (ED, 31/01/26):"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Imaging-confirmed acute appendicitis without clinical evidence of perf or generalised peritonitis, planned for emergency appendicectomy"
+    ]
+  }
+}

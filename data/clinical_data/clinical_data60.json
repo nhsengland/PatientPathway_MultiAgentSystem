@@ -1,0 +1,146 @@
+{
+  "case_id": "0753dca4-41bd-4d98-bf7f-6eb716c63309",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Daisy Louise Fowler",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "94Y6457C"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Acute Geriatric Assessment Unit bed A09 under care of Dr",
+        "admission_date": "2036-03-14",
+        "source": "A&E to Acute Geriatric Assessment Unit bed A09 under care of Dr"
+      }
+    },
+    "patient_information": {
+      "name": "Mary Doris Barlow. 88",
+      "sex": "Female",
+      "age": "88 years",
+      "date_of_birth": "1936-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home (details of cohabitants not fully clear from daughter)",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute confusion and agitation for 24 hrs.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute confusion and agitation for 24 hrs.",
+        "site": "Not stated",
+        "onset": "History from daughter as pt is confused. Daughter reports sudden worsening confusion over pastt day. Increased urinary frequency over several days.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History from daughter as pt is confused.",
+          "Daughter reports sudden worsening confusion over pastt day.",
+          "More disoriented than usual and not recognising surroundings at home.",
+          "Repeatedly trying to get up and wander.",
+          "Talking to people who are not there.",
+          "Poor sleep overnight.",
+          "Increased urinary frequency over several days.",
+          "Reports pt has complained of lower abdominal discomfort when passing urine.",
+          "No History of head injury.",
+          "No new focal weakness or slurred speech reported."
+        ],
+        "timing": "Poor sleep overnight. Oral intake reduced today with poor fluid intake.",
+        "exacerbating_factors": [],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No wt loss reported. No night sweats. No rigors described.",
+        "cardiovascular": "No chest pain, palpitations, orthopnoea, or PND reported. No syncope.",
+        "respiratory": "No cough, sputum, haemoptysis, or pleuritic pain reported.",
+        "gastrointestinal": "No N/V, diarrhoea, or constipation reported. No melaena or PR bleeding.",
+        "genitourinary": "Increased frequency and suprapubic discomfort reported. No loin pain. No frank haematuria reported.",
+        "gynaecological": "Not stated",
+        "neurological": "No new limb wdakness, facial droop, speech disturbance, or seizures reported. Marked acute confusion.",
+        "musculoskeletal": "Chronic knee pain with walking. No new joint swelling.",
+        "dermatological": "No new rash or pressure sores reported.",
+        "endocrine": "Not stated",
+        "psychiatric": "Baseline mild memory problems. No known history of psychosis or depression."
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hyperlipidaemia",
+        "Osteoporosis with previous vertebral wedge"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD.",
+        "Simvastatin 20 mg ON.",
+        "Aspirin 75 mg OD.",
+        "Alendronic acid 70 mg once weekly.",
+        "Calcium carbonate/Vitamin D3 tablets BD.",
+        "Paracetamol 1 g up to QDS PRN."
+      ],
+      "allergy_history": "No known drug allergies reported.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home (details of cohabitants not fully clear from daughter).",
+        "functional_status": "Independent with basic ADLs on good days but needs prompting due to memory. Mobilises indoors with a stick. Uses furniture for support at times.",
+        "occupation": "Needs help with shopping and heavier housework.",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks minimal alcohol, only occasional small glass on special occasions.",
+        "recreational_drugs": "No illicit drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known FH of premature CVD.",
+        "No known FH of dementia.",
+        "No known familial cancer patterns reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly frail woman. In bed. Agitated and trying to get up intermitttently. Appears mildly dehydrated with dry mucous membranes. No resp distress.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetrical. Trachea central. No deformity. Percussion resonant throughout. Breath sounds vesicular with good air entry bilaterally. No wheeze or crackles heard.",
+        "circulation": "Not stated",
+        "disability": "Awake but inattentive. Disoriented to time and place. Recognises own name. Follows simple one-step commands inconsistently. Speech fluent when cooperative. Pupils equal and reactive. CN grossly intact. Power 5/5 in all limbs on brief testing. Tone normal. Reflexes symmetrical. Plantars flexor bilateraly. No limb drift. No sensory deficit elicitable due to poor cooperation. Gait not formally tested due to acute confusion and fals risk.",
+        "exposure_abdomen": "Soft. Mild suprapubic tenderness to palpation. No guarding or rebound. No flank tenerness. Bowel sounds present and normal. No palpable masses. No organomegaly.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "100",
+        "blood_pressure": "138/72",
+        "respiratory_rate": "18",
+        "temperature": "37.6",
+        "oxygen_saturation": "97% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR ED: Clear lung fields. No consolidation. No pulmonary oedema. Normal heart size."
+        ],
+        "ecg": "ECG ED: Sinus tachycardia ~100 bpm. Normalaxis and intervals. No acute ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.2 x10^9/L",
+            "neutrophils": "11.0 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "78 mg/L.",
+          "urea_and_electrolytes": "Urea 9.2 mmol/L. Creatinine 98 µmol/L (baseline 80). Na 136 mmol/L. K.1 mmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "No acidosis. Lactate not elevated.",
+          "pending_tests": "No further imaging ordered yet on ward. Test Results",
+          "urinalysis_ed": "Cloudy urine. Positive nitrites. Positive leukocyte esterase. Trace blood.",
+          "blood_cultures": "Sent in ED, results pending.",
+          "urine_culture": "Sent in ED, results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Delirium secondary to probable lower UTI (likely E. coli) with sepsis markers and stage 1 pre-renal AKI in an elderly woman with mild cognitive impairment (MCI)."
+    ]
+  }
+}

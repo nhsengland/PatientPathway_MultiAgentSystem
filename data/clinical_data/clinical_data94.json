@@ -1,0 +1,146 @@
+{
+  "case_id": "f555b0e3-fc1b-4153-a70d-eb50b69c4953",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Deirdre FitzGerald",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Nurse Phyllis Robyn Cooke",
+        "role": "ED Triage Nurse",
+        "nmc_number": "89V3815Q"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp Ward (AMU step-down) under Resp Med",
+        "admission_date": "2061-03-27",
+        "source": "IV hydrocortisone to PO pred 40 mg OD to complete a 5-day course (including today’s dose)"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "63 years",
+      "date_of_birth": "1961-03-27",
+      "occupation": "Not stated",
+      "marital_status": "Lives in the community, independent at baseline",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute worsening shortness of breath and productive cough for 2 days.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute worsening shortness of breath and productive cough for 2 days.",
+        "site": "Not stated",
+        "onset": "2-day history of worsening shortness of breath on exertion on background of known COPD. Normally shortness of breath only on climbing a flight of stairs; now becomes shortness of breath walking across a room. Reports diffciulty lying flat due to shortness of breath and needs extra pillows at night. Cough has increased in frequency with thick green phlegm. Feels more tired than usual. Denies chest pain. Denies haemoptysis. Denies feeling hot or shivery at home. No recent long-distance travel, no recent surgery, and no calf pain reported. No palpitations or syncope. No URTI symptoms such as sore throat or runny nose preceding this. No change in urinary frequency or dysuria. No new ankle swelling noticed by patient (leg swelling first noted by staff today). No known sick contacts.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "2-day history of worsening shortness of breath on exertion on background of known COPD. Normally shortness of breath only on climbing a flight of stairs; now becomes shortness of breath walking across a room. Reports diffciulty lying flat due to shortness of breath and needs extra pillows at night. Cough has increased in frequency with thick green phlegm. Feels more tired than usual. Denies chest pain. Denies haemoptysis. Denies feeling hot or shivery at home. No recent long-distance travel, no recent surgery, and no calf pain reported. No palpitations or syncope. No URTI symptoms such as sore throat or runny nose preceding this. No change in urinary frequency or dysuria. No new ankle swelling noticed by patient (leg swelling first noted by staff today). No known sick contacts.",
+        "exacerbating_factors": [
+          "2-day history of worsening shortness of breath on exertion on background of known COPD. Normally shortness of breath only on climbing a flight of stairs; now becomes shortness of breath walking across a room. Reports diffciulty lying flat due to shortness of breath and needs extra pillows at night. Cough has increased in frequency with thick green phlegm. Feels more tired than usual. Denies chest pain. Denies haemoptysis. Denies feeling hot or shivery at home. No recent long-distance travel, no recent surgery, and no calf pain reported. No palpitations or syncope. No URTI symptoms such as sore throat or runny nose preceding this. No change in urinary frequency or dysuria. No new ankle swelling noticed by patient (leg swelling first noted by staff today). No known sick contacts."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain, no recent URTI symptoms. Increased fatigue, no documented fevers at home, no night sweats, no unintentional weight loss reported.",
+        "cardiovascular": "No central chest pain, no exertional chest tightness, no palpitations, no syncope, no PND reported, no known claudication.",
+        "respiratory": "Worsening exertional shortness of breath, orthopnoea, increased productive cough with green sputum. No pleuritic chest pain, no haemoptysis, no wheeze at rest reported (though aware of noisy breathing on exertion).",
+        "gastrointestinal": "Appetite slightly reduced, no nausea or vomiting, no abdominal pain, no change in bowel habit, no melaena or PR bleeding, known mild reflux but no recent worsening.",
+        "genitourinary": "No dysuria, haematuria, or flank pain; normal urinary output.",
+        "gynaecological": "Not stated",
+        "neurological": "No hew focal weakness, no paraesthesia, no visual disturbance, no speech disturbance, no seizures.",
+        "musculoskeletal": "No new joint pains, no muscle aches, no back pain.",
+        "dermatological": "No new rashes or skin lesions.",
+        "endocrine": "Not stated",
+        "psychiatric": "Feels anxious about breathing but no low mood, no suicidal ideation."
+      },
+      "past_medical_history": [
+        "COPD (GOLD II–II) with multiple prior exacerbations",
+        "40 pack-year smoking history, stopped 5 years ago",
+        "HTN",
+        "Hyperlipidaemia",
+        "Mild GORD",
+        "Previous hospital admission with COPD exacerbation 2 years ago requiring short course of NIV",
+        "No known history of IHD",
+        "No known history of HF",
+        "No prior thoracic surgery",
+        "No other major surgery reported"
+      ],
+      "medication_history": [
+        "Tiotropium inhaler 18 micrograms OD",
+        "Salbutamol inhaler 100 micrograms, 2 puffs PRN up to 4-hourly",
+        "Budesonide/Formotedrol inhaler 160/4.5 micrograms, 2 puffs BD",
+        "Atorvastatin 20 mg ON",
+        "Ramipril 5 mg OD",
+        "Salbutamol nebuliser PRN at home",
+        "Recent annual influenza vaccine (4 months ago)",
+        "In ED today: received nebulised salbutamol and ipratropium, IV hydrocortisone 100 mg, oral doxycycline 200 mg stat, oral prednisolone 40 mg"
+      ],
+      "allergy_history": "Pollen (seasonal rhinitis). No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, appears to live independently, manages own ADLs",
+        "functional_status": "Lives at home, appears to live independently, manages own ADLs Baseline mobility: independent, walks unaded but limited by COPD on exertion",
+        "occupation": "Retired (previous manual/industrial work likely, with historical inhalational exposure per GP summary)",
+        "smoking": "Ex-smoker, 40 PY, stopped 5 years ago",
+        "alcohol": "Alcohol: occasional, within recommended limits",
+        "recreational_drugs": "No recreational drug use reported",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FH of premature IHD or CVA.",
+        "No known FH of asthma, COPD, or other chronic lung disease.",
+        "No known familial cancers reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Tired but not toxic-appearing male, alert, sitting propped up in bed, speaking in short phrases, mild use of accessory muscles, appears shortness of breath at rest but able to engage in conversation.",
+        "airway": "Airway patent, patient talking in short phrases, no stridor, no upper airway obstruction, voice normal.",
+        "breathing": "Tachypnoeic with increased work of breathing, chest hyperinflated on inspection, reduced chest expansion bilaterally, percussion note generally hyper-resonant, markedly reduced air entry bilaterally with widespread exp wheeze and scattered coarse crackles at R base, no focal bronchial breathing.",
+        "circulation": "Heart sounds I+II only, no added sounds or murmurs, peripheral pulses palpable and warm peripheries, CRT <2 s, mild bilat ankle oedema, JVP not elevated on inspection at 45°.",
+        "disability": "GCS 15/15, oriented, no focal neuriol deficit on brief screen, pupils equal and reactive, no asterixis, reports no headache or visual disturbance.",
+        "exposure_abdomen": "No peripheral or central cyanosis on inspection of lips, tongue, or nail beds; lower limbs: no calf swelling, erythema, or tenderness, no asymmetry, skin intact without rashes or ulcers.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96 bpm",
+        "blood_pressure": "140/80 mmHg",
+        "respiratory_rate": "22 br/min",
+        "temperature": "36.8",
+        "oxygen_saturation": "90% on 28% Venturi oxygen (target 88–92%)"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR ED, 09/02/26: Hyperinflated lung fields with flattened diaphragms and increased retrosternal airspace. No focal consolidation, no pleural effusion, no PTX."
+        ],
+        "ecg": "ECG ED, 09/02/26: Sinus tachy, no ST segment elevation or depression, no dynamic ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Not stated",
+            "neutrophils": "Not stated",
+            "haemoglobin": "142 g/L",
+            "platelets": "310 x10^9/L"
+          },
+          "crp": "46 mg/L.",
+          "urea_and_electrolytes": "Na 137 mmol/L, K 4.3 mmol/L, urea 6.1 mmol/L, creatinine 88–92 micromol/L (within baseline, no AKI).",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.34, pCO2 6.8 kPa, HCO3 27 mmol/L, lactate 1.1 mmol/L, pO2 7.8 kPa on O2 – consistent with compensated type 2 resp failure risk, no acidosis.",
+          "pending_tests": "No additional imaging requested on arrival to ward at this time.",
+          "trop": "within normal range.",
+          "bcx": "sent in ED, results pending.",
+          "sputuum_sample": "thick green sputum sent for M, C&S – results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Moderate acute exacerbation of COPD, likely infective, with compensated hypercapnia and early type 2 resp failure risk, no current indication for NIV."
+    ]
+  }
+}

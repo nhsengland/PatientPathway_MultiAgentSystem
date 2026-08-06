@@ -1,0 +1,137 @@
+{
+  "case_id": "49a05839-e67e-400c-b745-a5287ab1f7a0",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Michael Wilfred Burgess",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "31W0742Z"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp Ward (A06) under Resp Med",
+        "admission_date": "1967-03-14",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Princess Ajibade",
+      "sex": "Female",
+      "age": "58 years",
+      "date_of_birth": "1967-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own house with partner, independent in ADLs Mobilises independently, no aids Ex-smoker, quit 2012, no vaping Alcohol: occasional wine, ~4 units/week No recreational drugs Previously admin/office work",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "↑shortness of breath x2/7 with green phlegm and fevers.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "↑shortness of breath x2/7 with green phlegm and fevers.",
+        "site": "Not stated",
+        "onset": "Well until 2/7 ago when noticed getting more puffed on usual activitie (walking to shops, stairs). shortness of breath worse yesterday, esp on exertion and when lying flat; needs 3 pillows, wakes at night breathless. Cough for ~3/7, bringing up green, thick sputum, several teaspoons/day. Reports feeling hot/cold with sweats, no temp measured at home. Mild tight feeling in chest when very breathless but no frank chest pain. No haemoptysis. No wheeze heard by pt but feels chest “rattly”. No recent URTI, no sick contacts. No recent travel, no immobility, no surgery. No pleuritic pain. No palps, presyncope or syncope. No leg swelling or calf pain. No abdominal pain, N/V/D. No dysuria or urinary symptoms. Appetite ↓ past 2 days, drinking less than usual.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "Well until 2/7 ago when noticed getting more puffed on usual activitie (walking to shops, stairs). shortness of breath worse yesterday, esp on exertion and when lying flat; needs 3 pillows, wakes at night breathless. Cough for ~3/7, bringing up green, thick sputum, several teaspoons/day. Reports feeling hot/cold with sweats, no temp measured at home. Mild tight feeling in chest when very breathless but no frank chest pain. No haemoptysis. No wheeze heard by pt but feels chest “rattly”. No recent URTI, no sick contacts. No recent travel, no immobility, no surgery. No pleuritic pain. No palps, presyncope or syncope. No leg swelling or calf pain. No abdominal pain, N/V/D. No dysuria or urinary symptoms. Appetite ↓ past 2 days, drinking less than usual.",
+        "exacerbating_factors": [
+          "Well until 2/7 ago when noticed getting more puffed on usual activitie (walking to shops, stairs). shortness of breath worse yesterday, esp on exertion and when lying flat; needs 3 pillows, wakes at night breathless. Cough for ~3/7, bringing up green, thick sputum, several teaspoons/day. Reports feeling hot/cold with sweats, no temp measured at home. Mild tight feeling in chest when very breathless but no frank chest pain. No haemoptysis. No wheeze heard by pt but feels chest “rattly”. No recent URTI, no sick contacts. No recent travel, no immobility, no surgery. No pleuritic pain. No palps, presyncope or syncope. No leg swelling or calf pain. No abdominal pain, N/V/D. No dysuria or urinary symptoms. Appetite ↓ past 2 days, drinking less than usual."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain.",
+        "cardiovascular": "No central chest pain, no palps, no syncope, no known HF.",
+        "respiratory": "shortness of breath as above, orthopnoea, green sputum, no haemoptysis, no pleuritic chest pain.",
+        "gastrointestinal": "No abdominal pain, N/V, D, PR bleed or melaena.",
+        "genitourinary": "No dysuria, frequency, loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No focal weakness, no speech/vision change, no seizures.",
+        "musculoskeletal": "No new jt pain, no back pain.",
+        "dermatological": "No new rash.",
+        "endocrine": "Not stated",
+        "psychiatric": "Feels anxious when breathles, otherwise mood baseline."
+      },
+      "past_medical_history": [
+        "HTN dx ~2015",
+        "Hyperlipidaemia",
+        "Mild intermittent asthma (uses SABA only, no prev ITU/vent)",
+        "Ex-smoker, ~20 pack-yrs, stopped 2012",
+        "Class I obesity (BMI 31)",
+        "No known IHD, stroke, CKD, DM",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Amlodipine 5mg OD",
+        "Simvastatin 20 mg nocte",
+        "Salbutamol inhaler 100 mcg 2 puffs PRN",
+        "ED started: IV co-amoxiclav 1.2 g TDS, PO doxycycline 100 mg BD, nebs salb + ipratropium, IV 0.9% NaCl (bolus/infusion completed in ED)."
+      ],
+      "allergy_history": "NKDA reported.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own house with partner, independent in ADLs",
+        "functional_status": "Lives in own house with partner, independent in ADLs Mobilises independently, no aids Drives, manages own meds",
+        "occupation": "Previously admin/office work; currently working PT",
+        "smoking": "Ex-smoker, quit 2012, no vaping",
+        "alcohol": "Alcohol: occasional wine, ~4 units/week",
+        "recreational_drugs": "No recreational drugs",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FH of IHD <60, CVA, VTE, asthma, COPD or significant lung disease. Parents with HTN and HLD."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Sitting up in bed, alert, talking in full sentences, mild ↑WOB, no accessory muscle use, no cyanosis.",
+        "airway": "Patent, speech clear.",
+        "breathing": "Chest symm expansion, no deformity. Trachea central. Palp: equal expansion, no tenderness. Perc: resonant throughout. Ausc: ↓AE bilat, scattered exp wheeze, coarse crackles RLL, no focal bronchial breathing appreciated. VR slightly ↑ at R base.",
+        "circulation": "Peripheries warm, CRT <2s. Radial pulses reg, good volume. No radio-radial delay. JVP not elevated. HS I+II only, no murmurs, no added sounds.",
+        "disability": "A+O x3, GCS 15, moving all limbs, no focal deficit on brief screen.",
+        "exposure_abdomen": "Soft, non-tender, no guarding/rebound, no organomegaly, BS+.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "130/78",
+        "respiratory_rate": "22",
+        "temperature": "37.7",
+        "oxygen_saturation": "93% on 2 L O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED): Patchy R lower zone consolidation on background of hyperinflated lungs, no effusion, no PTX."
+        ],
+        "ecg": "ECG (ED): Noted as no acute ischaemic changes (full trace not available on ward yet).",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "148 mg/L.",
+          "urea_and_electrolytes": "Na 138 mmol/L, K 4.1 mmol/L, Urea 5.3 mmol/L, Cr 78 µmol/L.",
+          "liver_function_tests": "WNL.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.36, pCO2 6.2 kPa, pO2 7.8 kPa, HCO3 27 mmol/L, lactate 1.4 mmol/L.",
+          "pending_tests": "Not stated",
+          "further_imaging": "None requested yet.",
+          "blood_cultures": "taken in ED, results pending.",
+          "sputum_mc_s": "sent in ED, results epnding."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "RLL pneumonia with infective exacerbation on asthma/ex-smoker background and mild compensated type 2 resp failure."
+    ]
+  }
+}

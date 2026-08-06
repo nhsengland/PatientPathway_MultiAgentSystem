@@ -1,0 +1,148 @@
+{
+  "case_id": "04176b66-e4ef-4eed-8c5c-3cd9de1fa844",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Natasha Ann Green",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "38V6580Q"
+      },
+      "admission_information": {
+        "admitted_under": "Acute Medicine for Older People to AMU bed A09",
+        "admission_location": "AMU bed A09",
+        "admission_date": "2045-03-17",
+        "source": "daughter as pt is confused"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "79 years",
+      "date_of_birth": "1945-03-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives in the community",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute confusion and agitation with urinary symptoms.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute confusion and agitation with urinary symptoms.",
+        "site": "Not stated",
+        "onset": "History obtained mainly from daughter as pt is confused. Three days of worsening urinary frequency and new daytime and nighttime incontinence. More sleepy in the day and awake at night.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History obtained mainly from daughter as pt is confused.",
+          "Three days of worsening urinary frequency and new daytime and nighttime incontinence.",
+          "Daughter reports pt going to the toilet very often but konly passing small amounts.",
+          "Reduced PO intake over the same period, mainly sips of water and small amounts of food.",
+          "More sleepy in the day and awake at night.",
+          "From yesterday evening became more muddled, repeating questions, not recognising where she was.",
+          "Overnight became agitated, trying to get up and walk around at home, talking to people not present.",
+          "No complaint of dysuria reported by daughter.",
+          "No flank or loin pain reported.",
+          "No chest pain, no shortness of breath mentioned."
+        ],
+        "timing": "From yesterday evening became more muddled, repeating questions, not recognising where she was. Overnight became agitated, trying to get up and walk around at home, talking to people not present.",
+        "exacerbating_factors": [],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No wt loss reported. No night sweats. No rigors reported.",
+        "cardiovascular": "No chest pain. No palpitations. No syncope. No orthopnoea reported.",
+        "respiratory": "No cough. No sputum. No haemoptysis. No pleuritic pain. No wheeze reported.",
+        "gastrointestinal": "No abdominal pain reported by daughter. No nausea or vomiting. No diarrhoea or constipation change. No melaena or PR bleeding.",
+        "genitourinary": "Increased urinary freq. New incontinence. No frank haematuria noticed. No loin pain reported.",
+        "gynaecological": "Not stated",
+        "neurological": "No new limb weakness. No facial asymmetry. No speech disturbance reported. No seizures.",
+        "musculoskeletal": "Chronic knee pain from OA. No new joint swelling. No recent trauma.",
+        "dermatological": "No new rashes or ulcers reported.",
+        "endocrine": "Known T2DM. No polyuria beyond current urinary symptoms. No polydipsia reported.",
+        "psychiatric": "Acute change in behaviour and cognition over three days. No known History of psychosis or depression."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (diet and oral medication controlled)",
+        "Hyperlipidaemia",
+        "OA of knees",
+        "Mild cognitive impairment under GP follow-up",
+        "History of falls (no recent fractures)"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD.",
+        "Ramipril 5 mg OD.",
+        "Simvastatin 20 mg ON.",
+        "Metformin 500 mg BD with meals.",
+        "Paracetamol 1 g up to QDS PRN for pain."
+      ],
+      "allergy_history": "No known drug allergies reported.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home; usually independent in most ADLs with mild prompting for meds and appts.",
+        "functional_status": "Lives at home; usually independent in most ADLs with mild prompting for meds and appts. Mobilises with a stick outdoors; usually unaided indoors.",
+        "occupation": "Retired; previously worked in a shop.",
+        "smoking": "Non-smoker per daughter.",
+        "alcohol": "Drinks alcohol rarely, only on social occasions.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "No recent travel abroad."
+      },
+      "family_history": [
+        "No known FH of premature CVD.",
+        "No known FH of dementia.",
+        "No known FH of diabetes complications or renal disease."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly female in bed. Drowsy but rousable to voice. Appears confused and intermitently agitated. Pulling at cannula and attempting to get out of bed at times. Speech coherent but disorganised. Nurse reports that the 500 mL IV 0.9% saline started in ED is nearing completion and that the patient has not passed urine since transfer to AMU.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetric. Trachea central. No use of accessory muscles. Percussion note resonant throughout. Breath sounds vesicular bilaterally with no wheeze, crackles, or bronchial breathing.",
+        "circulation": "Peripheral pulses palpable and regular. No peripheral oedema. Heart sounds dual, normal S1 and S2, no added sounds or murmurs on auscultation. No sacral oedema. Extremities warm.",
+        "disability": "GCS 14 (E4 V4 M6) due to confusion. CN II–XII grossly intact. Pupils equal and reactive. Limb tone normal in all four limbs. Power 5/5 throughout on brief testing. Reflexes symmetrical. Plantars flexor bilaterally. No limb drift. No dysmetria on finger–nose and heel–shin within cooperation limits. Sensation to light touch grossly intact in all limbs. No signs of meningism.",
+        "exposure_abdomen": "Soft and non-distended. Localised suprapubic tenderness to light palpation. No guarding or rebound. No palpable masses. No organomegaly. Bowel sounds present and normal. No flank or costovertebral angle tenderness.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "100",
+        "blood_pressure": "142/80",
+        "respiratory_rate": "18",
+        "temperature": "37.5",
+        "oxygen_saturation": "96% on air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR in ED: reported clear lung fields, normal heart size, no consolidation or effusion.",
+          "No CT brain performed at present."
+        ],
+        "ecg": "ECG in ED: sinus tachycardia around 102 bpm, no ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.8 x10^9/L",
+            "neutrophils": "12.5 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "96 mg/L.",
+          "urea_and_electrolytes": "Creatinine 105 µmol/L (baseline 80 µmol/L). Urea 9.8 mmol/L. Sodium 135 mmol/L. Potassium 4.2 mmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Cloudy appearance. Positive nitrites. Positive leukocyte esterase. Trace blood. Trace protein.",
+          "venous_blood_gas": "Lactate 1.4 mmol/L.",
+          "pending_tests": "Test Results",
+          "bcx": "Sent in ED, results pending.",
+          "msu_for_c_s": "Sent in ED, results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Delirium secondary to UTI with mild pre-renal AKI due to reduced oral intake."
+    ]
+  }
+}

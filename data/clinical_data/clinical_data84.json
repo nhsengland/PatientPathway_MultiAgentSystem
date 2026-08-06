@@ -1,0 +1,159 @@
+{
+  "case_id": "bacf9e10-71da-4250-b520-b9de54e928ae",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Beryl Eleanor West",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "11W2840R"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU: 23/03/26 at 02:05 Ward: AMU Resp Bay",
+        "admission_date": "2094-03-18",
+        "source": "GP; this is \"worse han usual\" and not settling"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "Not stated",
+      "date_of_birth": "1994-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives in rented flat with partner",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Sudden worsening of asthma with acute shortness of breath and wheeze this evening",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Sudden worsening of asthma with acute shortness of breath and wheeze this evening",
+        "site": "Not stated",
+        "onset": "Over last 5–7 days: reports more chest tightness and wheeze, especially outdoors Reports increased use of blueinhaler over past week (using several times a day most days) Tried salbutamol inhaler at home with spacer: 4 puffs initially, repeated several times over ~2–3 hours with only partial, short-lived relief",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "Known asthma since childhood, usually mild and well controlled",
+          "Over last 5–7 days: reports more chest tightness and wheeze, especially outdoors",
+          "Notices symptoms worse in evenings and early morning",
+          "Reports increased use of blueinhaler over past week (using several times a day most days)",
+          "Today (22/03/26 evening): around 21:00 developed sudden feeling of tight chest and difficulty getting air out",
+          "Describes breathing as \"tight and wheezy\" with a whistling sound on breathing out",
+          "Tried salbutamol inhaler at home with spacer: 4 puffs initially, repeated several times over ~2–3 hours with only partial, short-lived relief",
+          "shortness of breath worse on exertion (e.g. walking across room, climbing stairs), easier when sitting upright",
+          "Denies chest pain, just tightness and difficulty breathing",
+          "Denies cough productive of sputum; only occasional dry cough with wbeeze"
+        ],
+        "timing": "Notices symptoms worse in evenings and early morning Today (22/03/26 evening): around 21:00 developed sudden feeling of tight chest and difficulty getting air out shortness of breath worse on exertion (e.g. walking across room, climbing stairs), easier when sitting upright",
+        "exacerbating_factors": [
+          "Notices symptoms worse in evenings and early morning",
+          "shortness of breath worse on exertion (e.g. walking across room, climbing stairs), easier when sitting upright",
+          "Denies cough productive of sputum; only occasional dry cough with wbeeze",
+          "Reports current high pollen counts and that symptoms worse after being outside earlier in the day",
+          "States previous exacerbations have settled with inhalers at home and occasional steroids via GP; this is \"worse han usual\" and not settling, hence ED attendance"
+        ],
+        "relieving_factors": "Tried salbutamol inhaler at home with spacer: 4 puffs initially, repeated several times over ~2–3 hours with only partial, short-lived relief",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "no fevers, no night sweats, no unintentional weight loss",
+        "cardiovascular": "no central chest pqain, no exertional angina, no palpitations at rest, no syncope, no PND, no ankle swelling",
+        "respiratory": "ongoing shortness of breath, chest tightnwess and wheeze as above; no productive cough, no haemoptysis, no pleuritic chest pain",
+        "gastrointestinal": "no abdominal pain, no N&V, no diarrhoea, no constipation, no melaena or PR bleeding",
+        "genitourinary": "no dysuria, no frequency, no haematuria, no flank pain",
+        "gynaecological": "Not stated",
+        "neurological": "Not stated",
+        "musculoskeletal": "no new joint pains, no muscle aches, no recent trauma",
+        "dermatological": "no rash, no urticaria",
+        "endocrine": "no polyuria, no polydipsia, no weight loss or heat intolerance volunteered",
+        "psychiatric": "feels anxious when breathless but no background anxiety or depression reported"
+      },
+      "past_medical_history": [
+        "Asthma diagnosed in childhood (mild–moderate, no previous ICU/HDU admissions)",
+        "Seasonal allergic rhinitis",
+        "No known COPD",
+        "No known IHD, HF or arrhythmia",
+        "No DM, HTN or hyperlipidaemia reported",
+        "No previous major surgery",
+        "No previous VTE"
+      ],
+      "medication_history": [
+        "Salbutamol 100 micrograms nihaler: 2–4 puffs via spacer PRN, up to 4-hourly (reports frequent use over last week)",
+        "Beclometasone 100 micrograms inhaler: 2 puffs BD (reports regular adherence)",
+        "Prednisolone 50 mg PO stat dose given in ED this admission",
+        "No other regular prescribed meds reported",
+        "No regular OTC or herbal meds volunteered"
+      ],
+      "allergy_history": "NKDA Hay fever to pollens (snezing, itchy eyes, nasal congestion)",
+      "personal_and_social_history": {
+        "living_situation": "Lives in rented flat with partner; independent in all ADLs",
+        "functional_status": "Lives in rented flat with partner; independent in all ADLs Mobility: fully mobile, no aids, no recent falls",
+        "occupation": "Works FT in office-based IT role, predominantly sedentary",
+        "smoking": "Non-smoker; no History of tobacco use",
+        "alcohol": "Alcohol: drinks socially at weekedns, approx 6–8 units/week",
+        "recreational_drugs": "Recreational drugs: denies",
+        "travel_and_admissions": "No recent long-haul travel"
+      },
+      "family_history": [
+        "Asthma in mother (mild)",
+        "Hay fever in sibling",
+        "No known early-onset IHD or SCD",
+        "No FH of PE/DVT reported",
+        "No FH of significant chronic lung disease otherwise volunteered"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "alert, oriented, sitting up in bed, speaking in full sentences, appears mildly distressed by breathlessness but not exhausted",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "soft, non-tender, non-distended; no guarding or rebound; no palpable organomegaly; bowel sounds present and normal",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102 bpm",
+        "blood_pressure": "128/76 mmHg",
+        "respiratory_rate": "22 br/min",
+        "temperature": "36.7",
+        "oxygen_saturation": "95% on 2 L/min oxygen va nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED): clear lung fields; no consolidation, no PTX, no pleural effusion, no pulmonary oedema; normla cardiac silhouette"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Hb within normal range; WCC within normal range; eosinophils 0.7 x10^9/L (mild eosinophilia); platelets within normal range",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "4 mg/L (not suggestive of bacterial infection)",
+          "urea_and_electrolytes": "Na, K, urea and creatinine within normal limits",
+          "liver_function_tests": "not specifically requested this admission",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No ECG abnormalities reported; formal ECG not deemed urgently indicated based on current presentation No further imaging requested at present No outstanding blood tests currently pending for this admission",
+          "abg_ed_on_28_venturi_oxygen": "pH 7.47, PaCO2 4.2 kPa, PaO2 11.2–11.4 kPa on epeated samples, HCO3- 23 mmol/L, lactate 1.2 mmol/L; consistent with mild resp alkalsois, no CO2 retention",
+          "coagulation_profile": "not requested",
+          "blood_cultures": "not taken (no features of sepsis)",
+          "sputum_culture": "not sent (no productive cough)"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute severe asthma exacerbation without immediate life-threatening features, likely triggered by seasonal allergen exposure and suboptimal recent control",
+      "Mild eosinophilic/aller gic phenotype; no evidence of PNA, sepsis or cardiac cause for breathlessness"
+    ]
+  }
+}

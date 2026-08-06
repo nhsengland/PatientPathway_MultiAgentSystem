@@ -1,0 +1,135 @@
+{
+  "case_id": "1b4c3148-aba1-4e85-8810-da6abde27dab",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Harri Griffiths",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "06F3339K"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp Ward B (bed C09)",
+        "admission_date": "2071-03-14",
+        "source": "A&E under Resp Med to Resp Ward B (bed C09)"
+      }
+    },
+    "patient_information": {
+      "name": "Sarah Leanne Hall. 54 y/o F",
+      "sex": "Not stated",
+      "age": "54 years",
+      "date_of_birth": "1971-03-14",
+      "occupation": "non-manual job (office-based) No recent foreign travel",
+      "marital_status": "Lives in community, independent",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "↑ shortness of breath 2/7 with productive cough and fever.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "↑ shortness of breath 2/7 with productive cough and fever.",
+        "site": "Not stated",
+        "onset": "2/7 history shortness of breath, came on gradually. Initially only on exertion, now with minimal exertion (walking to bathroom). No shortness of breath at complete rest. Assoc yellow phlegm cough, small volume but frequent, esp at night. Feels hot/cold, sweating at night. Mild sharp discomfort R lower chest only on deep breath or coughing, nond at rest, no radiation. No palpitations, no dizziness, no syncope. No haemoptysis. No wheeze at baseline, feels chest \"tight\". No recent long-haul travel, no recent surg ery or immobility. No known sick contacts, no recent foreign travel. Eating/drinking ↓ last 24h due to feeling unwell. No urinary symptoms. No abdominal pain, no vomiting, mild N only when coughing hard.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "2/7 history shortness of breath, came on gradually. Initially only on exertion, now with minimal exertion (walking to bathroom). No shortness of breath at complete rest. Assoc yellow phlegm cough, small volume but frequent, esp at night. Feels hot/cold, sweating at night. Mild sharp discomfort R lower chest only on deep breath or coughing, nond at rest, no radiation. No palpitations, no dizziness, no syncope. No haemoptysis. No wheeze at baseline, feels chest \"tight\". No recent long-haul travel, no recent surg ery or immobility. No known sick contacts, no recent foreign travel. Eating/drinking ↓ last 24h due to feeling unwell. No urinary symptoms. No abdominal pain, no vomiting, mild N only when coughing hard.",
+        "exacerbating_factors": [
+          "2/7 history shortness of breath, came on gradually. Initially only on exertion, now with minimal exertion (walking to bathroom). No shortness of breath at complete rest. Assoc yellow phlegm cough, small volume but frequent, esp at night. Feels hot/cold, sweating at night. Mild sharp discomfort R lower chest only on deep breath or coughing, nond at rest, no radiation. No palpitations, no dizziness, no syncope. No haemoptysis. No wheeze at baseline, feels chest \"tight\". No recent long-haul travel, no recent surg ery or immobility. No known sick contacts, no recent foreign travel. Eating/drinking ↓ last 24h due to feeling unwell. No urinary symptoms. No abdominal pain, no vomiting, mild N only when coughing hard."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain.",
+        "cardiovascular": "No chest pain at rest, no palpitations, no orthopnoea, no PND, no ankle swelling.",
+        "respiratory": "shortness of breath on exertion, productive yellow cough, pleuritic R ower chest discomfort, no haemoptysis, no wheeze at rest.",
+        "gastrointestinal": "No abdominal pain, no vomiting, no diarrhoea, no PR bleeding.",
+        "genitourinary": "No dysuria, no frequency, no haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No focal weakness, no speech disturbance, no visual change, no seizures.",
+        "musculoskeletal": "No calf pain, no limb sweling, no recent trauma.",
+        "dermatological": "No rash.",
+        "endocrine": "Not stated",
+        "psychiatric": "Mood low only due to illness, no self-harm thoughts."
+      },
+      "past_medical_history": [
+        "HTN (~2015)",
+        "Hyperlipidaemia",
+        "Mild intermittent asthma (inhaler PRN only, no prev ITU, no intubation)",
+        "Ex-smoker, 20 pack-yr, stopped 2018",
+        "No known IHD, no DM, no CLKD",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg PO OD",
+        "Atorvastatin 20 mg PO ON",
+        "Salbutamol inhaler 1100 mcg, 2 puffs PRN"
+      ],
+      "allergy_history": "No known drug allergies (NKDA) recorded. Denies penicillin allergy.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, likely with partner, independent in all ADLs",
+        "functional_status": "Lives at home, likely with partner, independent in all ADLs Mobilises independently, no aids Drives, works in non-manual job (office-based)",
+        "occupation": "non-manual job (office-based) No recent foreign travel",
+        "smoking": "Ex-smoker, 20 pack-yr, quit 2018",
+        "alcohol": "EtOH: occasional, social only",
+        "recreational_drugs": "No recreational drugs",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FHx of IHD, CVA, or early cardiac death. No known FHx of asthma/COPD. No known FHx of VTE."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, orientated x3, talking in full sentences. Mildly shortness of breath on exertion only. Looks unwell but not toxic.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion ↓ R base. Trachea central. Percussion dull R lower zone. Ausc: ↓ AE R base with coarse vcrackles R lower zone, rest clear. No wheeze. No use of accessory muscles at rest, mild on exertion.",
+        "circulation": "Peripheries warm, CRT <2s. HS dual, no added sounds, no murmurs. Peripheral pulses palpable, regular. No sacral or peripheral oedema.",
+        "disability": "GCS 195. CN grossly intact. Power and sensation grossly normal in all limbs. No focal deficit.",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No guarding, no rebound. No palpable masses, no organomegaly. Bowel sounds normal.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "104 bpm",
+        "blood_pressure": "130/78 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "38.0",
+        "oxygen_saturation": "93% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (07/01/26): RLL consolidation, no effusion, no PTX."
+        ],
+        "ecg": "ECG (07/01/26): Sinus tachycardia, no ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "12.9 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "132 mg/L.",
+          "urea_and_electrolytes": "Urea 5.1 mmol/L, creatinine 72 µmol/L, remainder WNL.",
+          "liver_function_tests": "WNL per ED report.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.42–7.43, pCO2 ~4.5–4.7 kOPa, pO2 7.8 kPa, HCO3- 24 mmol/L, lactate 1.4 mmol/L.",
+          "pending_tests": "Viral PCR (influenza/RSV/COVID-19) pending. Sputum culture pending. Blood cultures pending. Test Results",
+          "blood_cultures": "taken in ED, results pending.",
+          "sputum_mc_s": "sent, pending.",
+          "viral_pcr": "sent, pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Community-acquired pneumonia – RLL, CURB-65 = 1, with mild type 1 resp failure requiring low-flow O2. No clinical sepsis or haemodynamic compromise."
+    ]
+  }
+}

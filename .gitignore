@@ -1,0 +1,32 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.ipynb_checkpoints/
+
+# Local editor and generated run state
+.vscode/
+data/resource_data/runtime/
+
+# Keep generated run state local. Only the stable copies prepared for an NHS
+# release are eligible for Git tracking.
+artifacts/*
+!artifacts/latest/
+artifacts/latest/*
+!artifacts/latest/*.json
+
+# Design notes are kept locally; the maintained project overview is README.md.
+docs/
+
+# Tests remain available locally but are not included in the NHS repository.
+tests/
+
+# Raw and derived resource datasets are retained locally.
+raw/
+data/examples/
+data/resource_data/*
+!data/resource_data/README.md
+!data/resource_data/DGH_AUTONOMOUS_SIM_V1/
+!data/resource_data/DGH_AUTONOMOUS_SIM_V1/**

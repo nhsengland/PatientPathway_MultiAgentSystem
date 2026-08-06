@@ -1,0 +1,134 @@
+{
+  "case_id": "214e7d60-c0dd-4412-8ac5-98642f99d93e",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Oluwatimilehin Alabi",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "99K3453I"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp Ward bed B03",
+        "admission_date": "2093-11-14",
+        "source": "A&E on 02/02/2026 under Resp Med (Cons: Dr"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "32 years",
+      "date_of_birth": "1993-11-14",
+      "occupation": "an office-based role",
+      "marital_status": "Lives in a flat, independent in all ADLs",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and wheeze.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and wheeze.",
+        "site": "Not stated",
+        "onset": "Well this morning. Developed sudden tight chest and wheeze about 2 hours before coming to hosptial. Noticed increasing shortness of breath walking around his flat and could not walk more than a few minutes without stopping. Used his blue inhaler several times with only partial relief. Reports no recent antibiotics use. No chest pain. No cough with coloured or purulent phlegm. No fever or chills. No haemoptysis. No leg swelling or calf pain. No recent long flights or immobilisation.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "Well this morning. Developed sudden tight chest and wheeze about 2 hours before coming to hosptial. Noticed increasing shortness of breath walking around his flat and could not walk more than a few minutes without stopping. Used his blue inhaler several times with only partial relief. Reports no recent antibiotics use. No chest pain. No cough with coloured or purulent phlegm. No fever or chills. No haemoptysis. No leg swelling or calf pain. No recent long flights or immobilisation."
+        ],
+        "timing": "Not stated",
+        "exacerbating_factors": [
+          "Well this morning. Developed sudden tight chest and wheeze about 2 hours before coming to hosptial. Noticed increasing shortness of breath walking around his flat and could not walk more than a few minutes without stopping. Used his blue inhaler several times with only partial relief. Reports no recent antibiotics use. No chest pain. No cough with coloured or purulent phlegm. No fever or chills. No haemoptysis. No leg swelling or calf pain. No recent long flights or immobilisation."
+        ],
+        "relieving_factors": "Well this morning. Developed sudden tight chest and wheeze about 2 hours before coming to hosptial. Noticed increasing shortness of breath walking around his flat and could not walk more than a few minutes without stopping. Used his blue inhaler several times with only partial relief. Reports no recent antibiotics use. No chest pain. No cough with coloured or purulent phlegm. No fever or chills. No haemoptysis. No leg swelling or calf pain. No recent long flights or immobilisation.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Recent mild sore throat and nasal congestion. No ear pain, no sinus pain. No weight loss, night sweats, or rigors.",
+        "cardiovascular": "No central chest pain, no palpitations, no syncope, no orthopnoea, no PND.",
+        "respiratory": "Breathlessness on exertion, chest tightness, wheeze. No pleuritic chest pain, no haemoptysis, no productive purulent sputum, no fever reported.",
+        "gastrointestinal": "No nausea, vomiting, abdominal pain, diarrhoea, or constipation.",
+        "genitourinary": "No dysuria, frequency, or haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, visual disturbance, weakness, or numbness.",
+        "musculoskeletal": "No recent trauma. No joint swelling.",
+        "dermatological": "No rash.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Mild persistent asthma dx age 14",
+        "Seasonal allergic rhinitis",
+        "No previous ICU admission or intubation",
+        "No previous PE or DVT",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Salbutamol 100 micrograms inhaler, 2 puffs PRN up to 4 times daily.",
+        "Beclometasone 100 micrograms inhaler, 2 puffs BD."
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives in a flat, independent in all ADLs.",
+        "functional_status": "Lives in a flat, independent in all ADLs. Walks regularly for exercise, no baseline exertional limitation.",
+        "occupation": "an office-based role",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks EtOH socially, within recommended limits.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No FHx of asthma, COPD, or atopy reported. No known premature CVD in first-degree relatives."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, speaking in ful sentences but mildly shortness of breath on exertion. Sitting upright, mild use of accessory muscles. No cyanosis.",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No organomegaly. Bowel sounds normal.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "104",
+        "blood_pressure": "132/80",
+        "respiratory_rate": "22",
+        "temperature": "37.1",
+        "oxygen_saturation": "95% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR ED: Hyperinlated lungs. No consolidation, no PTX, no effusion, no lobar collapse."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "11.8 x10^9/L",
+            "neutrophils": "8.4 x10^9/L",
+            "haemoglobin": "145 g/L",
+            "platelets": "Not stated"
+          },
+          "crp": "18 mg/L.",
+          "urea_and_electrolytes": "Na 139 mmol/L, K 4.1 mmol/L, urea 4.2 mmol/L, creatinine 78 µmol/L.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Test Results Further blood tests not yet repeated on ward.",
+          "abg_on_28_o2_ed": "pH 7.38, PaCO2 5.7 kPa, PaO2 9.4 kPa, lactate 1.5 mmol/L.",
+          "viral_pcr_np_swab": "Sample sent in ED, result pending on ward review."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute severe asthma exacrbation, likely triggered by viral URTI."
+    ]
+  }
+}

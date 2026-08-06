@@ -1,0 +1,137 @@
+{
+  "case_id": "976f2cd5-7c15-4126-ba46-307d074c0f50",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Joseph Robin Warren",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "72T5681G"
+      },
+      "admission_information": {
+        "admitted_under": "Resp Med to Resp Ward B (bed C00)",
+        "admission_location": "Resp Ward B (bed C00)",
+        "admission_date": "2071-02-14",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "53 years",
+      "date_of_birth": "1971-02-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath with productive cough and fever.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath with productive cough and fever.",
+        "site": "Not stated",
+        "onset": "Two-day history of increasing breathlessness. Worse on walking short distances and climbing stairs. Feels tight in the chest. Reports wheeze. Cough productive of yellow sputum throughout the day. Sputum thicker than usual. No haemoptysis. Low-grade fevers with sweats and chills at home. Right-sided chest discomfort when coughing or taking a deep breath. Describes this as sharp and worse with cough and deep inspiration. No central crushing chest pain. No palpitations. No syncope or presyncope. On leg swelling or calf pain. No recent long-haul travel, surgery, or immobilisation. No nausea, vomiting, or abdominal pain. Appetite reduced over last 2 days. Fluid intake slightly reduced. No urinary symptoms.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "Two-day history of increasing breathlessness. Worse on walking short distances and climbing stairs. Feels tight in the chest. Reports wheeze. Cough productive of yellow sputum throughout the day. Sputum thicker than usual. No haemoptysis. Low-grade fevers with sweats and chills at home. Right-sided chest discomfort when coughing or taking a deep breath. Describes this as sharp and worse with cough and deep inspiration. No central crushing chest pain. No palpitations. No syncope or presyncope. On leg swelling or calf pain. No recent long-haul travel, surgery, or immobilisation. No nausea, vomiting, or abdominal pain. Appetite reduced over last 2 days. Fluid intake slightly reduced. No urinary symptoms.",
+        "exacerbating_factors": [
+          "Two-day history of increasing breathlessness. Worse on walking short distances and climbing stairs. Feels tight in the chest. Reports wheeze. Cough productive of yellow sputum throughout the day. Sputum thicker than usual. No haemoptysis. Low-grade fevers with sweats and chills at home. Right-sided chest discomfort when coughing or taking a deep breath. Describes this as sharp and worse with cough and deep inspiration. No central crushing chest pain. No palpitations. No syncope or presyncope. On leg swelling or calf pain. No recent long-haul travel, surgery, or immobilisation. No nausea, vomiting, or abdominal pain. Appetite reduced over last 2 days. Fluid intake slightly reduced. No urinary symptoms."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Feels feverish with chills. No unintentional weight loss reported. No sore throat, no ear pain.",
+        "cardiovascular": "No chest pressure, no orthopnoea, no PND, no palpitations, no syncope.",
+        "respiratory": "Breathless on minimal exertion. Wheeze. Productive yellow sputum. Pleuritic R-sided chest discomfort. No haemoptysis.",
+        "gastrointestinal": "No abdominal pain, no vomiting, no diarrhoea, mild anorexia for 2 days.",
+        "genitourinary": "No dysuria, no frequency, no lloin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No new weakness, no speech disturbance, no visual disturbance, no seizures.",
+        "musculoskeletal": "No joint swelling, no new back pain.",
+        "dermatological": "No new rashes.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Chronic airways disease (background mild intermittent asthma with suspected COPD; followed as COPD/asthma overlap in notes).",
+        "HTN (since ~2016).",
+        "Hyperlipidaemia.",
+        "Obesity (BMI ~32 ktg/m²).",
+        "Ex-smoker (20 pack-years, quit 2015).",
+        "No known major surgery reported."
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Atorvastatin 20 mg ON.",
+        "Salbutamol inhaler 100 micrograms, 2 puffs PRN.",
+        "Paracetamol 1 g QDS PRN."
+      ],
+      "allergy_history": "No known drug or other allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own home. Independent with all ADLs.",
+        "functional_status": "Lives in own home. Independent with all ADLs. Mobilises independently indoors and outdoors. No walking aids.",
+        "occupation": "Not stated",
+        "smoking": "Ex-smoker. 20 PY history. Stopped 2015.",
+        "alcohol": "Drinks alcohol occasionally, within recommended limits.",
+        "recreational_drugs": "No recreational drug use reported.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known FH of premature IHD. No known familial resp disease reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert and orientated. Speaking in full sentences at rest. Mild resp distress. Using accessory muscles mildly. No cyanosis. Appears mildly febrile.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion reduced at R base. Trachea vcentral. No chest wall deformity. Percussion dull over R lower zone. Vesicular breath sounds reduced at R base. Coarse insp crackles over R lower zone. Scattered exp wheeze bilaterally, more on expiration. No stridor. TVF increased at R base.",
+        "circulation": "JVP not elevated. Heart sounds dual, normal S1 and S2, no added sounds or murmurs. Peripheral pulses palpable and regular. Cap refill <2 seconds in peripheries.",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "98",
+        "blood_pressure": "142/80",
+        "respiratory_rate": "22",
+        "temperature": "37.8",
+        "oxygen_saturation": "91% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (18/04/26): R lower zone patchy consolidation consistent with CAP. No pleural effusion. No PTX. Cardiac silhouette not enlarged."
+        ],
+        "ecg": "ECG (18/04/26): Sinus tachy. No ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.2 x10^9/L",
+            "neutrophils": "11.8 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "102 mg/L.",
+          "urea_and_electrolytes": "5.1 mmol/L. Within normal limits.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.37, pCO2 6.0 kPa, pO2 8.5 kPa, HCO3 25 mmol/L.",
+          "pending_tests": "Not stated",
+          "creatinine": "78 micromol/L.",
+          "egfr": ">60 mL/min/1.73 m².",
+          "blood_cultures": "Sent, results pending.",
+          "sputum_culture": "Sent, resullts pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "CAP involving RLL with COPD/asthma overlap exacerbation."
+    ]
+  }
+}

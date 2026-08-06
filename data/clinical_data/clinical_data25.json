@@ -1,0 +1,166 @@
+{
+  "case_id": "eca21933-f5a9-43cc-bf5e-94a2a8b4e60e",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Kathryn Alexandra Wade",
+        "role": "FY2"
+      },
+      "triage_nurse": {
+        "name": "Nurse Osian Pritchard",
+        "role": "ED Nurse",
+        "nmc_number": "02J9834B"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "ward: 15/04/26",
+        "admission_date": "2058-03-14",
+        "source": "A&E) Admission date/time to ward: 15/04/26"
+      }
+    },
+    "patient_information": {
+      "name": "Victor Horace Mason DOB: 14/03/58 (66 years) Gender: Male NHS No: 485497797 Hospital MRN: 926117841 Patient ID: 78aea4a8",
+      "sex": "Male",
+      "age": "Not stated",
+      "date_of_birth": "1958-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own home, retired lorry driver Lives alone in a ground-floor flat Independent with all ADLs at baseline Mobilises independently indoors and outdoors, no walking aids normally Retired lorry drivre Smoking: currently ~5–10 cigarettes/day, ~40 pack-year history Alcohol: occasional beer at weekends, no heavy use reported No recreational drug use No recent foreign travel Has local friends/neighbours who can check in but no live-in carers No home O2 in place Able to manage own meds at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute worsening shortness of breath with produvctive cough and wheeze",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute worsening shortness of breath with produvctive cough and wheeze",
+        "site": "Not stated",
+        "onset": "Over past 2 days: shortness of breath has become much worse Bringing up moderate amounts of sputum several times per day Using blue inhaler much more frequently than usual, several times per day",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "Longstanding shortness of breath on exertion for several years due to known lung disease",
+          "Over past 2 days: shortness of breath has become much worse",
+          "Now shortness of breath at rest, struggling with minimal activity such as walking across a room",
+          "Reports chest feels \"tight\" and wheezy (slightly less tight-chested than on arrival to ED)",
+          "Cough has increased over the same period",
+          "Sputum changed from usual clear/white to thicker green phlegm",
+          "Bringing up moderate amounts of sputum several times per day",
+          "No chest pain at any point",
+          "No coughing up blood",
+          "No fevers or rigors recalled, buut feels generally more tired and \"washed out\""
+        ],
+        "timing": "Over past 2 days: shortness of breath has become much worse Now shortness of breath at rest, struggling with minimal activity such as walking across a room",
+        "exacerbating_factors": [
+          "Longstanding shortness of breath on exertion for several years due to known lung disease",
+          "Over past 2 days: shortness of breath has become much worse",
+          "Now shortness of breath at rest, struggling with minimal activity such as walking across a room",
+          "Cough has increased over the same period"
+        ],
+        "relieving_factors": "Reports only partial and short-lived relieffrom inhaler over last 2 days",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "no sore throat, no ear pain, no sinus pain, no recent colds reported",
+        "cardiovascular": "no chest pain, no palpitations, no syncope or presyncope, no orthopnoea, no PND, no known peripheral oedema",
+        "respiratory": "worsening shortness of breath over 2 days, breathless at rest, ↑ wheeze, ↑ cough with green sputum, no haemoptysis, no pleuritic chest pain",
+        "gastrointestinal": "appetite slightly reduced, no nausea or vomiting, no abdominal pain, no diarrhoea or constipation, no melaena or PR bleeding",
+        "genitourinary": "passing urine normally, no dysuria, no haematuria, no change in frequen cy or volume",
+        "gynaecological": "Not stated",
+        "neurological": "no new focal weakness, no facial droop, no speech disturbance, no seizures, no headaches",
+        "musculoskeletal": "no new joint pain or swelling, no back pain, no calf pain",
+        "dermatological": "no new rashes, no leg ulcers",
+        "endocrine": "no polyuria, no polydipsia, no heat or cold intolerance",
+        "psychiatric": "feels anxious due to breathlessness, no low mood reported, no hallucinations"
+      },
+      "past_medical_history": [
+        "COPD – GOLD stage II",
+        "40 pack-year smoking history, still smoking",
+        "HTN",
+        "Hyperlipidaemia",
+        "Stable angina",
+        "Previous CAP (2022)",
+        "Seasonal aolergic rhinitis",
+        "No known past thromboembolic disease",
+        "No known DM",
+        "No known CKD",
+        "No major surgeries reported"
+      ],
+      "medication_history": [
+        "Tiotropium inhaler 18 micrograms OD",
+        "Salbutamol inhaler 100 micrograms 2–4 puffs PRN (using 4–6 times/day recently)",
+        "Budesonide/Formoterol inhaler 160/4.5 micrograms 2 puffs BCD",
+        "Atorvastatin 20 mg ON",
+        "Ramipril 5 mg OD",
+        "Aspirin 75 mg OD",
+        "Salbutamol neb solution PRN at home (used prior to attendance)",
+        "PO prednisolone 40 mg stat dose given in ED earlier today (now converted to 5-day course)",
+        "IV amoxicillin 1 g TDS started in ED and tolerated witho ut reaction",
+        "IV clarithromycin 500 mg BD started in ED and tolerated without reaction"
+      ],
+      "allergy_history": "Pollen – causes hayfever symptoms NKDA (confirmed on admission)",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in a ground-floor flat",
+        "functional_status": "Independent with all ADLs at baseline Mobilises independently indoors and outdoors, no walking aids normally",
+        "occupation": "Retired lorry drivre",
+        "smoking": "Smoking: currently ~5–10 cigarettes/day, ~40 pack-year history",
+        "alcohol": "Alcohol: occasional beer at weekends, no heavy use reported",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FH of premature IHD",
+        "No known FH of COPD or asthma",
+        "No known FH of thromboembolic disease",
+        "Parents reportedly had HTN in later life"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "thij older male, sitting upright, appears breathless at rest, speaking in short phrases, alert and orientated, no cyanosis around lips",
+        "airway": "patent, able to speak, no stridor, no upper airway obstruction signs Breathing – inspection: RR elevated, using accessory muscles of respiration, mild intercostal recession, chest expansion reduced globally but symmetrical, no tracheal deviation Breathing – palpation: chest wall non-tender, symmetrical chest expansion, tactile vocal fremitus not focally increased Breathing – percussion: hyper-resonant tone bilaterally, no focal dullness Breathing – auscultation: reduced air entry bilaterally throughout lung fields, widespread expiratory wheeze, prolonged expiratory phase, no focal crackles, no pleural rub heard",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "grossly non-focal, moves all four limbs appropriately, normal tone and power on brief assessment, no asterixis",
+        "exposure_abdomen": "soft, non-tender, non-distended, no palpable organomegaly, normal bowel sounds, no guarding or rebound",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96 bpm",
+        "blood_pressure": "140/80 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "Not stated",
+        "oxygen_saturation": "90% on 28% Venruri oxygen"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (portable, 15/04/26): hyperinflated lung fields, no focal consolidation, no pleural effusion, no PTX, heart size within normal limits"
+        ],
+        "ecg": "ECG (15/04/26): sinus tachycardia, no acute ischaemic changes, no arrhythmia",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.2 x10^9/L",
+            "neutrophils": "11.5 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "62 mg/L (elevated)",
+          "urea_and_electrolytes": "urea 5.4 mmol/L, creatinine 88 micromol/L, electrolytes otherwise within normal limits",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.32, pCO2 7.1 kPa, pO2 7.8 kPa, HCO3 30 mmol/L, lactate 1.2 mmol/L – consistent with type 2 respiratory failure with partial respiratory acidosis on background of chronic hypercapnia",
+          "pending_tests": "No ufrine dipstick or culture results available at time of clerking",
+          "further_imaging": "none requested at time of clerking; no XCT chest indicated currently",
+          "trop": "not elevated",
+          "additional_bloods": "LFTs and cclotting not documented at time of clerking – to be checked if not already done",
+          "microbiology": "sputum sample not yet obtained – to send sputum for C&S when able"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute exacerbation of COPD with type 2 resp failure, likely infective trigger",
+      "No current eivdence of pneumonia, ACS, PE or acute heart failure"
+    ]
+  }
+}

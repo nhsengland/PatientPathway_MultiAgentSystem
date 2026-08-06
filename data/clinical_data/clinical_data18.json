@@ -1,0 +1,142 @@
+{
+  "case_id": "b3cd4d1b-2395-482f-969c-95965db65fa9",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Orthopaedics Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Aisha Patel",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "00Y8693V"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2042-03-18",
+        "source": "bedroom to bathroom"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "82 years",
+      "date_of_birth": "1942-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe L hip pain and inability to WB after fall.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe L hip pain and inability to WB after fall.",
+        "site": "L hip.",
+        "onset": "Sudden at time of fall this morning.",
+        "character": "Sharp, severe, constant ache with movement.",
+        "radiation": "To L groin. No radiation below knee.",
+        "associated_symptoms": [
+          "Unable to stand or walk. No paraesthesia. No weakness elsewhere. No urinary or bowel incontinence"
+        ],
+        "timing": "Continuous since fall.",
+        "exacerbating_factors": [
+          "Any movement of L leg or atempt too sit up"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "9/10 at onset, currently about 7/10 with analgesia (7/10 despite earlier IV morphine in ED, now on PO analgesia on the ward)."
+      },
+      "review_of_systems": {
+        "general": "No fevers, rigors, night sweats, or wt loss. No recent URTI symptoms.",
+        "cardiovascular": "No chest pain, palpitations, orthopnoea, or PND. No recent exertional angina.",
+        "respiratory": "No cough, sputum, haemoptysis, or shortness of breath.",
+        "gastrointestinal": "No abdominal pain, nausea, vomiting, diarrhoea, or constipation. No melaena or haematemesis.",
+        "genitourinary": "Voiding normally. Has passed urine via bottle in ED without difficulty. No dysuria, haematuria, or urinary retention.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, visual loss, speech disturbance, limb weakness, or sensory loss away from injured hip.",
+        "musculoskeletal": "Left hip pain as above. No other jt pain or back pain. No reported pain in other limbs or spnie to suggest additional #s.",
+        "dermatological": "No rashes or ulcers reported.",
+        "endocrine": "No polyuria, polydipsia, or heat/cold intolerance.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hypetrlipidaemia",
+        "Stable IHD (no recent angina)",
+        "OA knees and hips",
+        "BPH",
+        "GORD",
+        "Bilateral cataract surgery (2019)"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD.",
+        "Atorvastatin 20 mg ON.",
+        "Aspirin 75 mg OD.",
+        "Tamsulosin 40 micrograms OD.",
+        "Omeprazole 20 mg OD.",
+        "Paracetamol 1 g up to QDS PRN pain."
+      ],
+      "allergy_history": "No known drug allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives with spouse in GF flat.",
+        "functional_status": "Independent with personal care. Needs some heelp with heavier housework. Uses single stick outdoors. Mobilises unaided indoors. Drives short distances locally.",
+        "occupation": "Independent with personal care. Needs some heelp with heavier housework.",
+        "smoking": "Ex-smoker, stopped 20+ years ago. No current tobacco.",
+        "alcohol": "Drinks 6–8 units alcohol per week, mainly wine.",
+        "recreational_drugs": "No recreational drugs.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known FH of hip fractures or osteoporosis. Father had MI in his 60s. Mother had CVA in her 70s."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly male, lying supine on trolley. Comfortable at rest. In significant pain with movement (reports 7/10). Speaking in full sentences. No resp distress.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion sym. Trachea central. BS vesicular bilat. No wheeze, crackles, or added sounds. No evidence of chest wall trauma.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, NT, ND. No guarding or rebound. No palpable masses or organomegaly. Bowel sounds present. Neuro (screen for head injury): Face sym, speech normal, no focal neurol deficit detected. No scalp tenderness or signs of head trauma. No clinical evidence of head injury.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "78",
+        "blood_pressure": "142/78",
+        "respiratory_rate": "16",
+        "temperature": "36.8",
+        "oxygen_saturation": "97% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Pelvis and left hip X-ray: Displaced intracapsular #NOF. No pelvic #."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "9.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "112 g/L",
+            "platelets": "245 x10^9/L"
+          },
+          "crp": "18 mg/L.",
+          "urea_and_electrolytes": "Na 137 mmol/L, K 4.1 mmol/L, urea 7.2 mmol/L, Cr 88 µmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Not stated",
+          "12_lead_ecg": "SR ~76–78 bpm. Occasional PACs. No ischaemic changes or acute arrhythmia.",
+          "pre_op_mrsa_scren": "Swabs requested, results pending.",
+          "coag": "INR and APTT within normal limits.",
+          "g_s": "Sample on system, confirmed."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Displaced intracapsular #NOF following mechanical fall, for urgent operative management on hip fracture pathway. Mild normocytic anaemia with stable IHD; currently haemodynamically stable and suitable for urgent surgery pending full ortho clerking and orthogeriatric optimisation."
+    ]
+  }
+}

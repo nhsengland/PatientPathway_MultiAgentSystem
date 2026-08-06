@@ -1,0 +1,152 @@
+{
+  "case_id": "f07e4729-38a6-4617-8b1c-b7f082d69c61",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Penelope Joanna Lambert",
+        "role": "Med SHO"
+      },
+      "triage_nurse": {
+        "name": "Nurse Zainab Qureshi",
+        "role": "ED Triage Nurse",
+        "nmc_number": "13B3501S"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2072-11-08",
+        "source": "ED under Resp"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "54 years",
+      "date_of_birth": "1972-11-08",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "↑ shortness of breath + wheeze x 2/7",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "↑ shortness of breath + wheeze x 2/7",
+        "site": "Not stated",
+        "onset": "2/7 history worsening shortness of breath on background of known COPD. No URTI symptoms prior to onset.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "2/7 history worsening shortness of breath on background of known COPD.",
+          "shortness of breath at rest, worse on walking short distances and on lying flat.",
+          "Wheeze throughout, using blue inhaler more often with only brief relief.",
+          "Cough more frequent, bringing up thick yellow phlegm; no blood seen.",
+          "Feels hot and shivery at home but no measured temp.",
+          "No chest pain. No palpitations. No syncope.",
+          "No URTI symptoms prior to onset."
+        ],
+        "timing": "shortness of breath at rest, worse on walking short distances and on lying flat.",
+        "exacerbating_factors": [
+          "shortness of breath at rest, worse on walking short distances and on lying flat.",
+          "Cough more frequent, bringing up thick yellow phlegm; no blood seen."
+        ],
+        "relieving_factors": "Wheeze throughout, using blue inhaler more often with only brief relief.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no hoarse voice, no stridor.",
+        "cardiovascular": "No central chest pain, no exertional chest tgihtness beyond baseline shortness of breath, no PND beyond current orthopnoea, no ankle swelling.",
+        "respiratory": "as per History. No pleuritic chest pain, no haemoptysis.",
+        "gastrointestinal": "Appetite ↓ past 2/7, no N/V, no abdominal pain, no diarrhoea, no PR bleed.",
+        "genitourinary": "Passing urine as normal, no dysuria, no haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No new weakness, no facial asymmetry, no speech disturbance, no seizures.",
+        "musculoskeletal": "No calf pain, no recent trauma.",
+        "dermatological": "No new rash.",
+        "endocrine": "Not stated",
+        "psychiatric": "Anxious re breathing, otherwise mood stable."
+      },
+      "past_medical_history": [
+        "COPD GOLD II (dx 2015)",
+        "35 pack-year smoker (current)",
+        "HTN",
+        "HLD",
+        "CAP requiring admission 2021",
+        "Seasonal allergic rhinitis",
+        "Mild GORD",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Tiotropium inh 18 mcg OD",
+        "Salbutamol inh 100 mcg 2 puffs PRN (up to 4-hourly)",
+        "Budesonide/formoterol inh 2 puffs BD",
+        "Atorvastatin 20 mg nocte",
+        "Ramipril 5 mg OD",
+        "Salbutamol neb PRN (home)",
+        "Cetirizine 10 mg OD PRN",
+        "In ED today: neb salb + ipra, IV hydrocortisone 100 mg, IV amox, IV clarithro"
+      ],
+      "allergy_history": "Pollen only. NKDA.",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in house/flat, stairs manageable at baseline.",
+        "functional_status": "Lives alone in house/flat, stairs manageable at baseline. Independent with ADLs and mobilises unaided normally.",
+        "occupation": "Still working (manual/active job reported).",
+        "smoking": "Smokes ~10 cig/day (35 PY).",
+        "alcohol": "Alcohol: social, ~6–8 U/week, no binge.",
+        "recreational_drugs": "No recreational drugs.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known FHx of premature IHD, CVA, VTE or lung disease. No FHx asthma."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, orientated, talking in short phrases, mild resp distress, sitting up, able to engage fully.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion ↓ bilat, symmetrical. No chest wall deformity. Percussion: generally hyperresonant, no focal dullness. Ausc: ↓ AE bilat, widespread exp wheeze, no focal crackles, no bronchial breathing.",
+        "circulation": "HS I+II, no added sounds, no murmurs. JVP not elevated. No heave or palpable RV thrill. Peripheries warm, CRT <2s.",
+        "disability": "GCS 15, no focal deficit on gross exam.",
+        "exposure_abdomen": "Soft, NT, non-distended, no organomegaly, normal bowel sounds.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96 bpm",
+        "blood_pressure": "142/84 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "37.6",
+        "oxygen_saturation": "90% on 28% Venturi O2"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (portable): hyperinflated lungs, flattened diaphragms, no focal consolidation, no effusion, no PTX."
+        ],
+        "ecg": "ECG: SR, sinus tachycardia only, no acute ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "13.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "142 g/L",
+            "platelets": "320 x10^9/L"
+          },
+          "crp": "62 mg/L (elevated).",
+          "urea_and_electrolytes": "Na 137 mmol/L, K 4.3 mmol/L, Urea 6.2 mmol/L, Cr 89 µmol/L.",
+          "liver_function_tests": "not yet available.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Not stated",
+          "abg_ed_on_28_venturi": "pH 7.33, PaCO2 7.1 kPa, PaO2 9.2 kPa, HCO3 28.",
+          "viral_pcr": "ordered in ED – result pending.",
+          "repeat_u_e_crp_ordered_for_06": "00 – pending.",
+          "repeat_abg_ordered_for_03": "00 – pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute infective exacerbation of COPD with acute on chronic type 2 resp failure, likely LRTI trigger. No current evidence of pneumonia or LVF."
+    ]
+  }
+}

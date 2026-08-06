@@ -1,0 +1,141 @@
+{
+  "case_id": "8764f438-8690-4762-9f95-577ef90c98a9",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Dennis Philip Pearce",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Nurse Brenda Veronica Miles",
+        "role": "ED Triage Nurse",
+        "nmc_number": "67M5175W"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2059-03-14",
+        "source": "usual COPD"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "65 years",
+      "date_of_birth": "1959-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "shortness of breath, proudctive cough, low-grade pyrexia",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "shortness of breath, proudctive cough, low-grade pyrexia",
+        "site": "Not stated",
+        "onset": "3/7 history worsening shortness of breath on exertion, now shortness of breath walking across room. Reports that breathlessness has improved slightly since starting treatment in ED. ↑yellow sputum, thicker than usual. Low-grade fevers, chills at home. No pleuritic chest pain. No chest tightness different from usual COPD. No haemoptysis. No palpitations, presyncope or syncope. No leg swelling or calf pain. Eating/drinking slightly ↓ but still managing. No confusion or new hradache. Took regular inhalers and paracetamol at home with minimal benefit.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "3/7 history worsening shortness of breath on exertion, now shortness of breath walking across room. Reports that breathlessness has improved slightly since starting treatment in ED. ↑yellow sputum, thicker than usual. Low-grade fevers, chills at home. No pleuritic chest pain. No chest tightness different from usual COPD. No haemoptysis. No palpitations, presyncope or syncope. No leg swelling or calf pain. Eating/drinking slightly ↓ but still managing. No confusion or new hradache. Took regular inhalers and paracetamol at home with minimal benefit."
+        ],
+        "timing": "3/7 history worsening shortness of breath on exertion, now shortness of breath walking across room. Reports that breathlessness has improved slightly since starting treatment in ED. ↑yellow sputum, thicker than usual. Low-grade fevers, chills at home. No pleuritic chest pain. No chest tightness different from usual COPD. No haemoptysis. No palpitations, presyncope or syncope. No leg swelling or calf pain. Eating/drinking slightly ↓ but still managing. No confusion or new hradache. Took regular inhalers and paracetamol at home with minimal benefit.",
+        "exacerbating_factors": [
+          "3/7 history worsening shortness of breath on exertion, now shortness of breath walking across room. Reports that breathlessness has improved slightly since starting treatment in ED. ↑yellow sputum, thicker than usual. Low-grade fevers, chills at home. No pleuritic chest pain. No chest tightness different from usual COPD. No haemoptysis. No palpitations, presyncope or syncope. No leg swelling or calf pain. Eating/drinking slightly ↓ but still managing. No confusion or new hradache. Took regular inhalers and paracetamol at home with minimal benefit."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Seasonal rhinitis, no current sore throat or ear pain.",
+        "cardiovascular": "No chest pain, no orthopnoea, no PND, no palpitations.",
+        "respiratory": "shortness of breath as above, wheeze, productive yelkow sputum. No haemoptysis, no pleuritic chest pain.",
+        "gastrointestinal": "No abdominal pain, no N/V, bowels N.",
+        "genitourinary": "No dysuria, no freq, no loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No confusion, no focal weakness, no new visual/speech disturbance.",
+        "musculoskeletal": "Chronic knee pain only.",
+        "dermatological": "No new rash.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hyperlipidaemia",
+        "Mild COPD (ex-smoker, 25 pack-years, stopped ~10 yrs ago)",
+        "OA knees",
+        "Seasonal allergic rhinitis",
+        "No known past MI, CVA, PE/DVT",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Simvastatin 20 mg nocte",
+        "Budesonide/formoterol 160/4.5 inhaler 2 puffs BD",
+        "Salbutamol inhaler 100 mcg 2 puffs PRN",
+        "Paracetamol 1 g up to QDS PRN",
+        "Currently inpt: IV ceftriaxone 2 g OD, IV clarithromycin 50 mg BD, neb salbutamol 2.5 mg PRN"
+      ],
+      "allergy_history": "Penicillin (details of reaction unclear, non-anaphylactic per pt)",
+      "personal_and_social_history": {
+        "living_situation": "Lives with husband in ground-floor house",
+        "functional_status": "Independent with ADLs, mobilises with mild limitation due to knees, no aids indoors Drives, retired (ex admin work)",
+        "occupation": "Drives, retired (ex admin work)",
+        "smoking": "Ex-smoker, 25 PY, quit ~10 yrs",
+        "alcohol": "Alcohol: ocasional, <7 u/wk",
+        "recreational_drugs": "No recreational drugs",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FHx IHD or CVA <60. No FHx asthma/COPD. No FHx VTE."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Sitting up in bed, on 2 L NC, talking in full sentences, mild ↑WOB on exertion, no cyanosis.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion slightly ↓ R base. Trachea central. Percussion: dull R lower zone. Ausc: coarse crackles + bronchial BS RLL, scattered exp wheeze bilat, no pleural rub.",
+        "circulation": "HS I+II, no murmurs, JVP not raised, peripheries warm, CRT <2s.",
+        "disability": "A+O x3, normal speech, moving all 4 limbs, no focal deficit on gross exam.",
+        "exposure_abdomen": "Soft, NT, ND, no masses, no organomegaly.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "98",
+        "blood_pressure": "130/76",
+        "respiratory_rate": "22",
+        "temperature": "37.7",
+        "oxygen_saturation": "95% on 2 L/min via nasalcannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR 29/04/26: R lower zone patchy consolidation, no effusion, no PTX."
+        ],
+        "ecg": "ECG 29/04/26: sinus tachy,no acute ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "12.8 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "126 mg/L.",
+          "urea_and_electrolytes": "wnl.",
+          "liver_function_tests": "wnl.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.39, pCO2 5.6 kPa, pO2 7.8 kPa, lactate 1.5 mmol/L.",
+          "pending_tests": "Test Results",
+          "further_imaging": "none planned currently.",
+          "coag": "wnl.",
+          "bcx": "sent in ED, results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "RLL CAP with mild type 1 resp compromise on background mild COPD. No current evidence of sepsis or hypercapnic RF."
+    ]
+  }
+}

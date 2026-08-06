@@ -1,0 +1,139 @@
+{
+  "case_id": "a8372b6c-8601-4016-8020-d5b940d479a1",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Taiwo Kuti",
+        "role": "SpR in General Surgery"
+      },
+      "triage_nurse": {
+        "name": "Nurse Enid Alison Mahmood",
+        "role": "ED Triage Nurse",
+        "nmc_number": "94A4329P"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2074-03-22",
+        "source": "A&E on 28/05/2026 at 08:35 with a 24-hour history of worsening right lower abdominal pain with nausea and reduced appetite"
+      }
+    },
+    "patient_information": {
+      "name": "Goodness Akano. 50",
+      "sex": "Female",
+      "age": "50 years",
+      "date_of_birth": "1974-03-22",
+      "occupation": "an office-based role",
+      "marital_status": "Lives independently and works in an office-based role",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "24-hr history of worsening R lower abdominal pain with nausea and reduced appetite.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "24-hr history of worsening R lower abdominal pain with nausea and reduced appetite.",
+        "site": "Not stated",
+        "onset": "Gradual onset yesterday morning.",
+        "character": "Constant, sharp, worse on movement and coughing.",
+        "radiation": "No radiation.",
+        "associated_symptoms": [
+          "Nausea",
+          "reduced appetite",
+          "feels feverish. No vomiting since leaving ED. No diarrhoea or constipation. No urinary symptoms. No PV bleeding or discharge"
+        ],
+        "timing": "Persistent since onset, worsening over 24 hours.",
+        "exacerbating_factors": [
+          "Movement",
+          "coughing",
+          "lying on right side"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Currently 6/10. No similar previous episodes. No recent travel, no sick contacts, no recent antibiotics use."
+      },
+      "review_of_systems": {
+        "general": "Feels feverish, no rigors, no night sweats, no wt los. No easy bruising, no bleeding tendency.",
+        "cardiovascular": "No chest pain, no palpitations, no orthopnoea, no PND.",
+        "respiratory": "No cough, no sputum, no shortness of breath, no pleuritic pain.",
+        "gastrointestinal": "As per HOPC. No jaundice, no haematemesis, no melaena, no PR bleeding.",
+        "genitourinary": "No dysuria, no frequency, no haematuria, no flank pain.",
+        "gynaecological": "Periods regular, no intermenstrual or postcoital bleeding, no PV discharge, not ccurrently pregnant by History.",
+        "neurological": "No headache, no focal weakness, no visual disturbance.",
+        "musculoskeletal": "No limb pain, no joint swelling.",
+        "dermatological": "No rash.",
+        "endocrine": "No heat or cold intolerance, no polydipsia, no polyuria.",
+        "psychiatric": "No low mood, no suicidal ideation."
+      },
+      "past_medical_history": [
+        "HTN (diagnosed 2015)",
+        "Hyperlipidaemia",
+        "Seasonal allergic rhinitis",
+        "No previous abdominal surgery",
+        "No known cardiac, resp or renal disease"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Simvastatin 20 mg ON.",
+        "Paracetamol 1 g up to QDS PRN for pain."
+      ],
+      "allergy_history": "Pollen. Penicillin (documented allergy; nature of reaction unclear, avoid all penicillin-based antibiotics).",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own home, independent in all ADLs.",
+        "functional_status": "Lives in own home, independent in all ADLs. Walks daily, no mobliity aids. Drives.",
+        "occupation": "an office-based role",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks alcohol rarely, within recommended limits.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known FHx of IHD, stroke, DM, or colorectal cancer. No known FHx of anaesthetic complications."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, appears uncomfortable but not distressed. Speaking in full sentences. No pallor, no jaundice, no cyanosis.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion equal. Trachea central. Percussion resonant throughout. Breath sounds vesicular, no wheeze, no crackles. Neurological (brief): Normal limb power and tone. No focal deficits.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Flat, no scars, no distension. Normal bowel sounds. Localised tenderness in RIF with voluntary guarding. Maximal tenderness at McBurney's point. No rebound tenderness away from RIF. No generalised peritonism. No palpable masses. No organomegaly. No hernias in groins on cough impulse. No CVA tenderness.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "134/78",
+        "respiratory_rate": "18",
+        "temperature": "37.8",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Abdominal USS (28/05/26): Non-compressible, thickened tubular structure in RIF, diameter ~8 mm, with surrounding echogenic fat. No free fluid. No abscess. Impression: Acute appendicitis, uncomplicated.",
+          "No CXR performed; not indicated currently."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.8 x10^9/L",
+            "neutrophils": "11.9 x10^9/L",
+            "haemoglobin": "134 g/L",
+            "platelets": "Not stated"
+          },
+          "crp": "86 mg/L.",
+          "urea_and_electrolytes": "Cr 72 µmol/L, urea 4.9 mmol/L, Na 138 mmol/L, K 4.1 mmol/L.",
+          "liver_function_tests": "WNL.",
+          "amylase": "WNL.",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Clear; no WCC, nitrites, or blood.",
+          "venous_blood_gas": "1.4 mmol/L.",
+          "pending_tests": "No ECG performed yet; to be done pre-op. Test Results",
+          "urine_preg_test": "Negative."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Uncomplicated acute appendicitis in a haemodynamically stable pt with penicillin allergy."
+    ]
+  }
+}

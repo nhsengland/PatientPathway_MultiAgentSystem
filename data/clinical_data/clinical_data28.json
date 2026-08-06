@@ -1,0 +1,143 @@
+{
+  "case_id": "da9dfd63-b389-4fae-bc08-99d9afc901f2",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Orthopaedics Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Alan Stanley Marshall",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "62L2032O"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "stand or walk afterwards",
+        "admission_date": "2042-03-18",
+        "source": "mild soreness over left thigh"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "82 years",
+      "date_of_birth": "1942-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe L hip pain and inability to WB after fall.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe L hip pain and inability to WB after fall.",
+        "site": "Left hip and groin.",
+        "onset": "Sudden, at time of fall earlier today.",
+        "character": "Deep, sharp, and aching.",
+        "radiation": "Sometimes down the front of the left thigh. No radiation below knee.",
+        "associated_symptoms": [
+          "Feels shaky when moved. No N/V",
+          "chest pain",
+          "or shortness of breath"
+        ],
+        "timing": "Constant since fall. Worse on any movement.",
+        "exacerbating_factors": [
+          "Any attempt to move left leg or turn in bed"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "9/10 at onset, now 7/10 at rest after pain relief."
+      },
+      "review_of_systems": {
+        "general": "No recent weight loss, night sweats, or fevers. No easy bruising or spontaneous bleeding reported.",
+        "cardiovascular": "No chest pain, orthopnoea, or PND. Mild exertional shortness of breath long term, unchanged. No palpitations today.",
+        "respiratory": "No cough, wheeze, or sputum. No pleuritic pain.",
+        "gastrointestinal": "No abdominal pain, nausea, vomiting, or change in bowel habit. No PR bleeding.",
+        "genitourinary": "No dysuria, frequency, or haematuria. No loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No new limb weakness, facial asymmetry, or speech disturbance. No recent visual loss.",
+        "musculoskeletal": "Chronic bilateral knee and hip pain on walking, stable until today. No previous hip #s.",
+        "dermatological": "o leg ulcers or rashes reported.",
+        "endocrine": "No polyuria, polydipsia, or heat/cold intolerance.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hypercholesterolaemia",
+        "Mild CKD stage 3a",
+        "OA of hips and knees",
+        "TIA in 2018",
+        "Cataract surgery R eye in 2020"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD.",
+        "Ramipril 5 mg OD.",
+        "Simvastatin 20 mg ON.",
+        "Aspirin 75 mg OD.",
+        "Paracetamol 1 g up to QDS PRN for pain."
+      ],
+      "allergy_history": "No known drug allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives with spouse in ground-floor house.",
+        "functional_status": "Independent with personal care. Uses stick for outdoor walking. No indor walking aid. Drives short distances normally.",
+        "occupation": "Retired. Previously manual worker.",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks 3–4 units alcohol per week.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known FH of hip fractures or osteoporosis.",
+        "Father hhad MI in his 60s.",
+        "Mother had CVA in her 70s."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly male lying in bed. A&O to person, place, and tijme. In moderate distress with movement due to pain. Speaking in full sentences.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetrical. Trachea central. Percussion note resonant throughout. Breath sounds vesicular with good air entry bilaterally. No wheeze or crackles.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No organomegaly or masses. Bowel sounds present.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "88",
+        "blood_pressure": "146/82",
+        "respiratory_rate": "18",
+        "temperature": "36.8",
+        "oxygen_saturation": "96% on air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Pelvis and left hip X-ray:Displaced intracapsular #NOF. No acetabular involvement."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "9.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "118 g/L",
+            "platelets": "235 x10^9/L"
+          },
+          "crp": "18 mg/L.",
+          "urea_and_electrolytes": "Na 137 mmol/L, K 4.3 mmol/L, creatinine 102 µmol/L, eGFR 58 mL/min/1.73m².",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Further pre-op imaging not currently required. Test Results G&S sent; XM requested with next bloods.",
+          "12_lead_ecg": "Irregularly irregular rhythm consistent with AF. No acute ischaemic changes.",
+          "random_glucose": "8.9 mmol/L.",
+          "coag": "INR 2.6."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Closed displaced intracapsular #NOF of left neck of femur after mechanical fall, requiring operative managemetn (likely hemiarthroplasty), with elevated INR and background HTN, CKD 3a, OA, and prior TIA."
+    ]
+  }
+}

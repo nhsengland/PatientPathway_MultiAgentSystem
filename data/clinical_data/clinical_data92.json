@@ -1,0 +1,156 @@
+{
+  "case_id": "8c675f19-d5d8-4037-bf99-13ec96f02c58",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Jac Rowlands",
+        "role": "SpR in Acute Medicine"
+      },
+      "triage_nurse": {
+        "name": "Nurse Marjorie Jeanette Morley",
+        "role": "ED Triage Nurse",
+        "nmc_number": "93F3022J"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU: 27/01/26",
+        "admission_date": "2098-03-14",
+        "source": "A&E ED arrival date/time: 27/01/26"
+      }
+    },
+    "patient_information": {
+      "name": "Tawona Chinyama DOB: 14/03/98 (27 years) Gender: Female NHS no: 858357722 Hospital MRN: 326306060 Patient ID: ef41a817",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1998-03-14",
+      "occupation": "an office-based role (admin/clerical) Non-smoker Alcohol: occasional social use only, none in last few days Denies recreational drug use Usually physically active, walks regularly, no baseline mobility issues No recent travel abroad or stays in hostels/halls of residence reported No known exposure to individuals witth meningitis or TB",
+      "marital_status": "Lives independently in rented accommodation Normally fully independent with all ADLs Works in an office-based role (admin/clerical) Non-smoker Alcohol: occasional social use only, none in last few days Denies recreational drug use Usually physically active, walks regularly, no baseline mobility issues No recent travel abroad or stays in hostels/halls of residence reported No known exposure to individuals witth meningitis or TB",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe headache with fever and photophobia",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe headache with fever and photophobia",
+        "site": "Whole head, described as generalised, worst over frontal region",
+        "onset": "Started yesterday morning, gradually worsened through the day and markedly worse today",
+        "character": "Throbbing, pounding, constant",
+        "radiation": "No clear radiation, feels like pressure all over head",
+        "associated_symptoms": [
+          "Feverish with shaking chills",
+          "fels very sensitive to light",
+          "feels sick with one episode of vomiting",
+          "reduced appetite",
+          "feels generally weak and unsteady when standing"
+        ],
+        "timing": "Constant since onset, progressively worsening over last 24 hrs",
+        "exacerbating_factors": [
+          "Much worse on sitting up",
+          "standing",
+          "walking and with head movement",
+          "light and noise make it worse"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Curently 9/10, was ~6/10 when it first started Reports neck feels very stiff and painful to move, especially trying to bend head forwards Denies recent head trauma Denies recent ear pain, sinus pain or sore throat Denies recent cough, shortness of breath or chest pain No recent travel abroad No known contact with anyone with meningitis or severe infection Denies use of recreational drugs, no recent alcohol binge No History of similar headaches previously No aura, visual loss, limb weakness, speech disturbance or seizures reported prior to arrrival"
+      },
+      "review_of_systems": {
+        "general": "Feels very hot and shivery, profound malaise, poor oral intake today, no recent wt loss noted No history of easy bruising or bleeding",
+        "cardiovascular": "No chest pain, no palpitations beyond feling heart \"racing with fever\", no orthopnoea, no PND, no ankle swelling",
+        "respiratory": "No cough, no sputum, no haemoptysis, no pleuritic chest pain, no shortness of breath at rest or on mild exertion",
+        "gastrointestinal": "Not stated",
+        "genitourinary": "Passing urine though less than usual today, no dysuria, no frequency, no haematuria, no flank pain, no PV discharge",
+        "gynaecological": "Not stated",
+        "neurological": "Severe generalised headache, marked photophobia and phonophobia, neck stiffness, no limb weakness, no numbness or tingling, no facial asymmetry, no speech disturbance, no seizures, no LOC, no confusion reported",
+        "musculoskeletal": "Generalised myalgia, no focal jt swe lling, no focal limb pain",
+        "dermatological": "No rash noticed by patient, no bruising, no skin breakdown",
+        "endocrine": "No polyuria, polydipsia, or heat/cold intolerance reported",
+        "psychiatric": "Feels anxious due to severity of headache, no hallucinations, no suicidal ideation"
+      },
+      "past_medical_history": [
+        "Mild seasonal allergic rhinitis",
+        "No previous neurological disease",
+        "No history of epilepsy",
+        "No known CV, resp, renal, hepatic or endocrine disease",
+        "No previous major surgery reported",
+        "No history of immunosuppression or long-term steroid use"
+      ],
+      "medication_history": [
+        "COCP – 1 tablet OD (exact brand not recalled)",
+        "No regular analgesia or other prescribed medications"
+      ],
+      "allergy_history": "Pollen – causes seasonal rhinitis No known drug allergies reported",
+      "personal_and_social_history": {
+        "living_situation": "Lives independently in rented accommodation",
+        "functional_status": "Lives independently in rented accommodation Normally fully independent with all ADLs Usually physically active, walks regularly, no baseline mobility issues",
+        "occupation": "an office-based role (admin/clerical) Non-smoker Alcohol: occasional social use only, none in last few days Denies recreational drug use Usually physically active, walks regularly, no baseline mobility issues No recent travel abroad or stays in hostels/halls of residence reported No known exposure to individuals witth meningitis or TB",
+        "smoking": "Non-smoker",
+        "alcohol": "Alcohol: occasional social use only, none in last few days",
+        "recreational_drugs": "Denies recreational drug use",
+        "travel_and_admissions": "No recent travel abroad or stays in hostels/halls of residence reported"
+      },
+      "family_history": [
+        "No known FH of meningitis or other CNS infections",
+        "No known FH of epilepsy or early-onset CVA",
+        "No strong FH of CVD, DM or malignancy volunteered"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented to person, place and time, but appears acutely unwell Lying in darkened side room, eyes partially closed due to marked photophobia Holding head, clearly distressed by headache No obvious resp distress at rest",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "112",
+        "blood_pressure": "108/64",
+        "respiratory_rate": "22",
+        "temperature": "39.3",
+        "oxygen_saturation": "97% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT head (non-contrast) 27/01/26:",
+          "No CXR performed yet on this admission"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "FBC (ED, 27/01/26):",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "CRP (ED, 27/01/26):",
+          "urea_and_electrolytes": "U&E (ED, 27/01/26):",
+          "liver_function_tests": "LFTs (ED, 27/01/26):",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Reported normal – no intracranial haemorrhage, no mass lesion, no hydrocephalus, no evidence of raised ICP No midline shift Elevated opening presure (documented as raised at time of procedure) CSF macroscopically cloudy/turbid Test Results WCC 17.4 x12^9/L with neutrophilia Hb and platelets within normal limits (per ED report) Na 132 mmol/L K, urea and creatinine within normal limits Within normal limits (per ED report) 186 mg/L 1.8 mmol/L 5.4 mmol/L",
+          "lumbar_puncture_27_01_26_procedure_in_ed_reviewed_on_arrival": "Lumbar puncture 27/01/26 (procedure in ED, reviewed on arrival):",
+          "csf_gram_stain": "pending at time of clerking pending",
+          "csf_c_s": "pending",
+          "blood_cultures": "pending taken in ED, results pending",
+          "serum_lactate_ed_27_01_26": "Serum lactate (ED, 27/01/26):",
+          "paired_serum_glucose_ed_27_01_26": "Paired serum glucose (ED, 27/01/26):",
+          "csf_analysis_ed_lp_27_01_26": "CSF analysis (ED LP, 27/01/26):",
+          "opening_pressure": "elevated (exact value not recorded in handover)",
+          "appearance": "cloudy/turbid",
+          "csf_wcc": "2,40 cells/µL, 90% neutrophils",
+          "csf_glucose": "1.5 mmol/L (paired serum glucose 5.4 mmol/L)",
+          "csf_protein": "2.1 g/L",
+          "csf_culture_and_sensitivities": "pending"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Severe community-acquired acute bacterial meningitis, likely pneumococcal, with sepsis and meningism but no focal neurological deficit or evidence of raised ICP on CT"
+    ]
+  }
+}

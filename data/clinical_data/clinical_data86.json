@@ -1,0 +1,142 @@
+{
+  "case_id": "c3acad1a-455e-4c08-86df-29213a457d55",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Orthopaedics Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Derek Claude Reynolds",
+        "role": "Orthopaedic SHO"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "39A1147H"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Orthopaedic Trauma Ward (bed A09) under T&O (admitting consultant: Dr",
+        "admission_date": "1940-03-17",
+        "source": "A&E to Orthopaedic Trauma Ward (bed A09) under T&O (admitting consultant: Dr"
+      }
+    },
+    "patient_information": {
+      "name": "Kareem Ahmed. 84",
+      "sex": "Male",
+      "age": "84 years",
+      "date_of_birth": "1940-03-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe L hip pain and inability to WB after fall.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe L hip pain and inability to WB after fall.",
+        "site": "L hip.",
+        "onset": "Sudden, at time of fall today.",
+        "character": "Very sharp and deep.",
+        "radiation": "Does not spread.",
+        "associated_symptoms": [
+          "Difficulty moving leg",
+          "cannot stand. No nausea",
+          "no vomiting",
+          "no chest pain",
+          "no shortness of breath",
+          "no headache",
+          "no visual change"
+        ],
+        "timing": "Constant since the fall.",
+        "exacerbating_factors": [],
+        "relieving_factors": "Not stated",
+        "severity": "9/10 before analgesia, now about 4–5/10 at rest, worse on movement."
+      },
+      "review_of_systems": {
+        "general": "No fevers, no rigors, no night sweats, no recent weight loss. No easy bruising, no bleeding.",
+        "cardiovascular": "No chest pain, no palpitations, no orthopnoea, no PND, no ankle sweling.",
+        "respiratory": "No cough, no sputum, no wheeze, hno haemoptysis, no shortness of breath.",
+        "gastrointestinal": "No abdominal pain, no nausea, no vomiting, bowels open normally, no PR bleeding, no melaena.",
+        "genitourinary": "Passing urine normally, no dysuria, no haematuria, no frequency, no incontinence.",
+        "gynaecological": "Not stated",
+        "neurological": "No limb weakness, no facial droop, no speech disturbance, no new visual loss, no paraesthesia.",
+        "musculoskeletal": "Severe left hip pain as above, no other joint pain, no back pain.",
+        "dermatological": "No rashes, no skin breakdown reported pre-admission.",
+        "endocrine": "Known diabetes, no polyuria, no polydipsia.",
+        "psychiatric": "No confusion, mood stable, no hallucinations."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (diet and oral agents)",
+        "Hyperlipidaemia",
+        "Osteoporosis",
+        "Mil OA of hips and knees",
+        "Previous TIA (2018)",
+        "Cataract surgery R eye (2020)"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD.",
+        "Raamipril 5 mg OD.",
+        "Atorvastatin 20 mg ON.",
+        "Metformin 500 mg BD with food.",
+        "Paracetamol 1 g up to QDS PRN for pain.",
+        "Alendronic acid 70 mg once weekly.",
+        "Calcium carbonate/Vitamin D3 tablets BD."
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in own home.",
+        "functional_status": "Previously independent in personal care and domestic tasks. Uses a stick for outdoor walking; indoors usually unaided.",
+        "occupation": "Retired; previously worked in retail.",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks minimal alcohol, occasional small glas of wine.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known FH of hip fractures. No known premature CVD. No known familial DM."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alrrt and orientated to person, place, time (A+O x3). Speaking in full sentences. No resp distress. No pallor of conjunctivae on brief inspection. No jaundice. No peripheral cyanosis. MSK (left hip and leg): L lower limb shortened and externally r otated at rest. Marked tenderness over L hip and groin on palpation. No visible open wounds or ddeformity elsewhere on limb. Passive movement of L hip severely limited by pain. Knee and ankle ROM preserved within pain limits. No tenderness over pelvis elsewhere, no obvious deformity of L knee or ankle. Neurovascular (L lower limb): DP and PT pulses palpable. CRT in toes <2 seconds. Warm peripheries. Power in ankle dorsiflexion and plantarflexion 5/5 when tested gently. Toe movements intact. LT sensation intact over foot and distal leg in standard dermatomes. No signs of compartment tightness.",
+        "airway": "Not stated",
+        "breathing": "Chest wall normal on inspection. Equal chest expansion. Trachea central. Percussion note resonant throughout. Breath sounds vesicular, no wheeze, no crackles.",
+        "circulation": "JVP not elevated. Heart sounds S1 and S2 normal, no added sounds or murmurs heard on limited auscultation. Peripheral pulses present and symmetrical in both radial aa. No peripheral oedema.",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No guarding or rebound. No palpable masses. No organomegaly felt. Bowel sounds present. Neuro (central screen): CNs grossly intact on brief conversation and observation. No facial asymmetry. Speech clear. No focal limb weakenss on non-painful limbs.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "88 bpm",
+        "blood_pressure": "138/76 mmHg",
+        "respiratory_rate": "16 br/min",
+        "temperature": "36.7",
+        "oxygen_saturation": "97% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Not stated",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "Not stated",
+          "urea_and_electrolytes": "Not stated",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Not stated",
+          "plain_radiographs_of_pelvis_and_l_hip": "Displaced intracapsular"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Displaced intracapsular #NOF of left femoral neck after mechanical afll in an elderly man, planned for urgent left hip hemiarthroplasty. Mild normocytic anaemia and stable mild CKD, otherwise fit for surgery with low cardiac and resp risk."
+    ]
+  }
+}

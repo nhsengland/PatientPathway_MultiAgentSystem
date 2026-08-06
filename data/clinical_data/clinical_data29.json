@@ -1,0 +1,150 @@
+{
+  "case_id": "b7d88475-e9ea-4624-8898-9237f24cd03d",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Glenn Robert Cartwright",
+        "role": "FY1 Doctor"
+      },
+      "triage_nurse": {
+        "name": "Nurse Moyinoluwa Odelusi",
+        "role": "ED Triage Nurse",
+        "nmc_number": "99W2912D"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "RAU/AMU: 14/02/26",
+        "admission_date": "2093-04-17",
+        "source": "O2-driven neb 4-hourly"
+      }
+    },
+    "patient_information": {
+      "name": "Damian Jacob Francis DOB: 17/04/93 (31 years) Gender: Male NHS number: 27992568 Admission date/time to hospital (ED): 14/02/26",
+      "sex": "Male",
+      "age": "Not stated",
+      "date_of_birth": "1993-04-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives with long-term partner, not married Lives with partner in a flat, independent in all ADLs Fully mobile, no mobility aids Works full-time in office-based IT role, minimal occupational dust/fume exposure Never smoker Alcohol: drinks socially, ~4–6 units/week, no binges Denies recreational drug use Eserci ses by walking and occasional jogging",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and chest tightness with wheeze since early morning",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and chest tightness with wheeze since early morning",
+        "site": "Not stated",
+        "onset": "Used blue inhqaler several times overnight (aprox every 1–2 hours) with only brief, mild improvement Reports hay fever-type symptoms starting to flare in recent days (itchy eyes, sneezing)",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "Well yesterday, went to bed normal time, no significant shortness of breath",
+          "Woke ~03:00 with tight chest and feeling more shortness of breath than usual",
+          "Noticed a whistling sound when breathing out",
+          "shortness of breath worse when walking around flat or climbing stairs",
+          "Able to speak in full sentences but needs to pause more often for breath",
+          "Used blue inhqaler several times overnight (aprox every 1–2 hours) with only brief, mild improvement",
+          "No chest pain at any point",
+          "No cough productive of phlegm; occasional dry cough only",
+          "No fever, chills, or feeling generally unwell",
+          "No recent colds or sore throat"
+        ],
+        "timing": "Well yesterday, went to bed normal time, no significant shortness of breath shortness of breath worse when walking around flat or climbing stairs Used blue inhqaler several times overnight (aprox every 1–2 hours) with only brief, mild improvement",
+        "exacerbating_factors": [
+          "shortness of breath worse when walking around flat or climbing stairs",
+          "No cough productive of phlegm; occasional dry cough only"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Intermittent sneezing and itchy eyes, occasional nasal congestion, no sore throat, no ear pain",
+        "cardiovascular": "No central chest pain, no exertional chest pressre, no palpitations beyond exertional tachycardia, no orthopnoea, no PND, no peripheral oedema",
+        "respiratory": "Breathlessnes on exertion, chest tightness, wheeze, mild dry cough, no haemoptysis, no pleuritic chest pain",
+        "gastrointestinal": "No abdominal pain, no nausea or vomiting, no change in bowel habit, no melaena or PR bleeding, no reflux symptoms reported",
+        "genitourinary": "No dysuria, frequency, haematuria, or flank pain",
+        "gynaecological": "Not stated",
+        "neurological": "No headaches, no visual disturbance, no focal weakness, no numbness or tingling, no seizures",
+        "musculoskeletal": "No calf pain or swelling, no recent trauma, no joint pains",
+        "dermatological": "No new rashes, no urticaria, no angioedema",
+        "endocrine": "Not stated",
+        "psychiatric": "Feels anxious when breathless but no history of depression or anxiety disorder reported"
+      },
+      "past_medical_history": [
+        "Asthma diagnosed in childhood",
+        "Seasonal alergic rhinitis",
+        "No previous ICU admissions for asthma",
+        "No previous intubations or NIV",
+        "No known COPD or other chronic lung disease",
+        "No IHD, HF, or arrhythmia history",
+        "No history of VTE",
+        "No DM, HTN, or hyperlipidaemia reported",
+        "No major surgeries reported"
+      ],
+      "medication_history": [
+        "Salbutamol inhaler (blue) 100 micrograms: 2 puffs PRN, often up to 2–3 times/day during hay fever season",
+        "Beclometasone inhaler (brown) 100 micrograms: 2 puffs BD (admits occasional missed doses, esp when well)"
+      ],
+      "allergy_history": "Penicillin – causes rash (no History of anaphylaxis reported)",
+      "personal_and_social_history": {
+        "living_situation": "Lives with partner in a flat, independent in all ADLs",
+        "functional_status": "Lives with partner in a flat, independent in all ADLs Fully mobile, no mobility aids Eserci ses by walking and occasional jogging; has noticed needing to slow down with exertion during high pollen periods",
+        "occupation": "Works full-time in office-based IT role, minimal occupational dust/fume exposure",
+        "smoking": "Never smoker",
+        "alcohol": "Alcohol: drinks socially, ~4–6 units/week, no binges",
+        "recreational_drugs": "Denies recreational drug use",
+        "travel_and_admissions": "No recent long-haul travel or prolonged immobility"
+      },
+      "family_history": [
+        "Mother: asthma and hay fever",
+        "Father: HTN, otherwise well",
+        "No known family history of early MI, strkoe, or VTE",
+        "No known family history of atopy beyond mother"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, orientedd, speaking in full sentences, appears mildly shortness of breath at rest, becomes more breathless on minimal exertion (e.g. walking to bathroom). Reports feeling slightly better than on initial arrival to hospital.",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "soft, non-tender, no organomegaly, normal bowel sounds No spinal tenderness Neurological (screen): GCS 15/15 Grossly non-focal, moving all four limbs appropriately",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102 bpm",
+        "blood_pressure": "128/80 mmHg",
+        "respiratory_rate": "22 br/min",
+        "temperature": "36.8",
+        "oxygen_saturation": "94% on 28% Venturi oxygen"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED, 14/02/26): Clear lung fiedls, no consolidation, no effusion, no pneumothorax, normal cardiac silhouette"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Normal WCC, mild eosinophilia (eosinophils 0.7 x10^9/L)",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "<5 mg/L",
+          "urea_and_electrolytes": "Within normal limits",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.47, pCO2 4.2 kPa, pO2 8.5 kPa, consistent with mild respiratory alkalosis and no CO2 retention",
+          "pending_tests": "No ECG performed to date (not clinically indicated at present) No sputum culture sent (no productive cough) No D-dimer or troponin requested (low clinical suspicion for PE/ACS)",
+          "lactate_on_vbg": "1.1 mmol/L"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Moderate-to-severe acute exacerbation of asthma, likely triggered by atopic/allergic factors, incl SAR, without evidence of infection or alternative cardiorespiratory pathology"
+    ]
+  }
+}

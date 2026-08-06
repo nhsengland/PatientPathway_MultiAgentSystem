@@ -1,0 +1,141 @@
+{
+  "case_id": "36777d0f-3ed6-419a-b234-17968bf46c64",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Nora Denise Stephenson",
+        "role": "FY1 Doctor"
+      },
+      "triage_nurse": {
+        "name": "Nurse Anaya Prasad",
+        "role": "ED Triage Nurse",
+        "nmc_number": "46P4114C"
+      },
+      "admission_information": {
+        "admitted_under": "Gen Surg to SAU bed A09",
+        "admission_location": "SAU bed A09",
+        "admission_date": "2079-03-14",
+        "source": "C-section"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "46 years",
+      "date_of_birth": "1979-03-14",
+      "occupation": "an office-based job",
+      "marital_status": "Lives in a house with family",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "RIF abdominal pain.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "RIF abdominal pain.",
+        "site": "Pain in the lower R side of the abdomen.",
+        "onset": "Started about 12 hrs before coming to hospital. Gradual onset.",
+        "character": "Not stated",
+        "radiation": "Does not spread elsewhere.",
+        "associated_symptoms": [
+          "Nausea and poor appetite. No vomiting before arrival. No diarrhoea or constipation. No urinary burning",
+          "frequency",
+          "or blood. No PV bleeding or discharge"
+        ],
+        "timing": "Pain has been continuous since onset and has worsened over the day.",
+        "exacerbating_factors": [
+          "Worse on moement",
+          "coughing",
+          "and when lying on the R side"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "At worst 7/10. Currently 6/10."
+      },
+      "review_of_systems": {
+        "general": "No wt loss. No night sweats. No recent travel.",
+        "cardiovascular": "No chest pain. No palpitations. No syncope.",
+        "respiratory": "No cough. No sputum. No haemoptysis. No shortness of breath.",
+        "gastrointestinal": "RIF pain and nausea as above. No haematemesis. No melaena. No jaundice.",
+        "genitourinary": "No dysuria, frequency, urgency, or haematuria. No loin pain.",
+        "gynaecological": "Still having regular periods. No intermenstrual or postcoital bleeding. No PV discharge. No known history of ovarian cysts or PID. Denies possibility of current pregnanvcy.",
+        "neurological": "No focal weakness, numbness, or headache.",
+        "musculoskeletal": "No recent trauma. No limb swelling.",
+        "dermatological": "No new rashes.",
+        "endocrine": "No polyuria or polydipsia.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN.",
+        "GORD.",
+        "C-section (2009).",
+        "No known IBD.",
+        "No previous abdominal sepsis or surgery apart from C-section."
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Omeprazole 20 mg OD.",
+        "Paracetamol 1 g upto QDS PRN."
+      ],
+      "allergy_history": "ASA (reaction not clearly recalled by patient; advised to avoid). No known penicillin allergy.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in a house with family. Independent with all ADLs.",
+        "functional_status": "Lives in a house with family. Independent with all ADLs. Mobilises independently without aids. Drives. No receent foreign travel.",
+        "occupation": "an office-based job",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks alcohol occasionally, within recommended limits.",
+        "recreational_drugs": "Denies recreational drug use.",
+        "travel_and_admissions": "Drives. No receent foreign travel."
+      },
+      "family_history": [
+        "No known familt history of IBD, colorectal ca, or gynae malignancy. Parents with HTN."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, and conversant. Looks comfortable at rest. No resp distress. Normal body habitus. Hydration clinically adequate. No pallor or jaundice.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion equal. Trachea central. No chest wall tenderness. Percussion note resonant throuhgout. Breath sounds vesicular with good air entry bilaterally. No wheeze, crackles, or rubs.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Abdomen soft and non-distended. No scars except Pfannenstiel C-section scar, well healed. Localised tenderness in RIF on light an deep palpation. Mild percussion tenderness in RIF. Mild rebound tenderness in RIF only. No guarding. No generalised peritonism. No palpable masses. No organomegaly. Bowel sounds present and normal. No suprapubic tenderness. No flank or costovertebral angle tenderness. Gynae (by history only at this stage): No current PV bleeding or discharge. No dyspareunia. No history to sugggest ectopic pregnancy. Pt consents to pelvic exam if needed but not clinically indicated at present given typical history and negative urinary findings.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "98",
+        "blood_pressure": "120/76",
+        "respiratory_rate": "18",
+        "temperature": "37.8",
+        "oxygen_saturation": "99% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "USS abdomen (ED, 03/04/26): Non-compressible tubular structure in RIF, 8 mm diameter, appearances consistent with inflamed appendix. No free fluid, no abscess, no appendicolith."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.8 x10^9/L",
+            "neutrophils": "12.5 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "56 mg/L.",
+          "urea_and_electrolytes": "Urea 4.8 mol/L, creatinine 72 µmol/L, eGFR >90 mL/min.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No other imaging performed or ppending currently. Test Results",
+          "serum_amylase": "Within normal limits.",
+          "lactate": "1.4 mmol/L.",
+          "urine_dipstick": "Negative for blood, nitrites, and leukocytes.",
+          "g_s": "Sent in ED (result available as suitable for transfusion if needed)."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Uncomplicated acute appendicitis causing RIF pain, in a haemodynamically stable pt with raised inflammatory markers and supportive USS findings."
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "case_id": "da11b5fc-5723-453b-8ea8-3d0616957ba8",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr John Michael Gill",
+        "role": "Medical SHO"
+      },
+      "triage_nurse": {
+        "name": "Nurse Charlene Lauren Daniels",
+        "role": "ED Triage Nurse",
+        "nmc_number": "95Z1463C"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp HDU bay B08",
+        "admission_date": "2026-05-24",
+        "source": "ED to Resp HDU bay B08"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "69 years",
+      "date_of_birth": "2026-05-24",
+      "occupation": "warehouse supervisor",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath + wheeze no background COPD.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath + wheeze no background COPD.",
+        "site": "Not stated",
+        "onset": "3–4 days ↑shortness of breath on exertion then at rest today.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "3–4 days ↑shortness of breath on exertion then at rest today.",
+          "Wheeze worse than usual, esp overnight.",
+          "↑Cough with more sputum, thicker and yellow vs baseline.",
+          "Reports feeling more tired and washed out.",
+          "No chest pain. No palps. No syncope.",
+          "No fever at home but felt hot/cold.",
+          "No haemoptysis.",
+          "No leg swelling or calf pain.",
+          "Using salbutamol neb at home more frequently with only short-lived relief this am.",
+          "Called ambulance when unable to walk to bathroom without stopping for breath."
+        ],
+        "timing": "3–4 days ↑shortness of breath on exertion then at rest today. Wheeze worse than usual, esp overnight.",
+        "exacerbating_factors": [
+          "3–4 days ↑shortness of breath on exertion then at rest today.",
+          "Wheeze worse than usual, esp overnight.",
+          "↑Cough with more sputum, thicker and yellow vs baseline."
+        ],
+        "relieving_factors": "Using salbutamol neb at home more frequently with only short-lived relief this am.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Feels more fatigued, ?low-grade fevers past 1–2 days, no night sweats, no wt loss reported.",
+        "cardiovascular": "No central chest pain, no exertional change from baseline angina, no orthopnoea, no PND, no palps, no syncope.",
+        "respiratory": "shortness of breath as above, ↑wheeze, ↑cough + purulent sputum. No pleuritic chest pain, no haemoptysis.",
+        "gastrointestinal": "No abdominal pain, N/V, diarrhoea or PR bleed.",
+        "genitourinary": "No dysuria, no ↓UO noted.",
+        "gynaecological": "Not stated",
+        "neurological": "No new focal weakness, no speech disturbance, no seizures.",
+        "musculoskeletal": "Chronic knee pain only.",
+        "dermatological": "Not stated",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "COPD GOLD II–III (on triple inhaler therapy, home nebs; prev exacerbations, no home O2, no NIV at home).",
+        "40 pack-yr smoking history, ex-smoker (stopped ~8 yrs ago).",
+        "HTN.",
+        "Hyperlipidaemia.",
+        "Stable IHD (no recent ACS admissions as per pt).",
+        "Mild OA knees.",
+        "No known previous major surgery reported."
+      ],
+      "medication_history": [
+        "Tiotropium inh 18 mcg OD.",
+        "Budesonide/formoterol inh 160/4.5 mcg 2 puffs BD.",
+        "Salbutamol inh 100 mcg 2 puffs PRN (up to 4-hourly).",
+        "Salbutamol neb soln PRN via home neb.",
+        "Ramipril 5 mg OD.",
+        "Atorvastatin 20 mg ON.",
+        "Aspirin 75 mg OD."
+      ],
+      "allergy_history": "Pollen hayfever. NKDA. No penicillin allergy.",
+      "personal_and_social_history": {
+        "living_situation": "Lives with partner in house, stairs at home; fully independent with ADLs pre-adm.",
+        "functional_status": "Lives with partner in house, stairs at home; fully independent with ADLs pre-adm. Mobilises unaided; limited by shortness of breath on hills, otherwise manages local shops.",
+        "occupation": "warehouse supervisor",
+        "smoking": "Ex-smoker (40 pack-yrs, quit 8 yrs ago). No vaping.",
+        "alcohol": "Alcohol: occasional beer, <10 u/wk.",
+        "recreational_drugs": "No illicit drugs.",
+        "travel_and_admissions": "No recent travel abroad."
+      },
+      "family_history": [
+        "No known premature IHD or sudden cardiac death. No known familial lung disease. No strong FH x DM or CVA reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "On arrival to Resp HDU bay on 28% Venturi. Alert, orientated, speaking inshort sentences. Marked WOB with accessory muscle use, able to answer Qs but pauses for breath.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion erduced bilat, symmetrical. Trachew central. Percussion: generally resonant, hyper-resonant over upper zones, no focal dullness. Ausc: widespread bilat polyphonic exp wheeze, ↓AE at bases, no focal crackles, no bronchial breathing. No pleural rub. No stridor.",
+        "circulation": "HS I+II, no added sounds, no murmurs audible. Peripheral perfusion warm, CRT <2s. No peripheral oedema. JVP not elevated, ~1–2 cm above sternal angle at 45°.",
+        "disability": "GCS 15, no gross focal neurology on brief screen. Moves all 4 limbs to command.",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No guarding, no rebound. No palpable masses. No HSM. Bowel sounds present.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "106",
+        "blood_pressure": "146/84",
+        "respiratory_rate": "28",
+        "temperature": "37.6",
+        "oxygen_saturation": "90% on 28% Venturi"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED): Hyperinflated lungs, no focal consolidation, no effusion, no PTX, no CM."
+        ],
+        "ecg": "ECG (ED): Sinus tachy, no acute ischaemic changes reported.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "WCC 12.8 x1^9/L (neut predominant), Hb and Plt within acceptable limits.",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "46 mg/L.",
+          "urea_and_electrolytes": "Urea 6.8 mmol/L, creat 102 µmol/L (slightly ↑ vs GP baseline), eGFR >60 mL/min.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Further ABG post-transfer to be repeated after NIV established – pending. Test Results Further ward bloods (incl rpt U&E, FBC, CRP) to be taken with next round – pending.",
+          "abg_on_28_venturi_ed_pre_transfer": "pH 7.30, PaCO2 8.2 kPa, PaO2 7.8 kPa, HCO3 30 mol/L – acute on chronic T2RF.",
+          "repeat_abg_in_ed_prior_to_niv": "pH 7.28, PaCO2 8.8 kPa, PaO2 7.6 kPa, HCO3 31 mmol/L.",
+          "lactate": "1.4 mmol/L.",
+          "trop": "within N range."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute exacerbation of COPD with acute on hcronic type 2 resp failure, likely infective trigger (purulent sputum, raised inflammatory markers). LVF, PE and ACS currently unlikely."
+    ]
+  }
+}

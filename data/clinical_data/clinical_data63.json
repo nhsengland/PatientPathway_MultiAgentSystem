@@ -1,0 +1,131 @@
+{
+  "case_id": "208fc6e1-9d00-42cf-a020-2812a75c86ca",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Idris Dad",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "57K3486S"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "1972-03-18",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Treasure Adejobi. 52",
+      "sex": "Not stated",
+      "age": "52 years",
+      "date_of_birth": "1972-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives in UK",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath with productive cough and fever.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath with productive cough and fever.",
+        "site": "Not stated",
+        "onset": "2-day history of feeling increasingly shortness of breath. Initially on exertion (walking around house, climbing stairs), now breathless on minimal exertion. Notices breathlessness worse when lying flat and has needed extra pillows at night. Reports a cough starting around same time, bringing up green phlegm several times per day. Has felt generally hot and cold with shivers but has not measred temperature at home. No chest pain at any point. No coughing up blood. No palpitations, dizziness or fainting. No leg swelling or calf pain. No recent long-haul travel, surgery or immobilisation. Has used salbutamol inhaler more frequently than usual but feels it only gives mild, short-lived relief.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "2-day history of feeling increasingly shortness of breath. Initially on exertion (walking around house, climbing stairs), now breathless on minimal exertion. Notices breathlessness worse when lying flat and has needed extra pillows at night. Reports a cough starting around same time, bringing up green phlegm several times per day. Has felt generally hot and cold with shivers but has not measred temperature at home. No chest pain at any point. No coughing up blood. No palpitations, dizziness or fainting. No leg swelling or calf pain. No recent long-haul travel, surgery or immobilisation. Has used salbutamol inhaler more frequently than usual but feels it only gives mild, short-lived relief.",
+        "exacerbating_factors": [
+          "2-day history of feeling increasingly shortness of breath. Initially on exertion (walking around house, climbing stairs), now breathless on minimal exertion. Notices breathlessness worse when lying flat and has needed extra pillows at night. Reports a cough starting around same time, bringing up green phlegm several times per day. Has felt generally hot and cold with shivers but has not measred temperature at home. No chest pain at any point. No coughing up blood. No palpitations, dizziness or fainting. No leg swelling or calf pain. No recent long-haul travel, surgery or immobilisation. Has used salbutamol inhaler more frequently than usual but feels it only gives mild, short-lived relief."
+        ],
+        "relieving_factors": "2-day history of feeling increasingly shortness of breath. Initially on exertion (walking around house, climbing stairs), now breathless on minimal exertion. Notices breathlessness worse when lying flat and has needed extra pillows at night. Reports a cough starting around same time, bringing up green phlegm several times per day. Has felt generally hot and cold with shivers but has not measred temperature at home. No chest pain at any point. No coughing up blood. No palpitations, dizziness or fainting. No leg swelling or calf pain. No recent long-haul travel, surgery or immobilisation. Has used salbutamol inhaler more frequently than usual but feels it only gives mild, short-lived relief.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain, mild nasal congestion only. Feels feverish and fatigued, no weight loss.",
+        "cardiovascular": "No chest pain, no palpitations, no syncope or presyncope, no ankle swelling.",
+        "respiratory": "shortness of breath as above, productive green sputum, no wheeze reported by patient, no pleuritic chest pain, no haemoptysis.",
+        "gastrointestinal": "No nausea or vomiting, appetite slightly reduced, no abdominal pain, no diarrhoea or constipation, no PR bleeding.",
+        "genitourinary": "Passing urine normally, no dysuria, no frequency, no haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, no focal weakness, no sensory changes, no confusion.",
+        "musculoskeletal": "No new joint pains, no myalgia beyond gneeral tiredness.",
+        "dermatological": "No rashes, no skin breaks.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN (diagnosed 2015)",
+        "Hyperlipidaemia",
+        "Mild intermittent asthma",
+        "No known previous major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Simvastatin 20 mg ON.",
+        "Salbutamol inhaler 100 mcg, 2 puffs PRN for wheeze/shortness of breath."
+      ],
+      "allergy_history": "No known drug allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, appears to live independently.",
+        "functional_status": "Lives at home, appears to live independently. Independent with mobility and ADLs at baseline; normally walks unaided.",
+        "occupation": "No known occupational exposures volunteered.",
+        "smoking": "Ex-smoker; ~15 PY, quit 2012. Denies current smoking or vaping.",
+        "alcohol": "Drinks alcohol occasionally within recommended limits.",
+        "recreational_drugs": "No recreational drug use reported.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "Noknown premature IHD, CVA or familial hyperlipidaemia reported. No known FHx of asthma or COPD."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Sitting up in bed, mild resp distress, speaking full sentences, using accessory muscles minimally, looks flushed but not toxic.",
+        "airway": "AW patent, talking in full sentences, no stridor or upper AW noise.",
+        "breathing": "RR raised, symm chest expansion, ↓ air entry and coarse crackles R lower zone, no wheeze, mild ↑ WOB, able to lie almost flat but prefers 2 pillows.",
+        "circulation": "Peripheral warm, CRT <2 s, heart sounds S1+S2 normal, no murmurs, JVP not elevated, no peripheral oedema.",
+        "disability": "Alert, orientated, GCS 15, PERL, no focal neurology, no asterixis.",
+        "exposure_abdomen": "Afebrile to touch but flushed, no rash, no calf tenderness or swelling, no signs of DVT, no sacral oedema.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "100",
+        "blood_pressure": "134/80",
+        "respiratory_rate": "24",
+        "temperature": "37.9",
+        "oxygen_saturation": "94% on 2 L O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED): Patchy RLL opacification consistent with consolidation; no pleural effusion, no PTX, normal cardiac silhouette."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "12.8 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "118 mg/L.",
+          "urea_and_electrolytes": "Within normal limits (creatinine and urea normal, Na and K normal).",
+          "liver_function_tests": "Within acceptable limits for paracetamol use (per ED documentation).",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pO2 8.0 kPa, pCO2 4.7 kPa, pH 7.44, lactate 1.3 mmol/L (normal).",
+          "pending_tests": "Sputum sample for MC&S ordered on admission; result pending.",
+          "blood_cultures": "Two peripheral sets taken in ED; results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Community-acquired pneumonia (RLL) of moderate severity (CURB-65 = 1) on background of mild asthma and HTN."
+    ]
+  }
+}

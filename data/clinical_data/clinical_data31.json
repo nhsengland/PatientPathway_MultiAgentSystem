@@ -1,0 +1,139 @@
+{
+  "case_id": "014fff5b-2cbf-4c70-a962-7fd197037590",
+  "note_subject": "Medical Clerking",
+  "note_type": "Respiratory Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Helen Claire Higgins",
+        "role": "ST5 Resp Med"
+      },
+      "triage_nurse": {
+        "name": "Nurse Roy Samuel Kirk",
+        "role": "ED Triage Nurse",
+        "nmc_number": "54U1632I"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp Ward bed C05 under Dr Deborah Eva Dickinson (Cons)",
+        "admission_date": "2074-03-18",
+        "source": "A&E (triage Cat 2 – very urgent) to Resp Ward bed C05 under Dr Deborah Eva Dickinson (Cons)"
+      }
+    },
+    "patient_information": {
+      "name": "Philip Clive Osborne. DOB 18/03/74. NHS no. 198219798. Admitted 07/01/26 at 13:35 from A&E (triage Cat 2 – very urgent) to Resp Ward bed C05 under Dr Deborah Eva Dickinson (Cons). Emergency admission with ED dx of acute exacerbation of COPD",
+      "sex": "Male",
+      "age": "51 years",
+      "date_of_birth": "1974-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home, independent in ADLs",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and wheeze with productive cough.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and wheeze with productive cough.",
+        "site": "Not stated",
+        "onset": "Two-day history of increasing shortness of breath. Worse on walking and climbing stairs. Worse when lying flat. Now breathless walking across a room. Feels chest tight and wheezy. Has a persistent cough with thick yellow phlegm. No blood in sputum. No chest pain. No palpitations. No fevers or rigors noticed at home. No leg swelling. No recent long-haul travel. No recent surgery. Has been using salbutamol inhaler more frequently with poor relief. No prior home O2. Last similar flare in 2023 needing admission. Seen in A&E earlier today and diagnosed with an acute exacerbation of COPD before transfer to the respiratory ward.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "Two-day history of increasing shortness of breath. Worse on walking and climbing stairs. Worse when lying flat. Now breathless walking across a room. Feels chest tight and wheezy. Has a persistent cough with thick yellow phlegm. No blood in sputum. No chest pain. No palpitations. No fevers or rigors noticed at home. No leg swelling. No recent long-haul travel. No recent surgery. Has been using salbutamol inhaler more frequently with poor relief. No prior home O2. Last similar flare in 2023 needing admission. Seen in A&E earlier today and diagnosed with an acute exacerbation of COPD before transfer to the respiratory ward.",
+        "exacerbating_factors": [
+          "Two-day history of increasing shortness of breath. Worse on walking and climbing stairs. Worse when lying flat. Now breathless walking across a room. Feels chest tight and wheezy. Has a persistent cough with thick yellow phlegm. No blood in sputum. No chest pain. No palpitations. No fevers or rigors noticed at home. No leg swelling. No recent long-haul travel. No recent surgery. Has been using salbutamol inhaler more frequently with poor relief. No prior home O2. Last similar flare in 2023 needing admission. Seen in A&E earlier today and diagnosed with an acute exacerbation of COPD before transfer to the respiratory ward."
+        ],
+        "relieving_factors": "Two-day history of increasing shortness of breath. Worse on walking and climbing stairs. Worse when lying flat. Now breathless walking across a room. Feels chest tight and wheezy. Has a persistent cough with thick yellow phlegm. No blood in sputum. No chest pain. No palpitations. No fevers or rigors noticed at home. No leg swelling. No recent long-haul travel. No recent surgery. Has been using salbutamol inhaler more frequently with poor relief. No prior home O2. Last similar flare in 2023 needing admission. Seen in A&E earlier today and diagnosed with an acute exacerbation of COPD before transfer to the respiratory ward.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Seasonal nasal symptoms only in pollen season. None currently.",
+        "cardiovascular": "No central chest pain. No orthopnoea beyond baseline. No PND. No palpitations. No syncope.",
+        "respiratory": "shortness of breath, wheeze, productive yellow sputum. No haemoptysis. No pleuritic chest pain.",
+        "gastrointestinal": "Appetite slightly reduced. No nausea or vomiting. No abdominal pain. No change in bowel habit. No melaena or PR bleeding.",
+        "genitourinary": "Passing urine normally. No dysuria. No haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No headaches. No focal weakness. No confusion.",
+        "musculoskeletal": "No calf pain. No joint swelling.",
+        "dermatological": "No rashes. No new bruising.",
+        "endocrine": "Not stated",
+        "psychiatric": "Feels anxious due to breathlessness. No low mood reported."
+      },
+      "past_medical_history": [
+        "COPD GOLD stage II",
+        "Previous COPD exacerbation requiring admission in 2023",
+        "HTN",
+        "Hyperlipidaemia",
+        "Seasonal allergic rhinitis",
+        "No known past surgeries reported"
+      ],
+      "medication_history": [
+        "Tiotropium inhaler 18 micrograms OD.",
+        "Budesonide/Formoterol inhaler 2 puffs BD.",
+        "Salbutamol inhaler 100 micrograms 2 puffs PRN up to 4-hourly.",
+        "Salbutamol neb solution PRN at home.",
+        "Ramipril 5 mg OD.",
+        "Atorvastatin 20 mg ON.",
+        "Cetirizine 10 mg OD PRN during hayfever season."
+      ],
+      "allergy_history": "Pollen (rhinitis). Sulfonamides (details unclear). No previous reaction to amoxicillin or macrolides reported.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, independent in ADLs.",
+        "functional_status": "Lives at home, independent in ADLs. Mobilises independently. No walking aids.",
+        "occupation": "Likely occupational exposure to dust/fumes (exact job not clarified).",
+        "smoking": "Current smoker ~10 cigarettes/day. 20 PY history.",
+        "alcohol": "Drinks alcohol socially only.",
+        "recreational_drugs": "Denies recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known FHx of premature IHD. No known FHx respiratory disease. No known FHx diabetes."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert and oriented. Sitting upright. Able to speak in full but slightly breathless sentences. Mild use of accessory muscles. No cyanosis noted.",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "No flaps. Normal speech. Moves all limbs freely.",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No organomegaly. Bowel sounds present.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102 bpm",
+        "blood_pressure": "144/80 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "37.7",
+        "oxygen_saturation": "90% on 28% Venturi oxygen"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR: Hyperinflated lung fields. Flattened diaphragms. No focal consolidation. No pleural effusion. No pulmonary oedema. No cardiomegaly."
+        ],
+        "ecg": "ECG: Sinus tachy, no acute ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "13.2 x10^9/L",
+            "neutrophils": "10.5 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "Not stated",
+          "urea_and_electrolytes": "Within normal limits.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.32, pCO2 7.2 kPa, HCO3 28 mmol/L, consistent with acute on chronic type 2 resp failure.",
+          "pending_tests": "CRP 58 mg/L. Repeat bloods for FBC, U&E, CRP and LFTs ordered for tomorrow morning.",
+          "sputum_culture": "Sample sent in ED, results pending.",
+          "viral_pcr_respiratory_panel": "Sent, results pending.",
+          "trop": "Normal."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Infective exacerbation of COPD with cute on chronic type 2 resp failure following emergency admission via A&E."
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "case_id": "d24c8522-47cf-44a1-9ad6-6bf4d04076da",
+  "note_subject": "Medical Clerking",
+  "note_type": "Respiratory Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Natasha Ann Green",
+        "role": "SpR in Respiratory Medicine"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "58L4967C"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2073-02-14",
+        "source": "cough and sputum"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "51 years",
+      "date_of_birth": "1973-02-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives in the UK",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and wheeze for 3 days.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and wheeze for 3 days.",
+        "site": "Not stated",
+        "onset": "shortness of breath started about 3 days ago. Gradual onset. Getting steadily worse. Reports wheeze throughout the day and night. Worse at night and early morning. Cough present for years but much worse over last 3 days. Now bringing up a lot more sputum.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "shortness of breath started about 3 days ago. Gradual onset. Getting steadily worse.",
+          "Breathlessness worse on exertion and when lying flat. Now breathless walking a few steps. Needs to stop to talk.",
+          "Reports wheeze throughout the day and night. Worse at night and early morning.",
+          "Cough present for years but much worse over last 3 days. Now bringing up a lot more sputum.",
+          "Sputum is thick and green. No blood seen.",
+          "No chest pain. No tight band-like pain. No radiation to arm, jaw, or back.",
+          "No fevers or rigors reported at home, but feels hot and sweaty at times.",
+          "No palpitations, syncope, or presyncope.",
+          "No leg swelling. No calf pain.",
+          "No recent long travel or immobilisation."
+        ],
+        "timing": "shortness of breath started about 3 days ago. Gradual onset. Getting steadily worse. Breathlessness worse on exertion and when lying flat. Now breathless walking a few steps. Needs to stop to talk. Reports wheeze throughout the day and night. Worse at night and early morning.",
+        "exacerbating_factors": [
+          "shortness of breath started about 3 days ago. Gradual onset. Getting steadily worse.",
+          "Breathlessness worse on exertion and when lying flat. Now breathless walking a few steps. Needs to stop to talk.",
+          "Reports wheeze throughout the day and night. Worse at night and early morning.",
+          "Cough present for years but much worse over last 3 days. Now bringing up a lot more sputum.",
+          "No recent viral illness symptoms apart from cough and sputum."
+        ],
+        "relieving_factors": "Reports using salbutamol inhaler much more often over las 2 days with only brief relief.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat. No ear pain. Mild nasal congestion in spring months only. Fels more tired than usual. No unintentional weight loss. No night sweats.",
+        "cardiovascular": "No chest pain. No orthopnoea beyond baseline. No PND. No palpitations. No ankle swelling.",
+        "respiratory": "Worsening exertional shortness of breath. Wheeze. Marked increase in green sputum. No haemoptysis. No pleuritic chest pain.",
+        "gastrointestinal": "No nausea or vomiting. No abdominal pain. No change in bowel habit. No melaena or haematemesis.",
+        "genitourinary": "Passing urine normally. No dysuria. No haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No new limb weakness. No facial weakness. No speech disturbance. No seizures.",
+        "musculoskeletal": "No new joint pains. No back pain.",
+        "dermatological": "No new rashes or skin lesions.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "COPD, GOLD stage II",
+        "40 pack-year smoking history",
+        "HTN",
+        "Hyperlipidaemia",
+        "Previous COPD exacerbation requiring hospital admission in 2023",
+        "Seasonal allergic rhinitis"
+      ],
+      "medication_history": [
+        "Tiotropium inhaler 18 mcg OD.",
+        "Salmeterol/Fluticasone inhaler 50/500 mcg BD.",
+        "Salbutamol inhaler 100 mcg 1–2 puffs PRN up to 4-hourly.",
+        "Ramipril 5 mg OD.",
+        "Atorvastatin 20 mg ON."
+      ],
+      "allergy_history": "No known drug allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own home. Independent in ADLs at baseline.",
+        "functional_status": "Lives in own home. Independent in ADLs at baseline. Mobilises independently but limited by shortness of breath on stairs.",
+        "occupation": "Previously worked in manual labour. No known significant occupational dust or asbestos exposure disclosed.",
+        "smoking": "Currently smokes about 10 cigarettes per day. Approximately 40 pack-year history.",
+        "alcohol": "Drinks alcohol socially only, within recommended limits.",
+        "recreational_drugs": "Denies recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known FH of prematur IHD. No known familial hyperlipidaemia. No known familial respiratory disease."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert. Orirented. Sitting upright. Speaking in short sentences. Moderate resp distress with use of accessory muscles.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion reduced bilaterally. Trachea central. No chest wall deformity. Percussion resonant throughout. Tactile vocal fremitus not clearly increased or decreased. On auscultation, air entry globally reduced, more at bases. Widespread exp wheeze throughout both lung fields. No focal bronchial breathing. No focal crackles to suggest lobar consolidation.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "104 bpm",
+        "blood_pressure": "146/86 mmHg",
+        "respiratory_rate": "26 br/min",
+        "temperature": "37.8",
+        "oxygen_saturation": "Not stated"
+      },
+      "auxiliary_investigations": {
+        "imaging": [],
+        "ecg": "ECG: Sinus tachy. No acute ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "11.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "46 mg/L.",
+          "urea_and_electrolytes": "Within normal limits.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.31, pCO2 8.2 kPa, HCO3 29 mmol/L, lactate 1.2 mmol/L.",
+          "pending_tests": "Test Results",
+          "crx": "Provisional ED review shows hyperinflated lung fields. No focal consolidation. No PTX. Formal radiology report pending.",
+          "abg_on_ward": "requested for approx 2 hours post-admission to reassess type 2 resp failure and guide potential NIV. Result pending.",
+          "repeat_vbg_in_ed": "pH 7.30, pCO2 8.4 kPa, HCO3 29 mmol/L, base excess +3, lactate 1.1 mmol/L.",
+          "troponin": "Not elevated.",
+          "sputum_culture": "Sample sent in ED. Result pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute infective exacerbation of COPD causing acute-on-chronic type 2 resp failure."
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "case_id": "d6cd30c1-024f-4760-a44f-c644d7418fe7",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Oluwadarasimi Adebisi",
+        "role": "FY1 Doctor"
+      },
+      "triage_nurse": {
+        "name": "Nurse Kelly Nicola Hayward",
+        "role": "ED Nurse",
+        "nmc_number": "30W6098Y"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "1970-03-14",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Daisy Louise Fowler. 54",
+      "sex": "Female",
+      "age": "54 years",
+      "date_of_birth": "1970-03-14",
+      "occupation": "an office-based role",
+      "marital_status": "Lives with partner in own home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and productive cough.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and productive cough.",
+        "site": "Not stated",
+        "onset": "Three-day history of feeling more shortness of breath. Gradual onset. Worse over the last night. Breathless on walking to the bathroom. Can lie flat. Wakes with coughing bouts. Cough is productive of yellow dsputum. No haemoptysis. Reports right-sided chest discomfort only when coughing. No chest tightnes at rest. No palpitations. No dizziness or syncope. Feels feverish with chills and sweats at home. Poor appetite for two days. Drinking less than usual. No vomiting or diarrhoea. No recent travel. No known sick contacts.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "Three-day history of feeling more shortness of breath. Gradual onset. Worse over the last night. Breathless on walking to the bathroom. Can lie flat. Wakes with coughing bouts. Cough is productive of yellow dsputum. No haemoptysis. Reports right-sided chest discomfort only when coughing. No chest tightnes at rest. No palpitations. No dizziness or syncope. Feels feverish with chills and sweats at home. Poor appetite for two days. Drinking less than usual. No vomiting or diarrhoea. No recent travel. No known sick contacts.",
+        "exacerbating_factors": [
+          "Three-day history of feeling more shortness of breath. Gradual onset. Worse over the last night. Breathless on walking to the bathroom. Can lie flat. Wakes with coughing bouts. Cough is productive of yellow dsputum. No haemoptysis. Reports right-sided chest discomfort only when coughing. No chest tightnes at rest. No palpitations. No dizziness or syncope. Feels feverish with chills and sweats at home. Poor appetite for two days. Drinking less than usual. No vomiting or diarrhoea. No recent travel. No known sick contacts."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Nasal congestion during pollen season only. No sore throat currently. Feels feverish. Fatigued. No weight loss.",
+        "cardiovascular": "No central chest pain. No palpitations. No orthopnoea. No PND. No ankle swelling.",
+        "respiratory": "shortness of breath on exertion. Productive cough with yellow sputum. No haemoptysis. No pleuritic pain at rest.",
+        "gastrointestinal": "No abdominal pain. No nausea or vomiting. No diarrhoea or constipation. No melaena or PR bleeding.",
+        "genitourinary": "Passing urine normally. No dysuria. No frequency. No haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No headaches. No focal weakness. No visual disturbance. No seizures.",
+        "musculoskeletal": "No new joint pain. No calf apin.",
+        "dermatological": "No rashes. No leg ulcers.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hypercholesterolaemia",
+        "Mild intermittent asthma",
+        "Seasonal allergic rhinitis",
+        "Appendicectomy in childhood"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Simvastatin 20 mg ON.",
+        "Salbutamol inhaler 100 micrograms 2 puffs PRN.",
+        "Paracetamol 1 g up to QDS PRN for pain."
+      ],
+      "allergy_history": "Pollen (rhinitis, itchy eyes). Cephalosporins (reported rash and facial swelling in past).",
+      "personal_and_social_history": {
+        "living_situation": "Lives with partner in a h ouse.",
+        "functional_status": "Independent with all ADLs and personal care. Walks unaided. No mobility aids. Drives regularly.",
+        "occupation": "an office-based role",
+        "smoking": "Never smoker.",
+        "alcohol": "ETOH: 4–6 units per week, mainly at weekends.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "Father: HTN, MI in 60s.",
+        "Mother: T2DM.",
+        "No known family history of asthma, COPD, PE, or early sudden cardiac death."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert and oriented. Speaking in full sentences. Mild resp distress. No cyanosis. Using minimal accessory muscles at rest.",
+        "airway": "Patent. Voice normal.",
+        "breathing": "Chest expansion reduced at E basse. Trachea central. Chest wall normal. TVF increased at R lower zone. Percussion dull at R base. Vesicular breath sounds elsehwere. Coarse crackles and bronchial breathing at R lower zone. Mild exp wheeze bilaterally. No stridor. No pleural rub. No clinical signs of pleural effusion or fluid overload.",
+        "circulation": "Not stated",
+        "disability": "Moving all four limbs. No focal deficit on gross assessment.",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No guarding or rebound. No organomegaly. BS present.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "100 bpm",
+        "blood_pressure": "132/76 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "37.9",
+        "oxygen_saturation": "94% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR: RLL consolidation. No pleural effusion. No PTX."
+        ],
+        "ecg": "ECG: Sinus t achycardia. No acute ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.8 x10^9/L",
+            "neutrophils": "12.3 x10^9/L",
+            "haemoglobin": "132 g/L",
+            "platelets": "360 x10^9/L"
+          },
+          "crp": "156 mg/L.",
+          "urea_and_electrolytes": "Na 137 mmol/L, K 3.8 mmol/L, urea 5.2 mmol/L, creatinine 74 micromol/L.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pO2 8.0 kPa, pCO2 4.8 kPa, lactate 1.3 mmol/L.",
+          "pending_tests": "Not stated",
+          "blood_cultures": "Taken in ED, results pending. Pending.",
+          "sputum_culture": "Sample sent, results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "CAP with RLL consolidation and mild type 1 resp failure. CURB-65 score 1. Suitable for ward-based car."
+    ]
+  }
+}

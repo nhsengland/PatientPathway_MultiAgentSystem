@@ -1,0 +1,160 @@
+{
+  "case_id": "035a2738-bd11-472c-9190-404d92aaef81",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Andrew Ernest Riley",
+        "role": "SpR in Respiratory Medicine"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "25D3045N"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "ward: 26/02/26",
+        "admission_date": "2070-03-14",
+        "source": "breathlessness"
+      }
+    },
+    "patient_information": {
+      "name": "Sou Satou DOB: 14/03/70 (age 54) Gender: Male NHS no: 871643071 Occupation: Warehouse supervisor (still working",
+      "sex": "Male",
+      "age": "Not stated",
+      "date_of_birth": "1970-03-14",
+      "occupation": "warehouse supervisor",
+      "marital_status": "Lives with spouse in own home Ethnicity: East Asian (Japanese background, per patient) Admission date/time to ward: 26/02/26, 20:45 Admitted under: Resp Med, bed B05 Lives with spouse in a two-storey house",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Worsening shortness of breath and wheeze over 2 days with productive cough",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Worsening shortness of breath and wheeze over 2 days with productive cough",
+        "site": "Not stated",
+        "onset": "2-day history of increasing breathlessness on background of known COPD Feels more wheezy than his usual day-to-day baseline Mild sore throat and runny nose over last 3–4 days before breathing worsened",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "2-day history of increasing breathlessness on background of known COPD",
+          "Initially noticed getting more puffed walking on the flat than usual, needing to stop after a few minutes",
+          "Now breathless at rest, worse when walking to the bathroom or speaking",
+          "Feels unable to lie flat, using extra pillows at night due to feeling \"choked\" when lying down",
+          "Cough more frequent over same period, bringing up thicker yellow phlegm than usual",
+          "No chest pain; describes tightness in chest related to breathing hard but not pain",
+          "No haemoptysis",
+          "Feels more wheezy than his usual day-to-day baseline",
+          "Reports feeling \"shivery\" last night but has not checked temp at home",
+          "Mild sore throat and runny nose over last 3–4 days before breathing worsened"
+        ],
+        "timing": "Now breathless at rest, worse when walking to the bathroom or speaking Appetite slightly reduced today due to breathlessness; drinking as normal",
+        "exacerbating_factors": [
+          "Initially noticed getting more puffed walking on the flat than usual, needing to stop after a few minutes",
+          "Now breathless at rest, worse when walking to the bathroom or speaking",
+          "Feels unable to lie flat, using extra pillows at night due to feeling \"choked\" when lying down",
+          "Cough more frequent over same period, bringing up thicker yellow phlegm than usual"
+        ],
+        "relieving_factors": "Has been using salbutamol inhaler more frequently (every few hours) with only brief relief",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Mild sore throat and rhinorrhoea for several days, no ear pain, no facial pain, no anosmia",
+        "cardiovascular": "No central chest pain, no exertional chest tighness distinct from breathlessness, no palpitations, no syncope, no orthostatic dizziness, no ankle swelling reported",
+        "respiratory": "Increasing shortness of breath at rest and on minimal exertion, orthopnoea, productive yellow cough, wheeze, no pleuritic chest pain, no haemoptysis, no night sweats reported",
+        "gastrointestinal": "No nausea, no vomiting, no diarrhoea, no constipation, no abdominal pain, no melaena, no haematemesis",
+        "genitourinary": "No dysuria, no frequency, no haematuria, no flank pain",
+        "gynaecological": "Not stated",
+        "neurological": "Feels more tired and \"foggy\" than usual but no headache, no focal weakness, no visual disturbance, no seizures",
+        "musculoskeletal": "No new joint pains, no muscle weakness",
+        "dermatological": "No new rashes, no skin breaks",
+        "endocrine": "No polyuria, polydipsia, or recent weight loss",
+        "psychiatric": "Understandably anxious about breathing, no suicidal ideation, no hallucinations"
+      },
+      "past_medical_history": [
+        "COPD – GOLD stage II, dx 2015; ex-smoker (35 pack-years; quit 2018); baseline MRC dyspnoea grade 2–3",
+        "HTN, dx 2012",
+        "Hyperlipidaemia",
+        "Seasonal allergic rhinitis",
+        "Previous CAP requiring hosp admission in 2021 (no ICU, no intubation)",
+        "No known history of asthma, CCF, IHD, PE or DVT",
+        "No known DM, CKD, or chronic liver disease",
+        "No major surgeries reported"
+      ],
+      "medication_history": [
+        "Tiotropium inhaler 18 mcg OD",
+        "Salmeterol/Fluticasone (Seretide) 50/500 inhaler two puffs BD",
+        "Salbutamol inhaler 100 mcg two puffs up to QDS PRN (has been overusing prior to admission)",
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON"
+      ],
+      "allergy_history": "NKDA Reports seasonal hayfever (pollen-related rhinitis only)",
+      "personal_and_social_history": {
+        "living_situation": "Lives with spouse in a two-storey house; bedroom upstairs",
+        "functional_status": "Lives with spouse in a two-storey house; bedroom upstairs Independent with all ADLs at baseline Mobility: Independent, walks unaided; limited by breathlessness on hills and stairs due to COPD Works as warehouse supervisor; some walking and light lifting Drives; no recent driving-related incidents",
+        "occupation": "warehouse supervisor",
+        "smoking": "Ex-smoker: 35 pack-years, stopped 2018, no vaping",
+        "alcohol": "Alcohol: Occasional beer at weekends, 44–6 units/week",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "Father: Died in 70s from presumed MI; history of HTN and hyperlipidaemia",
+        "Mother: Alive in 70s with HTN and osteoarthritis",
+        "Siblings: One brother with T2DM",
+        "No known family history of asthma or COPD",
+        "No known family history of VTE or inherited cardiac conditions"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Middle-aged man, alert and oriented, sitting upright, visibly shortness of breath, speaking in short sentences only",
+        "airway": "Patent, voice clear though interrupted by shortness of breath; no stridor",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended; no palpable organomegaly; normal bowel sounds",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "104 bpm",
+        "blood_pressure": "146/84 mmHg",
+        "respiratory_rate": "26 br/min",
+        "temperature": "37.7",
+        "oxygen_saturation": "90% on 28% Venturi oxygen (target 88–92%)"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (26/02/26, ED): Hyperinflated lung fields consistent with COPD; flattened diaphragms; no focal consolidation; no pleural effusion; no PTX; normal mediastinal contours"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "13.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "46 mg/L",
+          "urea_and_electrolytes": "Renal function within NNL; electrolytes acceptable",
+          "liver_function_tests": "Within acceptable limits",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Test Results",
+          "abg_26_02_26_on_28_venturi_ed": "pH 7.30, PaCO2 8.2 kPa, PaO2 8.4 kPa, HCO3 30 mmol/L, consistent with acute on chronic type 2 resp failure",
+          "repeat_abg": "Ordered for 2–3 hours post-admission on current O2 therapy to reassess pH and PaCO2 and determine need for bilevel NIV (pending at time of clerking)",
+          "trop": "Within normal limits",
+          "bcx": "Taken in ED, results pending",
+          "sputum_cx": "Not yet obtained on ward; to be sent if adequate sample produced"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute exacerbation of COPD with acute on chronic type 2 resp failure, likely infective trigger (probable LRTI/viral URTI)",
+      "At risk of deterioration req BiPAP NIV"
+    ]
+  }
+}

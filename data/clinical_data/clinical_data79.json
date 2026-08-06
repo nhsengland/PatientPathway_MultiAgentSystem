@@ -1,0 +1,152 @@
+{
+  "case_id": "71ed7ba0-be83-4fab-884c-be613dfe6c68",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Henry Damien Morris",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "20Q5255G"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU (JInfectious Diseases side room) bed B04 under Cons Dr Sharon Vanessa Adams (ID / AGM)",
+        "admission_date": "2003-11-14",
+        "source": "ED on 13/02/2026 to AMU (JInfectious Diseases side room) bed B04 under Cons Dr Sharon Vanessa Adams (ID / AGM)"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "22 years",
+      "date_of_birth": "2003-11-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives with friends in shared accommodation, independent in all ADSl",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe headache with fever, neck stiffness and photophobia.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe headache with fever, neck stiffness and photophobia.",
+        "site": "Generalised, feels mainly frontal/behind eyes.",
+        "onset": "Abrupt onset yesterday AM (~24hago).",
+        "character": "Constant, severe, throbbing/pulsating.",
+        "radiation": "No clear radiation.",
+        "associated_symptoms": [
+          "Marked photophobia",
+          "feels hot/cold",
+          "nausea",
+          "no vomiting",
+          "feels neck very stiff",
+          "no visual loss",
+          "no diplopia",
+          "no limb weakness",
+          "no numbnes",
+          "no speech disturbance",
+          "no confusion",
+          "no seizures",
+          "no bowel/bladder change"
+        ],
+        "timing": "Continuous since onset, no pain-free periods.",
+        "exacerbating_factors": [
+          "Worse with bright light",
+          "loud noise",
+          "neck movement"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "9/10 at worst, currently 8/10 despite analgesia. No recent head injury. No recent travel. No sick contacts known. No recent ENT/resp infection recalled."
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain, no sinus pain, no coryza.",
+        "cardiovascular": "No chest pain, no palps, no syncope, no ankle swelling.",
+        "respiratory": "No shortness of breath, no cough, no sputum, no pleuritic pain.",
+        "gastrointestinal": "Nausea, no vomiting, no abdominal pain, no diarrhoea, no PR bleed.",
+        "genitourinary": "Normal UO, no dysuria, no haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "As above. No LOC, no seizures, no focal neuro symptoms, no dizziness, no vertigo.",
+        "musculoskeletal": "Generalised myalgias, no joint swelling.",
+        "dermatological": "No rash noted by pt.",
+        "endocrine": "Not stated",
+        "psychiatric": "Anxious due to symptoms, no hallucinations, no self-harm thoughts."
+      },
+      "past_medical_history": [
+        "Mild intermittent asthma, SABA PRN only",
+        "No previous hospjtal admissions",
+        "NKDA",
+        "Up-to-date routine childhood immunisations"
+      ],
+      "medication_history": [
+        "COCP 1 tab OD.",
+        "Paracetamol 1 g up tto QDS PRN (self)."
+      ],
+      "allergy_history": "No known drug allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives with friends in shared accommodation, independent in all ADSl.",
+        "functional_status": "Lives with friends in shared accommodation, independent in all ADSl. Mobs independently, no aids.",
+        "occupation": "Not stated",
+        "smoking": "Non-smoker by history.",
+        "alcohol": "Alcohol: social only, ~2–4 units/week, no binges.",
+        "recreational_drugs": "No recreational drugs.",
+        "travel_and_admissions": "University student; no recent foreign travel; no recent animal/bite exposure."
+      },
+      "family_history": [
+        "No FH of meningitis, epilepsy or known immunodeficiency. Parents A&W; no premature CVD reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Young woman, looks unwell, photophobic, lying still, prefers dark room. Alert, orientated x3. GCS 15.",
+        "airway": "Not stated",
+        "breathing": "Chest wall N. Trachea central. Chest clear to palpation/percussion. Vesic HS throughout, no added sounds.",
+        "circulation": "JVP not elevated. HS I+II, no added sounds, no m/r. Peripheral pulses present, reg, good vol. Cap refill <2s peripherally. No peripheral oedema.",
+        "disability": "Speech N. Pupils equal, 3 mm, reactive. Visual fields full to ocnfrontation. Eye movements fukll, no nystagmus, no diplopia reported. Facial movements sym, N facial sensation. Hearing grossly intact to voice. Tongue midline, palate elevates sym. Shoulder shrug 5/5.",
+        "exposure_abdomen": "Soft, NT, ND. No guarding, no rebound. No organomegaly. BS present.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "Not stated",
+        "blood_pressure": "Not stated",
+        "respiratory_rate": "Not stated",
+        "temperature": "Not stated",
+        "oxygen_saturation": "Not stated"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT head (non-contrast) 13/02/26: reported normal, no mass llesion, no haemorrhage, no hydrocephalus.",
+          "No CXR reported."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "17.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "131 g/L",
+            "platelets": "320 x10^9/L"
+          },
+          "crp": "156 mg/L (ED later 186 mg/L).",
+          "urea_and_electrolytes": "Na 133 mmol/L, K 3.7 mmol/L, urea 5.2 mmol/L, creat 71 µmol/L (ED earlier creat 68 µmol/L).",
+          "liver_function_tests": "WNL (ALT 24 U/L on earlier sample).",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Test Results",
+          "lp_already_performed_in_ed": "opening pressure documented 32 cmH2O; CSF cloudy. Full formal CSF report, Gram stain, culture and meningitis PCR pending.",
+          "bloods_from_ed_13_02_26": "Bloods from ED (13/02/26):",
+          "lactate": "1.6 mmol/OL (earlier 2.3 mmol/L and 2.6 mmol/L).",
+          "csf_prelim_phoned": "Cloudy, WCC >1000/µL, neutrophil predominant, protein 1.8 g/L, CSF glucose 1.4 mmol/L with serum glucose 5.4 mmol/L.",
+          "bcx": "sent in ED, results pending.",
+          "csf_gram_stain_culture_and_meningitis_pcr": "pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Community-acquired acute bacterial meningitis confirmed by LP, likely pneumococcal, in an immunocompetent young adult."
+    ]
+  }
+}

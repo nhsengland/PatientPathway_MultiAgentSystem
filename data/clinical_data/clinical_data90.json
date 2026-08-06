@@ -1,0 +1,139 @@
+{
+  "case_id": "c907b455-d28a-45c7-b297-a5ba9c6b679a",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Ernest Christopher Robson",
+        "role": "FY1 Gen Surg"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "34Q5179E"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2078-03-14",
+        "source": "emergency pathway"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "47 years",
+      "date_of_birth": "1978-03-14",
+      "occupation": "office-based role Mobilises independently, no aids Non-smoker Alcohol: social only, low intake No recreational drugs Drives",
+      "marital_status": "Lives independently",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "RIF abdominal pain with N&V",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "RIF abdominal pain with N&V",
+        "site": "Pain in RIF",
+        "onset": "Started earlier today, came on fairly suddenly over a few hours",
+        "character": "Sharp, constant, getting worse",
+        "radiation": "No spread, stays in same area",
+        "associated_symptoms": [
+          "Nausea",
+          "poor appetite. No vomiting",
+          "no diarrhoea",
+          "no urinary symptoms",
+          "no PV bleeding or discharge"
+        ],
+        "timing": "Constant since onset, not settling",
+        "exacerbating_factors": [
+          "Worse on movement",
+          "cou ghing",
+          "and when pressing on area"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "7/10 currently"
+      },
+      "review_of_systems": {
+        "general": "No rigors, no night sweats, no recent wt loss.",
+        "cardiovascular": "No chest pain, palps, syncope.",
+        "respiratory": "No shortness of breath, cough, chest pain.",
+        "gastrointestinal": "No haematemesis, no melaena, no PR bleed, no jaundice, no change in bowel habit, last opened bowels this morning normal.",
+        "genitourinary": "No dysuria, freq, haematuria, loin pain.",
+        "gynaecological": "LMP ~2/52 ago, regular. No PV bleed, no discharge, no dyspareunia. No history ectopic or ovarian cysts. Denies preg.",
+        "neurological": "No focal weakness, no headache, no visual change.",
+        "musculoskeletal": "No recent trauma.",
+        "dermatological": "Not stated",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN dx ~2018",
+        "GORD",
+        "Lap cholecystectomy 2012",
+        "NKDA per pt"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg PO OD",
+        "Omeprazole 20 mg PO OD",
+        "Paracetamol 1 g PO/IV up to QDS PRN pain"
+      ],
+      "allergy_history": "No known dug allergies",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in house, independent with all ADLs",
+        "functional_status": "Lives alone in house, independent with all ADLs Mobilises independently, no aids Drives",
+        "occupation": "office-based role Mobilises independently, no aids Non-smoker Alcohol: social only, low intake No recreational drugs Drives",
+        "smoking": "Non-smoker",
+        "alcohol": "Alcohol: social only, low intake",
+        "recreational_drugs": "No recreational drugs",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No FH IBD, bowel Ca, gynae Ca, or premature IHD reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriientated, appears uncomfortable but not toxic. Speaking full sentences. Well perfused, no clinical dehydration.",
+        "airway": "Not stated",
+        "breathing": "Chest clear to ausc bilat, vesicular breath sounds, no added sounds. Normal chest expansion, trachea central.",
+        "circulation": "HS I+II, no added sounds, no murmurs. Peripheral pulses palpable, warm peripheries, CRT <2s, no peripheral oedema.",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft overall. Max tenderness RIF with mild local guarding and rebound. No generalized peritonism. No palpable masses. No organomegaly. No hernias palpable. BS normal.",
+        "pelvic_examination": "Not clinically indicated at present, no PV symptoms, pregnancy test neg."
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "124/76",
+        "respiratory_rate": "18",
+        "temperature": "37.6",
+        "oxygen_saturation": "98% RA"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "No imaging performed yet. USS/CT not requested at this stage (clear clinical picture)."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.2 x10^9/L",
+            "neutrophils": "11.8 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "86 mg/L.",
+          "urea_and_electrolytes": "Na/K within normal limits, Urea 4.8 mmol/L, Cr 72 µmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Trace ketones, no nitrites, no leucocytes, no blood.",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Further routine pre-op bloods as per theatre protocol if not already done (G&S, clotting) – to be checkde/added.",
+          "serum_hcg": "Negative."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Likely acute appendicitis causing RIF pain, haemodynamically stable. Low suspicion gynae or urinary pathology."
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "case_id": "acd31184-4075-4ef8-a1fd-cdc846c73562",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Dennis Alexander Dixon",
+        "role": "SpR in Respiratory Medicine"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "54M8581Z"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "be sent from ward (pending)",
+        "admission_date": "2063-03-22",
+        "source": "ward (pending)"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "61 years",
+      "date_of_birth": "1963-03-22",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute worsening shortness of breath with wheeze and productive cough.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute worsening shortness of breath with wheeze and productive cough.",
+        "site": "Not stated",
+        "onset": "2-day history of progressively worsening shortness of breath. Initially on exertion (walking to bathroom, climbing stairs), now shortness of breath on minimal exertion and when lying flat. Needs to sleep propped up on several pillows. Reports tight chest and wheeze. Cough more frequent than usual with increased volume of green phlegm. No chest pain. No haemoptysis. No fevers or rigors reported at home. No calf pain or swelling. No recent long-distance travel or immobilisation. Has used salbutamol inhaler more frequently but feels it is providing less relief than usual. States he has been taking his regular inhalers as prescribed.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "2-day history of progressively worsening shortness of breath. Initially on exertion (walking to bathroom, climbing stairs), now shortness of breath on minimal exertion and when lying flat. Needs to sleep propped up on several pillows. Reports tight chest and wheeze. Cough more frequent than usual with increased volume of green phlegm. No chest pain. No haemoptysis. No fevers or rigors reported at home. No calf pain or swelling. No recent long-distance travel or immobilisation. Has used salbutamol inhaler more frequently but feels it is providing less relief than usual. States he has been taking his regular inhalers as prescribed."
+        ],
+        "timing": "2-day history of progressively worsening shortness of breath. Initially on exertion (walking to bathroom, climbing stairs), now shortness of breath on minimal exertion and when lying flat. Needs to sleep propped up on several pillows. Reports tight chest and wheeze. Cough more frequent than usual with increased volume of green phlegm. No chest pain. No haemoptysis. No fevers or rigors reported at home. No calf pain or swelling. No recent long-distance travel or immobilisation. Has used salbutamol inhaler more frequently but feels it is providing less relief than usual. States he has been taking his regular inhalers as prescribed.",
+        "exacerbating_factors": [
+          "2-day history of progressively worsening shortness of breath. Initially on exertion (walking to bathroom, climbing stairs), now shortness of breath on minimal exertion and when lying flat. Needs to sleep propped up on several pillows. Reports tight chest and wheeze. Cough more frequent than usual with increased volume of green phlegm. No chest pain. No haemoptysis. No fevers or rigors reported at home. No calf pain or swelling. No recent long-distance travel or immobilisation. Has used salbutamol inhaler more frequently but feels it is providing less relief than usual. States he has been taking his regular inhalers as prescribed."
+        ],
+        "relieving_factors": "2-day history of progressively worsening shortness of breath. Initially on exertion (walking to bathroom, climbing stairs), now shortness of breath on minimal exertion and when lying flat. Needs to sleep propped up on several pillows. Reports tight chest and wheeze. Cough more frequent than usual with increased volume of green phlegm. No chest pain. No haemoptysis. No fevers or rigors reported at home. No calf pain or swelling. No recent long-distance travel or immobilisation. Has used salbutamol inhaler more frequently but feels it is providing less relief than usual. States he has been taking his regular inhalers as prescribed.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain. Feels more tired than usual, no unintentional weight loss reported.",
+        "cardiovascular": "No central chest pain, no palpitations, no syncope, no ankle swelling reported.",
+        "respiratory": "Worsening shortness of breath, orthopnoea, wheeze, increased green sputum. No haemoptysis, no pleuritic chest pain.",
+        "gastrointestinal": "No abdominal pain, no nausea or vomiting, bowels opening normally, no melaena or PR bleeding.",
+        "genitourinary": "Passing urine normally, no dysuria, no haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No new weakness, no facial asymmetry, no speech disturbance, no seizures.",
+        "musculoskeletal": "No new joint pains, no recent trauma.",
+        "dermatological": "No new rashes.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "COPD – GOLD stage III",
+        "40 pack-year smoking history, currently smokes ~10 cigarettes/day",
+        "HTN",
+        "Hyperlipidaemia",
+        "Previous hospital admission with COPD exacerbation 2 years ago (no ICU/NIV)",
+        "Seasonal allergic rhinitis"
+      ],
+      "medication_history": [
+        "Tiotropium inh 18 mcg OD",
+        "Salmeterol/Fluticasone (Seretide) inh 50/500 mcg two puffs BD",
+        "Salbutamol inh 100 mcg two puffs up to QDS PRN",
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON"
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own house, independent in ADLs at baseline",
+        "functional_status": "Lives in own house, independent in ADLs at baseline Mobilises independently, limited by exertional shortness of breath on stairs and hills Drives short distances locally when well",
+        "occupation": "Previously worked in manual/warehouse setting, now semi-retired",
+        "smoking": "Current smoker ~10 cigarettes/day, 40 pack-year history",
+        "alcohol": "Drinks alcohol occasionally (weekends, small amounts), no history of dependence",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FH of premature IHD or CVA. No known familial resp disease. No known familial DM."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, tired-looking male sitting upright, speaking in short sentences, using accessory muscles, visibly shortness of breath.",
+        "airway": "Airway patent, speaking clearly, no stridor, no upper airway obstruction.",
+        "breathing": "Tachypnoeic, chest expansion reduced bilaterally, hyperinflated chest, percussion ersonant, auscultation with widespread exp wheeze and globally reduced AE, no focal crackles, no tracheal deviation, no clinical signs of PTX.",
+        "circulation": "Peripheral perfusion warm with good CRT, JVP not elevated, heart sounds dual with no added sounds or murmurs, no peripheral oedema, peripheral pulses palpable and symmetrical.",
+        "disability": "GCS 15, orientated, no confusion, pupils equal and reactive, no focal neurol deficit on brief screen, no asterixis, no obvious CO2 flap, moves all limbs spontaneously.",
+        "exposure_abdomen": "Pink centrally, no peripheral or central cyanosis, no finger clubbing, no rashes or skin breaks, no calf tenderness or asymmetrical leg swelling, abdomen soft, non-tender, non-distended with no palpable organomegaly or masses.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102 bpm",
+        "blood_pressure": "142/84 mmHg",
+        "respiratory_rate": "24",
+        "temperature": "37.9 °C",
+        "oxygen_saturation": "Not stated"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (verbal radiology report): Hyperinflated lung fields, mild bronchial wall thickening, no focal consolidation, no pneumothorax, no overt pulmonary oedema."
+        ],
+        "ecg": "ECG: Sinus achycardia, no ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "8.9 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "48 mg/L.",
+          "urea_and_electrolytes": "Urea 6.2 mmol/L, creatinine 88 µmol/L, electrolytes otherwise within acceptable range.",
+          "liver_function_tests": "Within acceptable range.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Further ABG on ward planned post-optimisation of therapy (pending). Test Results",
+          "abg_on_28_venturi_in_ed": "pH 7.31, PaCO2 8.2 kPa, PaO2 9.0 kPa, HCO3 29 mmol/L, consistent with type 2 resp failure with mild acidaemia.",
+          "trop": "Normal.",
+          "bcx": "Sent in ED, results pending.",
+          "sputum_cx": "To be sent from ward (pending)."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Infective acute exacerbation of COPD with type 2 resp failure, currently suitable for ward-based care in resp HDU. Low threshold for escalation and consideration of NIV if acidosis or hypercapnia worsen."
+    ]
+  }
+}

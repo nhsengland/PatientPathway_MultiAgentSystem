@@ -1,0 +1,163 @@
+{
+  "case_id": "cf366528-bbcd-4b90-a0dc-f50eb9486cbd",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Graham Aaron Field",
+        "role": "SpR (Acute Med)"
+      },
+      "triage_nurse": {
+        "name": "Nurse Elizabeth Ann Scott",
+        "role": "ED Triage Nurse",
+        "nmc_number": "12V5522J"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "get out of bed and wandering",
+        "admission_date": "2040-02-11",
+        "source": "A&E Ethnicity: Not stated Marital status: Widowed (per care home report) Baseline cognition: Mild cognitive impairment with intermittent short-term memory problems Admitting ward: AMU"
+      }
+    },
+    "patient_information": {
+      "name": "Ethel Joanne Duffy DOB: 11/02/40 (84 years) Gender: Female NHS No: 664553733 Source of admission: Care home via A&E Ethnicity: Not stated Marital status: Widowed (per care home report) Baseline cognition: Mild cognitive impairment with intermittent short",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1940-02-11",
+      "occupation": "Not stated",
+      "marital_status": "Not stated",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute confusion and agitation with urinary symptoms",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute confusion and agitation with urinary symptoms",
+        "site": "Not stated",
+        "onset": "History obtained primarily from care home staff via ED handover; pt currently delirious and poorly reliable historian Care home report that over the past 24–36 hours she has been \"much more muddled\" than usual, asking repeatedly where she is and what day it is Reduced PO intake over the last 1–2 days, eating only a few mouthfuls of meals and drinking much less than usual",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History obtained primarily from care home staff via ED handover; pt currently delirious and poorly reliable historian",
+          "Care home report that over the past 24–36 hours she has been \"much more muddled\" than usual, asking repeatedly where she is and what day it is",
+          "Increasing agitation overnight, trying to get out of bed and wandering, shouting at staff",
+          "Reported to be going to the toilet very frequently with small volumes of urinre, complaining of \"stinging\" when passing urine",
+          "Reduced PO intake over the last 1–2 days, eating only a few mouthfuls of meals and drinking much less than usual",
+          "No clear History from pt of abdominal or back pain when asked; she only states she feels \"uncomfortable down below\" and \"can’t settle\"",
+          "No reported fevers or rigors from care home, but they felt she was \"hotter than normal\"",
+          "No reported falls, head injury, new weakness, speech disturbance or seizures prior to ED attendance",
+          "No recent changes to regular meds reported by care home",
+          "No recent long-distance travel or hospital admissions in last few months per care home"
+        ],
+        "timing": "Increasing agitation overnight, trying to get out of bed and wandering, shouting at staff",
+        "exacerbating_factors": [],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No reliable history of weight loss or night sweats; care home deny recent wt change No sore throat or ear pain reported",
+        "cardiovascular": "No chest pain, palpitations, syncope or exertional shortness of breath reported by care home",
+        "respiratory": "No cough, sputum, haemoptysis or pleuritic chest pain reported",
+        "gastrointestinal": "No vomiting, no reported diarrhoea, no melaena or PR bleeding reported; appetite reduced over 1–2 days",
+        "genitourinary": "Increased urinary frequency and urgency, reported dysuria; no frank haematuria noted by care home; no flank pain reported",
+        "gynaecological": "Not stated",
+        "neurological": "No reported new focal weakness, visual loss, facial droop, speech disturbance, seizure activity or collapse prior to admission",
+        "musculoskeletal": "Chronic knee and hip pain from OA; no new joint swelling, no reported acute back pain",
+        "dermatological": "No new rashes or skin breakdown reported",
+        "endocrine": "Known T2DM; no polyuria/polydipsia reported beyond current urinary symptoms",
+        "psychiatric": "Backgroudn depression; acute change in behaviour with agitation and confusion compared to baseline"
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (diet and oral agents controlled)",
+        "Hyperlipidaemia",
+        "OA of knees and hips",
+        "Mild cognitive impairment",
+        "Recurrent UTIs",
+        "Depression",
+        "Osteopenia",
+        "S/P bilateral cataract surgery (2018)",
+        "No known history of CVA or TIA",
+        "No known IHD or HF",
+        "No known CKD documented; baseline creatinine ~80 µmol/L"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD",
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON",
+        "Metformin 500 mg BD with meals",
+        "Aspirin 75 mg OD",
+        "Sertralnie 50 mg OD",
+        "Paracetamol 1 g up to QDS PRN pain",
+        "Calcium/Vitamin D supplement OD",
+        "In ED: IV ceftriaxone 2 g stat (first dose given prior to AMU arrival)",
+        "In ED: 0.9% sodium chloride IV (500 mL bolus then continued as infusion, now to be rationalised on AMU"
+      ],
+      "allergy_history": "Pollen, hay fever NKDA",
+      "personal_and_social_history": {
+        "living_situation": "Not stated",
+        "functional_status": "Requires assistance with some ADLs (washing, dressing, medication administration); independent with feeding Baseline mobility: mobilises short distances with a frame; requires supervision due to mild cognitive impairment and falls risk",
+        "occupation": "Not stated",
+        "smoking": "N/K current smoker; ex-smoker (stopped many years ago) as per care home",
+        "alcohol": "Alcohol: minimal/occasional only as per care home",
+        "recreational_drugs": "N/K recreational drug use",
+        "travel_and_admissions": "N/K recent foreign travel"
+      },
+      "family_history": [
+        "Limited information available",
+        "No known strong FH of premature CVD",
+        "No known familial cancers reported",
+        "No known FH of dementia reported"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly frail woman, drowsy but rousable to voice, appears confused and intermittently agitated, attempting to pull at IV cannula and get out of bed when stimulated",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetrical; trachea central; percussion resonant bilaterally; vesicular breath sounds throughout; no wheeze, crackles or bronchial breathing",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-distended; localised suprapubic tenderness on palpation without guarding or rebound; no flank or costovertebral angle tenderness; no palpable masses; bowel sounds present and normal; no hepatosplenomegaly appreciated Neurological (focused): Cranial nerves grossly intact to bedside assessment; no facial asymmetry; power 4+/5 globally in all four limbs limited by cooperaton but symmetrical; tone normal; no pronator drift observed when briefly cooperative; sensation grossly intact to light touch in all limbs; no dysarthria or aphasia apparent; no nystagmus; gait not assessed due to acute confusion and falls risk",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "100 bpm",
+        "blood_pressure": "136/74 mmHg",
+        "respiratory_rate": "11",
+        "temperature": "37.8",
+        "oxygen_saturation": "96% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR: No consolidation, no effusion, normal heart size, no acute bony abnormality",
+          "No CT head performed as no focal neurology or trauma history; to reconsider if ne urological status deteriorates"
+        ],
+        "ecg": "ECG: Not yet performed on AMU; plan to obtain baseline 12-lead ECG prior to or soon after use of haloperidol for QTc assessment",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.8 x10^9/L",
+            "neutrophils": "12.5 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "86 mg/L",
+          "urea_and_electrolytes": "Cr 118 µmol/L (baseline ~80 µmol/L) consistent with AKI stage 1; urea mildly elevated (exact value not provided); electrolytes otherwise reportedly within acceptable range",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Mild metabolic acidosis with HCO3 20 mmol/L; lactate 1.8 mmol/L",
+          "pending_tests": "Test Results",
+          "urinalysis_ed": "Cloudy urine; nitrites ppositive; leukocyte esterase positive; trace blood; findings in keeping with lower UTI",
+          "blood_cultures": "Taken in ED, results pending",
+          "msu_urine_culture": "Sent from ED, results pending",
+          "glucose": "No abnormal value reported; T2DM on oral agents",
+          "further_u_e_fbc_crp_and_renal_profile": "Repeat tests to be sent later today on AMU (pending)"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Delirium secondary to lower UTI with dehydration and AKI stage 1 in an elderly woman with MCI and multiple comorbidities"
+    ]
+  }
+}

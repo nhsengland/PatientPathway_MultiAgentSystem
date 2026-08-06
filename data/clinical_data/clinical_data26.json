@@ -1,0 +1,140 @@
+{
+  "case_id": "5fc0230e-f7f8-4cc5-b3d3-25a56455fb0d",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Sybil Judith Berry",
+        "role": "SpR in Acute/General Medicine"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "35V3620W"
+      },
+      "admission_information": {
+        "admitted_under": "Resp Med to Resp Ward (Female)",
+        "admission_location": "Resp Ward (Female)",
+        "admission_date": "2061-03-18",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "64 years",
+      "date_of_birth": "1961-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own home with spouse",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath with productive cough and low-grade fever for 3 days, worse on exertion since last night.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath with productive cough and low-grade fever for 3 days, worse on exertion since last night.",
+        "site": "Not stated",
+        "onset": "3-day history of feeling generally unwell with increasing breathlessness. Cough became more frequent and productive of thick green phlegm over this period. Reports mild feverishness, sweats and feeling shivery at home but no rigors. Breathlessness initially only on exertion (walking to shops) but since last night has noticed she becomes shortness of breath walking around the house and climbing one flight of stairs, needing to stop and rest. No breathlessness at complete rest. Cough associated with right-sided chest discomfort when she takes a deep breath or coughs, described as a sharp catching pain that settles when she is still and breathing gently. Denies chest tightness similarto her usual asthma; says this feels more like an infection. No haemoptysis. No recent long-distance travel, no recent surgery, no calf pain or swelling noticed at home. Has had mild wheeze with this illness, using salbutamol inhaler more frequently (up to 6 puffs in 24 hours) with only partial relief. Appetite slightly reduced but managing small meals and fluids. No vomiting or diarrhoea. No confusion, dizziness or presyncope at home. No urinary symptoms.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "Not stated",
+        "exacerbating_factors": [
+          "3-day history of feeling generally unwell with increasing breathlessness. Cough became more frequent and productive of thick green phlegm over this period. Reports mild feverishness, sweats and feeling shivery at home but no rigors. Breathlessness initially only on exertion (walking to shops) but since last night has noticed she becomes shortness of breath walking around the house and climbing one flight of stairs, needing to stop and rest. No breathlessness at complete rest. Cough associated with right-sided chest discomfort when she takes a deep breath or coughs, described as a sharp catching pain that settles when she is still and breathing gently. Denies chest tightness similarto her usual asthma; says this feels more like an infection. No haemoptysis. No recent long-distance travel, no recent surgery, no calf pain or swelling noticed at home. Has had mild wheeze with this illness, using salbutamol inhaler more frequently (up to 6 puffs in 24 hours) with only partial relief. Appetite slightly reduced but managing small meals and fluids. No vomiting or diarrhoea. No confusion, dizziness or presyncope at home. No urinary symptoms."
+        ],
+        "relieving_factors": "3-day history of feeling generally unwell with increasing breathlessness. Cough became more frequent and productive of thick green phlegm over this period. Reports mild feverishness, sweats and feeling shivery at home but no rigors. Breathlessness initially only on exertion (walking to shops) but since last night has noticed she becomes shortness of breath walking around the house and climbing one flight of stairs, needing to stop and rest. No breathlessness at complete rest. Cough associated with right-sided chest discomfort when she takes a deep breath or coughs, described as a sharp catching pain that settles when she is still and breathing gently. Denies chest tightness similarto her usual asthma; says this feels more like an infection. No haemoptysis. No recent long-distance travel, no recent surgery, no calf pain or swelling noticed at home. Has had mild wheeze with this illness, using salbutamol inhaler more frequently (up to 6 puffs in 24 hours) with only partial relief. Appetite slightly reduced but managing small meals and fluids. No vomiting or diarrhoea. No confusion, dizziness or presyncope at home. No urinary symptoms.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain, no sinus pain. Feels feverish with sweats, general malaise, no unintentional wt loss.",
+        "cardiovascular": "No central chest pain, no palpitations, no orthopnoea, no PND, no ankle swelling reported.",
+        "respiratory": "shortness of breath on exertion, productive green sputum, pleuritic R-sided chest discomfort, mild wheeze. No haemoptysis.",
+        "gastrointestinal": "Mildly reduced appetite, no N, no V, no abdominal pain, no change in bowel habit, no melaena or PR bleeding.",
+        "genitourinary": "No dysuria, no frequency, no flank pain, no haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No headaches, no visual disturbance, no focal weakness or numbness, no seizures, no recent falls.",
+        "musculoskeletal": "No new joint pains, no myalgia beyond general achiness, no calf pain.",
+        "dermatological": "No rash, no new skin lesions.",
+        "endocrine": "No polyuria, polydipsia, or heat/cold intolerance.",
+        "psychiatric": "No low mood or suicidal ideation, some anxiety related to breathlessness."
+      },
+      "past_medical_history": [
+        "HTN (diagnosed ~2015)",
+        "Hyperlipidaemia",
+        "Mild obstructive airway disease (COPD/asthma overlap; infrequent exacerbations)",
+        "Former smoker (~20 pack-years, quit 2012)",
+        "No known previous pneumonia admissions",
+        "No previous major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON",
+        "Salbutamol inhaler 100 micrograms, 2 puffs PRN for wheeze/shortness of breath",
+        "Paracetamol 1 g up to QDS PRN for pain/fever",
+        "IV co-amoxiclav 1.2 g TDS (started in ED for CAP)",
+        "Oral doxycycline 100 mmg BD (started in ED for CAP)",
+        "IV 0.9% sodium chloride at maintenance rate (started in ED)",
+        "Regular paracetamol 1 g QDS (started in ED for fever/pleuritic discomfort)"
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own home with spouse; independent with all ADLs",
+        "functional_status": "Lives in own home with spouse; independent with all ADLs Mobilises independently indoors and outdoors; no walking aids usually",
+        "occupation": "Previously worked in clerical/office role; now semi-retired",
+        "smoking": "Ex-smoker; stopped 2012; ~20 pack-year history",
+        "alcohol": "Drinks alcohol socially, within recommended limits",
+        "recreational_drugs": "No recreational drug us e",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FHx of premature IHD or CVA. No known familial resp disease. No known familial DM or malignancy volunteered."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, speaking in full sentences but mildly breathless on exertion. Sitting up in bed on 2 L/min O2 via nasal cannula. Frequent productive cough with green sputum pot at bedside. Looks mildly unwell but not toxic.",
+        "airway": "Airway patent, patient talking in full sentences, no stridor, no oropharyngeal obstruction visible.",
+        "breathing": "Mildly increased work of breathing, RR elevated, bilateral chest expansion but reduced at R base, coarse crackles and bronchial breath sounds at R lower zone with mild widespread exp wheeze; no tracheal deviation, percussion dull at R base.",
+        "circulation": "Warm peripheries, CRT ~2 s peripherally, heart sonds dual with no added sounds or murmurs, no peripheral oedema, JVP not elevated.",
+        "disability": "GCS 15/15, pupils equal and reactive, no focal neurol deficit on brief screening, no neck stiffness, appears cognitively intact and engaging appropriately.",
+        "exposure_abdomen": "Afebrile to touch with mild flushing, no rashes or petechiae, no cellulitis, abdominal soft and non-tender with no organomegaly, lower limbs without asymmetry, no calf tenderness or swelling, no sacral oedema.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "138/82",
+        "respiratory_rate": "22",
+        "temperature": "37.8",
+        "oxygen_saturation": "93% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (portable, 14/02/26): Patchy R lower zone consolidation, no pleural effusion, no PTX, cardiac silhouette N.",
+          "Further imaging not currently requested; consider repeat CXR in 6/52 post-discharge as OPD."
+        ],
+        "ecg": "ECG (14/02/26): SR ~90 pm, N axis, no acute ischaemic changes, no significant arrhythmia.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "122 mg/L.",
+          "urea_and_electrolytes": "Urea 5.6–6.1 mmol/L, creatinine 78 micromol/L, sodium 137 mmol/L, potassium 4.2 mmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pO2 8.1 kPa, pCO2 4.7 kPa, pH 7.42, lactate 1.9 mmol/L, consistent with mild type 1 resp failure improving on O2.",
+          "pending_tests": "Test Results",
+          "coagulation_profile_14_02_26": "Unremarkable.",
+          "microbiology": "Sputum sample and blood cultures to be sent on ward (pending)."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "CAP (right lower lobe) with sepsis without shock on background of COPD/asthma overlap and mild type 1 resp failure."
+    ]
+  }
+}

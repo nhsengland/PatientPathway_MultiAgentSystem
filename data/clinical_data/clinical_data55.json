@@ -1,0 +1,153 @@
+{
+  "case_id": "b8f0394d-4f08-4400-bdae-0ac1f99bd2b7",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Joseph Simon Burrows",
+        "role": "SpR in Acute General Medicine"
+      },
+      "triage_nurse": {
+        "name": "Nurse Lynda Helen Chowdhury",
+        "role": "ED Triage Nurse",
+        "nmc_number": "15T4786U"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "bedside testing",
+        "admission_date": "2002-03-14",
+        "source": "ED (23/03/26):"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "23 years",
+      "date_of_birth": "2002-03-14",
+      "occupation": "an office-based role",
+      "marital_status": "Lives independently",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe headache with fever, photophobia and neck sstiffness for 24 hours.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe headache with fever, photophobia and neck sstiffness for 24 hours.",
+        "site": "Whole head, worse occipital and frontal.",
+        "onset": "Came on over a few hours yesterday, then became rapidly very bad.",
+        "character": "Throbbing, pressure-like, different to any previous headache.",
+        "radiation": "Does not spread to neck or jaw but neck feels very stiff.",
+        "associated_symptoms": [
+          "Marked photophobia",
+          "nausea",
+          "one episode of vomiting yesterday evening",
+          "feels dizzy on sitting up",
+          "no visual loss",
+          "no diplopia",
+          "no limb weakness",
+          "no numbness",
+          "no speech disturbance",
+          "no seizures",
+          "no confusion"
+        ],
+        "timing": "Constant since onset, worse this evening.",
+        "exacerbating_factors": [
+          "Worse with bright light",
+          "loud noise",
+          "and neck movement"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "9/10 at worst before ED, currently 8/10. No recent head trauma. No recent ear pain, sinus pain, or sore throat. No cough, no chest pain, no shortness of breath. No urinary or bowel symptoms. No recent foreign travel. No known sick contacts with meningitis or viral illness."
+      },
+      "review_of_systems": {
+        "general": "Fever, rigors, malaise. No wt loss. No night sweats prior to this illness. No earache. No sinus pain. No sore throat. No nasal discharge. No history of easy bruising or bleeding.",
+        "cardiovascular": "No chest pain. No palpitations. No syncope.",
+        "respiratory": "No cough. No sputum. No shortness of breath. No pleuritic pain.",
+        "gastrointestinal": "Nausea and one vomit yesterday. No abdominal pain. No diarrhoea. No constipation. No jaundice.",
+        "genitourinary": "No dysuria. No frequency. No haematuria. No flan pain. Last menstrual period 1 wk ago, normal. Denies pregnancy.",
+        "gynaecological": "Not stated",
+        "neurological": "Severe headache, photophobia, neck stiffness. No szs. No limb weakness. No sensory loss. No speech or swallowing difficulty. No visual loss or diplopia.",
+        "musculoskeletal": "Generalised myalgia. No jt swelling or focal limb pain.",
+        "dermatological": "No rash noticed by patient. No bruising.",
+        "endocrine": "No polyuria, polydipsia, or heat/cold intolerance.",
+        "psychiatric": "Anxious due to illness. No hallucinations. No low mood history."
+      },
+      "past_medical_history": [
+        "Mild seasonal allergic rhinitis",
+        "No previous hosp admissions",
+        "No known chronic medical conditions",
+        "No previous surgeries",
+        "Up-to-date routine childhood imm by report"
+      ],
+      "medication_history": [
+        "COCP (ethinylestradiol/levonorgestrel) once daily.",
+        "Paracetamol 1 g up to QDS PRN for pain/headache (self-administered before attendance)."
+      ],
+      "allergy_history": "Pollen (hay fever). No known drug allergies reported.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in rented flat with friends. Independent in all ADLs.",
+        "functional_status": "Lives in rented flat with friends. Independent in all ADLs. Normally fully mobile without aids. No History of falls.",
+        "occupation": "an office-based role",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks alcohol socially, approx 6–8 units/week. No binge pattern reported.",
+        "recreational_drugs": "Denies recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known FH of meningitis or immunodeficiency.",
+        "Parents alive and well with no major illnesses reported.",
+        "No known FH of early CVA, epilepsy, or clotting disorders."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Young woman, alert, looks unwell, lying still in darkened room, marked photophobia, prefers eyes closed, avoids neck movement.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetric. Trachea central. Percussion resonant throughout. Breath sounds vesicular bilaterally. No wheeze, crackles, or addedd sounds.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No guarding or rebound. No organomegaly. Bowel sounds present and normal.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "106",
+        "blood_pressure": "118/72",
+        "respiratory_rate": "20",
+        "temperature": "38.9",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Non-contrast CT head (23/03/26): No acute ICH. No mass lesion. No midline shift. No radiological evidence of ra ised ICP. Ventricles and sulci within normal limits for age.",
+          "Pending: Formal CT head radiology report confirmation in PACS."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "192 mg/L.",
+          "urea_and_electrolytes": "Urea 4.3 mmol/L, creatinine 78 µmol/L, Na and K within normal limits (per ED report).",
+          "liver_function_tests": "ALT 22 U/L, ALP 78 U/L, bilirubin 11 µmol/L.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Lactate 2.1 mmol/L, pH and base excess within normal limits.",
+          "pending_tests": "No ECG performed yet. Test Results",
+          "blood_tests_from_ed_23_03_26": "Blood tests from ED (23/03/26):",
+          "coaguulation": "Normal clotting profile (per ED report).",
+          "blood_cultures": "Two peripheral sets taken in ED before antibiotics; results pending.",
+          "scf_from_lp_23_03_26": "Cloudy appearance. WCC 1,800 cells/µL, predominantly neutrophils. CSF protein 2.2 g/L. CSF glucose 1.4 mmol/L with paired serum glucose 5.2 mmol/L. Gram stain, culture, and PCR pending.",
+          "other_microbiology": "No sputum or urine culture sent.",
+          "further_blood_tests_requested_on_admission": "Repeat FBC, U&E, LFT, CRP, clotting, and blood cultures if clinically indicated; results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute community-acquired bacterial meningitis, likely pneumococcal, with sepsis but currently haemodynamically stable and no focal neuro deficit."
+    ]
+  }
+}

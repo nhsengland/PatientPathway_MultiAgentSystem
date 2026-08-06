@@ -1,0 +1,144 @@
+{
+  "case_id": "efe16205-5a5b-408c-930b-890d60f42e62",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Iqbal Chaudhari",
+        "role": "F1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "22I7878J"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU bed B03",
+        "admission_date": "1949-03-17",
+        "source": "A&E under Acute Gen Med / Resp to AMU bed B03"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "75 years",
+      "date_of_birth": "1949-03-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home (details unclear due to confusion)",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "3–4 d prog fatigue, shortness of breath, fevers, new confusion.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "3–4 d prog fatigue, shortness of breath, fevers, new confusion.",
+        "site": "Not stated",
+        "onset": "Pt reports feeling increasingly tired over last few days, more shortness of breath on walking to bathroom, and \"hot and cold\" at home. Cough present, bringing up yellow phlegm. No chest pain. Poor appetite, drinking less than usual. Family (per ED handover) noted he became muddled o/n and not himself, prompting 999. No prev history similar episode previously.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "Pt reports feeling increasingly tired over last few days, more shortness of breath on walking to bathroom, and \"hot and cold\" at home. Cough present, bringing up yellow phlegm. No chest pain. Poor appetite, drinking less than usual. Family (per ED handover) noted he became muddled o/n and not himself, prompting 999. No prev history similar episode previously."
+        ],
+        "timing": "Not stated",
+        "exacerbating_factors": [
+          "Pt reports feeling increasingly tired over last few days, more shortness of breath on walking to bathroom, and \"hot and cold\" at home. Cough present, bringing up yellow phlegm. No chest pain. Poor appetite, drinking less than usual. Family (per ED handover) noted he became muddled o/n and not himself, prompting 999. No prev history similar episode previously."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain.",
+        "cardiovascular": "No chest pain, no palps, no syncope.",
+        "respiratory": "shortness of breath on exertion + at rest, productive cough with yellow sputum. No haemoptysis.",
+        "gastrointestinal": "No abdominal pain, no N/V, BO yesterday, no PR bleed.",
+        "genitourinary": "Passing minimal urine since ED arrival per family/ED handover, no dysuria, no loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "New confusion, nno known focal weakness, no seizures.",
+        "musculoskeletal": "Gen weakness, no new joint pain.",
+        "dermatological": "No new rash.",
+        "endocrine": "Not stated",
+        "psychiatric": "No known hallucinations, background mood unknown."
+      },
+      "past_medical_history": [
+        "HTN (~15 yrs)",
+        "T2DM (OHA, ~10 yrs)",
+        "Hyperlipidaemia",
+        "Mild COPD (ex-smoker, ~30 pack-yr)",
+        "OA knees",
+        "No known prev MI, CVA, CKD",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Amlodipine 10 mg OD",
+        "Metformin 500 mg BD with meals",
+        "Atorvastatin 20 mg ON",
+        "Salbutamol inhaler 100 mcg, 2 puffs PRN",
+        "Paracetamol 1 g QDS PRN"
+      ],
+      "allergy_history": "No known drug allergies per records and patient history (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home (exact supports unclear due to confusion)",
+        "functional_status": "Usually mobilises with some knee pain; likely independent with ADLs pre-morbid",
+        "occupation": "Not stated",
+        "smoking": "Ex-smoker, ~30 pack-yr, stopped several yrs ago",
+        "alcohol": "Alcohol: denies heavy use (per ED handover)",
+        "recreational_drugs": "No known IVDU or other recreational drugs",
+        "travel_and_admissions": "No recent foreign travel reported"
+      },
+      "family_history": [
+        "No known strong FH of IHD, CVA, DM or malignancy, pt unsure."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly male, drowsy but rousable, appears unwell, toxic, mildly confused (oriented to person only), speaking in short sentences.",
+        "airway": "Not stated",
+        "breathing": "Using accessory muscles mildly. Chest expansion ↓ RLL. Trachea central. Percussion dull R base. Ausc: ↓ AE R lower zone with coarse crackles; rest of fields vesicular, no wheeze.",
+        "circulation": "HS I+II, no added sounds, no murmurs. Peripheries cool, CRT ~3 s, peripheral pulses palpable but thready. No peripheral stigmata of IE.",
+        "disability": "GCS ~14 (E3 V5 M6). Confused to time/place, follows simple commands. Pupils equal, reactive. CN grossly intact. Power 4+/5 globally, symm. Tone and reflexes grossly normal. No focal deficit, no meningism.",
+        "exposure_abdomen": "Soft, non-tender, no guarding/rebound. No palpable masses, n HSM. BS present. Bladder not palpable.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "112 bpm",
+        "blood_pressure": "98/60 mmHg",
+        "respiratory_rate": "26 br/min",
+        "temperature": "38.7",
+        "oxygen_saturation": "93% on 4 L O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (portablee, ED): RLL consolidation with small parapneumonic effusion.",
+          "Further CXR/CT not yet requested."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "18.6 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "125 g/L",
+            "platelets": "310 x10^9/L"
+          },
+          "crp": "245 mg/L.",
+          "urea_and_electrolytes": "Na 131 mmol/L, K 4.8 mmol/L, Urea 11.8 mmol/L, Cr 132 µmol/L (raised for age, suggests AKI; baseline not yet confirmed).",
+          "liver_function_tests": "ALP 145 U/L, ALT/AST otherwise N, bili N.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Repeat bloods (FBC, U&E, CRP, LFT, lactate) arranged for later this morning – pending.",
+          "abg_on_4_l_o2_ed": "pH 7.36, PaCO2 4.3 kPa, PaO2 8.4 kPa, HCO3- 21 mmol/L, lactate 3.8 mmol/L.",
+          "coag": "Normal.",
+          "lactate_venous_abg": "3.5–3.8 mmol/L.",
+          "blood_cultures": "sent, results pending.",
+          "sputum_culture": "sent, pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Severe CAP (RLL) with sepsis and type 1 resp failure, complicated by hypotension and early AKI."
+    ]
+  }
+}

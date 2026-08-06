@@ -1,0 +1,151 @@
+{
+  "case_id": "318ee60c-786f-4ad1-9190-ea0926e8c896",
+  "note_subject": "Medical Clerking",
+  "note_type": "Cardiology Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Simba Chikomo",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "21D8398R"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "CCU bed A06 under cardiology (admitting cons: Dr",
+        "admission_date": "1945-03-17",
+        "source": "A&E on 24/01/2026 at 00:15 to CCU bed A06 under cardiology (admitting cons: Dr"
+      }
+    },
+    "patient_information": {
+      "name": "Rayman Mandal. 79",
+      "sex": "Male",
+      "age": "79 years",
+      "date_of_birth": "1945-03-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home with spouse in own house",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Central chest pain with L arm radiation and shortness of breath.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Central chest pain with L arm radiation and shortness of breath.",
+        "site": "Central chest behind breastbone.",
+        "onset": "Sudden onset at rest about 45 minutes before arrival to hospital.",
+        "character": "Tight, heavy, pressure-like pain.",
+        "radiation": "To L arm; also felt slightly into jaw.",
+        "associated_symptoms": [
+          "shortness of breath",
+          "sweating",
+          "nausea but no vomiting",
+          "no cough or haemoptysis"
+        ],
+        "timing": "Constant since onset, initially severe then gradually easing after treatment in hospital.",
+        "exacerbating_factors": [
+          "Worse with exertion and when lying flat",
+          "not clearly affected by position changes otherwise",
+          "not reproducible by pressing on chest"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Initially 8/10 at onset; currently 3/10 dull ache."
+      },
+      "review_of_systems": {
+        "general": "No fevers, rigors, or night sweats; no recent weight loss. No recent URTI symptoms.",
+        "cardiovascular": "No palpitations now, no syncope, no orthopnoea at baseline but currently feels mildly more breathless lying flat, no PND, no known claudication.",
+        "respiratory": "Mild shortness of breath, no cough, no sputum, no wheeze, no pleuritic chest pain, no haemoptysis.",
+        "gastrointestinal": "No abdominal pain, no vomiting, no haematemesis, bowels opening normally, no melaena, no constipation or diarrhoea.",
+        "genitourinary": "Passing urine normally, no dysuria, no haematuria, no change in frequency.",
+        "gynaecological": "Not stated",
+        "neurological": "No focal weakness, no speh disturbance, no visual loss, no seizures, no new headaches.",
+        "musculoskeletal": "No recent falls or trauma, no reproducible chest wall pain, chronic bilateral knee pain from OA.",
+        "dermatological": "No new rashes or leg ulcers.",
+        "endocrine": "Known DM; no polyuria, polydipsia, or weight loss recently.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN (~15 years)",
+        "T2DM (on diet and oral agents, ~10 years)",
+        "Hyperlipidaemia",
+        "Stable angina (background exertional chest discomfort, no previous MI)",
+        "Mild COPD (ex-smoker, 20 pack-year, stoped ~10 years ago)",
+        "OA knees",
+        "No known previous cardiac interventions or major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Amlodipuine 10 mg OD",
+        "Atorvastatin 40 mg ON",
+        "Metformin 500 mg BD",
+        "Aspirin 75 mg OD (plus ED loading dose 300 mg given prior to admission)",
+        "Salbutamol inhaler 100 mcg PRN",
+        "Recent ED medications: aspirin 300 mg PO loading, clopidogrel 300 mg PO loading, SL GTN, IV morphine 5 mg, IV ondansetron 4 mg."
+      ],
+      "allergy_history": "No known drug or other allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home with spouse in own house; independent in ADLs.",
+        "functional_status": "Lives at home with spouse in own house; independent in ADLs. Mobilises dith occasional use of a stick for longer distances due to knee OA; no recent falls. Walks short distances daily but limited by knee pain and exertional chest discomfort.",
+        "occupation": "Previously worked in an office-based role; now retired.",
+        "smoking": "Ex-smoker, 20 pack-year history, stopped ~10 years ago.",
+        "alcohol": "Drinks EtOH occasionally (1–2 units/week), no binge drinking.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "Father: died in 60s from presumed MI.",
+        "Mother: ihstory of HTN and T2DM.",
+        "No known FHx of cardiomyopathy or sudden unexplained death."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly male, looks comfortable at rest, no acute doistress, speaking full sentences, oriented to person, place, and time.",
+        "airway": "AW patent, speaking clearly in full sentences, no stridor or added upper AW noises.",
+        "breathing": "Cest expansion symmetrical, mild bibasal crackles on auscultation, no wheeze, no use of accessory muscles, no tracheal deviation.",
+        "circulation": "Warm peripheries, CRT <2 s, heart sounds dual with no audible murmurs or added sounds, peripheral pulses palpable and symmetrical, JVP not elevated, no peripheral oedema.",
+        "disability": "Alert and orientated, GCS 15, pupils equal and reactive, no focal neurological deficit on brief screening.",
+        "exposure_abdomen": "Afebrile to touch, no rash or skin breakdown, abdomen soft and non-tender with no guarding or organomegaly, no palpable abdominal masses, no chest wall tenderness on palpation, no calf tenderness or asymmetrical swelling.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "92 bpm",
+        "blood_pressure": "142/86 mmHg",
+        "respiratory_rate": "18 br/min",
+        "temperature": "Not stated",
+        "oxygen_saturation": "96% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED verbal/report, reviewed): No PTX, no consolidation, no pleural effusion, normal cardiac silhouette, no radiological evidence of pulmonary oedema."
+        ],
+        "ecg": "ECG (ED, reviewed on admission): Sinus tachy wi th subtle lateral ST depression (V4–V6) and T-wave changes, no ST elevation.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Within normal liimits.",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "Not stated",
+          "urea_and_electrolytes": "Within normal limits.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Further ECGs and imaging as per cardiology plan pending. Test Results",
+          "high_sensitivity_trop_t": "68 ng/L, elevated.",
+          "coag": "Within normal limits.",
+          "random_bm": "7.8 mmol/L.",
+          "lipids": "Taken in ED, formal values pending.",
+          "serial_high_sensitivity_trop": "repeat sample at 6 hrs from symptom onset pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "NSTEMI with likely mild early LV dysfunction in a high CV risk 79-year-old male."
+    ]
+  }
+}

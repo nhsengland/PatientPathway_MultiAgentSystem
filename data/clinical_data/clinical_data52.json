@@ -1,0 +1,151 @@
+{
+  "case_id": "76d77f04-66b8-46cc-8fcf-7349cdd8faae",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Ibrahim Khan",
+        "role": "FY1 Doctor"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "32M9184U"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU bed A03 under Acute Gen Med / Resp (admitting consultant: Dr",
+        "admission_date": "2051-03-14",
+        "source": "OA"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "73 years",
+      "date_of_birth": "1951-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home (details below)",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "3–4 days of fatigue, cough, shortness of breath and fevers.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "3–4 days of fatigue, cough, shortness of breath and fevers.",
+        "site": "Not stated",
+        "onset": "Feels very tired and washed out for 3–4 days. Cough started around the same time. Brings up thick yellow phlegm.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "Feels very tired and washed out for 3–4 days.",
+          "Cough started around the same time. Brings up thick yellow phlegm.",
+          "shortness of breath on walking a few metres. Worse on stairs.",
+          "Feels hot and sweaty at home. No measured temperatures.",
+          "New sharp pain on right side of chest with deep breaths and coughing.",
+          "No central chest tightness or pressure.",
+          "No palpitations.",
+          "No confusion or drowsiness noted by self.",
+          "No vomiting or diarrhoea.",
+          "No urinary symptoms."
+        ],
+        "timing": "shortness of breath on walking a few metres. Worse on stairs.",
+        "exacerbating_factors": [
+          "Cough started around the same time. Brings up thick yellow phlegm.",
+          "shortness of breath on walking a few metres. Worse on stairs."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Onggoing fatigue, subjective fevers, no wt loss, no night sweats reported before this illness. No sore throat, no ear pain, no sinus pain.",
+        "cardiovascular": "No central chest pain, no orthopnoea, no PND, no palpitations, no syncope.",
+        "respiratory": "Productive cough with yellow sputum, pleuritic R-sided chest pain, exertional shortness of breath, no haemoptysis, no wheeze reported.",
+        "gastrointestinal": "No abdominal pain, no nausea or vomiting, normal bowel habit, no PR bleeding, no melaena.",
+        "genitourinary": "No dysuria, no frequency, no haematuria, no loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No new weakness, no facial asymmetry, no speech disturbance, no seizures, no visual loss.",
+        "musculoskeletal": "Background knee pain from OA, no new joint swelling, no calf pain.",
+        "dermatological": "No new rashes, no ulcers.",
+        "endocrine": "Not stated",
+        "psychiatric": "Mood stable, no hallucinations, no suicidal ideation."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (~10 years)",
+        "Hyperlipidaemia",
+        "Mild COPD (ex-smoker, 30 pack-year, quit 8 years ago)",
+        "Previous NSTEMI 2018 treated medically",
+        "OA of knees"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON",
+        "Metformin 500 mg BD",
+        "Salbutamol inhaler 100 mcg, 2 puffs PRN",
+        "Aspirin 75 mg OD"
+      ],
+      "allergy_history": "No kmown drug allergies reported.",
+      "personal_and_social_history": {
+        "living_situation": "Live in own home. Independent with personal care.",
+        "functional_status": "Live in own home. Independent with personal care. Mobilises with some difficulty due to knee OA. No walking aids reported.",
+        "occupation": "Previously worked in manual labour (now retired).",
+        "smoking": "Ex-smoker. 30 pack-year history. Stopped 8 years ago.",
+        "alcohol": "Drinks alcohol occasionally, within recommended limits by report.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known familial premature IHD. No known familial DM or CVA. No known familial cancers reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly male, flushed, looks unwell but not toxic. Mild resp distress at rest. Speaking in full sentences.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion reduced on R base. Trachea central. No chest wall deformityy. Percussion dull over R lower zone. Tactile vocal fremitus increased at R base. Auscultation: Reduced air entry with coarse crackles and bronchial breathing over R lower zone. No wheeze. No added sounds over L lung.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No guarding or rebound. No palpablwe masses. No organomegaly felt. Bowel sounds present and normal.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "104 bpm",
+        "blood_pressure": "100/64 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "38.2",
+        "oxygen_saturation": "93% on 2 L/min O2 via nasal canula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (portable, 28/04/26): RLL consolidation. No pleural effusion. No PTX. CM silhouette WNL.",
+          "Pending: Formal radiology report of CXR."
+        ],
+        "ecg": "ECG (ED): Sinus tachy, no acute ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "18.5 x10^9/L",
+            "neutrophils": "15.2 x10^9/L",
+            "haemoglobin": "129 g/L",
+            "platelets": "380 x10^9/L"
+          },
+          "crp": "228 mg/L.",
+          "urea_and_electrolytes": "Na 133 mmol/L, K 4.4 mmol/L, urea 9.6 mmol/L, creatinine 112 µmol/L (baseline ~95 µmol/L).",
+          "liver_function_tests": "Within normal limits on AMU review (ED noted mild ALT 56 U/L, otherwise normal).",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "2.6 mmol/L.",
+          "pending_tests": "Test Results",
+          "coagulation": "Normal.",
+          "blood_cultures": "Taken in ED, results pending.",
+          "sputum_culture": "Sent, results pending.",
+          "viral_pcr_np_swab": "Sent, results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Sepsis secondary to RLL community-acquired pneumonia (CURB-65 = 2) with mild pre-renal AKI and type 1 resp failure."
+    ]
+  }
+}

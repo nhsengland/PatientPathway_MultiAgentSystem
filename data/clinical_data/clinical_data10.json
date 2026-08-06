@@ -1,0 +1,138 @@
+{
+  "case_id": "296b5130-67cd-4327-8910-2edfe6e16877",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Glory Ademola",
+        "role": "Foundation Trainee (Gen Surg SHO)"
+      },
+      "triage_nurse": {
+        "name": "Nurse Clarence Basil Tucker",
+        "role": "ED Triage Nurse",
+        "nmc_number": "47T8198N"
+      },
+      "admission_information": {
+        "admitted_under": "Gen Surg (cojsultant: Dr Jacob Stanley Carter) to SAU bed C07 on 27/03/2026 as an emergency admission from A&E",
+        "admission_location": "SAU bed C07 on 27/03/2026 as an emergency admission from A&E",
+        "admission_date": "2089-03-14",
+        "source": "A&E"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "35 years",
+      "date_of_birth": "1989-03-14",
+      "occupation": "an odffice-based role (details not fully explored)",
+      "marital_status": "Lives independently in own home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "24-hr history of worsening R lower abdominal pain with nausea and reduced appetite.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "24-hr history of worsening R lower abdominal pain with nausea and reduced appetite.",
+        "site": "Pain started central then moved to RIF.",
+        "onset": "Began yesterday afternoon. Gradual onset then worsened overnight.",
+        "character": "Described as constant, sharp, and aching.",
+        "radiation": "No radiation to back, groin, or shoulder.",
+        "associated_symptoms": [
+          "Nausea",
+          "reduced appetite",
+          "feeling generally unwell. No vomiting. No diarrhoea. No constipation. No urinary burning or frequency. No PV discharge or bleeding"
+        ],
+        "timing": "Constant since onset, worse with movement and cough ing.",
+        "exacerbating_factors": [
+          "Worse on movement",
+          "coughing",
+          "lying on right side. Improved slightly with keeping still and simple painkillers"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Currently 5/10. Peak 8/10 before analgesia."
+      },
+      "review_of_systems": {
+        "general": "No fevers or rigors reported. No night sweats. No recent weight loss. No easy bruising. No bleeding tendency.",
+        "cardiovascular": "No chest pain. No palpitations. No exertional shortness of breath. No syncope.",
+        "respiratory": "No cough. No sputum. No shortness of breath. No pleuritic pain.",
+        "gastrointestinal": "Right lower abdominalpain as above. Mild nausea. No vomiting. No haematemesis. No melaena. No PR bleeding. Last opened bowels yesterday, normal.",
+        "genitourinary": "No dysuria. No haematuria. No flank pain. No urinary frequency or urgency.",
+        "gynaecological": "Regular menses. Last menstrual period 2 weeks ago. No abnormal PV bleeding. No discharge. No pelvic pain different from current episode.",
+        "neurological": "No headaches. No visual disturbance. No focal weakness. No sensory change.",
+        "musculoskeletal": "No joint pain. No recent trauma.",
+        "dermatological": "No arshes. No wounds.",
+        "endocrine": "No heat or cold intolerance. No polyuria or polydipsia.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Mild intermittent asthma.",
+        "Previous UTI (treated, 2023).",
+        "No previous abdominal surgery.",
+        "No known CVD."
+      ],
+      "medication_history": [
+        "COCP one tablet once daily.",
+        "Paracetamol 1 g up to four times daily PRN pain."
+      ],
+      "allergy_history": "Macrolides (rash).",
+      "personal_and_social_history": {
+        "living_situation": "Lives independently in own home. No carers.",
+        "functional_status": "Lives independently in own home. No carers. Fully independent with all ADLs. Walks regularly, no baseline mobility issues. No recent long-haul travel.",
+        "occupation": "an odffice-based role (details not fully explored)",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks alcohol socially only, within recommended limits.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "Walks regularly, no baseline mobility issues. No recent long-haul travel."
+      },
+      "family_history": [
+        "No known FHx of IBD, bowel Ca, or gynae malignancy. No known clotting disorders."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, conversing normally. Loks uncomfortable but not distressed. Appears well hydrated. No pallor or jaundice on inspection.",
+        "airway": "Not stated",
+        "breathing": "Comfortable at rest. Chest expansion equal. Trachea central. Vesicular breath sounds bilaterally. No wheeze, crackles, or added sounds.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-distended. Localised tenderness in RIF. Mild guarding in RIF. No rebound tenderness. No generalised peritonism. No palpable masses. No organomegaly. Bowel sounds present and normal. No hernias seen on inspection or palpation.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102",
+        "blood_pressure": "128/78",
+        "respiratory_rate": "18",
+        "temperature": "37.6",
+        "oxygen_saturation": "98% RA"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT abdominal/pelvis: Inflamed, non-perforated retrocaecal appendix, diameter 9 mm, peri-appendiceal fat stranding. No abscess. No free intraperitoneal air. No other acute intra-abdominal pathology. No pending imaging."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "12.8 x10^9/L",
+            "haemoglobin": "131 g/L",
+            "platelets": "320 x10^9/L"
+          },
+          "crp": "78 mg/L.",
+          "urea_and_electrolytes": "Within normal limits.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Clear urine. Nitrites negative. Leukocytes negative. Blood negative.",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Test Results",
+          "coagulation": "INR 1.0, APTT within range.",
+          "serum_preg_test": "Negative.",
+          "group_and_save": "Sample on file."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute uncomplicated appendicitis confirmed on CT, in a haemodynamically stable 35-year-old F. Planned emergency lap appendicectomy."
+    ]
+  }
+}

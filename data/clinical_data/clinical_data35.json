@@ -1,0 +1,147 @@
+{
+  "case_id": "05859490-e259-4d9a-bf30-4a873264c091",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Anushka Paswan",
+        "role": "SpR in Acute Medicine"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "75P7570Q"
+      },
+      "admission_information": {
+        "admitted_under": "Acute Gen Med / Geriatric Med to AMU bed A05 on 08/02/26 via A&E",
+        "admission_location": "AMU bed A05 on 08/02/26 via A&E",
+        "admission_date": "2052-04-17",
+        "source": "A&E"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "73 years",
+      "date_of_birth": "1952-04-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home, reported to be independent in basic ADLs, needs occasional prompting with meds and appointments due to memory issues",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "24 hrs of acute confusion and agitation.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "24 hrs of acute confusion and agitation.",
+        "site": "Not stated",
+        "onset": "History obtained from daughter by phone as pt confused. Daughter reports that yesterday am pt seemed more muddled than usual, repeating questions and misplacing objetcs more than baseline. Over the day she became increasingly restless, pacing around the house, talking to people who were not there and appearing frightened at times. She was awake moost of last night, trying to leave the house and insisting there were strangers in the living room. No reported headache, visual loss, limb weakness, speech slurring, collapse, or LOC. No recent falls or head injury. She has been going to the toilet more frequehntly than usual for the last 1–2 days, passing small amounts of urine with some lower abdominal discomfort when asked. No frank haematuria reported. No vomiting or diarrhoea. Appetite reduced and fluid intake less than usual today. No known recent illness contacts or travel.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History obtained from daughter by phone as pt confused.",
+          "Daughter reports that yesterday am pt seemed more muddled than usual, repeating questions and misplacing objetcs more than baseline. Over the day she became increasingly restless, pacing around the house, talking to people who were not there and appearing frightened at times. She was awake moost of last night, trying to leave the house and insisting there were strangers in the living room. No reported headache, visual loss, limb weakness, speech slurring, collapse, or LOC. No recent falls or head injury. She has been going to the toilet more frequehntly than usual for the last 1–2 days, passing small amounts of urine with some lower abdominal discomfort when asked. No frank haematuria reported. No vomiting or diarrhoea. Appetite reduced and fluid intake less than usual today. No known recent illness contacts or travel."
+        ],
+        "timing": "Daughter reports that yesterday am pt seemed more muddled than usual, repeating questions and misplacing objetcs more than baseline. Over the day she became increasingly restless, pacing around the house, talking to people who were not there and appearing frightened at times. She was awake moost of last night, trying to leave the house and insisting there were strangers in the living room. No reported headache, visual loss, limb weakness, speech slurring, collapse, or LOC. No recent falls or head injury. She has been going to the toilet more frequehntly than usual for the last 1–2 days, passing small amounts of urine with some lower abdominal discomfort when asked. No frank haematuria reported. No vomiting or diarrhoea. Appetite reduced and fluid intake less than usual today. No known recent illness contacts or travel.",
+        "exacerbating_factors": [],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No unintentional wt loss reported. Daughter unsure baout fevers at home; notes pt felt slightly warm this evening. No recent ear pain, sinus pain, or sore throat.",
+        "cardiovascular": "No chest pain, palpitations, orthopnoea, or PND reported.",
+        "respiratory": "No cough, sputum, shortness of breath, or pleuritic chest pain.",
+        "gastrointestinal": "No N, V, D, constipation, melaena, or haematemesis.",
+        "genitourinary": "New urinary frequency and dysuria over 1–2 days. No flank pain, rigors, or urinary incontinence reported.",
+        "gynaecological": "Not stated",
+        "neurological": "No focal weakness, numbness, facial droop, speech disturbance, or seizures reported. No recent head trauma.",
+        "musculoskeletal": "Background knee pain from OA; no new joingt swelling or trauma.",
+        "dermatological": "No new rashes or skin breaks reported.",
+        "endocrine": "Known T2DM; no polyuria or polydipsia beyond current urinary symptoms.",
+        "psychiatric": "No known History of psychosis or major depression. Baseline mild forgetfulness only."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (diet and oral agents)",
+        "Hyperlipidaemia",
+        "Osteoporosis",
+        "OOA of knees",
+        "Mild cognitive impairment (diagnosed ~2 years ago)",
+        "Recurrent UTIs",
+        "Former smoker (20 pack-years, quit ~15 years ago)",
+        "No known major surgeries reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Amlodipine 5 mg OD",
+        "Simvastatin 20 mg ON",
+        "Metformin 500 mg BD",
+        "Aspirin 75 mg OD",
+        "Alendronic acid 70 mg once weeklh",
+        "Calcium/Vitamin D supplement BD"
+      ],
+      "allergy_history": "No known drug allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, reported to be independent in basic ADLs, needs occasional prompting with meds and appointments due to memory issues.",
+        "functional_status": "Lives at home, reported to be independent in basic ADLs, needs occasional prompting with meds and appointments due to memory issues. Mobilises with a stick outdoors; indoors usually unaided but slow due to knee OA.",
+        "occupation": "Retired, previously office-based work.",
+        "smoking": "Ex-smoker, stopped 15 years ago.",
+        "alcohol": "No current EtOH juse reported; previously social drinker.",
+        "recreational_drugs": "No illicit drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known FH of premature CVD reported.",
+        "No known FH of dementia, CVA, or epilepsy.",
+        "No known FH of cancers reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly female in bed, drowsy but rousable, intermittently agitated, talking to self, appears mildly dehydrated, no obviousdistress.",
+        "airway": "AW patent, speaking in short rambling sentences, no stridor, no oral trauma.",
+        "breathing": "Chest expansion symmetrical, vesicular breath sounds bilaterally, no added sounds, no use of accessory muscles.",
+        "circulation": "Peripheries warm, CRT <2 s, HS I+II only, no murmurs, no peripheral oedema, JVP not elevated.",
+        "disability": "GCS 14 (E4 V4 M6), oriented to person only, disoriented to time and place, visual mispeerceptions reported, pupils equal and reactive, CN II–XII grossly intact, tone normal,power 5/5 in all limbs, sensation to light touch intact in all limbs, coordination intact on finger–nose and heel–shin as far as cooperation allows, reflexes symmetrical, plantar responses flexor bilaterally, no meningism.",
+        "exposure_abdomen": "Abdomen soft, non-tender, no suprapubic or flank tenderness on palpation, no organomegaly, bowel sounds present; no spinal tenderness; skin intact with no rash or pressure areas noted; peripheral pulses palpable.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "146/82",
+        "respiratory_rate": "18",
+        "temperature": "37.6",
+        "oxygen_saturation": "97% on air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT head (non-contrast, 09/02/26): Age-related cerebral atrophy and chronic SVD. No acute ICH, infarct, or mass effect."
+        ],
+        "ecg": "ECG (ED): Sinus tachycwardia ~102 bpm, no acute ischaemic changes.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.2 x10^9/L",
+            "neutrophils": "11.8 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "78 mg/L.",
+          "urea_and_electrolytes": "Cr 112 µmol/L (baseline ~85 µmol/L from GP records), urea 9.8 mmol/L, electrolytes otherwise within normal limits.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Normal A–B status, lactate 1.4 mmol/L, glucose 6.5 mmol/L.",
+          "pending_tests": "Test Results",
+          "further_imaging": "None requested at present.",
+          "urinalysis_ed": "Positive nitrites,+3 leukocytes, trace blood, moderate protein, cloudy and malodorous urine.",
+          "urine_mcs": "Sample sent from ED, C&S pending.",
+          "blood_cultures": "Sent in ED, results pending.",
+          "repeat_fbc_u_e_crp": "Ordered for later today – results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Hyperactive delirium secondary to UTI with pre-renal AKI from dehydration, on background mild cognitive impairment. No current red flags for meningitis, sepsis with shock, or acute stroke."
+    ]
+  }
+}

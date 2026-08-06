@@ -1,0 +1,153 @@
+{
+  "case_id": "7fb74e53-d2f9-4fd3-b76f-025a92cebb6b",
+  "note_subject": "Medical Clerking",
+  "note_type": "Cardiology Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Alison Geraldine Reynolds",
+        "role": "Cardiology SpR"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "85J7618I"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "CCU bed B04",
+        "admission_date": "2044-03-18",
+        "source": "A&E on 02/05/2026 under Cardiology (admitting cons: Dr"
+      }
+    },
+    "patient_information": {
+      "name": "Samuel Efnest Heath. 80",
+      "sex": "Male",
+      "age": "80 years",
+      "date_of_birth": "1944-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own home (ground-floor flat)",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Central chest pain with raised troponin.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Central chest pain with raised troponin.",
+        "site": "Central chest, behind breastbone.",
+        "onset": "Started suddenly about 45 minutes before arrival to ED today.",
+        "character": "Tight, heavy, pressure-like pain.",
+        "radiation": "Initially went into L arm and jaw; now only central.",
+        "associated_symptoms": [
+          "Felt shortness of breath and nauseated. No vomiting. No palpitations. No blackout. No history of bleeding or PUD"
+        ],
+        "timing": "Constant since onset, now easing but still present (currently about 3/10).",
+        "exacerbating_factors": [
+          "Worse on walking or moving around. Not affected by breathing or position"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Peak 8/10 at onset. Now about 3/10."
+      },
+      "review_of_systems": {
+        "general": "No fever. No night sweats. No weight loss. No easy bruising. No prolonged bleeding.",
+        "cardiovascular": "No orthopnoea. No PND. No ankle swelling. No previous MI or CCF. No history of anticoagulant use.",
+        "respiratory": "No cough. No sputum. No wheeze. No haemoptysis.",
+        "gastrointestinal": "No abdominal pain. No vomiting. No haematemesis. No melaena. No change in bowel habit. No history of PUD.",
+        "genitourinary": "No dysuria. No haematuria. No urinary retentio n.",
+        "gynaecological": "Not stated",
+        "neurological": "No focal weakness. No speech disturbance. No visual loss. No seizures.",
+        "musculoskeletal": "No chest wall trauma. No new joint pain.",
+        "dermatological": "Not stated",
+        "endocrine": "Known T2DM. No polyuria or polydipsia beyond usual.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (diet and oral medication controlled)",
+        "Hyperlipidaemia",
+        "Stable anginaa diagnosed 5 years ago",
+        "Mild CKD stage 2",
+        "No known previous MI",
+        "No known stroke or TIA",
+        "No history of peptic ulcer disease",
+        "No previous major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Bisoprolol 5 mg OD.",
+        "Atorvastatin 40 mg ON (to be changed as below).",
+        "Aspirin 75 mg OD.",
+        "Metformin 500 mg BD.",
+        "GTN spray 400 micrograms SL PRN for chest pain.",
+        "Aspirin 300 mg stat already given in ED.",
+        "Clopidogrel 300 mg stat already given in ED.",
+        "Morphine 5 mg IV and ondansetron IV already given in ED.",
+        "GTN spray already used in ED."
+      ],
+      "allergy_history": "No known drug allergies. No known contrast allergy.",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in a ground-floor flat.",
+        "functional_status": "Independent with all ADLs. Walks unaided but slower on hills; limited by stable angina on heavy exertion. Drives short distances.",
+        "occupation": "Not stated",
+        "smoking": "Ex-smoker; 40 pack-year history; quit 10 years ago.",
+        "alcohol": "Drinks approximately 4–6 units of alcohol per week.",
+        "recreational_drugs": "No illicit drug use.",
+        "travel_and_admissions": "No recentforeign travel."
+      },
+      "family_history": [
+        "Father died of MI in his 60s.",
+        "Mother had HTN and CVA in her 70s.",
+        "No known familial hypercholesterolaemia.",
+        "No kbnown premature sudden cardiac death in first-degree relatives."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly man. Alert and oriented. Mildly anxious. Speaking full sentences. No resp distress. Comfortable at rest on trolley.",
+        "airway": "Not stated",
+        "breathing": "Trachea central. Chest expansion equal. No chest wall tenderness. Percussion note resonant throughout. Breath sounds vesicular bilaterally. No crackles. No wheez. No pleural rub.",
+        "circulation": "Not stated",
+        "disability": "GCS 15. CN grossly intact. Normal facial symmetry. No dysarthria. Power 5/5 in all limbs. Sensation to light touch intact. Normal coordination on finger–nose testing. No focal neuro deficit.",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No epigastric tenderness. No organomegaly. No masses. Bowel sounds present. No palpable AAA. No abdominal bruising.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "92",
+        "blood_pressure": "146/84",
+        "respiratory_rate": "18",
+        "temperature": "36.7",
+        "oxygen_saturation": "96% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Chest X-ray: clear lung fields. Normal heart size. No effusion. No pneumothorax."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "9.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "132 g/L",
+            "platelets": "245 x10^9/L"
+          },
+          "crp": "sample sent; result pending.",
+          "urea_and_electrolytes": "creatinine 104 µmol/L, urea 7.1 mmol/L, eGFR ~58–60 mL/min/1.73m², electrolytes within normal limits.",
+          "liver_function_tests": "sample sent; full results pending.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "lactate 2.4 mol/L, pH, bicarbonate and electrolytes within normal limits.",
+          "pending_tests": "Not stated",
+          "12_lead_ecg_in_ed": "sinus tachycardia. No ST elevation. No new ST depression or T-wave inversion.",
+          "coronary_angio": "requested as urgent inpatient procedure within 24–48 hours; not yet performed.",
+          "high_sensitivity_trop_t": "78 ng/L.",
+          "coag": "INR 1.0, APTT within range.",
+          "lipid_profile": "sample sent; result pending.",
+          "hba1c": "sample sent; result pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Intermediate-risk NSTEMI on background of HTN, T2DM, hyperkipidaemia and CKD stage 2."
+    ]
+  }
+}

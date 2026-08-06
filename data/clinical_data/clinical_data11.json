@@ -1,0 +1,151 @@
+{
+  "case_id": "e34bd3d2-2f75-4de8-8fa8-2d5ecb8b3b27",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Mary Elizabeth Turner",
+        "role": "Med SHO"
+      },
+      "triage_nurse": {
+        "name": "Nurse Kathryn Susan Todd",
+        "role": "ED Triage Nurse",
+        "nmc_number": "04B8665J"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2026-01-22",
+        "source": "A&E on 22/01/2026 at 11:00"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "65 years",
+      "date_of_birth": "2026-01-22",
+      "occupation": "Not stated",
+      "marital_status": "Lives independently",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath with productive cough and low-grade fever for 3/7, worsening over the last 12 hours, leading to emergency admission via A&E.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath with productive cough and low-grade fever for 3/7, worsening over the last 12 hours, leading to emergency admission via A&E.",
+        "site": "Not stated",
+        "onset": "3/7 history of feeling generally unwell with increasing breathlessness and cough. Cough initially dry, now productive of green phlegm for 3/7. Appetite slightly reduced over last 2/7; drinking less than usual.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "3/7 history of feeling generally unwell with increasing breathlessness and cough.",
+          "Cough initially dry, now productive of green phlegm for 3/7.",
+          "Breathlessness worse on exertion; now gets shortness of breath on minimal exertion (e.g. walking to bathrom) but comfortable at rest if sitting upright.",
+          "Reports feeling feverish with sweats and chills but has not measured temperature at home.",
+          "No chest pain, no pleuritic pain, no haemoptysis.",
+          "No wheeze noticed by patient until today when she felt \"tight chested\" before neb in ED.",
+          "No confusion, dizziness, syncope or pal pitations.",
+          "No nausea, vomiting, abdominal pain or urinary symptoms.",
+          "Appetite slightly reduced over last 2/7; drinking less than usual."
+        ],
+        "timing": "Cough initially dry, now productive of green phlegm for 3/7. Breathlessness worse on exertion; now gets shortness of breath on minimal exertion (e.g. walking to bathrom) but comfortable at rest if sitting upright. No wheeze noticed by patient until today when she felt \"tight chested\" before neb in ED.",
+        "exacerbating_factors": [
+          "3/7 history of feeling generally unwell with increasing breathlessness and cough.",
+          "Cough initially dry, now productive of green phlegm for 3/7.",
+          "Breathlessness worse on exertion; now gets shortness of breath on minimal exertion (e.g. walking to bathrom) but comfortable at rest if sitting upright."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Mild sore throat at onset now resolved. No ear pain, no sinus pain.",
+        "cardiovascular": "Denies chest pain, palpitations, syncope, ankle swelling, claudication.",
+        "respiratory": "shortness of breath on exertion, productive green sputum. Denies haemoptysis, pleuritic chest pain, orthopnoea, PND.",
+        "gastrointestinal": "Mild ↓ appetite. No N/V/D, constipation, abdominal pain, melaena or PR bleeding.",
+        "genitourinary": "No dysuria, frequency, haematuria, flank pain or incontinence.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, visual disturbance, focal weakness, sensory cha nge, seizures or confusion.",
+        "musculoskeletal": "Chronic bilateral kne pain from OA, unchanged. No new joint pain or swelling.",
+        "dermatological": "No new rashes, ulcers or skin breaks.",
+        "endocrine": "No polyuria, polydipsia, heat/cold intolerance or weight change.",
+        "psychiatric": "Mood stable. No anxiety beyond situational, no low mood or suicidal ideation."
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hyperlipidaemia",
+        "Mild COPD GOLD stage 1, ex-smoker",
+        "GORD",
+        "OA of knees",
+        "Seasonal allergic rhinitis",
+        "No known IHD, stroke, DM or CKD",
+        "No major previous surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Simvastatin 20 mg ON",
+        "Salbutamol inhaler 100 mcg 2 puffs PRN up to 4-hourly",
+        "Paracetamol 1 g up to QDS PRN pain",
+        "Omeprazole 20 mg OD"
+      ],
+      "allergy_history": "Sulfohamides – documented allergy (reaction type not clearly recalled by pt). No known penicillin allergy.",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in own home; independent with all ADLs.",
+        "functional_status": "Lives alone in own home; independent with all ADLs. Mobilises with midl difficulty due to knee OA; no walking aids indoors, occasional stick outdoors on longer walks. Has stairs at home but manages independently.",
+        "occupation": "Retired office worker.",
+        "smoking": "Ex-smoker: ~20 pack-year history, stopped ~10 years ago.",
+        "alcohol": "Alcohol: occasional wine, 1–2 u/week.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel or known TB contacts."
+      },
+      "family_history": [
+        "No known FHx of premature IHD or CVA. No known familial resp disease. No known familial DM or malignancy volunteered."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Sitting up in bed on Respiratory Ward B3, bed A04, on 2 L/min O2 via nasal cannulae, alert and orientated, speaking full sentences, appears mildly shortness of breath but not in acute distress.",
+        "airway": "Airway patent, patient talking in full sentences, no stridor, no audible upper airway obstruction.",
+        "breathing": "RR ~22–24/min, mild use of accessory muscles, trachea central, chest expansion reduced at R base, tactile vocal fremitus increased over R lower zone, percussion dull over R lower zone, coarse crackles and bronchial breath sounds at R base with mild exp wheeze bilat, no pleural rub, no cyanosis or clubbing, CRT <2 s peripherally.",
+        "circulation": "Peripheral pulses palpable and regular, JVP not elevated, heartsounds dual, normal S1/S2, no added sounds or murmurs, no peripheral oedema, calves soft and non-tender with no asymmetry or signs of DVT, warm peripheries.",
+        "disability": "GCS 15, A&O x3, pupils equall and reactive, no foca neurological deficit on brief screen, moves all four limbs spontaneously, no asterixis, no confusion or agitation.",
+        "exposure_abdomen": "Afebrile to touch, no obvious rash or petechiae, no peripheral stigmata of endocarditis, abdomen soft and non-tender with no organomegaly, no suprapubic or CVA tenderness, no sacral oedema, skin intact over pressure areas.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "100",
+        "blood_pressure": "128/76",
+        "respiratory_rate": "22",
+        "temperature": "37.7",
+        "oxygen_saturation": "95% on 2 L/min O2 via nasal cannulae"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED, 22/01/26): R lower zone patchy consolidation consistent with R basal pneumonia. No pleural effusion, no PTX, cardiomediastinal silhouette WNL."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "124 mg/L.",
+          "urea_and_electrolytes": "U rea 5.4 mmol/L, creat 78 µmol/L, eGFR >60 mL/min/1.73 m², Na+ and K+ WNL.",
+          "liver_function_tests": "WNL.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.46, pCO2 4.2 kPa, pO2 7.8 kPa, HCO3- 24 mmol/L, lactate 1.5 mmol/L – mild resp alkalosis, no lactic acidosis.",
+          "pending_tests": "Not stated",
+          "blood_cultures": "taken in ED – results pending. pending.",
+          "sputum_c_s": "sent – results pending. pending.",
+          "coag_screen_22_01_26": "WNL."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Community-acquired RLL pneumonia with assocated LRTI in a patient with mild COPD, currently stable on low-flow O2. Differentials (less likely): infective COPD exacerbation without consolidation, early HF (no clinical evidence)."
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "case_id": "32cc4de7-656f-4e1e-9050-075a6ddc2c8e",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Orthopaedics Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Darren Christopher Burns",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "18D7637A"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2041-02-17",
+        "source": "fascia iliaca NB in ED"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "83 years",
+      "date_of_birth": "1941-02-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives alone in own home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe L hip pain and inability to WB after fall at home.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe L hip pain and inability to WB after fall at home.",
+        "site": "L hip and groin.",
+        "onset": "Sudden at time of fall earlier today.",
+        "character": "Not stated",
+        "radiation": "Does not spread down leg or to back.",
+        "associated_symptoms": [
+          "Unable to stand or walk since. No numbness. No bowel r bladder symptoms"
+        ],
+        "timing": "Constant since fall. Worse with any movement.",
+        "exacerbating_factors": [
+          "Movement of L leg. Attempting to sit up or roll"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "At worst 9/10 at scene. Currently 4/10 at rest after analgesia following fascia iliaca NB in ED."
+      },
+      "review_of_systems": {
+        "general": "Denies fevers, rigors, night sweats, or unintentional weight loss.",
+        "cardiovascular": "Denies chest pain, palpitations, ort hopnoea, PND, or ankle swelling above baseline.",
+        "respiratory": "Denies shortness of breath, cough, sputum, wheeze, or haemoptysis.",
+        "gastrointestinal": "Deniesabdominal pain, nausea, vomiting, diarrhoea, or PR bleeding.",
+        "genitourinary": "Denies dysuria, haematuria, or flank pain. Chronic LUTS known from BPH, unchanged.",
+        "gynaecological": "Not stated",
+        "neurological": "Denies headache, visual loss, new weakness, speech disturbance, facial droop, or seizures.",
+        "musculoskeletal": "Left hip pain as above. No other joint pain beyond chronic OA.",
+        "dermatological": "Not stated",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "Hypercholesterolaemia",
+        "IHD with stable angina",
+        "Mild CKD Stage 3a",
+        "BPH",
+        "OA of knees and hips",
+        "Previous TIA 2018",
+        "Age-related macular devgeneration dry type"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg OD.",
+        "Ramipril 5 mg OD.",
+        "Atorvastatin 20 mg ON.",
+        "Aspirin 75 mg OD.",
+        "Paracetamol 1 g up to QDS PRN for pain.",
+        "Tamsulosin 400 mcg OD."
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in ground floor house.",
+        "functional_status": "Independent with personal care and domestic tasks at baseline. Uses single stick outdoors. Mobilises unaided indoors. Previously active with short daily walks, limited by OA.",
+        "occupation": "Not stated",
+        "smoking": "Ex-smoker. Stopped >20 years ago.",
+        "alcohol": "Drinks small amuonts of alcohol socially, reports 4–6 units per week.",
+        "recreational_drugs": "No illicit drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No knownFH of hip fractures. No known inherited cardiac disease. Parents had HTN in older age."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly male. Lying supine on trolley. Comfortable at rest. In pain with movement. Alert and cooperative. GCS 15/25. Oriented to person, place, time, and situation.",
+        "airway": "Patent. Speech normal.",
+        "breathing": "Chesft moves symmetrically. No use of accessory muscles. Percussion note resonant throughout. Breath sounds vesicular bilaterally. No wheeze, crackles, or rhonchi.",
+        "circulation": "Pulse regular. Peripheral perfusion good. Heart sounds I and II normal. No added sounds or murmurs. No sacral or significant peripheral oedema. JVP not elevated.",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No guarding or rebound. No palpable masses. Bowel sounds present. No hepatosplenomegaly. No suprapubic distension or tenderness. MSK (left hip and lower limb): Left leg held shortened and externally rotated. Marked tenderness over left hip and groin to light palpation. Active movement at hip severely limited by pain. Passive movement of hip markedly painful. Knee and ankle range of movement preserved but limited by hip pain. Unable to SLR. Unable to WB on left leg. MSK (other limbs): Right lower limb normal alignment and full range of movement. Upper limbs normal with full range of movement and no focal tenderness. Neurovascular (left lower limb): Dorsalis pedis and posterior tibial pulses palpable. Capillary refill <2 seconds in toes. Limb warm. Power at ankle dorsiflexion and plantarflexion intact against resistance. Toe movements intact. Sensation to liht touch intact over foot and lower leg, including dorsal and plantar aaspects. Neurovascular (right lower limb): Pulses palpable. Normal power and sensation.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "84",
+        "blood_pressure": "156/88",
+        "respiratory_rate": "16",
+        "temperature": "35.6",
+        "oxygen_saturation": "Not stated"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Pre-o CXR: pending."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Not stated",
+            "neutrophils": "Not stated",
+            "haemoglobin": "125 g/L",
+            "platelets": "260 x10^9/L"
+          },
+          "crp": "Not stated",
+          "urea_and_electrolytes": "Na 138 mmol/L, K 4.3–4.4 mmol/L, urea 7.1–8.2 mmol/L, creatinine 88 µmol/L (consistent with known CKD 3a).",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No other blood tests pending at this time.",
+          "plain_pelvic_and_left_hip_radiographs": "Displaced intracapsular #NOF of left femoral neck. No acetabular involvement. No pelvic ring disruption.",
+          "12_lead_ecg": "pending.",
+          "coag": "INR 1.0, PT and APTT within normal limits.",
+          "g_s": "sample received by laboratory."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Closed displaced intracapsular #NOF (left) after mechanical fall, for urgent operative management (likely hemiarthroplasty). No evidence of head injury or acute cardiopulmonary decompensation."
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "case_id": "21721cf6-a1f5-4162-ad21-c80528323ec2",
+  "note_subject": "Medical Clerking",
+  "note_type": "Cardiology Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Jason Neil Warren",
+        "role": "Cardiology SpR"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "23J6054I"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "CCUbed C08 under cardiology",
+        "admission_date": "1944-03-17",
+        "source": "ED to CCUbed C08 under cardiology"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "80 years",
+      "date_of_birth": "1944-03-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home, appears independent with ADLs",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Central chest pain radiating to L arm with shortness of breath.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Central chest pain radiating to L arm with shortness of breath.",
+        "site": "Central chest, behind breastbone.",
+        "onset": "Started suddenly at rest about 1 hour before arrival to hospital.",
+        "character": "Initially crushing, now dull pressure.",
+        "radiation": "To L arm.",
+        "associated_symptoms": [
+          "shortness of breath and nausea at onset",
+          "no vomiting",
+          "no syncope",
+          "no palpitations reported prior to arrival"
+        ],
+        "timing": "Constant since onset, pain has eased but not fully settled.",
+        "exacerbating_factors": [
+          "Worse on exertion or moving around",
+          "not clearly related to breathing or position"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Initially 8/10, now 4/10 after treatment in ED."
+      },
+      "review_of_systems": {
+        "general": "No fever, no chills, no recent wt loss or night sweats. No recent URTI symptoms.",
+        "cardiovascular": "Ongoing central chest discomfort 4/10, no current palpitations, no syncope, no orthopnoea, no PND, no leg swelling reported.",
+        "respiratory": "Mild exertional shortness of breath, no pleuritic chest pain, no cough, no haemoptysis, no wheeze.",
+        "gastrointestinal": "Nausea at onset now resolved, no vomiting, no abdominal pain, no melaena, no PR bleeding.",
+        "genitourinary": "No dysuria, no haematuria, no change in urinary frequency.",
+        "gynaecological": "Not stated",
+        "neurological": "No focal weakness, no speech disturbance, no visual loss, no seizures.",
+        "musculoskeletal": "No chest wall trauma, no new jt pain.",
+        "dermatological": "No rash reported.",
+        "endocrine": "Known T2DM, no polyuria or polydipsia beyond usual.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "IHD with previous NSTEMI in 2018 treated with PCI and stent to LAD",
+        "HTN",
+        "T2DM (>10 years)",
+        "Hypercholesterolaemia",
+        "Mild CKD stgae 3a (baseline eGFR ~55 mL/min)",
+        "GORD",
+        "Ex-smoker (40 pack-years, quit ~15 years ago)",
+        "No known previous HF or CVA reported",
+        "No major non-cardiac surgery reported"
+      ],
+      "medication_history": [
+        "Aspirin 75 mg OD",
+        "Atorvastatin 40 mg ON",
+        "Ramipril 5 mg OD",
+        "Bisoprolol 2.5 mg OD",
+        "Metformin 500 mg BD",
+        "Gliclazide 80 mg BD",
+        "Omeprazole 20 mg OD"
+      ],
+      "allergy_history": "No known drug or other allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, appears independent with ADLs.",
+        "functional_status": "Lives at home, appears independent with ADLs. Mobilises independently outdoors, no walking aids reported. Able to manage meds and finances independently.",
+        "occupation": "Retired; no recent occupational exposures.",
+        "smoking": "Ex-smoker; 40 PY history, stopped 15 years ago.",
+        "alcohol": "Alcohol: occasional, within recommended limits by history.",
+        "recreational_drugs": "No recreational drg use disclosed.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known prwmature IHD, cardiomyopathy, or SCD in first-degree relatives reported. No known familial hyperlipidaemia."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly male, pale but comfortable at rest in bed, speaking in full sentences, no acute distress.",
+        "airway": "Airway patent, pt talking clearly, no stridor or upper airway noise.",
+        "breathing": "Chest expansion symmetrical, lungs clear to auscultation bilaterally, no wheeze or crackles, no use of accessory muscles.",
+        "circulation": "Peripheries warm, CRT <2 s, HS I+II normal with no added sounds or new murmurs, JVP not elevated, no peripheral oedema, peripheral pulses palpable and regular.",
+        "disability": "Alert, GCS 15, oriented to person, place, time, and situation, pupils equal and reactive, no focal neuro deficirt on gross assessment.",
+        "exposure_abdomen": "Afebrile to touch, no rashes or bruising noted on exposed skin, no calf tenderness, no signs of trauma.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "90 bpm",
+        "blood_pressure": "146/88 mmHg",
+        "respiratory_rate": "20 br/min",
+        "temperature": "Not stated",
+        "oxygen_saturation": "96% on air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (portable, ED): Clear lung fields, no pulmonary oedema, no consolidation, no pneumothorax, cardiac silhouette WNL for age."
+        ],
+        "ecg": "ECG (ED, 00:25): Sinus rhythm, ~1 mm horizontal ST depression in V4–V6, T-wave inversion in II, III, aVF. No ST elevation, no acute arrhythmia.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "WNL (no anaemia, no significant leucocytosis, platelets adequate).",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "Not stated",
+          "urea_and_electrolytes": "WNL with no electrolyte disturbance; creatinine 86 µmol/L, eGFR >60 mL/min/1.73 m².",
+          "liver_function_tests": "WNL.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Further ECGs and telemetry trends to be obtained and reviewed serially. Coronary angiography with possible PCI requested for later today (pending).",
+          "telemetry_on_ccu": "Sinus rhythm with occa sional isolated PVCs, no sustained arrhythmia, no dynamic ST changes so far.",
+          "high_sensitivity_troponin_t": "78 ng/L (elevated, above reference range).",
+          "coagulation_profile": "WNL.",
+          "lipid_profile": "Sample sent, full results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute NSTEMI in an 80-year-old man with known IHD, DM, HTN and prior LAD stent, currently haemodynamically stable, intermediate–high risk, requiring early invasive evaluation later today."
+    ]
+  }
+}

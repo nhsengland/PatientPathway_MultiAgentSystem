@@ -1,0 +1,149 @@
+{
+  "case_id": "21ae2bb8-a9ca-41d5-b4f7-6831868d654c",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Denise Angela Lawrence",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "91A6304U"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU Elderly Care Bay bed C07 under Geriatric / Acute Gen Med (Consultant: Dr Ralph Wilfred Greenwood)",
+        "admission_date": "2026-03-16",
+        "source": "son and GP summary as pt is confused"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "81 years",
+      "date_of_birth": "Not stated",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home in own house",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute confusion and agitation for 1 day.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute confusion and agitation for 1 day.",
+        "site": "Not stated",
+        "onset": "History mainly from son and GP summary as pt is confused. Son reports she was well and cognitively normal 2/7 ago. He noticed ↑ urinary frequency for 3/7 and foul-smelling urine.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History mainly from son and GP summary as pt is confused.",
+          "Son reports she was well and cognitively normal 2/7 ago.",
+          "Yesterday she became forgetful, repeating questions, and seemed \"not herself\".",
+          "Today she was more confused, not recognising home, wandering, and trying to leave the house.",
+          "He noticed ↑ urinary frequency for 3/7 and foul-smelling urine.",
+          "She complained of lower tummy discomfort and neding to pass urine often.",
+          "No History from pt of dysuria or loin pain due to poor recall.",
+          "No headache, visual loss, new limb weakness, speech disturbaance, or seizures reported.",
+          "No collapse or LOC.",
+          "No chest pain or shortness of breath reported."
+        ],
+        "timing": "Yesterday she became forgetful, repeating questions, and seemed \"not herself\". Today she was more confused, not recognising home, wandering, and trying to leave the house.",
+        "exacerbating_factors": [
+          "No cough or sputum reported."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No wt loss or night sweats reported. No rigors reported.",
+        "cardiovascular": "No chest pain, palpitations, or syncope reported.",
+        "respiratory": "No cough, sputum, haemoptysis, or pleuritic pain reported.",
+        "gastrointestinal": "Poor appetite today. No vomiting, diarrhoea, or PR bleeding reported. Mild lower abdominal discomfort reported.",
+        "genitourinary": "3-day history of urinary frequency and malodorous urine. No fraank haematuria noticed by family. No flank pain reported.",
+        "gynaecological": "Not stated",
+        "neurological": "No new limb weakness, speech disturbance, or seizures reported. No recent head trauma.",
+        "musculoskeletal": "Baseline knee and hand joint pains from OA. No new back pain.",
+        "dermatological": "No new rashes reported.",
+        "endocrine": "Not stated",
+        "psychiatric": "Acute confusion and agitation over 1 day. No prior psychosis or mood disorder known."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM (oral agents, diet controlled)",
+        "Hyperlipidaemia",
+        "Osteoporosis with previous low-impact vertebral"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Amlodipine 5 mg OD.",
+        "Simvastatin 20 mg ON.",
+        "Metformin 500 mg BD with meals.",
+        "Aspirin 75 mg OD.",
+        "Alendronic acid 70 mg once weekly.",
+        "Calcium carbonate/Vitamin D supplement BD.",
+        "Paracetamol 1 g up to QDS PRN for pain."
+      ],
+      "allergy_history": "No known drug allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home in own house. Son visits daily.",
+        "functional_status": "Previously independent with personal care and household tasks. Mobilises with a stick outdoors; no aid indoors.",
+        "occupation": "Not stated",
+        "smoking": "Never smoker.",
+        "alcohol": "Drinks alcohol rarely, well below recommended limits.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "No known FH of dementia, early CVA, or inherited renal disease. Parents had HTN and IHD."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly F in bed. Drowsy but rousable. Intermitently agitated and trying to remove cannula. Appears mildly dehydrated. No resp distress.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion equal. Trachea central. Percussion note resonant throughout. BS vesicular with no wheeze, crackles, or added sounds.",
+        "circulation": "Peripheral pulses present and symmetrical. HS dual, N S1 and S2, no added sounds or murmurs. No peripheral oedema. Peripheral perfusion warm with good cap refill.",
+        "disability": "CN II–XII grossly intact. Pupils equal and reactive. No facial asymmetry. Normal speech articulation when cooperative. Tone N in all limbs. Power 5/5 in UL and LL proximally and distally when tested. Sensation to light touch intact in all limbs. No pronator drift. F–N and H–S testing N when cooperative. Plantars flexor bilaterally. No nuchal rigidity. Gait not assessed due to confusion and high falls risk.",
+        "exposure_abdomen": "Soft, non-distended. Localised suprapubic tenderness on palpation. No rebound or guarding. No flank tenderness. Bowel sounds present and N. No palpable masses or organomegaly. No obvious bladder distension on palpation or percussion.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "98 bpm",
+        "blood_pressure": "150/84 mmHg",
+        "respiratory_rate": "18 br/min",
+        "temperature": "37.8",
+        "oxygen_saturation": "97% on air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT head (16/03/26): Age-related atrophy and small vessel ischaemic changes. No acute bleed, mass, or infarct.",
+          "CXR: Not performed in ED. To request if any resp symptoms develop."
+        ],
+        "ecg": "ECG: SR. No acute ischaemic changes. QTc within normal limits.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "62 mg/L.",
+          "urea_and_electrolytes": "Cr 118 µmol/L (baseline ~80–90 µmol/L from GP record). Urea mildly elevated. Electrolytes otherwise within normal limits.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Positive nitrites. Positive leukocyte esterase. Moderate haematuria. Trace protein.",
+          "venous_blood_gas": "No acidosis. No hypercapnia.",
+          "pending_tests": "Test Results",
+          "urine_culture": "Sample sent in ED. C&S pending.",
+          "blood_cultures": "Sent in ED. Results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Delirium secondary to complicated lower UTI and dehydration, with mild pre-renal AKI."
+    ]
+  }
+}

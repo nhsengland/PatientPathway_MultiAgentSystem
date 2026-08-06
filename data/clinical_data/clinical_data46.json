@@ -1,0 +1,146 @@
+{
+  "case_id": "2e3cfab3-31ca-4bc3-b73a-19d60c10c0a0",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Jason Christopher Sanderson",
+        "role": "ST3 Acute Med"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "77E0198S"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "1951-03-14",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "74 years",
+      "date_of_birth": "1951-03-14",
+      "occupation": "office admin (retired)",
+      "marital_status": "Lives at home with wife per pt",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "3/7 fever, ↑shortness of breath, fatigue, pleuritic R chest pain, productive cough.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "3/7 fever, ↑shortness of breath, fatigue, pleuritic R chest pain, productive cough.",
+        "site": "R lower chest, lateral.",
+        "onset": "Gradual over last 2/7, worse today.",
+        "character": "Sharp, stabbing.",
+        "radiation": "Does not radiate.",
+        "associated_symptoms": [
+          "Worse with deep breath and cough",
+          "associated with cough and shortness of breath",
+          "no N/V"
+        ],
+        "timing": "Intermittent, with breathing/coughing.",
+        "exacerbating_factors": [
+          "Deep insp",
+          "coughing",
+          "movement"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "~6/10 on deep breath, 0/10 at rest."
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain.",
+        "cardiovascular": "No central crushing chest pain, no palps at home, no PND, no orthopnoea, no ankle swelling reported.",
+        "respiratory": "As above. No wheeze at baseline worse than usual. No haemoptysis.",
+        "gastrointestinal": "No abdominal pain, no N/V, no diarrhoea, no PR bleed, no melaena.",
+        "genitourinary": "Passing urine less than usual but still going. No dysuria, no haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No focal weakness, nospeech disturbance, no visual loss, no new seizures.",
+        "musculoskeletal": "No new limb pain/swelling. No recent trauma.",
+        "dermatological": "No rash noted by pt.",
+        "endocrine": "Not stated",
+        "psychiatric": "No hallucinations, no suicidal ideation."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM",
+        "Hyperlipidaemia",
+        "Mild COPD (ex-smoker ~30 pack yrs)",
+        "Prev CAP (adm 2019)",
+        "OA knees"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Amlodipine 5 mg OD",
+        "Simvastatin 40 mg nocte",
+        "Metformin 500 mg BD with meals",
+        "Aspirin 75mg OD",
+        "Salbutamol inhaler 100 mcg, 2 puffs PRN"
+      ],
+      "allergy_history": "Penicillin – rash (documented in ED records; antibiotics adjusted accordingly).",
+      "personal_and_social_history": {
+        "living_situation": "Lives with wife in house. Independent ADLs, mobilises with stick outdoors only.",
+        "functional_status": "Lives with wife in house. Independent ADLs, mobilises with stick outdoors only.",
+        "occupation": "office admin (retired)",
+        "smoking": "Ex-smoker, stopped ~10 yrs ago, ~30 pack yrs.",
+        "alcohol": "Alcohol: occasional, ~4–6 units/wk.",
+        "recreational_drugs": "No recreational drugs.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known premature IHD. No known familial CA or clotting disorders (per pt)."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Drowsy but rousable, orientated, looks unwell, flushed, ↑WOB, speaking in short sentences but able to complete.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion ↓ on R base. No obvious chest wall deformity. Mild tenderness over R lower lateral chest wall on deep palpation (pleuritic-type). Percussion: dull R lower zonee. Ausc: ↓AE R lower zone with coarse crackles and mild bronchial breathing there. No widespread wheeze.",
+        "circulation": "HS I+II, no added sounds, no murmurs appreciated.Periph pulses palpable but thready distally, cool peripheries. JVP not elevated.",
+        "disability": "GCS 14 (E4 V4 M6) – drowsy but obeys, orientated to person/place/time. CN grossly intact. Limb power 5/5 UL/LL, tone and sensation grossly intact. No cerebellar signs on F–N/H–S. Gait not assessed (unwell, on O2).",
+        "exposure_abdomen": "Soft, NT, ND, no guarding/rebound, no organomegaly palpated, BS present.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "112 bpm",
+        "blood_pressure": "100/60 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "38.7",
+        "oxygen_saturation": "94% on 4 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (portable, 18/02/26): RLL consolirdation, no visible effusion."
+        ],
+        "ecg": "ECG: not yet repeated on AMU (requested to confirm rhythm/strain).",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "18.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "210 mg/L.",
+          "urea_and_electrolytes": "C r 132 µmol/L (baseline ~90), eGFR 48 mL/min/1.73m², urea raised (per ED rpt), Na/K not individually documented in handover.",
+          "liver_function_tests": "sent, detailed values not yet available in AMU at time of review.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "ABG not repeated on AMU (VBG in ED as above).",
+          "resp_viral_pcr": "sent, result pending.",
+          "glucose": "14.2 mmol/L.",
+          "lactate": "3.1 mmol/L (VBG).",
+          "coag": "sent in ED (formal values not yet visible on AMU system at time of review).",
+          "blood_cultures_x2": "sent, results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Sepsis 2° severe RLL CAP (CURB-65 = 3) with stage 1 AKI in pt with T2DM, HTN, mild COPD and penicillin allergy."
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "case_id": "28179368-8e63-4f81-8c0b-48124eae8d64",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Alexandra Margaret Smith",
+        "role": "FY2 Doctor"
+      },
+      "triage_nurse": {
+        "name": "Nurse Rebecca Gillian Todd",
+        "role": "ED Nurse",
+        "nmc_number": "66F9582G"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2086-03-14",
+        "source": "A&E on 31/03/2026 with acute RIF abdominal pain and nausea"
+      }
+    },
+    "patient_information": {
+      "name": "Barry William Watkins. 39",
+      "sex": "Male",
+      "age": "39 years",
+      "date_of_birth": "1986-03-14",
+      "occupation": "an office-based role",
+      "marital_status": "Lives independently",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute RIF pain with nausea.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute RIF pain with nausea.",
+        "site": "RIF.",
+        "onset": "Gradual over a few hours, then steadily worse.",
+        "character": "Constant, sharp, and aching.",
+        "radiation": "Does not spread.",
+        "associated_symptoms": [
+          "Nausea. No vomiting pre-hospital. No diarrhoea. No constipation. No urinary symptoms. No testicular pain"
+        ],
+        "timing": "Continuous since onset, worse overnight.",
+        "exacerbating_factors": [
+          "Movement",
+          "coughing",
+          "walking",
+          "palpation"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "8/10 at worst pre-ED, now 6/10. No similar pain in the past. No recent trauma. No recent foreign travel. No sick contacts. No recent antibiotics use."
+      },
+      "review_of_systems": {
+        "general": "No wt loss. No night sweats. No recent fevers reported before ED.",
+        "cardiovascular": "No chest pain. No palpitations. No syncope. No ankle swelling.",
+        "respiratory": "No cough. No sputum. No haemoptysis. No shortness of breath.",
+        "gastrointestinal": "RIF abdominal pain and nausea as above. No haematemesis. No melaena. No PR bleeding. No jaundice.",
+        "genitourinary": "No dysuria. No frequency. No haematuria. Noloin-to-groin pain. No urethral discharge.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache. No focal weakness. No visual disturbance. No seizures.",
+        "musculoskeletal": "No new back pain. No joint swelling. No trauma.",
+        "dermatological": "No new rashes. No recent urticaria.",
+        "endocrine": "No polyuria. No polydipsia. No heat or cold intolerance.",
+        "psychiatric": "No low mood. No suicidal ideation."
+      },
+      "past_medical_history": [
+        "Seasonal allergic rhinitis",
+        "Ex-smoker (quit 2015)",
+        "Appendicitis ?today – no previous abdominal surgery",
+        "No known CVS, resp, renal, or endocrine disease reported"
+      ],
+      "medication_history": [
+        "Ibuprofen 400 mg PO PRN for pain (self-medciated, not taken since ED). Cetirizine 10 mg PO OD during allergy season (intermittent)."
+      ],
+      "allergy_history": "Penicillin – causes rash and facial swelling, no airway compromise, no ITU admission. Pollen – seasonal rhinitis.",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in a flat. Independent with all ADLs.",
+        "functional_status": "Lives alone in a flat. Independent with all ADLs. Walks daily; no mobility aids. Drives. No recent long-distance travel.",
+        "occupation": "an office-based role",
+        "smoking": "Ex-smoker, quit 2015. No vaping.",
+        "alcohol": "Drinks alcohol socially, 5–10 u/wk. No binge pattern.",
+        "recreational_drugs": "Denies recreational drug use.",
+        "travel_and_admissions": "Drives. No recent long-distance travel."
+      },
+      "family_history": [
+        "No known family history of IBD, bowel Ca, or coagulopathy. Parents alive with HTN. No known early MI or sudden cardiac death."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, speaking in full sentences. Looks uncomfortable but not toxic. Lying still, prefers to avoid movement.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion equal. Trachea central. Breath sounds vesicular bilaterally. No wheeze, crackles, or added sounds.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Flat. No scars or hernias. Localised tendernes in RIF. Mild guarding in RIF. No rebound tenderness at time of exam. No generalised peritonism. No palpable masses. No organomegaly. Bowel sounds present and normal.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "124/76",
+        "respiratory_rate": "18",
+        "temperature": "37.9",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Abdominal USS (31/03/26, radiology): Non-compressible, thickened tubular structure in right iliac fossa consistent with inflamed appendix. No free fluid. No abscess. No obvious mass. No biliary dilatation. No gallstones visualised."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "13.4 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "78 mg/L.",
+          "urea_and_electrolytes": "Urea 4.8 mmol/L, creatinine 76 µmol/L, electrolytes within normal limits.",
+          "liver_function_tests": "W ithin normal limits.",
+          "amylase": "Within normal limits.",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No other imaging performed or pending at this time. No blood cultures taken. No stool or urine cultures sent.",
+          "venous_lactate": "1.2 mmol/L.",
+          "urinalysis_in_ed": "Unremarkable (no blood, no nitrites, no leucocytes)."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute uncomplicated appendicitis in a 39-year-old male with penicillin allergy, pending same-day lap appendicectomy."
+    ]
+  }
+}

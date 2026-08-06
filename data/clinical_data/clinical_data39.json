@@ -1,0 +1,141 @@
+{
+  "case_id": "1e381e95-f7a2-4d35-ba6a-ad2a3adb6c9e",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Risha Mandal",
+        "role": "SpR in Acute Medicine"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "88F4118A"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "do on ward",
+        "admission_date": "2051-03-18",
+        "source": "NC"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "73 years",
+      "date_of_birth": "1951-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "3/7 fever, ↑shortness of breath, productive cough, now pleuritic R-sided chest pain and feeling shivery.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "3/7 fever, ↑shortness of breath, productive cough, now pleuritic R-sided chest pain and feeling shivery.",
+        "site": "R lower chest.",
+        "onset": "Started yesterday, gradual, worse today.",
+        "character": "Shqarp, stabbing when breathing in or coughing.",
+        "radiation": "Does not spread.",
+        "associated_symptoms": [
+          "Worse with deep breath/cough",
+          "associated with shortness of breath and feeling shivery"
+        ],
+        "timing": "Intermittent, with breaths/coughs; ongoing since onset.",
+        "exacerbating_factors": [
+          "Deep inspiration",
+          "coughing",
+          "lying on R side"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "6/10 at worst, 3/10 at rest."
+      },
+      "review_of_systems": {
+        "general": "Mild sore throat, no ear pain.",
+        "cardiovascular": "No central chest tightness, no palps, no orthopnoea, no PND, no ankle swelling.",
+        "respiratory": "shortness of breath, productive yellow sputum, ple uritic R chest pain. No wheeze reported by pt, no haemoptysis.",
+        "gastrointestinal": "No abdominal pain, no vomiting, no diarrhoea, no PR bleed, bowels open as normal.",
+        "genitourinary": "No dysuria, no freq, no loin pain, no visible haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "Feels \"foggy\" and tired, no focal weakness, no speech or vision change, no seizures.",
+        "musculoskeletal": "Generalised myalgia, no focal joint swelling.",
+        "dermatological": "No rash noticed by pt.",
+        "endocrine": "Not stated",
+        "psychiatric": "No hallucinations, feels anxious due to breathlessness."
+      },
+      "past_medical_history": [
+        "HTN (~15 yrs)",
+        "T2DM (~10 yrs, oral agents only)",
+        "Hyperlipidaemia",
+        "Mild COPD (ex-smoker)",
+        "Seasonal allergic rhinitis",
+        "No previous MI, CVA or PE/DVT reported",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Amlodipine 10 mg OD",
+        "Ramipril 5 mg OD",
+        "Metformin 500 mg BD with meals",
+        "Atorvastatin 20 mg nocte",
+        "Salbutamol inhaler 100 mcg, 2 puffs PRN (up to 4-hourly)"
+      ],
+      "allergy_history": "No known drug alle rgies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in ground floor flat, independent with ADLs at baseline.",
+        "functional_status": "Lives alone in ground floor flat, independent with ADLs at baseline. Mobilises unaided outdoors, no walking aids usually. Retired bus driver.",
+        "occupation": "Retired bus driver.",
+        "smoking": "Ex-smoker, ~30 pack-yrs, stopped ~10 yrs ago.",
+        "alcohol": "ETOH: occasional, 1–2 units/week.",
+        "recreational_drugs": "No recreational drugs.",
+        "travel_and_admissions": "No recent foreign travel, no known sick contacts."
+      },
+      "family_history": [
+        "No known premature IHD or CVA. No known familial renal disease. No strong FHx of Ca reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Drowsy but rousable, GCS 14 (E4 V4 M6). Appears unwell, flushed, ↑WOB on 4 L O2 via NC. Speaking in short sentences.",
+        "airway": "Patent, no stridor.",
+        "breathing": "Chest expansion ↓ at R base. Trachea central. Palpation: ↓ chest movement RLL, no tenderness over ribs. Percussion: dull at R base. Ausc: ↓ AE R lower zone with coarse insp crackles; L lung fields vesicular, no added sounds. No wheeze.",
+        "circulation": "HS I+II, no added sounds, no murmurs. JVP not elevated. Peripheries slightly cool, CRT <3 s, peripheral pulses palpable, regular.",
+        "disability": "Arousable to voice, oriented to person and place, unsure of exact date (mild co nfusion). Pupils equal and reactive. No facial asymmetry. Limb power 5/5 in all four, normal tone, no pronator drift. Sensation grossly intact. No meningism.",
+        "exposure_abdomen": "Soft, non-tender, no guarding, no organomegaly, no masses, BS present.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "104 bpm",
+        "blood_pressure": "112/68 mmHg",
+        "respiratory_rate": "26 br/min",
+        "temperature": "38.4",
+        "oxygen_saturation": "93% on 4 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED): R lower lobe consolidation consistent with CAP, no effusion, no PTX.",
+          "No CT imaging planned currently."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Not stated",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "Not stated",
+          "urea_and_electrolytes": "Not stated",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Mild type 1 resp failure; lactate 3.2 mmol/L; pH 7.33.",
+          "pending_tests": "No ECG performed yet – to do on ward. No routine blood test results available at time of clerking beyond the ED venous blood gas (lactate 3.2 mmol/L, pH 7.33, mild type 1 resp failure). Blood cultures and sputum cultures to be sent from ward/ED as per sepsis protocol – results pending. Repeat FBC, U&E, CRP, LFT, coag, lactate ordered for AM ward round – pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Severe community-acquired pneumonia RLL with sepsis and possible early AKI risk in a patient with COPD, HTN, T2DM and HLD."
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "case_id": "43312ee8-3dc8-44cc-ab3c-37592e0748ed",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Lawrence Robert Day",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "69U6679B"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU side room isolation",
+        "admission_date": "2099-03-14",
+        "source": "microbiology; document and act on any organism and sensitivities"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "25 years",
+      "date_of_birth": "1999-03-14",
+      "occupation": "office-based role",
+      "marital_status": "Lives independent ly",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe headache with pyrexia, photophobia and neck stiffness.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe headache with pyrexia, photophobia and neck stiffness.",
+        "site": "Whole head, worse occipital.",
+        "onset": "radual over hours, then rapidly worsened today.",
+        "character": "Throbbing, pressure-like.",
+        "radiation": "Sometimes into neck.",
+        "associated_symptoms": [
+          "Fever",
+          "nausea",
+          "vomiting",
+          "photophobia",
+          "neck stiffness"
+        ],
+        "timing": "Constant since onset, worsening today.",
+        "exacerbating_factors": [
+          "Bright light",
+          "neck movement"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "8/10 at worst."
+      },
+      "review_of_systems": {
+        "general": "Fever, rigors, malaise, reduced appetite. No weight loss. No ear pain, discharge or recent sinus symptoms. No sore throat. No easy bruising or bleeding.",
+        "cardiovascular": "Not stated",
+        "respiratory": "Not stated",
+        "gastrointestinal": "Nausea and vomiting. No abdominal pain, diarrhoea, constipation or PR bleeding.",
+        "genitourinary": "No dysuria, frequency, flank pain or haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "Severe headache, photophobia, neck stiffness. No weakness, numbness, dysarthria, dysphasia, visual loss, diplopia, ataxia, seizure, confusion or LOC.",
+        "musculoskeletal": "No new joint pain or swelling.",
+        "dermatological": "No rash noticed by patient.",
+        "endocrine": "No polyuria, polydipsia or heat/cold intolerance.",
+        "psychiatric": "Anxious about illness. No hallucinations or suicidal ideation."
+      },
+      "past_medical_history": [
+        "Mild intermittsnt asthma - uses salbutamol inhaler PRN.",
+        "No previous hosp admissions.",
+        "No previous surg.",
+        "Up-to-date childhood vaccs including MenACWY."
+      ],
+      "medication_history": [
+        "COCP 1 tablet PO OD.",
+        "Salbutamol inhaler 100 micrograms per puff, 2 puffs PRN wheeze.",
+        "Occasional ibuprofen 400 mg PO PRN pain (not taken today)."
+      ],
+      "allergy_history": "NKDA.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in rented flat, independent in all ADLs.",
+        "functional_status": "Lives in rented flat, independent in all ADLs. Normally fully mobile, no walking aids.",
+        "occupation": "office-based role",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks alcohol socially, approx6–8 units/week.",
+        "recreational_drugs": "Denies recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel or known TB exposure."
+      },
+      "family_history": [
+        "No known FH of meningitis or immunodeficiency.",
+        "No premature CVD reported.",
+        "No known familial clotting disorders."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Young woman, in bed, photophobic, appears unwell but not toxic. Alert and fully oriented. Speakingin full sentences. No resp distress.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetrical. Trachea central.Breath sounds vesicular bilaterally. No wheeze, crackles or bronchial breathing.",
+        "circulation": "Not stated",
+        "disability": "GCS 15. CN II–XII intact on bedside testing. Pupils equal and reactive. Visual fields full to confrontation. Eye movements full, no nystagmus. Facial movements symmetrical. Normal palate and tongue movements. Normal shoulder shrug. Limb power 5/5 in all muscle groups. Tone normal. Reflexes normal and symmetrical. Plantars downgoing bilaterally. Sensation to light touch and pinprick intact in all limbs. Coordination normal on finger–nose and heel–shin. Gait not tested due to acute illness and photophobia.",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No guarding or rebound. No organomegaly or masses. Bowel sounds present.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "112",
+        "blood_pressure": "110/68",
+        "respiratory_rate": "20",
+        "temperature": "38.9",
+        "oxygen_saturation": "98% RA"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT head (16:20, 14/05/26): No acute ICH. No mass effect or hydrocephalus. No focal lesion. Radiologicaly safe for LP."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "17.8 x10^9/L",
+            "neutrophils": "15.2 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "245 x10^9/L"
+          },
+          "crp": "186 mg/L.",
+          "urea_and_electrolytes": "Creatinine 92 µmol/L, sodium 134 mmol/L, other values within acceptable limits.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No ECG performed yet.",
+          "lp_16_50_14_05_26": "Raised opening pressure (exact value not recorded in handover). CSF grossly turbid. Samples sent for cell count, protein, glucose, Gram stain, culture and PCR. Microscopy, culture and PCR pending.",
+          "coagulation_14_05_26": "INR 1.1.",
+          "blood_cultures": "Sent in ED, results pending.",
+          "csf_cell_count_protein_glucose_gram_stain_culture_and_pcr": "Pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute bacterial meningitis, likely community acquired, with sepsis but currently haemodynamically stable."
+    ]
+  }
+}

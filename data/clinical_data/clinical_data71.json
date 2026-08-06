@@ -1,0 +1,146 @@
+{
+  "case_id": "f834b79f-9213-4087-8c9e-1d94be807563",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Gladys Nicola Gibbs",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Nurse Alison Geraldine Reynolds",
+        "role": "ED Triage Nurse",
+        "nmc_number": "29Y4917X"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "QDS PRN for pain (self-medication prior to attendance; now to be given IV as prescribed on admission)",
+        "admission_date": "2005-03-18",
+        "source": "ED"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "21 years",
+      "date_of_birth": "2005-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives independently",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Severe headache with photophobia and neck stiffess",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Severe headache with photophobia and neck stiffess",
+        "site": "Whole head, \"all over\" but slightly worse over the back of the head.",
+        "onset": "Started suddenly yesterday afternoon, reached maximum within about an hour.",
+        "character": "Described as \"throbbing\" and \"pressure\".",
+        "radiation": "Does not spread to jaw, face or neck, just stays in the head.",
+        "associated_symptoms": [
+          "Feels sick",
+          "very sensitive to light and loud sounds",
+          "neck feels very stiff",
+          "feels hot and shivery"
+        ],
+        "timing": "Constant since onset, no pain-free periods.",
+        "exacerbating_factors": [
+          "Worse with bright light",
+          "loud noise",
+          "moving head or sitting upright"
+        ],
+        "relieving_factors": "Headache not relieved by resst, dark room or paracetamol at home.",
+        "severity": "Currently 8/10, was 9/10 at its worst."
+      },
+      "review_of_systems": {
+        "general": "Feels feverish, chills, profound malaise. No recent weight loss or night sweats prior to this illness. No recent sore throat, sinus pain or earache. No rhinorrhoea.",
+        "cardiovascular": "No chest pain, palpitations, syncope or orthopnoea.",
+        "respiratory": "No cough, shortness of breath, wheeze or pleuritic pain.",
+        "gastrointestinal": "Nausea present; vomiting earlier today only. No diarrhoea, constipation or abdominal pain.",
+        "genitourinary": "No dysuria, frequency, haematuria or loin pain. Normal menstrual pattern, LMP approx 2 weeks ago, denies pregnancy.",
+        "gynaecological": "Not stated",
+        "neurological": "No sz, no focal weakness, no paraesthesia, no visual loss, no dysarthria, no dysphasia, no LOC, no previous similar headaches.",
+        "musculoskeletal": "Generalised myalgia, no joint swelling.",
+        "dermatological": "Not stated",
+        "endocrine": "No polyuria, polydipsia, heat/cold intolerance.",
+        "psychiatric": "Anxious due to severity of symptoms, no hallucinations or confusion reported."
+      },
+      "past_medical_history": [
+        "Mild intermittent asthma in childhood, no inhaler use for several years, no recent exacerbations",
+        "No previous hospital admissions",
+        "No known cardiac, renal, hepatic or neuro disease",
+        "Up-to-date childhood vaccinations by history",
+        "No previous meningitis or CNS infections"
+      ],
+      "medication_history": [
+        "COCP – 1 tablet PO OD (brand not recalled).",
+        "Paracetamol 1 g PO up to QDS PRN for pain (self-medication prior to attendance; now to be given IV as prescribed on admission)."
+      ],
+      "allergy_history": "Penicillin – childhood rash only, no history of anaphylaxis or airway compromise.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in rented flat with friends, independent in all ADLs",
+        "functional_status": "Lives in rented flat with friends, independent in all ADLs Mobilises independently, no walking aids",
+        "occupation": "Uni student; no recent occupational exposures",
+        "smoking": "Non-smoker",
+        "alcohol": "Drinks alcohol socially at weekends (approx 4–6 units/week), no binge drinnking reported",
+        "recreational_drugs": "Denies recreational drug use",
+        "travel_and_admissions": "No recent foreign travel, no known contact with meningitis or TB"
+      },
+      "family_history": [
+        "No known FHx of meningitsi or other CNS disease.",
+        "No known premature CVD.",
+        "No known inherited clotting or bleeding disorders.",
+        "Parents alive and well; no strong FHx of autoimmune or rheumatological disease reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Young woman, looks unwell and photophobic, lying still in bed, prefers eyes closed. Drowsy-appearing but engages appropriately, GCS 15, fuly orientated.",
+        "airway": "AW patent, speaking full sentences, no stridor, no oropharyngeal obstruction.",
+        "breathing": "Chest clear to auscultation bilaterally, normal chest expansion, no added sounds, no use of accessory muscles.",
+        "circulation": "Peripherally warm, capillary refill <2 s, HS I+II, no murmurs, JVP not elevated, no peripheral oedema.",
+        "disability": "GCS 15 (E4 V5 M6), AOx3. Pupils equal and reactive to light. CN II–XII grosslyintact (no facial asymmetry, normal eye movements, normal gag, tongue midline). Limb tone normal. Power 5/5 in all muscle groups UL and LL bilaterally. Sensation to light touch and pinprick intact in all limbs. Reflexes symmetrical, plantar responses flexor bilaterally. Coordination intact (finger–nose, heel–shin normal). Marked nuchal rigidity, positive Kernig’s sign, Brudzinski’s equivocal. No photopsia or visual field defect reported on confrontation.",
+        "exposure_abdomen": "Abdomen soft, non-tender, no organomegaly, normal bowel sounds. No spinal tenderness. Skin warm, well perfused, no petechial or purpuric rash seen. Peripheral IV cannula in right antecubital fossa clean, dry, non-tender, good flashback and flushes easily, no erythema or swelling.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "108 bpm",
+        "blood_pressure": "122/76 mmHg",
+        "respiratory_rate": "20 br/min",
+        "temperature": "38.6",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT head non-con 25/04/26: No intracranial haemorrhage, no mass lesion, no hydrocephalus, no radiological evidence of raised ICP.",
+          "No CXR performed yet."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "19.2 x10^9/L",
+            "neutrophils": "16 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "186 mg/L.",
+          "urea_and_electrolytes": "Within normal limits; creat normal.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No ECG performed yet. LP already performed in ED prior to admission; see Test Results for CSF analysis. Opening pressure recorded but procedure not repeated on ward. No neuroimaging pending at time of clerking. Test Results",
+          "coagulation": "Normal TP, APTT.",
+          "serum_lactate": "1.8 mmol/L.",
+          "paired_serum_glucose": "6.0 mmol/L.",
+          "csf_lp_in_ed_25_04_26": "Opening pressure 32 cm H2O. Gross appearance: turbid. WCC 2,800 cells/µL with neut predominance. Prot 2.1 g/L. Glucose 1.4 mmol/L (low vs serum). Gram stain, culture, PCR and Ag tests – samples sent; results pending.",
+          "blood_cultures": "Sent from ED, results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute bacterial meningitis confirmed on CSF analysis, currrently haemodynamically stable but septic with persistent meningeal symptoms, likely CA. Differentials for underlying pathogen include N. meningitidis, S. pneumoniae and other common bacterial causes pending C/S/PCR."
+    ]
+  }
+}

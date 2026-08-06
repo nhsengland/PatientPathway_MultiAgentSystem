@@ -1,0 +1,141 @@
+{
+  "case_id": "2cb1dc29-829d-4f3b-bee7-d81f7cae7ba4",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Tanya Joy Hawkins",
+        "role": "Med SHO"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "99K5488P"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp Ward (bed C05) under care of Resp Med",
+        "admission_date": "1962-03-18",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "62 years",
+      "date_of_birth": "1962-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home, independent in ADLs, mobilises without aids at baseline Ex-smoker, quit 2010 (approx",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and productive cough.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and productive cough.",
+        "site": "Not stated",
+        "onset": "3/7 history of feeling increasingly shortness of breath, initially on exertion, now on minimal exertion (e.g. walking to bathroom). Reports a cough bringing up yellow phlegm, more frequent over the last 2 days. Has felt hot and cold with shivers but has not measured temperature at home. Describes a sharp discomfort on the right side of the chest that is worse when taking a deep breath or coughing, not present at rest and not like her previous indigestion. Denies central crushing chest pain. Reports wheeze and needing to use her bleu inhaler more often than usual with only partial relief. No haemoptysis. No recent long-distance travel, no calf pain or swelling. Appetite reduced over last 2 days, drinking less than usual but still passing urine normally. No confusion or dizziness prior to arrival.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "3/7 history of feeling increasingly shortness of breath, initially on exertion, now on minimal exertion (e.g. walking to bathroom). Reports a cough bringing up yellow phlegm, more frequent over the last 2 days. Has felt hot and cold with shivers but has not measured temperature at home. Describes a sharp discomfort on the right side of the chest that is worse when taking a deep breath or coughing, not present at rest and not like her previous indigestion. Denies central crushing chest pain. Reports wheeze and needing to use her bleu inhaler more often than usual with only partial relief. No haemoptysis. No recent long-distance travel, no calf pain or swelling. Appetite reduced over last 2 days, drinking less than usual but still passing urine normally. No confusion or dizziness prior to arrival."
+        ],
+        "timing": "3/7 history of feeling increasingly shortness of breath, initially on exertion, now on minimal exertion (e.g. walking to bathroom). Reports a cough bringing up yellow phlegm, more frequent over the last 2 days. Has felt hot and cold with shivers but has not measured temperature at home. Describes a sharp discomfort on the right side of the chest that is worse when taking a deep breath or coughing, not present at rest and not like her previous indigestion. Denies central crushing chest pain. Reports wheeze and needing to use her bleu inhaler more often than usual with only partial relief. No haemoptysis. No recent long-distance travel, no calf pain or swelling. Appetite reduced over last 2 days, drinking less than usual but still passing urine normally. No confusion or dizziness prior to arrival.",
+        "exacerbating_factors": [
+          "3/7 history of feeling increasingly shortness of breath, initially on exertion, now on minimal exertion (e.g. walking to bathroom). Reports a cough bringing up yellow phlegm, more frequent over the last 2 days. Has felt hot and cold with shivers but has not measured temperature at home. Describes a sharp discomfort on the right side of the chest that is worse when taking a deep breath or coughing, not present at rest and not like her previous indigestion. Denies central crushing chest pain. Reports wheeze and needing to use her bleu inhaler more often than usual with only partial relief. No haemoptysis. No recent long-distance travel, no calf pain or swelling. Appetite reduced over last 2 days, drinking less than usual but still passing urine normally. No confusion or dizziness prior to arrival."
+        ],
+        "relieving_factors": "3/7 history of feeling increasingly shortness of breath, initially on exertion, now on minimal exertion (e.g. walking to bathroom). Reports a cough bringing up yellow phlegm, more frequent over the last 2 days. Has felt hot and cold with shivers but has not measured temperature at home. Describes a sharp discomfort on the right side of the chest that is worse when taking a deep breath or coughing, not present at rest and not like her previous indigestion. Denies central crushing chest pain. Reports wheeze and needing to use her bleu inhaler more often than usual with only partial relief. No haemoptysis. No recent long-distance travel, no calf pain or swelling. Appetite reduced over last 2 days, drinking less than usual but still passing urine normally. No confusion or dizziness prior to arrival.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No soere throat, no ear pain, no recent URTI symptoms beyond cough.",
+        "cardiovascular": "No central chest pain, no palpitations, no syncope, no orthopnoea, no PND, no leg swelling.",
+        "respiratory": "shortness of breath on minimal exertion, productive yellow sputum, wheeze, right-sided pleuritic chest discomfort. No haemoptysis.",
+        "gastrointestinal": "Reduced appetite, no N&V, no abdominal pain, no diarrhoea or constipation, no PR bleeding or melaena.",
+        "genitourinary": "Passing urine normally, no dysuria, no frequency, no loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, no focal weakness, no visual disturbance, no new speech disturbance, no seizures.",
+        "musculoskeletal": "Generalised fatigue, no joint swelling, no new back pain.",
+        "dermatological": "No new rash, no skin breaks or wounds.",
+        "endocrine": "No polyuria, polydipsia, or unexplained weight loss.",
+        "psychiatric": "Feels anixous due to breathlessness, no low mood or suicidal ideation."
+      },
+      "past_medical_history": [
+        "COPD (moderate, previously followed in primary care, no recent admissions reported)",
+        "Mildd intermittent asthma",
+        "HTN (since ~2014)",
+        "Hyperlipidaemia",
+        "BMI in overweight range",
+        "Ex-smoker (~20 pack-years, quit 2010)",
+        "No known previous MI, CVA, VTE, or major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON",
+        "Salbutamol inhaler 100 micrograms, 2 puffs PRN",
+        "Paracetamol 1 g up to QDS PRN"
+      ],
+      "allergy_history": "No known drug allergies reported.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, independent in ADLs, mobilises without aids at baseline",
+        "functional_status": "Lives at home, independent in ADLs, mobilises without aids at baseline Normally able to walk several hundred m on the flat; currently limited by shortness of breath to short distances indoors",
+        "occupation": "Previously worked in an office-based role; now retired",
+        "smoking": "Ex-smoker, quit 2010 (approx. 20 pack-year history)",
+        "alcohol": "Drinks alcohol occasionally (within recommended limits)",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known premature IHD or CVA. No FHx of asthma, COPD, or known inherited conditions reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Sitting up in bed, talking in full sentences, appears mildly breathless but not in acute distress. Warm, well perfused, no peripheral cyanosis.",
+        "airway": "Airway patent, speaking clearly, no stridor, no oropharyngeal obstruction visible.",
+        "breathing": "Tachypnoeic with ↑ WOB, mild accessory muscle usr, chest expansion reduced at R base, percussion dullness at R lower zone, coarse crackles at R base with scattered exp wheeze bilat, no tracheal deviation.",
+        "circulation": "Peripheral pulses palpable, regular; CRT <2 s; heart sounds dual, no added sounds; no peripheral oede ma; JVP not elevated.",
+        "disability": "Alert and orientated, GCS 15, pupils equal and reactive, no focal neurol deficit on brief screen.",
+        "exposure_abdomen": "Skin warm, no mottling or rash; no calf tenderness or swelling; abdomen soft, non-tender, no organomegaly; no sacral oedema.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102 bpm",
+        "blood_pressure": "130/76 mmHg",
+        "respiratory_rate": "22 br/min",
+        "temperature": "38.0",
+        "oxygen_saturation": "93% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR ED 17/02/26: R lower zone patchy airspace shadowing c/w consolidation; no pleural effusion or PTX; cardiomediastinal silhouette WNL.",
+          "No CT imaging performed at this stage.",
+          "Further imaging (repeat CXR) to be considered if clinical course atypical or no improvement."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "12.8 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "128 mg/L.",
+          "urea_and_electrolytes": "Urea 5.2 mmol/L,creatinine 78 µmol/L, electrolytes within normal limits.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Type 1 respiratory failure with impaired oxygenation; no hypercapnia or acidosis.",
+          "pending_tests": "No ECG abnormalities reported. Test Results",
+          "lactate": "2.1 mmol/L.",
+          "blood_cultures": "Sent in ED, results pending.",
+          "sputum_sample": "Sent, culture and sensitivity pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Community-acquired RLL pneumonia with COPD exaxerbation causing hypoxic (type 1) resp failure; sepsis screen positive for infection but no current septic shock."
+    ]
+  }
+}

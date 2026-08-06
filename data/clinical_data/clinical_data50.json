@@ -1,0 +1,143 @@
+{
+  "case_id": "e3e022cf-d52f-4827-b8ff-da272d9dad7f",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Manveer Kumar",
+        "role": "FY1 Gen Surg"
+      },
+      "triage_nurse": {
+        "name": "Nurse Catherine Maria Choudhury",
+        "role": "Not stated",
+        "nmc_number": "71R0207O"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "SAU at approximately 05:05 on 25/05/26 following handover from ED",
+        "admission_date": "2084-03-17",
+        "source": "A&E on 25/05/26"
+      }
+    },
+    "patient_information": {
+      "name": "Ama Agyeman. 41F",
+      "sex": "Female",
+      "age": "41 years",
+      "date_of_birth": "1984-03-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives independently",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "RIF abdominal pain with nausea",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "RIF abdominal pain with nausea",
+        "site": "Pain in RIF",
+        "onset": "Started yesterday afternoon, came on fairly suddenly, gradually worsened into night",
+        "character": "Constant, sharp, worse with movement/cough",
+        "radiation": "No spread",
+        "associated_symptoms": [
+          "Mild nausea",
+          "no vomiting",
+          "no diarrhoea",
+          "no urinary symptoms",
+          "no PV bleeding or discharge"
+        ],
+        "timing": "Constant since onset, not colicky",
+        "exacerbating_factors": [
+          "Movement",
+          "coughing",
+          "lying on right side"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Max 8/10 at worst, currently ~6/10"
+      },
+      "review_of_systems": {
+        "general": "N wt loss, no night sweats, feels mildly feverish only since pain started.",
+        "cardiovascular": "No chest pain, no palpitations, no syncope.",
+        "respiratory": "No shortness of breath, no cough, no pleuritic pain.",
+        "gastrointestinal": "No haematemesis, no melaena, no PR bleed, no jaundice, bowels open yesterday normal, passing flatus.",
+        "genitourinary": "No dysuria, no freq, no haematuria, no flank pain.",
+        "gynaecological": "Regular periods, LMP 1/52 ago, no PV bleed, no discharge, no dyspareunia, no known gynae dx.",
+        "neurological": "No focal symptoms, no headache, no photophobia.",
+        "musculoskeletal": "No recent trauma.",
+        "dermatological": "No rash.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Mild seasonal allergic rhinitis",
+        "No previous abdominal surgery",
+        "No known CV, resp or endocrine disease",
+        "No history of VTE"
+      ],
+      "medication_history": [
+        "COCP 1 tab PO OD",
+        "Paracetamol 1 g PO up to QDS PRN pain"
+      ],
+      "allergy_history": "Pollen (rhinitis). NKDA.",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone, independent with all ADLs",
+        "functional_status": "Lives alone, independent with all ADLs Walks daily, good baseline exercise tolerance (>4 METs) Mobilises independently, no aids",
+        "occupation": "Works office-based (desk job)",
+        "smoking": "Non-smoker",
+        "alcohol": "Alcohol: occasional social use, none in the past week",
+        "recreational_drugs": "No recreational drugs",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known IHD or CVA in first-degree relatives under 60",
+        "No known clotting disorders",
+        "No strong FH of malignancy reported"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Assessed on arrival to SAU at approximately 05:05 on 25/05/26 following handover from ED. Alert, orientated, looks imldly uncomfortable but not toxic. Well perfused, no pallor, no jaundice, appears euvolaemic.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetrical, trachea central, no scars or deformity. Percussion resonant throughout. Air entry good bilaterally, no wheeze, no crackles.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft overall. Localised RIF tenderness with mild guarding. No rebound tenderness elsewhere. No generalised peritonism. No palpable masses. No organomegaly. Bowel sounds present. No hernias palpated.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "118/72",
+        "respiratory_rate": "18",
+        "temperature": "37.8",
+        "oxygen_saturation": "98% RA"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CT abdominal/pelvis with contrast (25/05/26, ED): Enlarged inflamed appendix, periappendiceal fat straanding, no perf, no abscess, no free air. Rest of bowel and solid organs unremarkable. No pelvic collection.",
+          "No CXR or ECG done/pre-op not indicated currently."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "62 mg/L.",
+          "urea_and_electrolytes": "Na and K within normal limits, urea 4.3 mmol/L, creat 72 µmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "38 U/L.",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Sent in ED; no significant abnormals reported.",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Test Results No cultures taken.",
+          "coag": "INR 1.0.",
+          "g_s": "Sample sent, valid.",
+          "serum_hcg": "Negative."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "CT-confirmed uncomplicated acute appendicitis in a haemodynamically stable 41-year-old F, for same-day lap appendicectomy."
+    ]
+  }
+}

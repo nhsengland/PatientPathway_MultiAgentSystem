@@ -1,0 +1,156 @@
+{
+  "case_id": "9c17f68f-27d4-4aa1-a833-8d7d53e07c25",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Yan Quan",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "21V8664Y"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU (Respiratory Bay)",
+        "admission_date": "2069-03-14",
+        "source": "A&E to AMU (Respiratory Bay)"
+      }
+    },
+    "patient_information": {
+      "name": "Shirley Joan Henry DOB: 14/03/69 (57 years) Gender: Female NHS no: 790678796 Admission: 09/02/26 via A&E to AMU (Respiratory Bay)",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1969-03-14",
+      "occupation": "Not stated",
+      "marital_status": "lives independently (reports independent with personal care) Lives at home, appears to manage independently Independent with personal care Currently mobilising only short istances due to shortness of breath Baseline mobility: independent community ambulator without aids Ex-smoker, stopped ~8 years ago (20 pack-years) Alcohol: social, no heavy use reported No recreational drug use disclosed Likely not in current employment (not specified), no recent occupational exposures No recent foreign travel Has capacity to consent and engage with treatment decisions",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "2 days of worsening shortness of breath with productive cough and low-grade fever",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "2 days of worsening shortness of breath with productive cough and low-grade fever",
+        "site": "Not stated",
+        "onset": "2-day history of feeling increasingly shortness of breath",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "2-day history of feeling increasingly shortness of breath",
+          "Initially noticed breathlessness on walking longer distances, now gets breathless on short walks within home",
+          "Breathlessness worse when lying flat; has been propping herself up on extra pillows at night",
+          "Associated productive cough bringing up thick yellow phlegm",
+          "Reports feeling hot and cold with shivers at home but has not measured temperaturee",
+          "Describes generalised fatigue and reduced exercise tolerance compared to baseline",
+          "No chest pain reported over this period",
+          "No coughing up blood",
+          "No wheeze noticed by patient herself",
+          "No palpitations or awareness of irregular heartbeat"
+        ],
+        "timing": "Initially noticed breathlessness on walking longer distances, now gets breathless on short walks within home Breathlessness worse when lying flat; has been propping herself up on extra pillows at night",
+        "exacerbating_factors": [
+          "Initially noticed breathlessness on walking longer distances, now gets breathless on short walks within home",
+          "Breathlessness worse when lying flat; has been propping herself up on extra pillows at night",
+          "Associated productive cough bringing up thick yellow phlegm"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain, no sinus pain",
+        "cardiovascular": "No chest pain, no palpitations, no syncope or presyncope, no orthopnoea prior to this illness, no PND, no peripheal oedema reported",
+        "respiratory": "Ongoing shortness of breath, worse on exertion and when lying flat; productive yellow sputum; no haemoptysis; no pleuritic chest pain at present; no wheeze noted by patient",
+        "gastrointestinal": "No abdominal pain, no nausea or vomiting, bowels opening normally, no melaena or PR bleeding",
+        "genitourinary": "No dysuria, frequency, urgency or haematuria",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, no visual disturbance, no limb wweakness or numbness, no speech disturbance, no seizures",
+        "musculoskeletal": "Generalised myalgia and fatigue, no focal joint swelling or redness",
+        "dermatological": "No new rashes or skin changes",
+        "endocrine": "Not stated",
+        "psychiatric": "Mood low due to feeling unwell but no suicidal ideation, no hallucinations"
+      },
+      "past_medical_history": [
+        "HTN (diagnosed ~2014, well controlled on ACEi)",
+        "Hyperlipidaemia",
+        "Recurrent bronchitis in winter months",
+        "Ex-smoker (approx. 20 pack-year history, stopped ~8 years ago)",
+        "BMI in overeight range (~29 kg/m²)",
+        "No known history of COPD, asthma, IHD, HF, DM, CKD or prior VTE",
+        "No previous major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON",
+        "Salbutamol inhaler 100 mcg, 2 puffs PRN for wheeze/shortness of breath",
+        "Paracetamol 1 g up to QDS PRN for pain/fever",
+        "IV amoxicillin 1 g 8-hourly (started in ED for CAP)",
+        "IV clarithromycin 500 mg 12-hourly (started in ED for CAP)",
+        "0.9% sodium chloride IV fl uids (given as bolus in ED, then maintenance until oral intake adequate)",
+        "Enoxaparin 40 mg SC OD for VTE prophylaxis (prescribed to commence on AMU arrival)"
+      ],
+      "allergy_history": "NKDA",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, appears to manage independently",
+        "functional_status": "Lives at home, appears to manage independently Independent with personal care Currently mobilising only short istances due to shortness of breath Baseline mobility: independent community ambulator without aids",
+        "occupation": "Likely not in current employment (not specified), no recent occupational exposures",
+        "smoking": "Ex-smoker, stopped ~8 years ago (20 pack-years)",
+        "alcohol": "Alcohol: social, no heavy use reported",
+        "recreational_drugs": "No recreational drug use disclosed",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FH of premature IHD or CVA",
+        "No known FH of asthma or COPD",
+        "No known FH of DM or malignancyreported"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, appears mildly shortness of breath at rest but able to speak in full sentences, looks unwell but not toxic",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended; no organomegaly; normal bowel sounds Neurological (screen): Normal tone and power in all four limbs on gross assessment; no focal neurological deficit detected; gait not fully assessed due to breathlessness",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102 bpm",
+        "blood_pressure": "128/76 mmHg",
+        "respiratory_rate": "22 br/min",
+        "temperature": "37.8",
+        "oxygen_saturation": "93% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR: Right lower lobe consolidation, no pleural effusion, no cardiomegaly"
+        ],
+        "ecg": "ECG: Sinus tachycardia ~105 bpm, no ischaemic changes",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.4 x10^9/L",
+            "neutrophils": "12.8 x10^9/L",
+            "haemoglobin": "132 g/L",
+            "platelets": "380 x10^9/L"
+          },
+          "crp": "162 mg/L",
+          "urea_and_electrolytes": "Na 133 mmol/L, K 4.2 mmol/L, urea 6.8 mmol/L (within previously reported range of mild elevation), creatinine 78 µmol/L (within baseline)",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.43, pCO2 4.6 kPa, HCO3 24 mmol/L, lactate 1.3 mmol/L, venous oxygenation consistent with mild type 1 respiratory failure pH 7.43, pCO2 4.6 kPa, HCO3 24 mmol/L, lactate 1.3 mmol/L",
+          "pending_tests": "Not stated",
+          "blood_cultures": "Taken in ED, results pending Pending",
+          "other_routine_bloods_lfts_coagulation_if_sent": "Results not yet available in AMU at time of clerking"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Moderate severity CAP (right lower lobe) with mild type 1 RF",
+      "Sepsis not currently meeting criteria for shock or organ dysfunction"
+    ]
+  }
+}

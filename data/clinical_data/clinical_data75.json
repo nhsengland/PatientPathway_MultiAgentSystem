@@ -1,0 +1,141 @@
+{
+  "case_id": "2e7d1a32-2d9a-4690-a7cc-6d2f086daa09",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Vincent Roy Kemp",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "59T5318C"
+      },
+      "admission_information": {
+        "admitted_under": "Gen Med/Resp to RAU bed B08",
+        "admission_location": "RAU bed B08",
+        "admission_date": "2071-04-19",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "53 years",
+      "date_of_birth": "1971-04-19",
+      "occupation": "an office-based administrative role",
+      "marital_status": "Lives at home with partner in a house, independent with all ADLs",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath with productive cough and fever for 3 days, worse overnight.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath with productive cough and fever for 3 days, worse overnight.",
+        "site": "Not stated",
+        "onset": "3-day history of feeling generally unwell with fevers, sweats and shivers. Developed a cough producing yellow, thick phlegm, gradually increasing in volume. shortness of breath started around the same time but has worsened over the last 24 hours; now becomes very shortness of breath walking around the house or to the bathroom and needs to pause to catch her breath. Reports chest tightness and discomfort when taking a deep breath and when coughing, described as a sharp pain on tthe right side of her chest. Has felt hot and cold with poor sleep due to coughing fits overnight. No haemoptysis. No central crushing chest pain. No palpitations. No episodes of collapse or loss of consciousness. No recent long -haul travel, immobilisation or calf pain. No recent hospital admissions or known contact with unwell individuals. Has used her salbutamol inhaler more frequently than usual over the last 2 days with only partial relief of shortness of breath.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "3-day history of feeling generally unwell with fevers, sweats and shivers. Developed a cough producing yellow, thick phlegm, gradually increasing in volume. shortness of breath started around the same time but has worsened over the last 24 hours; now becomes very shortness of breath walking around the house or to the bathroom and needs to pause to catch her breath. Reports chest tightness and discomfort when taking a deep breath and when coughing, described as a sharp pain on tthe right side of her chest. Has felt hot and cold with poor sleep due to coughing fits overnight. No haemoptysis. No central crushing chest pain. No palpitations. No episodes of collapse or loss of consciousness. No recent long -haul travel, immobilisation or calf pain. No recent hospital admissions or known contact with unwell individuals. Has used her salbutamol inhaler more frequently than usual over the last 2 days with only partial relief of shortness of breath."
+        ],
+        "timing": "3-day history of feeling generally unwell with fevers, sweats and shivers. Developed a cough producing yellow, thick phlegm, gradually increasing in volume. shortness of breath started around the same time but has worsened over the last 24 hours; now becomes very shortness of breath walking around the house or to the bathroom and needs to pause to catch her breath. Reports chest tightness and discomfort when taking a deep breath and when coughing, described as a sharp pain on tthe right side of her chest. Has felt hot and cold with poor sleep due to coughing fits overnight. No haemoptysis. No central crushing chest pain. No palpitations. No episodes of collapse or loss of consciousness. No recent long -haul travel, immobilisation or calf pain. No recent hospital admissions or known contact with unwell individuals. Has used her salbutamol inhaler more frequently than usual over the last 2 days with only partial relief of shortness of breath.",
+        "exacerbating_factors": [
+          "3-day history of feeling generally unwell with fevers, sweats and shivers. Developed a cough producing yellow, thick phlegm, gradually increasing in volume. shortness of breath started around the same time but has worsened over the last 24 hours; now becomes very shortness of breath walking around the house or to the bathroom and needs to pause to catch her breath. Reports chest tightness and discomfort when taking a deep breath and when coughing, described as a sharp pain on tthe right side of her chest. Has felt hot and cold with poor sleep due to coughing fits overnight. No haemoptysis. No central crushing chest pain. No palpitations. No episodes of collapse or loss of consciousness. No recent long -haul travel, immobilisation or calf pain. No recent hospital admissions or known contact with unwell individuals. Has used her salbutamol inhaler more frequently than usual over the last 2 days with only partial relief of shortness of breath."
+        ],
+        "relieving_factors": "3-day history of feeling generally unwell with fevers, sweats and shivers. Developed a cough producing yellow, thick phlegm, gradually increasing in volume. shortness of breath started around the same time but has worsened over the last 24 hours; now becomes very shortness of breath walking around the house or to the bathroom and needs to pause to catch her breath. Reports chest tightness and discomfort when taking a deep breath and when coughing, described as a sharp pain on tthe right side of her chest. Has felt hot and cold with poor sleep due to coughing fits overnight. No haemoptysis. No central crushing chest pain. No palpitations. No episodes of collapse or loss of consciousness. No recent long -haul travel, immobilisation or calf pain. No recent hospital admissions or known contact with unwell individuals. Has used her salbutamol inhaler more frequently than usual over the last 2 days with only partial relief of shortness of breath.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Mild sore throat at onset now improving, no ear pain, no sinus pain. Fevers, chills, fatigue, no unintentional weight loss. No easy bruising or bleeding reported.",
+        "cardiovascular": "No central chest pain at rest, no palpitations, no orthopnoea, no PND, no ankle swelling.",
+        "respiratory": "Productive yellow cough, pleuritic R-sided chest discomfort, exertional shortness of breath, no haemoptysis, no wheeze at baseline but feels chest \"tight\" today.",
+        "gastrointestinal": "Appetite reduced, no N&V, no abdominal pain, no diarrhoea or constipation, no melaena or PR bleeding.",
+        "genitourinary": "Passing urine normally, no dysuria, no frequency or urgency, no loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, no visual disturbance, no limb weakness, no speech disturbance, no seizures.",
+        "musculoskeletal": "Generalised myalgia, no focal joint swelling or redness.",
+        "dermatological": "No rash, no new skin lesions.",
+        "endocrine": "No polyuria or polydipsia, no heat or cold intolerance beyond current febrile symptoms.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN (~2015)",
+        "Hyperlipidaemia",
+        "Mild intermittent asthma since childhood",
+        "Former smoker (20 PY, quit 2018)",
+        "BMI in overweight range",
+        "No previous major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON",
+        "Salbutamol inhaler 100 mcg, 2 puffs PRN",
+        "Paracetamol 1 g up to QDS PRN",
+        "IV amoxicillin and IV clarithromycin given in ED earlier today (first doses of antibiotics course)"
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home with partner in a house, independent with all ADLs.",
+        "functional_status": "Lives at home with partner in a house, independent with all ADLs. Normally fully mobile, walks unaided, no HCP. Drives and manages own shopping and cooking when well.",
+        "occupation": "an office-based administrative role",
+        "smoking": "Ex-smoker, 20 pack-year history, stopped 2018.",
+        "alcohol": "Alcohol: drinks socially, ~6–8 units/week, nobinge drinking.",
+        "recreational_drugs": "No illicit drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "Father: HTN, MI in 60s.",
+        "Mother: T2DM, hyperlipidaemia.",
+        "No known FH of earlly SCD, asthma, or inherited resp disease."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, speaking in short sentences, appears shortness of breath at rest, febrile and flushed,sitting up in bed, using mild accessory muscles of resp, no cyanosis, no obvious peripheral oedema.",
+        "airway": "Airway patent, speaking clearly in short sentences, no stridor, no upper airway obstruction, oropharynx clear with no tonsillar exudate or swelling.",
+        "breathing": "RR mid-20s with mild accessory muscle use, chest expansion reduced at R base, trachea central, percussion dull at RLL zone, auscultation: reduced air entry and coarse crackles at RLL zone with scattered exp wheeze bilaterally, no pleural rub.",
+        "circulation": "Peripherally warm with good CRT <2 s, normal volume peripheral pulses, HS I+II only with no added sounds or murmurs, JVP not elevated, no sacral or peripheral oedema, no clinical features of shock.",
+        "disability": "GCS 15, alert and orientated x3, PERL, moving all four limbs spontaneously, no focal neuro deficit, able to follow commands, no signs of meningism.",
+        "exposure_abdomen": "Afebrile-appearing but documented pyrxia on obs, skin warm and well perfused with no mottling or rash, abdominal soft, non-tender, no guarding or rebound, no organomegaly, nocalf tenderness or asymmetry, no peripheral stigmata of chronic liver or cardiac disease.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "Not stated",
+        "blood_pressure": "Not stated",
+        "respiratory_rate": "24",
+        "temperature": "38.0",
+        "oxygen_saturation": "Not stated"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (27/05/26): RLL patchy consolidation, no effusion, no PTX, cardiac silhouette N."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.8 x10^9/L",
+            "neutrophils": "13.2 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "168 mg/L.",
+          "urea_and_electrolytes": "Cr 98 µmol/L (slightly above baseline 90), other lytes within acceptable range.",
+          "liver_function_tests": "sent in ED, results pending.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Lactate 1.8 mmol/L.",
+          "pending_tests": "Not stated",
+          "resp_viral_pcr_incl_covid_19": "sample sent from ED, resultspending.",
+          "sputum_sample": "sent to micro from ED, C&S pending.",
+          "blood_cultures": "taken in ED, results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Moderate-severity CAP (right lower lobe) causing type 1 respiratory compromise on background of mild asthma and CV risk factors."
+    ]
+  }
+}

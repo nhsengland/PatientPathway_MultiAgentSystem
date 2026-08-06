@@ -1,0 +1,14 @@
+{
+  "rows": [
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 4,
+      "queue_block_id": "queue:DGH_LAB_HISTOPATHOLOGY:background",
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 0,
+      "synthetic": true
+    }
+  ],
+  "schema_version": "2.0.0"
+}

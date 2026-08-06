@@ -1,0 +1,141 @@
+{
+  "case_id": "9d629d53-7833-4db5-87ce-e8c7bfbd9144",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Amanda Brenda Holt",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "88A9240Z"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "continue on AMU)",
+        "admission_date": "1962-03-14",
+        "source": "A&E on 08/02/2026 under Resp Med (consultant: Dr Ruvimbo Maponga)"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "62 years",
+      "date_of_birth": "1962-03-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Increased shortness of breath, wheeze, and productive cough for 2 days.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Increased shortness of breath, wheeze, and productive cough for 2 days.",
+        "site": "Not stated",
+        "onset": "2/7 history o worsening breathlessness at rest and on minimal exertion on background of known COPD. Normally only shortness of breath on hills/stairs. NowSOB walking across room and when talking. Woke overnight with tight chest and noisy breathing. Using blue inhaler more frequently with only brief relief. Reports feeling slightly better now than on arrival to ED but still has tight chest, wheeze, and productive green sputum. Cough more frequent, bringing up thicker green sputum than usual. No haemoptysis. Mild chest tightness but no sharp pain on breathing in. No needing extra pillows to breathe at night, no waking from sleep shortness of breath. No leg swelling. No fevers or rigors reported at home though felt a bit hot and sweaty. No recent travel. No known sick contacts. No obvious wheeze triggers identified apart from recent coryzal symptoms (runny nose, sore throat 3–4 days ago, now settled). Eating and drinking reduced in the last 24 hours due to breathlessness. No vomiting or diarrhoea. N confusion noted by patient.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "2/7 history o worsening breathlessness at rest and on minimal exertion on background of known COPD. Normally only shortness of breath on hills/stairs. NowSOB walking across room and when talking. Woke overnight with tight chest and noisy breathing. Using blue inhaler more frequently with only brief relief. Reports feeling slightly better now than on arrival to ED but still has tight chest, wheeze, and productive green sputum."
+        ],
+        "timing": "2/7 history o worsening breathlessness at rest and on minimal exertion on background of known COPD. Normally only shortness of breath on hills/stairs. NowSOB walking across room and when talking. Woke overnight with tight chest and noisy breathing. Using blue inhaler more frequently with only brief relief. Reports feeling slightly better now than on arrival to ED but still has tight chest, wheeze, and productive green sputum. Cough more frequent, bringing up thicker green sputum than usual. No haemoptysis. Mild chest tightness but no sharp pain on breathing in. No needing extra pillows to breathe at night, no waking from sleep shortness of breath. No leg swelling. No fevers or rigors reported at home though felt a bit hot and sweaty. No recent travel. No known sick contacts. No obvious wheeze triggers identified apart from recent coryzal symptoms (runny nose, sore throat 3–4 days ago, now settled). Eating and drinking reduced in the last 24 hours due to breathlessness. No vomiting or diarrhoea. N confusion noted by patient.",
+        "exacerbating_factors": [
+          "2/7 history o worsening breathlessness at rest and on minimal exertion on background of known COPD. Normally only shortness of breath on hills/stairs. NowSOB walking across room and when talking. Woke overnight with tight chest and noisy breathing. Using blue inhaler more frequently with only brief relief. Reports feeling slightly better now than on arrival to ED but still has tight chest, wheeze, and productive green sputum.",
+          "Cough more frequent, bringing up thicker green sputum than usual. No haemoptysis. Mild chest tightness but no sharp pain on breathing in. No needing extra pillows to breathe at night, no waking from sleep shortness of breath. No leg swelling. No fevers or rigors reported at home though felt a bit hot and sweaty. No recent travel. No known sick contacts. No obvious wheeze triggers identified apart from recent coryzal symptoms (runny nose, sore throat 3–4 days ago, now settled). Eating and drinking reduced in the last 24 hours due to breathlessness. No vomiting or diarrhoea. N confusion noted by patient."
+        ],
+        "relieving_factors": "2/7 history o worsening breathlessness at rest and on minimal exertion on background of known COPD. Normally only shortness of breath on hills/stairs. NowSOB walking across room and when talking. Woke overnight with tight chest and noisy breathing. Using blue inhaler more frequently with only brief relief. Reports feeling slightly better now than on arrival to ED but still has tight chest, wheeze, and productive green sputum.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Recent URTI symptoms now settled.",
+        "cardiovascular": "No cnetral chest pain, no palpitations, no syncope, no History of exertional angina.",
+        "respiratory": "As per History. No haemoptysis. No pleuritic chest pain.",
+        "gastrointestinal": "No abdominal pain, no N&V, no change in bowel habit, no PR blood.",
+        "genitourinary": "Passing urine, no dysuria, no loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No new focal weakness, no headache, no visual disturbance, no seizures.",
+        "musculoskeletal": "No new joint pain, no trauma.",
+        "dermatological": "No new rashes.",
+        "endocrine": "Not stated",
+        "psychiatric": "No acute mood or behavioural change."
+      },
+      "past_medical_history": [
+        "COPD, GOLD stage III (previous hospital admission for COPD exacerbation 18 months ago, no ICU, no NIV/intubation)",
+        "40 pack-year smoking history, current smoker",
+        "HTN",
+        "Hyperlipidaemia",
+        "No known previous MI or stroke",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Tiotropium inhaler 18 mcg OD",
+        "Salmeterol/Fluticasone inhaler 50/500 mcg BD",
+        "Salbutamol inhaler 100 mcg 2 puffs PRN (increased use 6–8 puffs in last24 hours)",
+        "Ramipril 5 mg OD",
+        "Atorvastatin 20 mg ON"
+      ],
+      "allergy_history": "No known drug allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own home, stairs at home, independent with ADLs",
+        "functional_status": "Lives in own home, stairs at home, independent with ADLs Mobilises independently outdoors, no mobility aids normally Drives",
+        "occupation": "Still working P/T (manual/warehouse type work)",
+        "smoking": "Smokes approximately 10 cigarettes/day (40 pack-year total)",
+        "alcohol": "Alcohol: approximately 8–10 units/wek, no binges",
+        "recreational_drugs": "No illicit drug use",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FHx of IHD or CVA under age 60. No FHx of asthma. Parents with HTN."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, orientated, speaking in short phrases. Moderate resp distress. Sitting up, using accessory muscles to breathe.",
+        "airway": "Not stated",
+        "breathing": "Trachea central. Chest expansion reduced bilaterally, esp at the bases. Percussion hyperresonant bilaterally. Tactile fremitus globally reduced. On auscultation, air entry reduced bilaterally with widespread exp wheeze. No focal crackles, no bronchial breathing.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "oft, non-tender, non-distended. No organomegaly. Normal bowel sounds.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102 bpm",
+        "blood_pressure": "142/84 mmHg",
+        "respiratory_rate": "24",
+        "temperature": "37.5",
+        "oxygen_saturation": "90% on 28% Venturi"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED, 08/02/2026): Hyperinflated lungs, increased bronchovascular markings, no focal consolidation, no pleural effusion, no pneumothorax."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "13.2 x10^9/L",
+            "neutrophils": "10.1 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "Not stated",
+          "urea_and_electrolytes": "Na 137 mmol/L, K 4.6mmol/L, urea 9.4 mmol/L, creatinine 96 µmol/L (eGFR approximately 70 mL/min/1.73 m^2).",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.29, pCO2 8.2 kPa, HCO3 28 mmol/L, lactate 1.3 mmol/L – consistent with acute on chronic type 2 respiratory failure without lactic acidosis.",
+          "pending_tests": "Not stated",
+          "repeat_vbg_ed_pre_transfer": "pH7.30, pCO2 8.0 kPa, HCO3 29 mmol/L, base excess +3, lactate 1.2 mmol/L.",
+          "inflammatory_markers": "CRP 68 mg/L.",
+          "troponin": "Not elevated.",
+          "blood_cultures": "Sent in ED – results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute exacerbation of COPD with likely infective trigger (probable bacterial bronchitis) causing acute on chronic type 2 resp failure."
+    ]
+  }
+}

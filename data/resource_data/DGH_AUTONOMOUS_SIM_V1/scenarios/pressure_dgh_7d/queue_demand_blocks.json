@@ -1,0 +1,104 @@
+{
+  "rows": [
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 2,
+      "queue_block_id": "queue:DGH_CT_01:background",
+      "resource_id": "DGH_CT_01",
+      "start_slot": 0,
+      "synthetic": true
+    },
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 2,
+      "queue_block_id": "queue:DGH_CT_02:background",
+      "resource_id": "DGH_CT_02",
+      "start_slot": 0,
+      "synthetic": true
+    },
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 20,
+      "queue_block_id": "queue:DGH_LAB_BIOCHEMISTRY:background",
+      "resource_id": "DGH_LAB_BIOCHEMISTRY",
+      "start_slot": 0,
+      "synthetic": true
+    },
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 8,
+      "queue_block_id": "queue:DGH_LAB_BLOOD_GAS:background",
+      "resource_id": "DGH_LAB_BLOOD_GAS",
+      "start_slot": 0,
+      "synthetic": true
+    },
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 20,
+      "queue_block_id": "queue:DGH_LAB_HAEMATOLOGY:background",
+      "resource_id": "DGH_LAB_HAEMATOLOGY",
+      "start_slot": 0,
+      "synthetic": true
+    },
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 8,
+      "queue_block_id": "queue:DGH_LAB_HISTOPATHOLOGY:background",
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 0,
+      "synthetic": true
+    },
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 4,
+      "queue_block_id": "queue:DGH_LAB_MICROBIOLOGY:background",
+      "resource_id": "DGH_LAB_MICROBIOLOGY",
+      "start_slot": 0,
+      "synthetic": true
+    },
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 4,
+      "queue_block_id": "queue:DGH_LAB_TRANSFUSION:background",
+      "resource_id": "DGH_LAB_TRANSFUSION",
+      "start_slot": 0,
+      "synthetic": true
+    },
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 2,
+      "queue_block_id": "queue:DGH_MRI_01:background",
+      "resource_id": "DGH_MRI_01",
+      "start_slot": 0,
+      "synthetic": true
+    },
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 2,
+      "queue_block_id": "queue:DGH_PLAIN_RADIOGRAPHY_POOL:background",
+      "resource_id": "DGH_PLAIN_RADIOGRAPHY_POOL",
+      "start_slot": 0,
+      "synthetic": true
+    },
+    {
+      "end_slot": 672,
+      "priority_class": "routine",
+      "quantity": 2,
+      "queue_block_id": "queue:DGH_ULTRASOUND_POOL:background",
+      "resource_id": "DGH_ULTRASOUND_POOL",
+      "start_slot": 0,
+      "synthetic": true
+    }
+  ],
+  "schema_version": "2.0.0"
+}

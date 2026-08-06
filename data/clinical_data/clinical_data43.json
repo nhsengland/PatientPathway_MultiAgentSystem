@@ -1,0 +1,138 @@
+{
+  "case_id": "7b555f88-f344-4f67-b29e-555f2e0dc153",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Leigh Phillip Parsons",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "02P5176D"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "SAU (bed A04) under gen surg following emergency A&E presentation with ?acute appendicitis",
+        "admission_date": "2086-03-14",
+        "source": "emergency A&E presentation with ?acute appendicitis"
+      }
+    },
+    "patient_information": {
+      "name": "Gertrude Nora Brown. 38",
+      "sex": "Female",
+      "age": "38 years",
+      "date_of_birth": "1986-03-14",
+      "occupation": "an office-based role",
+      "marital_status": "Lives at home, independent in all ADLs",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Right lower abdominal pain with nausea.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Right lower abdominal pain with nausea.",
+        "site": "Pain started central then moved to the RIF.",
+        "onset": "Began yesterday evening, around 20:00. Gradual onset then worsened overnight.",
+        "character": "Sharp, constant ache, feels sore and stabbing on movement.",
+        "radiation": "Does not spread elsewhere.",
+        "associated_symptoms": [
+          "Nausea",
+          "poor appetite",
+          "feels slightly feverish. No vomiting. No urinary burning or frequency. No PV bleeding or discharge. No diarrhoea or constipation"
+        ],
+        "timing": "Continuous since onset, progressively worse over 12 hours.",
+        "exacerbating_factors": [
+          "Worse on walking",
+          "coughing",
+          "and moving. Better lying still"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Currently 7/10 despite analgesia."
+      },
+      "review_of_systems": {
+        "general": "No wt loss. No night sweats. Feels hot and shivery today.",
+        "cardiovascular": "Not stated",
+        "respiratory": "Not stated",
+        "gastrointestinal": "RIF pain as above. Nausea. No vomiting. No jaundice. No PR bleeding or melaena.",
+        "genitourinary": "No dysuria. No frequency. No haematuria. No flank pain.",
+        "gynaecological": "Regular periods. No current PV bleeding or discharge. No History of ectopic pregnancy. Serum preg test negative in ED.",
+        "neurological": "No headache. No focal weakness. No visual disturbance.",
+        "musculoskeletal": "No li mb pain or swelling.",
+        "dermatological": "No rash.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "No known chronic medical conditions reported",
+        "No previous abdominal surgery",
+        "No previous anaesthetic complications reported"
+      ],
+      "medication_history": [
+        "Paracetamol 500 mg tablets, 1–2 tablets up to four times a day PRN for pain (self-reported OTC use)",
+        "IV co- amoxiclav 1.2 g every 8 hours (started in ED, to continue peri-op)",
+        "IV paracetamol 1 g every 6 hours (analgesia while NBM)",
+        "PRN IV morphine 2–5 mg for breakthrough pain"
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, independent in all ADLs.",
+        "functional_status": "Lives at home, independent in all ADLs. Mobilises independently, no walking aids.",
+        "occupation": "an office-based role",
+        "smoking": "Non-smoker by report.",
+        "alcohol": "Drinks alcohol socially, 1–2 units at weekends.",
+        "recreational_drugs": "No recreational drug use reported.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known FHx of IBD, colorectal ca, or gynae malignancy.",
+        "No known FHx of anaesthetic complications."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert and oriented. Lying still. Mildly distressedby pain. Not clinically septic or shocked.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion normal. Breath sounds vesicular bilaterally. No added sounds.",
+        "circulation": "Normal peripheral perfusion. Heart sounds dual, no added sounds or murmurs. No peripheral oedema.",
+        "disability": "Not stated",
+        "exposure_abdomen": "Flat, no scars or hernias. Localised maximal tenderness in RIF. Localised guarding in RIF. Rebound tenderness in RIF. Rovsing’s sign positive. No palpable masses. No generalised rigidity. No tenderness in other quadrants. No hepatosplenomegaly. Bowel sounds present and normal.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "122/76",
+        "respiratory_rate": "18",
+        "temperature": "37.9",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "12.8 x10^9/L",
+            "haemoglobin": "132 g/L",
+            "platelets": "310 x10^9/L"
+          },
+          "crp": "68 mg/L.",
+          "urea_and_electrolytes": "Na 139 mmol/L, K 4.1 mmol/L, urea 4.5 mmol/L, creatinine 68 µmol/L.",
+          "liver_function_tests": "Withinnormal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Mild metabolic acidosis with base excess -2.5, lactate 1.8 mmol/L, no significant derangement.",
+          "pending_tests": "No imaging performed yet. No ECG indicated at present. Plan for imaging only if atypical course or diagnosticc uncertainty after senior review.",
+          "serum_pregnancy_test": "Negative.",
+          "urinalysis_ed": "No blood, nitrites, or leukocytes.",
+          "group_and_save": "Requested and sample to be sent to lab."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Suspected uncomplicated acute appendicitis requiring urgent op management."
+    ]
+  }
+}

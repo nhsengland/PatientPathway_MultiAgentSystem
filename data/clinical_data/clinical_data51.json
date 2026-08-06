@@ -1,0 +1,129 @@
+{
+  "case_id": "81a1f298-29a6-476b-a0e9-cc1ea4b6eaaa",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Charles Stephen Hamilton",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Nurse Judith Ada Wells",
+        "role": "ED Triage Nurse",
+        "nmc_number": "24Y9328A"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "escalate urgently to med regg/anaesthetics for consideration of HDU/ITU and IV therapy",
+        "admission_date": "2004-03-17",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "20 years",
+      "date_of_birth": "2004-03-17",
+      "occupation": "Not stated",
+      "marital_status": "Lives indep",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath + wheeze",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath + wheeze",
+        "site": "Not stated",
+        "onset": "Well until ~1 wk ago when developed sore throat, blocked/runny nose, dry cough. Since then ↑wheeze + chest tightness, esp. at night and on exertion. Using salb inhaler several times/day over last wk with only short-lived relief. Woke ~04:00 today with marked shortness of breath + tight chest, worse on walking to bathroom, could speak only in short sentences at that ti me. No chest pain. No haemoptysis. No fever/rigors. No purulent sputum. No leg swelling. No recent travel or immobilisation. No palpitations or syncope. Took multiple salb puffs pre-ED with partial improvement only.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "Well until ~1 wk ago when developed sore throat, blocked/runny nose, dry cough. Since then ↑wheeze + chest tightness, esp. at night and on exertion. Using salb inhaler several times/day over last wk with only short-lived relief. Woke ~04:00 today with marked shortness of breath + tight chest, worse on walking to bathroom, could speak only in short sentences at that ti me. No chest pain. No haemoptysis. No fever/rigors. No purulent sputum. No leg swelling. No recent travel or immobilisation. No palpitations or syncope. Took multiple salb puffs pre-ED with partial improvement only.",
+        "exacerbating_factors": [
+          "Well until ~1 wk ago when developed sore throat, blocked/runny nose, dry cough. Since then ↑wheeze + chest tightness, esp. at night and on exertion. Using salb inhaler several times/day over last wk with only short-lived relief. Woke ~04:00 today with marked shortness of breath + tight chest, worse on walking to bathroom, could speak only in short sentences at that ti me. No chest pain. No haemoptysis. No fever/rigors. No purulent sputum. No leg swelling. No recent travel or immobilisation. No palpitations or syncope. Took multiple salb puffs pre-ED with partial improvement only."
+        ],
+        "relieving_factors": "Well until ~1 wk ago when developed sore throat, blocked/runny nose, dry cough. Since then ↑wheeze + chest tightness, esp. at night and on exertion. Using salb inhaler several times/day over last wk with only short-lived relief. Woke ~04:00 today with marked shortness of breath + tight chest, worse on walking to bathroom, could speak only in short sentences at that ti me. No chest pain. No haemoptysis. No fever/rigors. No purulent sputum. No leg swelling. No recent travel or immobilisation. No palpitations or syncope. Took multiple salb puffs pre-ED with partial improvement only.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Recent URTI symptoms (sore throat, coryza),now settling.",
+        "cardiovascular": "No chest pain, no palps, no orthopnoea/PND,no ankle swelling.",
+        "respiratory": "shortness of breath as above, no pleuritic pain, no cough productive of green/bloody sputum.",
+        "gastrointestinal": "No abdominal pain, N/V, D, or PR bleed.",
+        "genitourinary": "No dysuria, no freq, no loin pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, visual change, weakness, or sensory loss.",
+        "musculoskeletal": "No calf pain/swelling.",
+        "dermatological": "No new rash.",
+        "endocrine": "Not stated",
+        "psychiatric": "No acute concerns."
+      },
+      "past_medical_history": [
+        "Childhood-onset asthma (mild–mod, intermittent xacerbations, no prev ICU, no prev intubation)",
+        "No known cardiac disease",
+        "No DM",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Salbutamol 100 microg inh 2 puffs PRN up to 4-hourly",
+        "Beclometasone 100 microg inh 2 puffs BD"
+      ],
+      "allergy_history": "Sulfonamides (documented; details of reaction not known)",
+      "personal_and_social_history": {
+        "living_situation": "Lives in rented flat, independent in all ADLs",
+        "functional_status": "Lives in rented flat, independent in all ADLs Ambulates independently, normally acitve, plays 5-a-side football weekly",
+        "occupation": "Uni student; no occupational exposures",
+        "smoking": "Never smoker",
+        "alcohol": "Occasional alcohol, no binge",
+        "recreational_drugs": "Denies recreational drugs",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "Mother with asthma. No known IHD, CVA, or SCD in 1st-degree relatives."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, orientated, talking in full sentences at rest. Mildly shortness of breath on minimal exertion. Sat up in bed. No cyanosis.",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "98",
+        "blood_pressure": "128/76",
+        "respiratory_rate": "22",
+        "temperature": "36.9",
+        "oxygen_saturation": "95% on 2 L/min O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR ED: Clear lung fields, no consolidation, no PTX, no efusion, no cardiomegaly."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "WCC N, Hb N, Plts N, eosinophils 0.9 x10^9/L.",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "3 mg/L.",
+          "urea_and_electrolytes": "Na 139 mmol/L, K 4.1 mmol/L, urea N, creat 72 µmol/L.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.47, pCO2 4.0 kPa, HCO3- 23 mmol/L, lactate 1.0 mmol/L.",
+          "pending_tests": "No ECG performed. No further imaging requested currently. No sputum or urine cultures sent."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Moderate acute exacerbation of asthma likely 2° to recent viral URTI, partial response to ED Rx, not yet at baseline. No evidence of PNA, sepsis, or cardiogenic cause."
+    ]
+  }
+}

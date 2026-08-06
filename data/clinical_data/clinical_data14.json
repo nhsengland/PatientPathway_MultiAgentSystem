@@ -1,0 +1,138 @@
+{
+  "case_id": "894e681f-e089-4877-a401-4e74f73e93ac",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Rachael Georgina Jordan",
+        "role": "FY Trainee"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "40P1418T"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "med reg/resp if haemodynamics worsen or ↑ O2 requirement; consider HDU if NEWS2 ↑ or lactate rising",
+        "admission_date": "2050-03-18",
+        "source": "nasal cannula"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "74 years",
+      "date_of_birth": "1950-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "5/7 fatigue, shortness of breath, productive cough, fever.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "5/7 fatigue, shortness of breath, productive cough, fever.",
+        "site": "Not stated",
+        "onset": "5/7 ↑ fatigue + lethargy. Feels washed out, sleeping most of day. 5/7 cough with green sputum, worse last 2/7. Feels shortness of breath walking a few steps indoors, previously could manage short walks to shops. Fels hot/cold with sweats, no exact temp known. Poor appetite last few days, drinking less than ushal. Mild pleuritic R-sided chest pain only when coughing, none at rest. No chest tightness, no palps, no syncope. No leg swelling, no calf pain. No haemoptysis. No recent travel, no sick contacts reported.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "5/7 ↑ fatigue + lethargy. Feels washed out, sleeping most of day. 5/7 cough with green sputum, worse last 2/7. Feels shortness of breath walking a few steps indoors, previously could manage short walks to shops. Fels hot/cold with sweats, no exact temp known. Poor appetite last few days, drinking less than ushal. Mild pleuritic R-sided chest pain only when coughing, none at rest. No chest tightness, no palps, no syncope. No leg swelling, no calf pain. No haemoptysis. No recent travel, no sick contacts reported.",
+        "exacerbating_factors": [
+          "5/7 ↑ fatigue + lethargy. Feels washed out, sleeping most of day. 5/7 cough with green sputum, worse last 2/7. Feels shortness of breath walking a few steps indoors, previously could manage short walks to shops. Fels hot/cold with sweats, no exact temp known. Poor appetite last few days, drinking less than ushal. Mild pleuritic R-sided chest pain only when coughing, none at rest. No chest tightness, no palps, no syncope. No leg swelling, no calf pain. No haemoptysis. No recent travel, no sick contacts reported."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain. Fevers, sweats, fatigue, ↓ appetite, no wt loss noted.",
+        "cardiovascular": "No chest tightness, no orthopnoea, no PND, no palps, no syncope.",
+        "respiratory": "shortness of breath on minimal exertion, rpoductive green sputum, pleuritic R chest pain on cough. No wheeze reported, no haemoptysis.",
+        "gastrointestinal": "No abdominal pain, no N/V, bowels opening, no PR bleed, no melaena.",
+        "genitourinary": "Passing urine, slightly ↓ volume, no dysuria, no haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No new focal weakness, no speech disturbance, no seizures. Reports feeling more tired and slightly muddled with dates earlier today but oriented now.",
+        "musculoskeletal": "Chronic kne pain only, no new joint swelling.",
+        "dermatological": "No new rash, no skin breaks.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM diet + metformin",
+        "Hyperlipidaemia",
+        "Mild COPD ex-smoker",
+        "OA knees",
+        "No prev major surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Amlodipine 5 mg OD",
+        "Atorvastatin 20 mg nocte",
+        "Metformin 500 mg BD",
+        "Salbutamol inhaler 100 mcg 2 puffs PRN"
+      ],
+      "allergy_history": "NKDA.",
+      "personal_and_social_history": {
+        "living_situation": "Lives at home, likely with partner (not discussed in detail tonight)",
+        "functional_status": "Independent with ADLs, mobilises with some knee pain, no aids indoors reported",
+        "occupation": "Not stated",
+        "smoking": "Ex-smoker, ~mild COPD (pack-year history not quantified), no current tobacco",
+        "alcohol": "Alcohol: occasional, low",
+        "recreational_drugs": "No recreational drugs",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "Non-contributory as per pt. No known premature IHD or major lung disease volunteered."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly male in bed, looks tired, clammy, talking in full sentences, GCS 15, orientated x3. Mild resp distress, using accessory mm minimally. Hydration borderline, dryish mucosa.",
+        "airway": "Not stated",
+        "breathing": "Chest wall moving ysmm, no deformity. Trachea central. Palp: equal expansion, mild ↓ on R base. Percussion: dull R lower zone. Ausc: ↓ AE R base with coarse crackles + bronchial breathing R lower zone. No wheeze. L lung fields vesicular.",
+        "circulation": "HS I+II, no murmurs, no added sounds. JVP not elevated. Periph pulses palpable. Periph perfs slightly cool hands/feet, CRT <3s.",
+        "disability": "Alert, orient ed, obeys commands, moving all 4 limbs, no obvious focal deficit on gross exam.",
+        "exposure_abdomen": "Soft, NT, no guarding, no masses, no organomegaly, BS+.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "112 bpm",
+        "blood_pressure": "100/64 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "38.5",
+        "oxygen_saturation": "94% on 2 L/min via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR 18/03/26: Dense RLL consolidation, no effusion, no PTX."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "17.8 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "129 g/L",
+            "platelets": "320 x10^9/L"
+          },
+          "crp": "210 mg/L.",
+          "urea_and_electrolytes": "Na 133 mmol/L, K 4.6 mmol/L, Urea 10.4 mmol/L, Creat 128 µmol/L (baseline ~90 per GP summary).",
+          "liver_function_tests": "ALT 48 U/L, ALP 135 U/L, bili N.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Lactate 3.1 mmol/L, pH 7.32. PaO2/PaCO2 not formally reported.",
+          "pending_tests": "No ECG documented et – to arrange baseline 12-lead.",
+          "ed_bloods_provisional": "ED bloods (provisional):",
+          "coag": "normal (per ED).",
+          "blood_cultures": "sent in ED, results pending.",
+          "further_u_e_fbc_crp_for_amu_baseline": "sent on arrival – results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Sepsis 2° severe CAP (RL) with early AKI likely 2° sepsis/hypovolaemia in pt with COPD, T2DM, HTN, HLD."
+    ]
+  }
+}

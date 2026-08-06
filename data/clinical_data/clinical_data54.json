@@ -1,0 +1,148 @@
+{
+  "case_id": "d04c7b97-b66a-42e5-a698-937a71ab6d83",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Ivan Edward Parry",
+        "role": "FY1 Doctor"
+      },
+      "triage_nurse": {
+        "name": "Nurse Sally Dorothy Zaman",
+        "role": "ED Nurse",
+        "nmc_number": "98P1192X"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU bed A05 under Acute Med / Geriatric Med Arrival to AMU: 23:00 on 17/04/26 for post-admission clerking by Dr Parry",
+        "admission_date": "2036-02-14",
+        "source": "A&E to AMU bed A05 under Acute Med / Geriatric Med Arrival to AMU: 23:00 on 17/04/26 for post-admission clerking by Dr Parry"
+      }
+    },
+    "patient_information": {
+      "name": "Ying Liu DOB: 14/02/36 (88 years) Gender: F NHS no: 829160187 MRN: 328360244 Ethnicity: Chinese (per daughter report) Maritl status: Widowed Lives at home in the community in own flat Admission: 17/04/26 via A&E to AMU bed A05 under Acute Med / Geriatric Med Arrival to AMU: 23:00 on 17/04/26 for post",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1936-02-14",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home in the community in own flat Admission: 17/04/26 via A&E to AMU bed A05 under Acute Med / Geriatric Med Arrival to AMU: 23:00 on 17/04/26 for post-admission clerking by Dr Parry Lives alone in own flat",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "1-day History of acute confusion with new urinary symptoms",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "1-day History of acute confusion with new urinary symptoms",
+        "site": "Not stated",
+        "onset": "History largely from daughter as pt acutely confused",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History largely from daughter as pt acutely confused"
+        ],
+        "timing": "Not stated",
+        "exacerbating_factors": [],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "1-day history of feeling generally unwell, more sleepy than usual, ↓ appetite, no unintentional wt loss reported",
+        "cardiovascular": "No chest pain, no palpitations, no syncope, no orthopnoea, no PND reported",
+        "respiratory": "No cough, no sputum, no pleuritic chest pain, no wheeze, no known recent shortness of breath",
+        "gastrointestinal": "Lower abdominal discomfort as above, no N/V, no diarrhoea or constipation reported, no melaensa, no PR bleeding",
+        "genitourinary": "New urinary frequency and incontinence, dysuria/pressure as above, no loin pain reported",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, no new focal weakness, no visual loss, no speech disturbance reported; confusion and fluctuating attention as above",
+        "musculoskeletal": "Chronic knee pain from OA, no new joint swelling, no new back pain",
+        "dermatological": "No new rash or skin lesions reported",
+        "endocrine": "Known T2DM, no polyuria/polydipsia beyond current urinary symptoms reported, no heat/cold intolerance reported",
+        "psychiatric": "No known History of depression or psychosis; current symptoms consistent with acute confusion/delirium per daughter"
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM",
+        "Hyperlipidaemia",
+        "OA of knees",
+        "GORD",
+        "Mild cognitive impairment (under GP follow-up)",
+        "Previous fall without"
+      ],
+      "medication_history": [
+        "Amlodipine 5 mg PO OD",
+        "Ramipril 5 mg PO OD",
+        "Atorvastatin 20 mg PO ON",
+        "Metformin 50 mg PO BD with meals",
+        "Paracetamol 1 g PO up to QDS PRN pain",
+        "Omeprazole 20 mg PO OD",
+        "Newly started in ED today: IV ceftriaxone 2 g OD for UTI",
+        "IV 0.9% sodium chloride started in ED for hydration"
+      ],
+      "allergy_history": "Sulfonamides (documented drug allergy; reaction details not clearly known to daughter)",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in own flat; daughter visits daily and assists with shopping and some housework",
+        "functional_status": "Independent with personal ADLs at baseline, needs help with heavier IADLs (shopping, cleaning) Mobilises with a stick outdoors, usually unaided indoors; slow but steady gait at baseline Uses glasses for reading; no hearing aids",
+        "occupation": "Lives alone in own flat; daughter visits daily and assists with shopping and some housework",
+        "smoking": "Non-smoker (stopped many years ago per daughter)",
+        "alcohol": "No alcohol use reported",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FH of dementia reported",
+        "No known FH of premature CVD reported",
+        "No known FH of diabetes complications reported",
+        "Further details limited by collateral information"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly frail-appearing woman, lying in bed, drowsy but rousable to voice and gentle touch, intermittently agitated and attempting to get out of bed, appears confused, not in overt resp distress",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetrical; trachea central; percussion note resonant throughout; vesicular breath sounds bilaterally; no focal crackles or wheeze; no use of accessory muscles",
+        "circulation": "Peripheral pulses palpable, regular; heart sounds I+II normal, no added sounds or murmurs appreciated; no peripheral oedema; extremities warm and well perfused",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-distended; mild suprapubic tenderness to deep palpation, no guarding or rebound; no palpable masses; no organomegaly appreciated; no right upper quadrant tenderness; renal angles non-tender bilaterally; bowel sounds present and normal",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "100",
+        "blood_pressure": "138/76",
+        "respiratory_rate": "18",
+        "temperature": "38.0",
+        "oxygen_saturation": "96% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (17/04/26): Clear lung fields, no consolidation, no effusion, normal cardiomediastinal silhouette",
+          "No CT head performed at present; to consider if neuro status changes or focal deficit develops",
+          "No renal USS performed; not currently indicated in absence of obstruction features"
+        ],
+        "ecg": "ECG (17/04/26): Sinus tachycarddia ~100 bpm, normal axis, no acute ischaemic changes, no significant arrhythmia",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "15.2 x10^9/L",
+            "neutrophils": "12.8 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "98 mg/L",
+          "urea_and_electrolytes": "Na 137 mmol/L, K 4.3 mmol/L, urea (value not provided), creatinine 112 µmol/L (baseline 80 µmol/L) consistent with AKI stage 1",
+          "liver_function_tests": "No significant abnormalities reported",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Lactate normal, no acidosis; PaO2 and PaCO2 within expected venous range per ED note",
+          "pending_tests": "Test Results",
+          "urine_dip_ed_17_04_26": "Nitrites positive, leukocyte esterase 3+, trace blood",
+          "urine_mc_s": "Sample sent from ED, results pending",
+          "bcx": "Setn from ED, results pending",
+          "glucose_laboratory_17_04_26": "6.3 mmol/L"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Delirium secondary to UTI with AKI stage 1 in an elderly woman with baseline mild cognitive impairment",
+      "High falls risk in context of acute confusion and frailty"
+    ]
+  }
+}

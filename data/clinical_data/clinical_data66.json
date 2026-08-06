@@ -1,0 +1,133 @@
+{
+  "case_id": "f8d8ef33-fc47-4946-8725-712ce58ed97c",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Douglas Dennis Morrison",
+        "role": "Med Reg"
+      },
+      "triage_nurse": {
+        "name": "Nurse Babatunde Adeyemi",
+        "role": "ED Triage Nurse",
+        "nmc_number": "17J4667J"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Not stated",
+        "admission_date": "2091-03-17",
+        "source": "nasal cannulae"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "33 years",
+      "date_of_birth": "1991-03-17",
+      "occupation": "an office-based job",
+      "marital_status": "Lives independently",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and wheeze.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and wheeze.",
+        "site": "Not stated",
+        "onset": "Well yesterday. Mild runny nose and sore throat for 2–3 days. Woke around 03:00 with marked tight chest and wheeze. Marked difficulty getting breath in and out. Could not lie flat due to brezathlessness. Worse on exertion, e.g. walking to bathroom.Used salbutamol inhaler repeatedly with only brief relief. No chest pain. No cough with sputum. No haemoptysis. No fevers or rigors reported. No leg swelling or calf pain. No pleuritic pain. No syncope or presyncope. No prior similar episode this severe.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "Well yesterday. Mild runny nose and sore throat for 2–3 days. Woke around 03:00 with marked tight chest and wheeze. Marked difficulty getting breath in and out. Could not lie flat due to brezathlessness. Worse on exertion, e.g. walking to bathroom.Used salbutamol inhaler repeatedly with only brief relief. No chest pain. No cough with sputum. No haemoptysis. No fevers or rigors reported. No leg swelling or calf pain. No pleuritic pain. No syncope or presyncope. No prior similar episode this severe."
+        ],
+        "timing": "Well yesterday. Mild runny nose and sore throat for 2–3 days. Woke around 03:00 with marked tight chest and wheeze. Marked difficulty getting breath in and out. Could not lie flat due to brezathlessness. Worse on exertion, e.g. walking to bathroom.Used salbutamol inhaler repeatedly with only brief relief. No chest pain. No cough with sputum. No haemoptysis. No fevers or rigors reported. No leg swelling or calf pain. No pleuritic pain. No syncope or presyncope. No prior similar episode this severe.",
+        "exacerbating_factors": [
+          "Well yesterday. Mild runny nose and sore throat for 2–3 days. Woke around 03:00 with marked tight chest and wheeze. Marked difficulty getting breath in and out. Could not lie flat due to brezathlessness. Worse on exertion, e.g. walking to bathroom.Used salbutamol inhaler repeatedly with only brief relief. No chest pain. No cough with sputum. No haemoptysis. No fevers or rigors reported. No leg swelling or calf pain. No pleuritic pain. No syncope or presyncope. No prior similar episode this severe."
+        ],
+        "relieving_factors": "Well yesterday. Mild runny nose and sore throat for 2–3 days. Woke around 03:00 with marked tight chest and wheeze. Marked difficulty getting breath in and out. Could not lie flat due to brezathlessness. Worse on exertion, e.g. walking to bathroom.Used salbutamol inhaler repeatedly with only brief relief. No chest pain. No cough with sputum. No haemoptysis. No fevers or rigors reported. No leg swelling or calf pain. No pleuritic pain. No syncope or presyncope. No prior similar episode this severe.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Recent sore throat and coryzal symptoms. No stridor. No dysphagia. No weight loss. No night sweats. No recent travel.",
+        "cardiovascular": "No chest pain. No palpitations. No orthopnoea reported prior to this episode. No PND. No ankle swelling.",
+        "respiratory": "Acute shortness of breath and wheeze as above. No chronic productive cough. No haemoptysis.",
+        "gastrointestinal": "No abdominal pain. No nausea or vomiting. No change in bowel habit. No melaena or PR bleeding.",
+        "genitourinary": "No dysuria. No frequency. No visible haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache. No focal weakness. No seizures. No visual disturbance.",
+        "musculoskeletal": "Not stated",
+        "dermatological": "No current frash. Past eczema only.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Childhood-onset asthma with previous A&E attendance, no prior ITU admission",
+        "Seasonal allergic rhinitis",
+        "Mild childhood eczema",
+        "No major surgery reported"
+      ],
+      "medication_history": [
+        "Salbutamol 100 micrograms inhaler, 2 puffs PRN.",
+        "Beclometasone 100 micrograms inhaler, 2 puffs BD, often non-compliant.",
+        "Cetirizine 10 mg OD during hayfever season."
+      ],
+      "allergy_history": "Pollen. NKDA.",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in a flat. Independent with all ADLs.",
+        "functional_status": "Lives alone in a flat. Independent with all ADLs. Normally fully mobile. No mobility aids.",
+        "occupation": "an office-based job",
+        "smoking": "Non-smoker by report.",
+        "alcohol": "Drinks alcohol socially only, within recommended limits.",
+        "recreational_drugs": "No recreational drug use reported.",
+        "travel_and_admissions": "No recent long-haul travel."
+      },
+      "family_history": [
+        "No known FH of asthma or COPD. No early IHD or SCD reported. No known VTE in first-degree relatives."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert and oriented. Speaking in short sentences. Sitting upright, appears breathless. Using accessory muscles of respiration.",
+        "airway": "Not stated",
+        "breathing": "Trachea central. Chest expansion globally reduced but symmetrical. No chest wall deformity. Percussion note resonant throughout. Auscultation: widespread bilateral polyphonic expiratory wheeze, more marked mid and lower zones. Air entry reduced at bases. No focal crackles. No pleural rub.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Soft, non-tender, non-distended. No organomegaly. Bowel sounds present.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "104 bpm",
+        "blood_pressure": "132/80 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "37.1",
+        "oxygen_saturation": "95% on 2 L/min via nasal cannulae"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR 24/02/26: clear lung fields. No consolidation, effusion, pneumothorax or pulmonary oedema. Normal cardiac silhouette."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Not stated",
+            "neutrophils": "8.2 x10^9/L",
+            "haemoglobin": "148 g/L",
+            "platelets": "290 x10^9/L"
+          },
+          "crp": "18 mg/L.",
+          "urea_and_electrolytes": "urea 4.6 mmol/L, creatinine 82 µmol/L, sodium 139 mmol/L, potassium 4.2 mmol/L.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.47, pCO2 4.1 kPa, HCO3- 23 mmol/L, lactate 1.3 mmol/L, potassium 4.62 mmol/L.",
+          "pending_tests": "Not stated",
+          "abg_24_02_26_at_06": "40 in ED on 28% oxygen: pH 7.47, PaCO2 4.1 kPa, PaO2 10.2 kPa, HCO3- 23 mmol/L, lactate 1.4 mmol/L."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute severe asthma exacerbation, likely viral URTI trigger with poor preventer adherence. No evidence of PNA or CCF."
+    ]
+  }
+}

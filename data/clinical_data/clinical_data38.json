@@ -1,0 +1,130 @@
+{
+  "case_id": "4f43f79b-de4c-4c2e-9d48-cf86beba7d3f",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Stephanie Lorraine Robson",
+        "role": "SpR in Respiratory Medicine"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "94O8074X"
+      },
+      "admission_information": {
+        "admitted_under": "Resp Med to AMU (Respiratory bay)",
+        "admission_location": "AMU (Respiratory bay)",
+        "admission_date": "2001-03-14",
+        "source": "mild URTI symptoms (blocked nose"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "24 years",
+      "date_of_birth": "2001-03-14",
+      "occupation": "office-based IT role",
+      "marital_status": "Lives in rented flat with friends, fully independent in ADLs",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and wheeze since early hours of this morning.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and wheeze since early hours of this morning.",
+        "site": "Not stated",
+        "onset": "Well yesterday apart from mild URTI symptoms (blocked nose, sore throat, dry cough). Went to bed feeling slightly wheezy but did not use preventer inhaler. Woke around 03:00 with marked tightnes in chest and difficulty getting air in and out. Noticed loud whistling sound when breathing out. shortness of breath worse when walking to bathroom and when lying flat, so has been sitting upright. Used salbutamol inhaler repeatedly (estimates 10–12 puffs over ~1 hour) with only slight, short-lived relief. Denies chest pain, palpitations, diziness or syncope. No fever, rigors, green sputum or haemoptysis. No recent long-haul travel or immobilisation. Reports recent viral-type URTI in last 3–4 days and increased use of reliever inhaler during this period. Often forgets to take beclometasone, sometimes missing several days at a time.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [],
+        "timing": "Well yesterday apart from mild URTI symptoms (blocked nose, sore throat, dry cough). Went to bed feeling slightly wheezy but did not use preventer inhaler. Woke around 03:00 with marked tightnes in chest and difficulty getting air in and out. Noticed loud whistling sound when breathing out. shortness of breath worse when walking to bathroom and when lying flat, so has been sitting upright. Used salbutamol inhaler repeatedly (estimates 10–12 puffs over ~1 hour) with only slight, short-lived relief. Denies chest pain, palpitations, diziness or syncope. No fever, rigors, green sputum or haemoptysis. No recent long-haul travel or immobilisation. Reports recent viral-type URTI in last 3–4 days and increased use of reliever inhaler during this period. Often forgets to take beclometasone, sometimes missing several days at a time.",
+        "exacerbating_factors": [
+          "Well yesterday apart from mild URTI symptoms (blocked nose, sore throat, dry cough). Went to bed feeling slightly wheezy but did not use preventer inhaler. Woke around 03:00 with marked tightnes in chest and difficulty getting air in and out. Noticed loud whistling sound when breathing out. shortness of breath worse when walking to bathroom and when lying flat, so has been sitting upright. Used salbutamol inhaler repeatedly (estimates 10–12 puffs over ~1 hour) with only slight, short-lived relief. Denies chest pain, palpitations, diziness or syncope. No fever, rigors, green sputum or haemoptysis. No recent long-haul travel or immobilisation. Reports recent viral-type URTI in last 3–4 days and increased use of reliever inhaler during this period. Often forgets to take beclometasone, sometimes missing several days at a time."
+        ],
+        "relieving_factors": "Well yesterday apart from mild URTI symptoms (blocked nose, sore throat, dry cough). Went to bed feeling slightly wheezy but did not use preventer inhaler. Woke around 03:00 with marked tightnes in chest and difficulty getting air in and out. Noticed loud whistling sound when breathing out. shortness of breath worse when walking to bathroom and when lying flat, so has been sitting upright. Used salbutamol inhaler repeatedly (estimates 10–12 puffs over ~1 hour) with only slight, short-lived relief. Denies chest pain, palpitations, diziness or syncope. No fever, rigors, green sputum or haemoptysis. No recent long-haul travel or immobilisation. Reports recent viral-type URTI in last 3–4 days and increased use of reliever inhaler during this period. Often forgets to take beclometasone, sometimes missing several days at a time.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Recent sore throat, nasal congestion, sneezing; no purulent nasal discharge, no ear pain. No weight loss, no night sweats, no rwecent foreign travel.",
+        "cardiovascular": "No chest pain, orthopnoea only in context of acute episode, no PND, no palpitations, no syncope.",
+        "respiratory": "Acute shortness of breath, wheeze, chest tightness as above. No pleuritic pain, no haemoptysis, no night sweats.",
+        "gastrointestinal": "No nausea, vomiting, abdominal pain, diarrhoea or constipation.",
+        "genitourinary": "No dysuria, haematuria, frequency or flank pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, visual disturbance, limb weakness, paraesthesia or seizures.",
+        "musculoskeletal": "No limb pain or swelling, no recent trauma.",
+        "dermatological": "No rash, no urticaria, no angio-oedema.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Asthma diagnosed in childhood; previous mild exacerbations managed in the community, no prior ICU or intubation.",
+        "Seasonal allergic rhinitis.",
+        "No previous surgeries reported.",
+        "Meds",
+        "Salbutamol 100 micrograms inhaler, 2 puffs PRN up to 4 times daily (has taken higher doses during this episode).",
+        "Beclometasone 100 micrograms inhaler, 2 puffs BD (poor adherence)."
+      ],
+      "medication_history": [],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives in rented flat with friends, fully independent in ADLs.",
+        "functional_status": "Lives in rented flat with friends, fully independent in ADLs. No mobility aids, walks independently.",
+        "occupation": "office-based IT role",
+        "smoking": "Non-smoker; occasional alcohol (weekends, within recommended limits).",
+        "alcohol": "Non-smoker; occasional alcohol (weekends, within recommended limits).",
+        "recreational_drugs": "Denies recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "Mother: asthma and hay fever.",
+        "Father: HTN.",
+        "No known faamily history of premature IHD, PE/DVT or sudden cardiac death."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Young male, sitting upright in bed, visibly breathless but able to speak in ful sentences, mildly anxious, using accessory muscles intermittently.",
+        "airway": "Airway patent, speaking in full sentences, no stridor, no upper airway obstruction; oropharynx clear, no tongue swelling or foreign body.",
+        "breathing": "Tachypnoeic; chest expansion reduced but symmetrical; percussion resonant bilaterally; widespread polyphonic expiratory wheeze with globally reduced air entry, no focal crackles, no clinical signs of PTX or consolidation.",
+        "circulation": "Peripheral pulses palpable; capillary refill <2 s peripherally; no peripheral cyanosis; heart sounds dual, normal S1/S2, no added sounds or murmurs; no ankle oedema or raised JVP.",
+        "disability": "Alert, orientated, GCS 15; pupils equal and reactive; moves all four limbs; no focal neurological deficit; no flapping tremor.",
+        "exposure_abdomen": "Warm perjipheries, no rash, no urticaria or angio-oedema; no calf tendernews or asymmetrical leg swelling; no peripheral stigmata of chronic disease.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "106 bpm",
+        "blood_pressure": "132/80 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "37.2",
+        "oxygen_saturation": "95% on 40% Venturi oxygen"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR ED: Clear lung fields, no consolidation, no PTX, normal heart size."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "12.4 x10^9/L",
+            "neutrophils": "9.8 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "6 mg/L.",
+          "urea_and_electrolytes": "Na 139 mmol/L, K 3.9 mmol/L, urea 4.22 mmol/L, creat 78 µmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.36, pCO2 5.8 kPa, pO2 10.2 kPa, lactate 1.4 mmol/L.",
+          "pending_tests": "No ECG performed yet – to be arranged if any chest pain or arrhythmia symptoms develop. Test Results No micro tests sent at present."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute severe asthma exacerbation, likely triggered by recent viral URTI and poor adherence to inhaled corticosteroid (ICS) therapy. No current features of life-threatening asthma or PTX."
+    ]
+  }
+}

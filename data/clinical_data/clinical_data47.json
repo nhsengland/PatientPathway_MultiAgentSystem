@@ -1,0 +1,149 @@
+{
+  "case_id": "c66d274c-106f-4872-93a7-2256637dc5d8",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Jasmine Freda Murray",
+        "role": "SpR in General Surgery"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "44P3077A"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "SAU: 05/03/26",
+        "admission_date": "2079-03-14",
+        "source": "A&E (emergency admission) Admission date/time to SAU: 05/03/26"
+      }
+    },
+    "patient_information": {
+      "name": "Susan Nora Perry DOB: 14/03/79 (age 46) Gedner: F NHS number: 743222033 Hospital/medical record number: 424305423 Initial ED arrival: 05/03/26",
+      "sex": "Not stated",
+      "age": "Not stated",
+      "date_of_birth": "1979-03-14",
+      "occupation": "an office-based role (administrative/clerical) Non-smoker Alcohol within recommended limits (approx",
+      "marital_status": "Lives with partner and two children in own home Independent with all ADLs, fully mobile without aids Works in an office-based role (administrative/clerical) Non-smoker Alcohol within recommended limits (approx",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "24-hr history of worsening R lower abdominal pain with nausea andreduced appetite",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "24-hr history of worsening R lower abdominal pain with nausea andreduced appetite",
+        "site": "Initially around the umbilicus, now mainly in the RIF",
+        "onset": "Strated yesterday am, came on gradually and has steadily got worse",
+        "character": "Described as a constant, sharp ache, with occasional stabbing twinges when moving or coughing",
+        "radiation": "No spread to back, groin, or shoulder",
+        "associated_symptoms": [
+          "Nausea",
+          "por appetite",
+          "feels slightly feverish",
+          "no vomiting",
+          "no change in stools",
+          "no burning or pain when passing urine",
+          "no blood in urine",
+          "no PV bleeding or discharge"
+        ],
+        "timing": "Pain present most of the time over the last 24 hrs, worse over the last 6–8 hrs, not settling with rest",
+        "exacerbating_factors": [
+          "Worse on walking",
+          "coughing",
+          "going over bumps in the car",
+          "and when lying flat",
+          "slightly eased by curling up and keeping still"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Currently 7/10 in the RIF, was about 4/10 when it first started"
+      },
+      "review_of_systems": {
+        "general": "Low-grade feverish feeling, no rigors, no night sweats, reports fatigue since pain started No sore throat, no coryzal symptoms",
+        "cardiovascular": "No chest pain, no palpitations, no orthopnoea, no ankleswelling",
+        "respiratory": "No cough, no shortness of breath, no pleuritic chest pain",
+        "gastrointestinal": "Right lower abdominal pain as above, nausea, no vomiting, no diarrhoea, no constipation beyond usual pattern, no melaena, no haematemesis, no jaundice",
+        "genitourinary": "No dysuria, no frequency, no urgency, no haematuria, no flank pain",
+        "gynaecological": "No PV bleeding, no discharge, no dyspareunia, last menstrual period 2 weeks ago, cycles regular, no history of PID or ovarian cysts",
+        "neurological": "No headaches, no focal weakness, no visual disturbance",
+        "musculoskeletal": "No new joimnt pains, no recent trauma",
+        "dermatological": "No rash, no recent insect bites",
+        "endocrine": "Not stated",
+        "psychiatric": "Feels understandably anxious about possible op, no low mood or self-harm thoughts"
+      },
+      "past_medical_history": [
+        "HTN diagnosed 2018, well controlled on ACEi",
+        "G2P2 – two previous uncomplicated vaginal deliveries",
+        "No previuos abdominal surgery",
+        "No previous History of IHD, DM, CVA, VTE, asthma or COPD"
+      ],
+      "medication_history": [
+        "Ramipirl 5 mg OD for HTN",
+        "Paracetamol 500 mg tabs PRN for pain (OTC; has taken up to 1 g today prior to ED)",
+        "In ED today: IV paracetamol 1 g, IV morphine 2 mg, IV ondansetron 4 mg, 0.9% NaCl 500 mL bolus (as per ED records)"
+      ],
+      "allergy_history": "NKDA No known latex or iodine allergy reported",
+      "personal_and_social_history": {
+        "living_situation": "Lives with partner and two children in own home",
+        "functional_status": "Independent with all ADLs, fully mobile without aids Drives, no recent travel abroad",
+        "occupation": "an office-based role (administrative/clerical) Non-smoker Alcohol within recommended limits (approx",
+        "smoking": "Non-smoker",
+        "alcohol": "Alcohol within recommended limits (approx. 6–8 units/week, mainly at weekends)",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "Drives, no recent travel abroad"
+      },
+      "family_history": [
+        "Mother: HTN, alive and well",
+        "Father: T2DM, alive",
+        "No known FH of IBD, bowel Ca, or gynae malignancy",
+        "No known FH of anaesthetic complications or bleeding disorders"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, lying still in bed, appears mildly uncomfortable but not distressed, speaking in full sentences",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetrical, trachea central, normal vesicular breath sounds bilaterally, no wheeze, no crackles Abdomen – inspection: Abdomn not distended, no visible scars, no hernias, no visible masses, normal resp excursion of abdominal wall Abdomen – auscultation: Bowel sounds present and N in frequency Abdomen – palpation: Localised maximal tenderness in RIF; vopluntary guarding localised to RIF; +ve rebound tenderness ni RIF; +ve Rovsing’s sign; no generalised peritonism; no palpable masses; no organomegaly; no suprapubic tenderness; LIF, epigastrium and upper quadrants non-tender Abdomen – percussion: No shifting dulplness, no obvious organomegaly on percussion, percussion tenderness localised to RIF",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "98",
+        "blood_pressure": "132/78",
+        "respiratory_rate": "18",
+        "temperature": "37.9",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "No imaging performed yet; USS/CT abdomen not requested at present as clinical diagnosis of acute appendicitis is clear and patient is suitable for operative managemen"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "13.4 x10^9/L",
+            "neutrophils": "10.8 x10^9/L",
+            "haemoglobin": "131 g/L",
+            "platelets": "298 x10^9/L"
+          },
+          "crp": "62 mg/L",
+          "urea_and_electrolytes": "Urea 4.8 mmol/L, creatinine 71 µmol/L, sodium 139 mmol/L, potassium 4.1 mmol/L",
+          "liver_function_tests": "Within normal limits",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No ECG indicated at present in this otherwise fit patient with stable observations No ABG performed; not clinically indicated at present No additional blood tests pending at time of clerking",
+          "serum_hcg": "Negative",
+          "urinalysis_ed_and_rechecked_on_sau": "Negative for nitrites, leukocytes and blood"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Likely uncomplicated acute appendicitis causing RIF pain in a haemodynamically stable patient",
+      "No clinical or lab evidence of sepsis or alternative urinary/gynae pathology iden tified"
+    ]
+  }
+}

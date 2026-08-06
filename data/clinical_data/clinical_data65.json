@@ -1,0 +1,153 @@
+{
+  "case_id": "0aa043ba-70fa-4bc6-b85b-fe600d4a80f6",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Jac Rowlands",
+        "role": "FY Trainee"
+      },
+      "triage_nurse": {
+        "name": "Nurse Osian Pritchard",
+        "role": "ED Triage Nurse",
+        "nmc_number": "66V1656J"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "AMU bed C06 under Acute Gen Med / Resp",
+        "admission_date": "2049-03-18",
+        "source": "ED to AMU bed C06 under Acute Gen Med / Resp"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "75 years",
+      "date_of_birth": "1949-03-18",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own homr",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Three days of fever, cough, shortness of breath and pleuritic right-sided chest pain.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Three days of fever, cough, shortness of breath and pleuritic right-sided chest pain.",
+        "site": "Right lower chest.",
+        "onset": "Gradual over the last three days.",
+        "character": "Sharp, stabbing.",
+        "radiation": "Does not spread.",
+        "associated_symptoms": [
+          "Cough with green phlegm",
+          "feeling hot and shivdery",
+          "more shortness of breath"
+        ],
+        "timing": "Worse over the last day; occurs with every cough and deep breath.",
+        "exacerbating_factors": [
+          "Coughing",
+          "deep inspiration",
+          "lying on right side"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "6/10 on coughing, 0/10 at rest."
+      },
+      "review_of_systems": {
+        "general": "Fever, sweats, fatigue, ↓ appetite. No wt loss. Mild sore throat initially, now settlled. No ear pain.",
+        "cardiovascular": "Not stated",
+        "respiratory": "Productive cough with green sputum, exertional shortness of breath, pleuritic R chest pain. No haemoptysis, no wheeze reported.",
+        "gastrointestinal": "No nausea, no vomiting, no abdominal pain, no change in bowel habit, no melaena, no haematemesis.",
+        "genitourinary": "No dysuria, no frequency, no haematuria, no flank pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No new limb weakness, no facial droop, no speech disturbance, no seizures.",
+        "musculoskeletal": "Baseline knee pain from arthritis. No new joint swelling, no calf pain.",
+        "dermatological": "No new rashes, no leg ulcers.",
+        "endocrine": "No polyuria, no polydipsia, no heat or cold intolerance.",
+        "psychiatric": "No low mood,no suicidal ideation, no confusion reported by patient."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM",
+        "Hyperlipidaemia",
+        "IHD with NS TEMI in 2018",
+        "Mild COPD (ex-smoker)",
+        "Osteoarthritis of knees",
+        "No known previous CVA",
+        "No known chronic liver disease",
+        "No known CKD",
+        "No major past surgery reported"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD (currently withheld due to sepsis and AKI).",
+        "Bisoprolol 5 mg OD.",
+        "Simvastatin 20 mg ON.",
+        "Metformin 500 mg BD.",
+        "Aspirin 75 mg OD.",
+        "Salbutamol inhaler 100 micrograms PRN.",
+        "IV benzylpenicillin 1.2 g 6-hourly (started in ED, to continue).",
+        "IV doxycycline 100 mg BD (started in EED, to continue)."
+      ],
+      "allergy_history": "Pollen (hay tfever). NKDA reported.",
+      "personal_and_social_history": {
+        "living_situation": "Lives alone in a ground floor flat.",
+        "functional_status": "Independent with personal care and domestic tasks at baseline. Walks with a stick outdoors due to knee OA; mobilises independently indoors. Drives short distances locally.",
+        "occupation": "Not stated",
+        "smoking": "Ex-smoker; 30 pack-year history; stkpped 10 years ago.",
+        "alcohol": "Drinks alcohol occasionally, 4–6 units per week.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "No recent foreign travel."
+      },
+      "family_history": [
+        "Father: Died in his 70s from MI.",
+        "Mother: T2DM.",
+        "No known faily history of CVA or early SCD.",
+        "No known familial resp disease."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Not stated",
+        "airway": "Patent. No stridor. Speech clear.",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Cranial nerves grossly intact on screening. Limb power 5/5 in all four limbs. Sensation to light touch intact in upper and lower limbs. No focal neurological deficit noted. Normal tone. No pronator drift.",
+        "exposure_abdomen": "Soft, non-distended. Non-tender in all quadrants. No guarding or rebound. No palpable masses. No hepatosplenomegaly. Bowel sounds present and normal.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "106",
+        "blood_pressure": "104/68",
+        "respiratory_rate": "22",
+        "temperature": "38.5",
+        "oxygen_saturation": "94% on 3 L/min oxygen via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Portable CXR (11/03/26, ED): Dense RLL consolidation. No pleural effusion. No PTX. Heart size N. ECG (11/03/26, ED): Sinus tachy ~105 bpm. No acute ischaemic changes. Further imaging: None yet requestesd on AMU."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "16.9 x10^9/L",
+            "neutrophils": "15.6 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "220 mg/L (markedly elevated).",
+          "urea_and_electrolytes": "Cr 110 micromol/L (baseline 85; mild AKI). Urea 9.6 mmol/L. Na 133 mmol/L (mild hyponatraemia). K 4.2 mmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Lactate 2.4 mmol/L (elevated). pH 7.41. pCO2 4.7 kPa. HCO3 24 mmol/L.",
+          "pending_tests": "Test Results",
+          "coag_profile": "Within normal limits.",
+          "blood_cultures": "Taken in ED, results pending.",
+          "sputum_culture": "Sent, results pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Sepsis secondary to RLL CAP (moderate severity, CURB-65 = 2) with early AKI on background of IHD, HTN, T2DM and mild COPD."
+    ]
+  }
+}

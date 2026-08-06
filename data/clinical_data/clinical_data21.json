@@ -1,0 +1,141 @@
+{
+  "case_id": "7e5f495c-6f50-4be3-9bde-535c386690dc",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Leigh Phillip Parsons",
+        "role": "CST"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "50K9137N"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "SAU bed B08 under gen surg (admitting cons: Dr",
+        "admission_date": "2074-03-18",
+        "source": "A&E to SAU bed B08 under gen surg (admitting cons: Dr"
+      }
+    },
+    "patient_information": {
+      "name": "Roisin Burke",
+      "sex": "Female",
+      "age": "50 years",
+      "date_of_birth": "1974-03-18",
+      "occupation": "an office-based role",
+      "marital_status": "Lives in own home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Sudden RIF pain with N&V.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Sudden RIF pain with N&V.",
+        "site": "RIF.",
+        "onset": "Began yesterday evening, gradual then worsened overnight.",
+        "character": "Constant, sharp, worse on movement and coughing.",
+        "radiation": "Does not spread.",
+        "associated_symptoms": [
+          "Nausea",
+          "reduced appetite",
+          "feels mildly feverish",
+          "no vomiting"
+        ],
+        "timing": "Continuous since onset, worsening over several hours.",
+        "exacerbating_factors": [
+          "Movement",
+          "coughing",
+          "lying on right side"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "6/10 on arrival to ward after analgesia."
+      },
+      "review_of_systems": {
+        "general": "Reports feeling hot earlier. No rigors. No wt loss or night sweats.",
+        "cardiovascular": "No chest pain, palpitations, orthopnoea, or PND.",
+        "respiratory": "No cough, sputum, wheeze, or shortness of breath.",
+        "gastrointestinal": "RIF pain and nausea as above. No haematemesis, no melaena, no PR bleeding, no jaundice.",
+        "genitourinary": "No dysuria, frequency, urgency, or haematuria. N urine output.",
+        "gynaecological": "LMP 2/52 ago, normal. No PV bleeding, no discharge, no dyspareunia. No history of PID or ectopic.",
+        "neurological": "No headache, limb weakness, or sensory change.",
+        "musculoskeletal": "No new back pain or joint pain.",
+        "dermatological": "No rash.",
+        "endocrine": "No polyuria, polydipsia, or heat/cold intolerance.",
+        "psychiatric": "No acute mood or psychotic symptoms."
+      },
+      "past_medical_history": [
+        "HTN (diagnosed ~2015)",
+        "GORD",
+        "Lap chole 2012",
+        "Rx-smoker (stopped 2010)"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD.",
+        "Omeprazole 20 mg OD.",
+        "Paracetamol 1 g up to QDS PRN for pain."
+      ],
+      "allergy_history": "No known drug allergies (NKDA).",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own home. Independent with all ADLs.",
+        "functional_status": "Lives in own home. Independent with all ADLs. Ambulates independently without aids. Drives and uses public transport without assistance.",
+        "occupation": "an office-based role",
+        "smoking": "Ex-smoker, quit 2010. No vaping.",
+        "alcohol": "Drinks alcohol socially, 4–6 units per wk.",
+        "recreational_drugs": "Denies recreational drug use.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known FHx of IBD or colorectal cancer. No known early CVD. No known anaesthetic complications in 1 st-degree relatives."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert and oriented. Looks uncomfortable but not toxic. Speaking in full sentences.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion equal. Trachea central. Percussion resonant throughout. Breath sounds vesicular with good air entry bilaterally. No wheeze or crackles.",
+        "circulation": "Heart sounds I+II normal, no added sounds or murmurs. Peripheral pulses palpable and symmetrical. Cap refill <2 s in peripheries. No periphearl oedema.",
+        "disability": "Not stated",
+        "exposure_abdomen": "Abdomen moves with resp. No distension. Maximal tenderness in RIF. Localised rebound in RIF. Mild localised guarding. No generalised peritonism. No palpable kmasses. No organomegaly. No hernias palpable. Bowel sounds present and normal.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "138/84",
+        "respiratory_rate": "18",
+        "temperature": "37.8",
+        "oxygen_saturation": "98% on air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Abdominal USS (ED, 03/06/26): Non-compressible blind-ending tubular structure in RIF measuring ~8–9 mm with surrounding echogenic fat. No abscess, no free fluid, no drainable collection. Appearances consistent with inflamed but non-perforated appendix.",
+          "No CXR or CT performed."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "13.8 x10^9/L",
+            "neutrophils": "11.2 x10^9/L",
+            "haemoglobin": "130 g/L",
+            "platelets": "320 x10^9/L"
+          },
+          "crp": "64 mg/L.",
+          "urea_and_electrolytes": "Na 139 mmol/L, K 4.1 mmol/L, urea 4.8 mmol/L, creatinine 72 µmol/L.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Negative for nitrites, lreucocytes, and blood (ED).",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No ECG performed.",
+          "pregnancy_test": "Urine Î²-hCG negative.",
+          "coag": "Normal.",
+          "g_s": "Sample confirmed."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Uncomplicated acute appendicitis, planned foremergency lap appendicectomy. Haemodynamically stable with no features of perf or sepsis."
+    ]
+  }
+}

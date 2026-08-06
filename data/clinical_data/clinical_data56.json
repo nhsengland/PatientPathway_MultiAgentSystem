@@ -1,0 +1,140 @@
+{
+  "case_id": "314c1774-7aec-4535-9113-9120aec46d6c",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Alexander Raymond Mills",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "18T4103T"
+      },
+      "admission_information": {
+        "admitted_under": "gen surg (consultant: Dr",
+        "admission_location": "SAU bed C06 on 13/02/26 following ED assessment",
+        "admission_date": "1978-03-14",
+        "source": "ED assessment"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1978-03-14",
+      "occupation": "an office-based role",
+      "marital_status": "Lives in own home with partner",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "24-hr history of worsening RIF abdominal pain with N&V and reduced appetite.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "24-hr history of worsening RIF abdominal pain with N&V and reduced appetite.",
+        "site": "Started central, now mainly RIF.",
+        "onset": "Began suddenly yesterday late morning, worsened over several hours.",
+        "character": "Constant, sharp, and aching.",
+        "radiation": "Does not spread to back, groin, or leg.",
+        "associated_symptoms": [
+          "Nausea",
+          "loss of appetite",
+          "feels mildly feverish",
+          "no urinary or gynae symptoms"
+        ],
+        "timing": "Constant since onset, worse since early hours today.",
+        "exacerbating_factors": [
+          "One small bowel movement yesterday, normal."
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Worst 8/10 before analgesia, currently 5/10."
+      },
+      "review_of_systems": {
+        "general": "Reports feeling hot and shivery yesterday evening. No night sweats. No wt loss.",
+        "cardiovascular": "No chest pain, palpitations, orthopnoea, or ankle swelling.",
+        "respiratory": "No cough, sputum, wheeze, or pleuritic pain.",
+        "gastrointestinal": "RIF pain as above. Nausea. No vomiting, haematemesis, jaundice, or change in stool colour. No PR bleeding.",
+        "genitourinary": "No dysuria, frequency, urgency, haematuria, or flank pain.",
+        "gynaecological": "Regular periods on COCP; LMP 2 weeks ago, normal. No PV bleeding, discharge, or dyspareunia.",
+        "neurological": "No headache, visual disturbance, limb weakness, or sensory change.",
+        "musculoskeletal": "No back pain, hip pain, or recent trauma.",
+        "dermatological": "No new rashes.",
+        "endocrine": "No heat or cold intolerance, polyuria, or polydipsia.",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Mild intermittent asthma – uses salbutamol inhaler PRN.",
+        "GORD.",
+        "Cholecystectomy in 2015 for gallstones.",
+        "NKDA."
+      ],
+      "medication_history": [
+        "Paracetamol 500 mg tablets, 1–2 tablets up to QDS PRN for pain.",
+        "Salbutamol inhaler, 1–2 puffs PRN for wheeze/shortness of breath.",
+        "COCP, 1 tablet once daily."
+      ],
+      "allergy_history": "No known drug allergies.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own home with partner. Independent in all ADLs.",
+        "functional_status": "Lives in own home with partner. Independent in all ADLs. Walks or exercise several times per week. Drives and mobilises independently without aids.",
+        "occupation": "an office-based role",
+        "smoking": "Non-smoker.",
+        "alcohol": "Drinks alcohol socially, 5–8 units per week.",
+        "recreational_drugs": "No recreational drug use.",
+        "travel_and_admissions": "Not stated"
+      },
+      "family_history": [
+        "No known FH of IBD, colorectal cancer, or gynae malignancy. Parents with HTN. No known inherited clotting disorders."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert and orientated. Appears uncomfortable but not in acute distress. Lying still with hips flexed. No pallor or jaundice. Mucous membranes moist.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion equal. Trachea central. Percussion resonant throughout. Breath sounds vesicular with no added sounds.",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Normal contour. No scars apart from healed RUQ lap port sites. No distension. No visible masses or hernias. Bowel sounds normal on auscultation. Percussion non-tender, no shifting dullness. On light palpation, soft with maximal tenderness in RIF. On deep palpation, marked RIF tenderness with guarding and mild rebound. Poitive cough tenderness in RIF. No palpable masses. No hepatosplenomegaly. No epigastric or suprapubic mass. No CVA tenderness bilaterally.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "102",
+        "blood_pressure": "118/72",
+        "respiratory_rate": "18",
+        "temperature": "37.8",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Focused abdominal USS (ED, 13/02/26): Inflamed, non-compressible tubular structure in RIF consistent with appendicitis. No free fluid. No adnexal mass. Formal report to follkow.",
+          "No CXR or ECG performed to date."
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "WCC 14.8 Ã—10^9/L, jneutrophils 12.3 Ã—10^9/L, Hb and platelets within normal limits.",
+            "neutrophils": "Not stated",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "86 mg/L.",
+          "urea_and_electrolytes": "Urea 4.2 mmol/L, creatinine 68 µmol/L, electrolytes within normal limits.",
+          "liver_function_tests": "Within normal limits.",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Negative for nitrites, leucocytes, and blood.",
+          "venous_blood_gas": "pH 7.38, lactate 1.1 mmol/L, no acidosis.",
+          "pending_tests": "Test Results",
+          "serum_amylase": "Within normal limits.",
+          "coag_screen": "Sample sent; results pending.",
+          "g_s": "On file.",
+          "serum_preg_test": "Negative."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute uncomplicated appendicitis requiring emergency op management. No clinical features to suggest perforation, abscess, or alternative intra-abdominal pathology."
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "case_id": "4a1a199b-cbd5-4ab5-901d-d94130b906ee",
+  "note_subject": "Surgical Clerking",
+  "note_type": "Surgery Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Hazel Monica Payne",
+        "role": "SpR in General Surgery"
+      },
+      "triage_nurse": {
+        "name": "Nurse Mabel Grace Turner",
+        "role": "ED Triage Nurse",
+        "nmc_number": "17L1965X"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "SAU: 05/04/26",
+        "admission_date": "2088-03-14",
+        "source": "ED) Admission date/time to SAU: 05/04/26"
+      }
+    },
+    "patient_information": {
+      "name": "Victoria Ellen Holmes DOB: 14/03/88 (age 37) Gender: F NHS no.: 312749483 Hospital admision to A&E: 05/04/26",
+      "sex": "Female",
+      "age": "Not stated",
+      "date_of_birth": "1988-03-14",
+      "occupation": "Not stated",
+      "marital_status": "lives in UK, no recent foreign travel reported Lives independently in own flat Mobilises independently indoors and outdoors without aids Works full-time in an office-based role Non-smoker Alcohol: social, approx",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "24-hr history of worsening R lower abdominal pain with nausea and reduced appetite",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "24-hr history of worsening R lower abdominal pain with nausea and reduced appetite",
+        "site": "Started around the middle of the tummy, now mainly in the RIF",
+        "onset": "Began yesterday late afternoon, came on gradually and has been getting worse over the day",
+        "character": "Now a sharp, constant pain with occasional cramping sensation",
+        "radiation": "Does not spread to back, groin, or shoulder",
+        "associated_symptoms": [
+          "Nausea",
+          "feeling off food",
+          "mild bloating",
+          "no vomiting",
+          "no burning or pain on passing urine",
+          "no neednig to pass urine more often than usual",
+          "no blood in urine",
+          "no PV discharge",
+          "no PV bleeding",
+          "no diarrhoea",
+          "bowels opened normally yesterday",
+          "not yet today"
+        ],
+        "timing": "Constant since onset, worse over the last 6–12 hours, keeping her from getting comfortable",
+        "exacerbating_factors": [
+          "Worse on moving",
+          "walking",
+          "coughing",
+          "or when pressing on the right lower tummy",
+          "better lying still with knees slightly bent"
+        ],
+        "relieving_factors": "Not stated",
+        "severity": "Currently 7/40, was about 4/10 when it first started No history of similar pain in the past No recent trauma to abdomen No recent change in bowel habit prior to this episode No recent illness, fevers, or URTI symptoms reported prior to onset No recent UTIs"
+      },
+      "review_of_systems": {
+        "general": "No unintentional weight loss, no night sweats, feels generally tired today likely due to pain and poor intake No sore throat, no ear pain, no sinus pain",
+        "cardiovascular": "No chest pain, no palpitations, n o orthopnoea, no PND, no ankle swelling",
+        "respiratory": "No shortness of breath, no cough, no wheeze, no pleuritic chest pain",
+        "gastrointestinal": "Right lower abdominal pain as above; nausea; no vomiting; no haematemesis; no dysphagia; no odynophagia; no reflux; no jaundice; no change in stool colour; no melaena; no PR blood; bowels usually once daily, formed; no recent constipation or diarrhoea before this episode",
+        "genitourinary": "No dysuria, no frequency, no urgency, no haematuria, no flank pain, no incontinence",
+        "gynaecological": "Regular 28–30 day cycles, moderate period pains known; LMP ~2 weeks ago; no intermenstrual or postcoital bleeding; no vaginal discharge; no dyspareunia; no history of PID or ectopic pregnancy",
+        "neurological": "No headaches, no visual disturbance, no limb weakness, no numbness, no seizures",
+        "musculoskeletal": "No joint pains, no back pain, no recent injuries",
+        "dermatological": "No rashes, no new skin lesions",
+        "endocrine": "Not stated",
+        "psychiatric": "Mood stable, no suicidal ideation, no hallucinations"
+      },
+      "past_medical_history": [
+        "Mild seasonal allergic rhinitis",
+        "Dysmenorrhoea",
+        "Lap chole 2015, uneventful recovery",
+        "No known CVD",
+        "No history of HTN",
+        "No DM",
+        "No chronic resp disease (no asthma/COPD)",
+        "No known renal disease",
+        "No previous DVT/PE",
+        "No previous abdominal malignancy or IBD reported"
+      ],
+      "medication_history": [
+        "COCP once daily",
+        "Ibuprofen 400 mg PO PRN for menstrual pain (not taken today due to abdominal pain)",
+        "Cetirizine 10 mg PO OD during hay fever season",
+        "In ED prior to transfer: IV paracetamol 1 g given; IV co-amoxiclav 1.2 g stat dose given; IV morphine prescribed PRN (small doses given as per ED record)"
+      ],
+      "allergy_history": "Pollen (seasonal rhinitis) NKDA",
+      "personal_and_social_history": {
+        "living_situation": "Lives independently in own flat",
+        "functional_status": "Lives independently in own flat Mobilises independently indoors and outdoors without aids Independent with all ADLs including cooking, shopping, and personal care Drives, no recent driving restrictions",
+        "occupation": "Works full-time in an office-based role",
+        "smoking": "Non-smoker",
+        "alcohol": "Alcohol: social, approx. 4–6 units/week, no binge drinking",
+        "recreational_drugs": "No recreational drug use",
+        "travel_and_admissions": "No recent long-haul travel"
+      },
+      "family_history": [
+        "No known FHx of IBD",
+        "No known FHx of bowel or gynae malignancy at a young age",
+        "Parents alive with History of mild HTN (father) and hypercholesterolaemia (mother)",
+        "No known FHx of thromboembolic disease"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Alert, oriented, lying still in bed, appears uncomfortable but not toxic; speaking in full sentences; no obvious resp distress; mildly clammy but well perfused; hydration clinically adequate with moist mucous membranes",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Not stated",
+        "exposure_abdomen": "Not stated",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96",
+        "blood_pressure": "118/72",
+        "respiratory_rate": "18",
+        "temperature": "37.4",
+        "oxygen_saturation": "98% on room air"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "Abdominal USS (05/04/26 in ED): Non-compressible, thickened blind-ending tubular structure in RIF with surrouncding echogenic fat, appearances consistent with inflamed but non-perforated appendix; no free fluid; no abscess or collection; no other adnexal or pelvic pathology seen",
+          "No CT imaging performed to date"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "Not stated",
+            "neutrophils": "10.8 x10^9/L",
+            "haemoglobin": "131 g/L",
+            "platelets": "320 x10^9/L"
+          },
+          "crp": "78–86 mg/L",
+          "urea_and_electrolytes": "Na 139 mmol/L; K 4.1 mmol/L; urea 4.2 mmol/L; creatinine 71–72 µmol/L",
+          "liver_function_tests": "ALT 22 U/L; bilirubin 10 µmol/L; ALP and albumin within normal limits",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "No ECG requested as currently haemodynamically stable with no cardiac symptoms No further imaging currently pending at time of clerking No coag profile requested yet No VBG performed",
+          "amylase_ed": "Within normal limits",
+          "g_s": "Sample on file in transfusion lab",
+          "urine_dip_ed": "Negative for nitrites, leucocytes, blood, and hCG"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute uncomplicated appendicitis confirmed clinically and radiologically, suitable for lap appendicectomy",
+      "Haemodynamically stable with localised peritonism confined to RIF"
+    ]
+  }
+}

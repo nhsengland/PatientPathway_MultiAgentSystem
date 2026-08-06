@@ -1,0 +1,144 @@
+{
+  "case_id": "6f71d247-5fae-4752-aa5c-5f29e6a911cd",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Kay Claire Williamson",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Nurse Joan Sharon Bibi",
+        "role": "ED Nurse",
+        "nmc_number": "25B3609K"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "self/others and no contraindication (to be prescribed separately if needed)",
+        "admission_date": "2039-02-11",
+        "source": "daughter (pt confused)"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Not stated",
+      "age": "85 years",
+      "date_of_birth": "1939-02-11",
+      "occupation": "Not stated",
+      "marital_status": "Lives at home",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute confusion + agitation since early AM",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute confusion + agitation since early AM",
+        "site": "Not stated",
+        "onset": "History from daughter (pt confused). Well y/day. This morning noted suddenly more muddled than usual, not knowing day/place, repeatedly trying to leave house, talking to self. Also ↑ frequency to toilet over last 2–3 days with some urgency and occasional incontinence. C/o ‘tummy discomfort’ low down this morning, no clear lateralising pain. No frank haematuria seen by family. No rigors reported but felt hot to touch. No falls, no head strike, no LOC. No new focal weaknes, slurred speech, visual loss or seizures witnessed. Eating and drinking ↓ over last 24–48h. No N/V, no diarrhoea, no abdominal distension. No shortness of breath or chest pain reported. No recent hospital admissions, no recent antibiotics. Baseline: mild memory issues but usually oriented to home, mobilises with stick indoors, independent in most ADLs with some prompts for meds.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "History from daughter (pt confused).",
+          "Well y/day. This morning noted suddenly more muddled than usual, not knowing day/place, repeatedly trying to leave house, talking to self. Also ↑ frequency to toilet over last 2–3 days with some urgency and occasional incontinence. C/o ‘tummy discomfort’ low down this morning, no clear lateralising pain. No frank haematuria seen by family. No rigors reported but felt hot to touch. No falls, no head strike, no LOC. No new focal weaknes, slurred speech, visual loss or seizures witnessed. Eating and drinking ↓ over last 24–48h. No N/V, no diarrhoea, no abdominal distension. No shortness of breath or chest pain reported. No recent hospital admissions, no recent antibiotics. Baseline: mild memory issues but usually oriented to home, mobilises with stick indoors, independent in most ADLs with some prompts for meds."
+        ],
+        "timing": "Not stated",
+        "exacerbating_factors": [],
+        "relieving_factors": "Not stated",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Feverish this morning, ↓ oral intake, no unintentional wt loss reported.",
+        "cardiovascular": "Not stated",
+        "respiratory": "Not stated",
+        "gastrointestinal": "Poor appetite, mild lower abdominal discomfort, no N/V, no diarrhoea, no PR blood, bowels opening normally per daughter.",
+        "genitourinary": "↑ frequency, urgency, incontinence, malodorous urine per family. No known flank pain.",
+        "gynaecological": "Not stated",
+        "neurological": "No new focal limb weakness, no speech disturbance, no seizures, no new severe headache.",
+        "musculoskeletal": "Chronic knee/hip pain, no new back pain.",
+        "dermatological": "No rash noticed at home.",
+        "endocrine": "Not stated",
+        "psychiatric": "No history psych illness, no known hallucinations at baseline."
+      },
+      "past_medical_history": [
+        "HTN",
+        "T2DM",
+        "Hyperlipidaemia",
+        "OA knees/hips",
+        "Mild cognitive im pairment",
+        "Recurrent UTI",
+        "Age-related macular degeneration (dry)",
+        "Presbycusis",
+        "No known major surgery"
+      ],
+      "medication_history": [
+        "Ramipril 5 mg OD",
+        "Amlodipine 5 mg OD",
+        "Simvastatin 20 mg nocte",
+        "Metformin 500 mg BD",
+        "Paracetamol 1 g QDS PRN",
+        "Ca/vit D supplement OD"
+      ],
+      "allergy_history": "Penicillin – rash (non-severe, no anaphylaxis per History)",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own home, reported alone o/n with family support nearby",
+        "functional_status": "Baseline: mobilises with stick indoors, slower outdoors; independent in personal care, needs help with shopping/finances Vision impaired from AMD, uses glasses; hearing impaired, no hearing aids reported",
+        "occupation": "Not stated",
+        "smoking": "Non-smoker",
+        "alcohol": "Drinks minimal alcohol (occasional small glass wine)",
+        "recreational_drugs": "No illicit drugs",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "No known FHx dementia. No strong FHx IHD or CVA reported."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Elderly F, in bed, agitated, pulling at lines, disoriented to time/place, knows own name. Dry mucous membranes. No obvious distress, no use of accessory muscles.",
+        "airway": "Not stated",
+        "breathing": "Chest expansion symmetrical, trachea central. Good AE bilat, no wheeze, no crackles, no bronchial breathing.",
+        "circulation": "JVP not elevated. HS I+II, no added sounds, no murmurs appreciated. Peripheries warm, CRT <2s, no peripheral oedema.",
+        "disability": "GCS 14 (E4 V4 M6). Disoriented time/place, poor attention (cannot recite months backwards, easily distractible). Short-term memory impaired. CN: PERRL, EOM full, face symmetrical, tongue midline, normal speech articulation when settled. Limbs: Tone N, power 5/5 UL/LL bilat, sensation grossly intact to LT, no pronator drift, coordination intact on FNF when cooperative, gait not assessed (unsafe). No meningism.",
+        "exposure_abdomen": "Soft, non-distended. Mild suprapubic tenderness, no guarding/rigidity, no rebound. No RUQ tenderness. No palpable masses. No organomegaly appreciated. No CVA tenderness.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "100",
+        "blood_pressure": "156/86",
+        "respiratory_rate": "20",
+        "temperature": "38.0",
+        "oxygen_saturation": "97% RA"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED): Clear lung fields, no consolidation, no pulmonary oedema, N cardiomegaly.",
+          "No CT head performed at present."
+        ],
+        "ecg": "ECG (ED): Sinus tachy ~102 bpm, no acute ischaemic changes, normal QTc.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "14.2 x10^9/L",
+            "neutrophils": "11.0 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "68 mg/L.",
+          "urea_and_electrolytes": "Na 132 mmol/L, K within normal range, urea mildly ↑, Cr 112 µmol/L (baseline 85), eGFR 52 mL/min/1.73m².",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "Not stated",
+          "pending_tests": "Not stated",
+          "cap_glucose": "7.4 mmol/L on AMU.",
+          "urinalysis_ed": "Cloudy, nitrite +, leucocyte +, trace blood.",
+          "urine_culture": "sent, pending.",
+          "blood_cultures": "sent pre-antibiotics, pending."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Delirium secondary to UTI with dehydration-related AKI stage 1 in frail older adult with MCI."
+    ]
+  }
+}

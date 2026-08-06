@@ -1,0 +1,153 @@
+{
+  "case_id": "4130b6ac-1f6c-4f37-b522-b6ec6fdd96ca",
+  "note_subject": "Medical Clerking",
+  "note_type": "Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr Darren Christopher Burns",
+        "role": "SpR in Acute/General Medicine"
+      },
+      "triage_nurse": {
+        "name": "Nurse Denise Ellen Hussain",
+        "role": "ED Triage Nurse",
+        "nmc_number": "06K9556R"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp Ward (AMU step-down) on 09/01/26",
+        "admission_date": "2026-01-09",
+        "source": "ED to Resp Ward (AMU step-down) on 09/01/26"
+      }
+    },
+    "patient_information": {
+      "name": "Not stated",
+      "sex": "Male",
+      "age": "66 years",
+      "date_of_birth": "2026-01-09",
+      "occupation": "Not stated",
+      "marital_status": "Lives in own home, independent in ADLs, mobilises unaided indoors, uses handrail on stairs",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute worsening shortness of breath with productive cough and wheeze.",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute worsening shortness of breath with productive cough and wheeze.",
+        "site": "Not stated",
+        "onset": "2-day history of gradually worsening breathlessness, initially on exertion, now also at rest and when lying flat. Has been using usual inhalers regularly and increased salbutamol inhaler over last 2 days with only partial relief.",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "2-day history of gradually worsening breathlessness, initially on exertion, now also at rest and when lying flat.",
+          "Reports needing to stop after a few steps due to feeling \"puffed\" and unable to lie flat without becoming more shortness of breath.",
+          "Cough more frequent than usual with increased volume of thick yellow phlegm.",
+          "Noticed noisy breathing/wheeze, especially at night and on walking.",
+          "No chest pain, no haemoptysis, no palpitations, no fevers or rigors reported.",
+          "No recent URTI, travel, or known sick contacts.",
+          "Has been using usual inhalers regularly and increased salbutamol inhaler over last 2 days with only partial relief.",
+          "No recent oral steroids or antibiotics prior to this episode."
+        ],
+        "timing": "2-day history of gradually worsening breathlessness, initially on exertion, now also at rest and when lying flat.",
+        "exacerbating_factors": [
+          "2-day history of gradually worsening breathlessness, initially on exertion, now also at rest and when lying flat.",
+          "Cough more frequent than usual with increased volume of thick yellow phlegm.",
+          "Noticed noisy breathing/wheeze, especially at night and on walking."
+        ],
+        "relieving_factors": "Has been using usual inhalers regularly and increased salbutamol inhaler over last 2 days with only partial relief.",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "No sore throat, no ear pain, no recent URTI symptoms. Feels more tired than usual, but denies rigors, night sweats or documented fever at home.",
+        "cardiovascular": "No central chest pain, no orthopnoea beyond that attributed to breathlessness, no PND, no palpitations, no syncope.",
+        "respiratory": "Worsening shortness of breath as above, increased wheeze, increased productive cough with yellow sputum. No pleuritic chest pain, no haemoptysis.",
+        "gastrointestinal": "Appetite slightly reduced today, no N/V, no abdominal pain, no change in bowel habit, no melaena or PR bleeding, known mild heartburn controlled with simple measures.",
+        "genitourinary": "Passing urine normally, no dysuria, no frequency, no haematuria.",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, no visual disturbance, no limb weakness, no paraesthesia, no confusion reported.",
+        "musculoskeletal": "No new joint pains, no calf pain or swelling.",
+        "dermatological": "No new rashes, no skin breaks.",
+        "endocrine": "Not stated",
+        "psychiatric": "Not stated"
+      },
+      "past_medical_history": [
+        "Chronic obstructive pulmonary disease GOLD stage II–III.",
+        "40 pack-year smoking history, stopped ~6 years ago.",
+        "HTN.",
+        "Hyperlipidaemia.",
+        "Previous COPD exacerbation requiring hospital admission ~18 months ago.",
+        "Mild GORD.",
+        "No known history of IHD, CVA, DM or VTE.",
+        "No major past surgery reported."
+      ],
+      "medication_history": [
+        "Tiotropium inhaler 18 micrograms OD.",
+        "Seretide inhaler 250/50 two puffs BD.",
+        "Salbutamol inhaler 100 micrograms 2–4 puffs PRN up to 4-hourly.",
+        "Salbutamol neb solution PRN in the community.",
+        "Ramipril 5 mg OD.",
+        "Atorvastatin 20 mg ON.",
+        "Annual influenza vaccine (most recent 3 months ago)."
+      ],
+      "allergy_history": "Pollen (hayfever-type symptoms). NKDA reported.",
+      "personal_and_social_history": {
+        "living_situation": "Lives in own home, independent in ADLs, mobilises unaided indoors, uses handrail on stairs.",
+        "functional_status": "Lives in own home, independent in ADLs, mobilises unaided indoors, uses handrail on stairs. Able to manage own meds and finances, drives short distances when well.",
+        "occupation": "Retired (prev manual/industrial work reported, likely occupational dust exposure).",
+        "smoking": "Ex-smoker; 40 pack-year history, stopped 6 yrs ago. No vaping.",
+        "alcohol": "Drinks EtOH occasionally (approx. 4–6 units/week). No illicit drug use.",
+        "recreational_drugs": "Drinks EtOH occasionally (approx. 4–6 units/week). No illicit drug use.",
+        "travel_and_admissions": "No recent foreign travel or known TB exposure."
+      },
+      "family_history": [
+        "No known FHx of premature IHD or CVA. No known familial resp disease. No known familial DM or malignancy volunteered."
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Sitting up in bed, looks breathless, speaking in short sentences, using accessory muscles, no cyanosis at rest, appears haemodynamically stable.",
+        "airway": "Airway patent, able to speak in short sentences, no stridor, no upper airway obstruction, able to clear secretions.",
+        "breathing": "Tachypnoeic with increased work of breathing, chest expansion globally reduced, percussion resonant, bilateral reduced air entry with widespread expiratory polyphonic wheeze, no focal crackles, no tracheal deviation.",
+        "circulation": "Warm peripheries, capillary refill <2 s, heart sounds S1+S2 only with no added sounds, JVP not elevated, no peripheral oedema, peripheral pulses palpable and symmetrical.",
+        "disability": "Alert and orientated, GCS 15, no asterixis, no focal neurological deficit, no features of CO2 narcosis clinically (no confusion, no flapping tremor).",
+        "exposure_abdomen": "No peripheral cyanosis or clubbing, no calf tenderness or swelling, no rash, no pressure areas, abdomen soft and non-tender with no organomegaly.",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "96 bpm",
+        "blood_pressure": "138/84 mmHg",
+        "respiratory_rate": "24 br/min",
+        "temperature": "37.3",
+        "oxygen_saturation": "90% on 1–2 L/min O2 via nasal cannula (target 88–92%)"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR (ED, 09/01/26): Hyperinflated lung fields, no focal consolidation, no PTX, no pleural effusion, normal cardiac silhouette."
+        ],
+        "ecg": "ECG (ED): SR, rate ~90 bpm, no acute ischaemic changes, no arrhythmia.",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "12.4 x10^9/L",
+            "neutrophils": "Not stated",
+            "haemoglobin": "141 g/L",
+            "platelets": "320 x10^9/L"
+          },
+          "crp": "46 mg/L.",
+          "urea_and_electrolytes": "Na 138 mmol/L, K 4.3 mmol/L, Urea 6.1 mmol/L, Cr 88 micromol/L.",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.31, pCO2 7.2 kPa, HCO3 28 mmol/L, lactate 1.2 mmol/L – consistent with type 2 (hypercapnic) respiratory failure.",
+          "pending_tests": "Repeat VBG ordered for ~2 hours post-ward arrival to reassess pH and pCO2 (pending).",
+          "respiratory_viral_pcr_incl_sars_cov_2": "Swab taken in ED, result pending.",
+          "additional_fbc_u_e_crp_on_admission": "not yet repeated; planned for next morning.",
+          "sputum_culture": "not provided in ED; sample status pending/awaiting lab processing.",
+          "blood_cultures": "Not taken in ED as no features of sepsis reported."
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute exacerbation of COPD with hypercapnic (type 2) resp failure, likely infective trigger (↑ purulent sputum, ↑ inflammatory markers), currently suitable for ward-based care with close monitoring and consideration of NIV if gases deteriorate."
+    ]
+  }
+}

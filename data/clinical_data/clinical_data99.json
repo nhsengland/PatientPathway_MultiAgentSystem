@@ -1,0 +1,152 @@
+{
+  "case_id": "254aec2a-e93e-4047-8868-d2001355e96d",
+  "note_subject": "Medical Clerking",
+  "note_type": "Respiratory Medicine Inpatients",
+  "clinical_information_input": {
+    "clerking_information": {
+      "clerking_doctor": {
+        "name": "Dr. Victoria Edith Adams",
+        "role": "FY1"
+      },
+      "triage_nurse": {
+        "name": "Not stated",
+        "role": "Not stated",
+        "nmc_number": "68V3419P"
+      },
+      "admission_information": {
+        "admitted_under": "Not stated",
+        "admission_location": "Resp Ward (bed B00) Background: Known asthma since childhood Ethnicity: Not formally recorded",
+        "admission_date": "1997-02-19",
+        "source": "A&E to Resp Ward (bed B00) Background: Known asthma since childhood Ethnicity: Not formally recorded"
+      }
+    },
+    "patient_information": {
+      "name": "Rajveer Kahlon DOB: 19/02/1997 (27 years) Gender: Male NHS no: 719434977 Admitted: 16/01/26 via A&E to Resp Ward (bed B00) Background: Known asthma since childhood Ethnicity: Not formally recorded",
+      "sex": "Male",
+      "age": "Not stated",
+      "date_of_birth": "1997-02-19",
+      "occupation": "office-based role (IT support) per patient Marital status: Skngle Lives in rented flat with friends, independent in all ADLs Fully mobile, no walking aids Non-smoker (never smoked) Denies vaping Alcohol: occasional, approxx 4–6 units at weekends Denies recreational drug use Works full-time in office/IT role, no significant occupational dust/fume exposure Exercises with light gym and football weekly when well No recent foreign travel No pets at home Has good access to transport and local GP",
+      "marital_status": "Lives in rented flat with friends, independent in all ADLs Fully mobile, no walking aids Non-smoker (never smoked) Denies vaping Alcohol: occasional, approxx 4–6 units at weekends Denies recreational drug use Works full-time in office/IT role, no significant occupational dust/fume exposure Exercises with light gym and football weekly when well No recent foreign travel No pets at home Has good access to transport and local GP",
+      "ethnicity": "Not stated"
+    },
+    "chief_complaint": "Acute shortness of breath and wheeze since this morning",
+    "history_information": {
+      "history_of_present_illness": {
+        "presenting_complaint": "Acute shortness of breath and wheeze since this morning",
+        "site": "Not stated",
+        "onset": "Well until last 24–48 hours when developed runny nose, sore throat, and dry cough Reports missing preventer inhaler \"quite often\", sometimes only once every few days",
+        "character": "Not stated",
+        "radiation": "Not stated",
+        "associated_symptoms": [
+          "Well until last 24–48 hours when developed runny nose, sore throat, and dry cough",
+          "This morning woke feeling tight in chest and more shortness of breath than usual",
+          "Noticed noisy breathing / wheeze and difficulty getting air out",
+          "Breathlessenss worse on walking and talking, neded to pause mid-sentence earlier",
+          "Used blue inhaler repeatedly at home (several extra doses) with only brief partial relief",
+          "Denies chest pain",
+          "Denies coughing up phlegm, only small amounts of clear sputum",
+          "No haemoptysis",
+          "No fevers or rigors at home, felt slightly \"hot and cold\" but did not check temperature",
+          "No dizziness, presyncope or collapse"
+        ],
+        "timing": "Breathlessenss worse on walking and talking, neded to pause mid-sentence earlier No known specific trigger exposure today (no pets, no new dust/mould exposure, no smoke exposure reported)",
+        "exacerbating_factors": [
+          "Well until last 24–48 hours when developed runny nose, sore throat, and dry cough",
+          "Breathlessenss worse on walking and talking, neded to pause mid-sentence earlier"
+        ],
+        "relieving_factors": "Used blue inhaler repeatedly at home (several extra doses) with only brief partial relief",
+        "severity": "Not stated"
+      },
+      "review_of_systems": {
+        "general": "Recent sore throat and nasal congestion; no ear pain, no sinus pain",
+        "cardiovascular": "No central chest pain, no palpitations, no syncope, no peripheral oedema",
+        "respiratory": "shortness of breath, chest tightness, wheeze, dry cough; no pleuritic chest pain, no haemoptysis, no orthopnoea, no PND",
+        "gastrointestinal": "No nausea, vomiting, abdominal pain, diarrhoea, or constipation",
+        "genitourinary": "No dysuria, frequency, or haematuria",
+        "gynaecological": "Not stated",
+        "neurological": "No headache, visual disturbance, limb weakness, or confusion",
+        "musculoskeletal": "No calf pain, no joint swelling",
+        "dermatological": "No enw rashes or urticaria",
+        "endocrine": "Not stated",
+        "psychiatric": "Reports feeling anxious when breathless but no ongoing low mood or self-harm thoughts"
+      },
+      "past_medical_history": [
+        "Asthma dx in childhood, previously described as mild–moderate",
+        "Seasonal allergic rhinitis (hay fever)",
+        "No known COPD",
+        "No previous hosp admissinos for asthma in last 5 yrs reported",
+        "No history of PE/DVT",
+        "No major surg reported",
+        "No known cardiac disease",
+        "No DM, CKD, or liver disease reported"
+      ],
+      "medication_history": [
+        "Salbutamol 100 microgramsinhaler, 2 puffs PRN up to 4 times/day (has taken additional doses today prior to ED)",
+        "Beclometasone 100 micrograms inhaler, 2 puffs BD (often misses doses, poor adherence)",
+        "Pred 40 mg OD (day 1 of 5-day course started in ED today)",
+        "No regular oral maintenance therapies for asthma reported",
+        "No anticoagulants or antiplatelets"
+      ],
+      "allergy_history": "NKDA No known food allergies reported",
+      "personal_and_social_history": {
+        "living_situation": "Lives in rented flat with friends, independent in all ADLs",
+        "functional_status": "Lives in rented flat with friends, independent in all ADLs Fully mobile, no walking aids",
+        "occupation": "office-based role (IT support) per patient Marital status: Skngle Lives in rented flat with friends, independent in all ADLs Fully mobile, no walking aids Non-smoker (never smoked) Denies vaping Alcohol: occasional, approxx 4–6 units at weekends Denies recreational drug use Works full-time in office/IT role, no significant occupational dust/fume exposure Exercises with light gym and football weekly when well No recent foreign travel No pets at home Has good access to transport and local GP",
+        "smoking": "Denies vaping",
+        "alcohol": "Alcohol: occasional, approxx 4–6 units at weekends",
+        "recreational_drugs": "Denies recreational drug use",
+        "travel_and_admissions": "No recent foreign travel"
+      },
+      "family_history": [
+        "Father: history of asthma",
+        "Mother: HTN",
+        "No knowh FHx of early MI, stroke, or VTE",
+        "No known FHx of atopy beyond father’s asthma"
+      ]
+    },
+    "examination_information": {
+      "physical_examination": {
+        "general_appearance": "Young man sitting upright in bed, alert and orientated, speaking in full sentences but mildly breathless on exertion",
+        "airway": "Not stated",
+        "breathing": "Not stated",
+        "circulation": "Not stated",
+        "disability": "Grossly non-focal; normal tone and power in all four limbs; no confusion",
+        "exposure_abdomen": "Soft, non-tender, non-distended; normal bowel sounds; no organomegaly",
+        "pelvic_examination": "Not stated"
+      },
+      "vital_signs": {
+        "heart_rate": "104 bpm",
+        "blood_pressure": "124/78 mmHg",
+        "respiratory_rate": "22 br/min",
+        "temperature": "37.3",
+        "oxygen_saturation": "95% on 2 L O2 via nasal cannula"
+      },
+      "auxiliary_investigations": {
+        "imaging": [
+          "CXR 16/01/26, ED: Clear lung fields; no consolidation, no PTX, no effusion, no cardiomegaly"
+        ],
+        "ecg": "Not stated",
+        "laboratory_tests": {
+          "full_blood_count": {
+            "white_cell_count": "11.8 x10^9/L",
+            "neutrophils": "8.2 x10^9/L",
+            "haemoglobin": "Not stated",
+            "platelets": "Not stated"
+          },
+          "crp": "18 mg/L (mildly elevated)",
+          "urea_and_electrolytes": "Na 139 mmool/L, K 4.0 mmol/L, urea 4.3 mmol/L, creatinine 78 µmol/L",
+          "liver_function_tests": "Not stated",
+          "amylase": "Not stated",
+          "serum_beta_hcg": "Not stated",
+          "urinalysis": "Not stated",
+          "venous_blood_gas": "pH 7.47, pCO2 4.1 kPa, HCO3- 23 mmol/L, lactate 1.2 mmol/L, consistent with mild resp alkalosis without CO2 retention or aciodsis",
+          "pending_tests": "No ECG performed in ED as per handover; none indicated at present in absence of chest pain or arrhythmia Test Results No trop sent No D-dimer sent No sputum culture sent (no productive cough)"
+        }
+      }
+    },
+    "preliminary_diagnosis": [
+      "Acute severe asthma exacerbation, mproving post-ED tx, likely triggered by viral URTI on background of suboptimally controlled asthma due to poor inhaled steroid adherence",
+      "No evidence of bacterial pneumonia or PE"
+    ]
+  }
+}

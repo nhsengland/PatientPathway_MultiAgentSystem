@@ -125,19 +125,6 @@
     },
     "preliminary_diagnosis": [
       "Acute severe asthma exacerbation, likely triggered by recent viral URTI and poor adherence to inhaled corticosteroid (ICS) therapy. No current features of life-threatening asthma or PTX."
-    ],
-    "management_plan": [
-      "1. Neb salbutamol 5 mg hrly via O2-driven neb until clear clinical improvement, then extend interval as tolerated.",
-      "2. Neb ipratropium bromide 500 micrograms 4-hrly via O2-driven neb for at least first 24 hrs.",
-      "3. Switch to PO prednisolone 50 mg OD for 5 days starting this morning; no further IV steroids planned unless deterioration.",
-      "4. O2 therapy: maintain current 40% Venturi initially; commence gradual wean aiming SpO ≥94%, first step to 28% Venturi when clinically stable.",
-      "5. VTE prophylaxis: enoxaparin 40 mg SC OD while inpatient, unless contraindications arise.",
-      "6. Repeat PEFR on arrival baselineand then at regular intervals to monitor response; document pre- and post-bronchodilator values.",
-      "7. Repeat blood gas (VBG or ABG) if any clinical deterioration, rising RR, reduced air entry or concern for CO2 retention.",
-      "8. Consider addition of PO/IV antibiotics only if new features of bacterial infection develop (fever, purulent sputum, rising inflammatory markers).",
-      "9. Arange review of inhaler technique and adherence prior to discharge, and ensure appropriate inhaled corticosteroid/LABA regimen is prescribed for long-term control.",
-      "10. Refer to asthma nurse specialist for inpatient review and post-discharge FU planning.",
-      "\"Nurse Maxine Emma Graham (ED Triage Nurse)\""
     ]
   }
 }

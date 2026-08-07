@@ -1,0 +1,542 @@
+{
+  "rows": [
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed",
+        "mental_health"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": false,
+      "portable_telemetry_supported": false,
+      "supported_specialties": [
+        "acute_adult_psychiatric_ward"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_ACUTE_ADULT_PSYCHIATRIC_WARD_01",
+      "ward_type_id": "acute_adult_psychiatric_ward"
+    },
+    {
+      "care_level": "enhanced",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "acute_medicine",
+        "general_medicine"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_ACUTE_MEDICAL_UNIT_AMU_01",
+      "ward_type_id": "acute_medical_unit_amu"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "inpatient_bed",
+        "maternity"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": false,
+      "portable_telemetry_supported": false,
+      "supported_specialties": [
+        "antenatal_ward"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_ANTENATAL_WARD_01",
+      "ward_type_id": "antenatal_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "cardiology",
+        "general_medicine"
+      ],
+      "telemetry_supported": true,
+      "ward_id": "DGH_WARD_CARDIOLOGY_WARD_01",
+      "ward_type_id": "cardiology_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "acute_medicine",
+        "short_stay"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_CLINICAL_DECISION_UNIT_CDU_01",
+      "ward_type_id": "clinical_decision_unit_cdu"
+    },
+    {
+      "care_level": "level_2",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed",
+        "level_2"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "cardiology"
+      ],
+      "telemetry_supported": true,
+      "ward_id": "DGH_WARD_CORONARY_CARE_UNIT_CCU_01",
+      "ward_type_id": "coronary_care_unit_ccu"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "frailty",
+        "general_medicine"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_FRAILTY_ELDERLY_CARE_WARD_01",
+      "ward_type_id": "frailty_elderly_care_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "frailty",
+        "general_medicine"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_FRAILTY_ELDERLY_CARE_WARD_02",
+      "ward_type_id": "frailty_elderly_care_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "gastroenterology",
+        "general_medicine"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_GASTROENTEROLOGY_WARD_01",
+      "ward_type_id": "gastroenterology_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "general_medicine"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_GENERAL_MEDICAL_01",
+      "ward_type_id": "general_medical"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "general_medicine"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_GENERAL_MEDICAL_02",
+      "ward_type_id": "general_medical"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "definitive_surgical_inpatient",
+        "general_surgery",
+        "surgery"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_GENERAL_SURGERY_WARD_01",
+      "ward_type_id": "general_surgery_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "inpatient_bed",
+        "maternity"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": false,
+      "portable_telemetry_supported": false,
+      "supported_specialties": [
+        "gynaecology_ward"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_GYNAECOLOGY_WARD_01",
+      "ward_type_id": "gynaecology_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "general_medicine",
+        "haematology",
+        "oncology"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_HAEMATOLOGY_ONCOLOGY_01",
+      "ward_type_id": "haematology_oncology"
+    },
+    {
+      "care_level": "level_2",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed",
+        "level_2"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "critical_care"
+      ],
+      "telemetry_supported": true,
+      "ward_id": "DGH_WARD_HIGH_DEPENDENCY_UNIT_HDU_01",
+      "ward_type_id": "high_dependency_unit_hdu"
+    },
+    {
+      "care_level": "level_3",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed",
+        "level_3"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "critical_care"
+      ],
+      "telemetry_supported": true,
+      "ward_id": "DGH_WARD_INTENSIVE_CARE_UNIT_ICU_01",
+      "ward_type_id": "intensive_care_unit_icu"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "inpatient_bed",
+        "maternity"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": false,
+      "portable_telemetry_supported": false,
+      "supported_specialties": [
+        "labour_ward_delivery_suite"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_LABOUR_WARD_DELIVERY_SUITE_01",
+      "ward_type_id": "labour_ward_delivery_suite"
+    },
+    {
+      "care_level": "ward",
+      "flex": true,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "definitive_surgical_inpatient",
+        "flex",
+        "general_medicine",
+        "surgery"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_MEDICAL_ESCALATION_FLEX_WARD_01",
+      "ward_type_id": "medical_escalation_flex_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "inpatient_bed",
+        "paediatric"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": false,
+      "portable_telemetry_supported": false,
+      "supported_specialties": [
+        "paediatric_ward"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_PAEDIATRIC_WARD_01",
+      "ward_type_id": "paediatric_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "palliative_care"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_PALLIATIVE_CARE_WARD_01",
+      "ward_type_id": "palliative_care_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "inpatient_bed",
+        "maternity"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": false,
+      "portable_telemetry_supported": false,
+      "supported_specialties": [
+        "postnatal_ward"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_POSTNATAL_WARD_01",
+      "ward_type_id": "postnatal_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "rehabilitation"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_REHABILITATION_WARD_01",
+      "ward_type_id": "rehabilitation_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "general_medicine",
+        "renal"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_RENAL_WARD_01",
+      "ward_type_id": "renal_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "general_medicine",
+        "respiratory"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_RESPIRATORY_WARD_01",
+      "ward_type_id": "respiratory_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "inpatient_bed",
+        "paediatric"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": false,
+      "portable_telemetry_supported": false,
+      "supported_specialties": [
+        "special_care_baby_unit_scbu"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_SPECIAL_CARE_BABY_UNIT_SCBU_01",
+      "ward_type_id": "special_care_baby_unit_scbu"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "general_medicine",
+        "stroke"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_STROKE_01",
+      "ward_type_id": "stroke"
+    },
+    {
+      "care_level": "enhanced",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": true,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "acute",
+        "general_surgery",
+        "surgery",
+        "surgical_assessment"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "ward_type_id": "surgical_assessment_unit_sau"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "surgery",
+        "trauma_orthopaedics"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_TRAUMA_ORTHOPAEDICS_WARD_01",
+      "ward_type_id": "trauma_orthopaedics_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "surgery",
+        "trauma_orthopaedics"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_TRAUMA_ORTHOPAEDICS_WARD_02",
+      "ward_type_id": "trauma_orthopaedics_ward"
+    },
+    {
+      "care_level": "ward",
+      "flex": false,
+      "hard_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "isolation_supported": false,
+      "outreach_supported": true,
+      "portable_telemetry_supported": true,
+      "supported_specialties": [
+        "ent",
+        "surgery",
+        "urology"
+      ],
+      "telemetry_supported": false,
+      "ward_id": "DGH_WARD_UROLOGY_ENT_WARD_01",
+      "ward_type_id": "urology_ent_ward"
+    }
+  ],
+  "schema_version": "2.0.0"
+}

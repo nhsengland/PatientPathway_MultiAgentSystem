@@ -1,80 +1,193 @@
-# MDT_Pathway_Generation
+# PathwayAgent
 
-Prototype library for generating patient in-hospital pathways from diagnosed patient data and hospital resource state.
+PathwayAgent is a research-oriented multi-agent system that turns a structured patient case into an auditable clinical plan and a resource-aware hospital journey. It is built as two LangGraph workflows with a strict handoff between clinical reasoning and operational scheduling.
 
-The current implementation focuses on `Step_2_Call_Relevant_Agents`: an A2A-style hospital MDT agent library that discovers relevant clinical, resource, safety, and coordination agents, calls them through structured task/message/artifact objects, and returns a serialisable `Step2AgentCallResult`.
+> This project is intended for local research with synthetic or de-identified data. It is not a production clinical decision system.
 
-## Quick Start
+## What the system does
 
-Run the tests with the standard library:
+1. **Clinical planning** identifies the patient's care needs, selects the relevant hospital services and clinical specialists, and combines their contributions into an MDT treatment plan.
+2. **Resource planning** converts that approved plan into operational activities, proposes suitable resources, checks capacity and policy constraints, and produces a scheduled patient journey.
+
+The stages are deliberately separate: resource availability can change the schedule, but it cannot silently rewrite the clinical plan.
+
+## Multi-agent architecture
+
+```mermaid
+flowchart LR
+    Input["Structured patient case"]
+
+    subgraph Clinical["1 · Clinical planning graph"]
+        Architect["Clinical Pathway<br/>Architect"]
+        Services["Service<br/>Identification"]
+        Specialists["Dynamic Specialist Team<br/>(parallel)"]
+        Audit["Pathway Coverage<br/>Audit"]
+        Correction["Targeted<br/>Correction"]
+        MDT["MDT Plan<br/>Integrator"]
+
+        Architect --> Services --> Specialists --> Audit
+        Audit -->|passed| MDT
+        Audit -->|blocking gap| Correction
+        Correction -->|pathway gap| Architect
+        Correction -->|routing gap| Services
+        Correction -->|activity gap| Specialists
+    end
+
+    Handoff["Frozen, hash-verified<br/>clinical handoff"]
+
+    subgraph Resource["2 · Resource planning graph"]
+        Duration["Duration Agents<br/>(parallel)"]
+        Domains["Resource Domain Agents<br/>(parallel)"]
+        Coordinator["Resource Plan<br/>Coordinator"]
+        Solver["OR-Tools<br/>Scheduler"]
+        Capacity["Site Manager<br/>+ Policy Guard"]
+        Validate["Schedule<br/>Validation"]
+        Explain["Explanation<br/>Agent"]
+
+        Duration --> Domains --> Coordinator --> Solver
+        Solver -->|capacity conflict| Capacity --> Solver
+        Solver -->|feasible or final attempt| Validate --> Explain
+    end
+
+    Journey["Resource plan<br/>+ patient journey"]
+
+    Input --> Architect
+    MDT --> Handoff --> Duration
+    Explain --> Journey
+    MCP["Read-only MCP<br/>resource context"] -.-> Duration
+    MCP -.-> Domains
+```
+
+### Clinical planning agents
+
+| Agent | Responsibility |
+| --- | --- |
+| Clinical Pathway Architect | Converts the patient case into phases, care needs, dependencies and possible pathway routes. |
+| Service Identification Agent | Maps those needs to appropriate hospital services and selects accountable specialties. |
+| Dynamic Specialist Team | Runs only the registry-selected clinical agents, in parallel, to propose specialty-specific activities and safety considerations. |
+| Pathway Coverage Audit Agent | Checks coverage and consistency; unresolved gaps enter a bounded, targeted correction loop. |
+| MDT Plan Integrator Agent | Reconciles specialist contributions into one coherent treatment plan. |
+
+Structured validators then apply the final safety and semantic checks before producing the immutable clinical-to-resource handoff.
+
+### Clinical scope and input contract
+
+The clinical graph is designed around composable emergency-care archetypes rather than disease-specific code paths. It can frame undifferentiated emergency, acute medical, surgical, critical-care, observation, ambulatory, rehabilitation, discharge and supportive-care routes. The Architect must use exact active service names from the clinical registry, while activity permissions are derived from the selected agents' professional-role profiles.
+
+The parser performs structural normalisation only. It does not add a service, procedure, pathology request or other clinical need because a diagnosis or keyword appears in the input. Missing clinical coverage is returned to the responsible agent through the bounded audit loop and remains visible if it cannot be resolved.
+
+Clinical inputs require a top-level `case_id` and `clinical_information_input` containing `clerking_information`, `patient_information`, `history_information`, `examination_information` and a non-empty `preliminary_diagnosis` array. The content may describe a different emergency presentation, but it must retain this schema. Coverage of a new specialty also depends on an active registry service, mapped agent and clinically governed professional-role profile; passing schema validation alone is not evidence of clinical correctness.
+
+### Resource planning agents
+
+| Agent group | Responsibility |
+| --- | --- |
+| Duration Agents | Estimate unconstrained activity duration from clinical information and resource evidence. |
+| Resource Domain Agents | Propose candidates for beds, critical care, procedures and recovery, imaging, laboratories, workforce, pharmacy, transport and outpatient care. |
+| Resource Plan Coordinator | Reconciles parallel domain proposals into scheduling requirements. |
+| Site Manager Agent + Policy Guard | Reviews capacity-only conflicts and allows only policy-compliant replanning actions. |
+| Explanation Agent | Explains the final schedule using the validated solver result. |
+
+The agents propose and explain; deterministic components validate the handoff, enforce policy, solve the schedule with OR-Tools and verify the final result.
+
+## Key design choices
+
+- **Two canonical graphs:** the Python API, notebooks, LangGraph Studio and optional A2A services all use the same clinical and resource graph builders.
+- **Dynamic fan-out:** clinical specialists and resource agents are selected for the case and run concurrently rather than invoking every available agent.
+- **Explicit boundary:** only a frozen, schema-versioned and hash-verified handoff crosses from clinical planning to resource planning.
+- **Bounded correction:** clinical coverage gaps and resource capacity conflicts can trigger controlled retries, with terminal failures kept visible.
+- **Auditable data access:** resource agents use immutable scenario snapshots through a read-only MCP interface.
+
+## Project layout
+
+```text
+pathway_agent/
+├── clinical_plan/
+│   ├── agents/             # One package per clinical Agent
+│   ├── domain/             # Clinical contracts and deterministic policy
+│   ├── graph/              # State, routing, builder and graph nodes only
+│   └── infrastructure/     # Registry and external-data adapters
+├── resource_management/
+│   ├── agents/             # One package per resource Agent role
+│   ├── domain/             # Scheduler, policy and resource contracts
+│   ├── graph/              # LangGraph assembly and thin nodes only
+│   ├── orchestration/      # Agent execution, MCP and result services
+│   └── infrastructure/     # MCP, repositories and resource data
+├── protocols/a2a/          # Optional stage-level A2A services
+├── runtime/                # Checkpoints and runtime errors
+├── shared/                 # LLM, validation and serialization utilities
+└── integration.py          # End-to-end clinical → resource workflow
+
+data/clinical_data/         # Clinical case JSON files; clinical_data1.json is the default
+data/registries/            # Clinical service and specialist registries
+data/resource_data/         # Synthetic hospital resource scenarios
+docs/                       # Architecture, contracts, evaluation and limitations
+notebooks/                  # Clinical and resource workflow examples
+scripts/                    # Artifact preparation and maintenance commands
+tests/                      # Contract, graph, integration and regression tests
+```
+
+Every executable Agent has the same local shape, so prompts and contracts can be
+reviewed without opening its runtime implementation:
+
+```text
+agents/<agent_name>/
+├── prompt.py               # System/correction prompts only
+├── output_schema.py        # Structured LLM output contract
+├── parser.py               # Response parsing and normalisation
+├── validators.py           # Deterministic semantic checks
+└── agent.py                # Agent execution facade
+```
+
+Cross-Agent contracts and runtime helpers live in the adjacent `_shared/`
+package. `graph/` does not own LLM clients, repositories, MCP normalization or
+result construction; resource-stage services for those concerns live in
+`orchestration/`. See [project structure](docs/project_structure.md) for the
+dependency rules and a fuller directory map.
+
+## Installation
+
+Create the environment for the first time:
 
 ```bash
-python3 -m unittest discover -s tests -v
+conda env create -f environment.yml
+conda activate pathway_agent
 ```
 
-Call Step 2 from Python:
+## Configuration
 
-```python
-import json
-from agents import Step_2_Call_Relevant_Agents
+Clinical planning requires an LLM. Set the provider variables in your environment (a local `.env` file is optional), or inject an `LLMClient` through the application:
 
-with open("data/clinical_data/clinical_data1.json", encoding="utf-8") as handle:
-    patient = json.load(handle)
-
-result = Step_2_Call_Relevant_Agents(
-    diagnosed_patient_input=patient,
-    identified_services=["general surgery", "radiology", "pharmacy"],
-    resource_state_input=None,
-)
-
-print(result.to_dict()["selected_agents"])
+```dotenv
+OPENAI_API_KEY=your-key
+PATHWAY_AGENT_USE_LLM=1
 ```
 
-## Agent Library
+The resource graph also provides `DETERMINISTIC_BASELINE` mode for reproducible scheduling without resource-planning LLM calls.
 
-Core modules:
+## Graph state and persistence
 
-- `agents/core/a2a_protocol.py`: `AgentCard`, `A2AMessage`, `A2ATask`, `A2AArtifact`, `ClinicalOpinion`, `Step2AgentCallResult`.
-- `agents/core/base_agent.py`: provider-agnostic `BaseAgent`, `ClinicalDepartmentAgent`, and `ResourceDepartmentAgent`.
-- `agents/core/agent_registry.py`: registration and capability/service discovery.
-- `agents/core/orchestrator_agent.py`: Step 2 selection, prioritisation, A2A calls, and result aggregation.
-- `agents/core/resource_models.py`: placeholder `ResourceStateInput` and normalisation adapter.
+Each graph has separate typed input, internal-state and output schemas. Fan-out branches receive only the fields needed by that branch, while runtime dependencies such as LLM clients, repositories and schedulers stay outside checkpointed state.
 
-Department agents live under `agents/departments/`. The concrete classes are metadata-driven in `agents/departments/catalog.py` and exported through department packages such as `agents.departments.cardiology`.
+Public API calls use a fresh in-memory checkpoint saver by default. This keeps one-shot runs isolated and prevents random thread IDs from accumulating in local SQLite databases. For a resumable run, pass an explicit saver through the API's `checkpointer` argument; the opt-in SQLite factories are available in `pathway_agent.runtime`. Durable checkpoint retention remains the caller's responsibility.
 
-Cross-cutting agents live under `agents/cross_cutting/`:
+## Notebooks
 
-- `HospitalResourceManagerAgent`
-- `PatientVoiceAgent`
-- `SafetyCriticAgent`
-- `ConflictCheckerAgent`
-- `FeasibilityCheckerAgent`
+- `notebooks/clinical_plan.ipynb` starts with `data/clinical_data/clinical_data1.json` and exports the frozen handoff.
+- `notebooks/resource_management_plan.ipynb` consumes that handoff and runs resource planning.
 
-## A2A-Style Communication
+## A2A and MCP
 
-Every agent exposes an `AgentCard` with id, role, department, capabilities, input/output schemas, supported message types, safety constraints, resource dependencies, and escalation triggers.
+A2A is available as an optional stage-level interface for running the complete clinical and resource graphs as separate services. MCP is used as a read-only interface to validated resource snapshots and planning context. Local Python calls do not need to deploy separate A2A services.
 
-The orchestrator creates an `A2ATask`, sends `A2AMessage` requests to selected agents, receives `A2AArtifact` responses, and stores each artifact's `ClinicalOpinion` content. Agents do not share internal state; context moves through task payloads, messages, and artifacts.
+## Verification
 
-All outputs are structured dataclasses with `.to_dict()` and are JSON serialisable.
+Run the complete regression and static checks from the project environment:
 
-## Step 2 Selection Rules
+```bash
+pytest -q
+ruff check pathway_agent tests
+ruff format --check pathway_agent tests
+```
 
-`OrchestratorAgent.call_relevant_agents(...)`:
-
-- reads Step 1 `identified_services`
-- discovers relevant clinical and resource agents from `AgentRegistry`
-- uses Step 1 `SeverityLevel`, `ClinicalPriority`, `SpecialtyRelevance`, and `ResourceConstraint` fields when supplied
-- always calls core coordination agents and `SafetyCriticAgent`
-- calls `HospitalResourceManagerAgent` when `resource_state_input` exists
-- adds critical care, ICU/HDU, nursing, and bed management agents for high-acuity cases
-- adds anaesthetics, theatre, perioperative, and bed agents for operative/theatre cases
-- returns `Step2AgentCallResult` with selected/skipped agents, selection priority metadata, messages, artifacts, opinions, safety flags, conflicts, assumptions, and MDT-loop payload
-
-## ResourceStateInput
-
-`ResourceStateInput` is a placeholder for future live hospital resource feeds. The adapter accepts `None`, dictionaries, model instances with `to_dict()`, and partially structured future data.
-
-When no resource data is available, resource agents return low-confidence assumption-based opinions. When data is present, the adapter extracts department availability, constraints, and waiting times from flexible keys such as `departments`, `resources`, `availability`, `constraints`, and `waiting_times`.
-
-See [docs/agents_library.md](docs/agents_library.md) for extension details and examples.
+More detail is available in [architecture](docs/architecture.md), [contracts](docs/contracts.md), [evaluation](docs/evaluation.md), [case selection](docs/case_selection.md) and [limitations](docs/limitations.md).

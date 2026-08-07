@@ -141,19 +141,6 @@
     },
     "preliminary_diagnosis": [
       "Acute bacterial meningitis confirmed on CSF analysis, currrently haemodynamically stable but septic with persistent meningeal symptoms, likely CA. Differentials for underlying pathogen include N. meningitidis, S. pneumoniae and other common bacterial causes pending C/S/PCR."
-    ],
-    "management_plan": [
-      "1. Antibiotics: Continue high-dose IV ceftriaxone 2 g BD as empirical therapy for bacterial meningitis (adjust according to C&S once available).",
-      "2. Antibiotics: Continue IV ampicillin 2 g QDS as per meningitis protocol pending micro advice, with careful monitoring in view of non-anaphylactic penicillin allergy history.",
-      "3. Steroids: IV dexamethasone 10 mg QDS for 4/7 (already started) to be continued as charted.",
-      "4. Analgesia/antipyresis: IV paracetamol 1 g QDS regularly; add PO codeine phosphate 30 mg Q4–6H PRN for breakthrough headache (avoid further IV opioids unless escalation required).",
-      "5. Antiemetic: IV ondansetron 4 mg PRN for nausea.",
-      "6. Fluids: Continue IV 0.9% sodium chloride as per current regimen; review daily fluid balance and adjust to maintain euvolaemia.",
-      "7. Microbiology: Discuss case with on-call micro/ID tean once CSF Gram stain/culture and PCR results available to rationalise antimicrobial regimen.",
-      "8. Infection control: Maintain side-room isolation with appropriate PPE until causative organism identified and infection control advise on duration of precautions.",
-      "9. Contacts: Once organism confirmed, liaise with PHE/IPC regarding need for chemoprophylaxis for close contacts if meningococcal disease confirmed.",
-      "10. Repeat bloods: Arrange repeat FBC, U&E, LFT and CRP tomorrow AM to monitor inflammatory response and renal/hepatic function.",
-      "11. Escalation: If any deterioration in GCS, hnew focal neurology, refractory seizures or haemodynamic instability, escalate urgently to senior medical team and consider ITU review for higher level care."
     ]
   }
 }

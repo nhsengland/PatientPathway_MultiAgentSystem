@@ -151,21 +151,6 @@
     },
     "preliminary_diagnosis": [
       "Severe community-acquired acute bacterial meningitis, likely pneumococcal, with sepsis and meningism but no focal neurological deficit or evidence of raised ICP on CT"
-    ],
-    "management_plan": [
-      "Continue empirical dual IV antibiotics regimen for meningitis: prescribe IV ceftriaxone 2 g BD",
-      "Add IV ampicillin 2 g QDS to continue meningitis cover until CSF Gram stain and culture results available",
-      "Prescribe IV dexamethasone 10 mg 6-hourly for total 4-day course (including ED doses) as adjunctive therapy",
-      "Prescribe IV ondansetron 4 mg PRN for nausea/vomiting",
-      "Prescribe regular PO paracetamol 1 g QDS for pyrexia and headache, provided no contraindication",
-      "Prescribe PO codeine phosphate 30–60 mg up to QDS PRN for severe headache, avoiding excesive sedation",
-      "Commence 0.9% sodium chloride IV at weight-adjusted maintenance rate to address mild hyponatraemia and sepsis-related fluid deficit, avoiding fluid overload",
-      "Request urgent ID consultation for input on antimicrobial choice and duration once organism identified",
-      "Send additional CSF samples (if available from ED) and/or request add-on tests as indicated: meningococcal and pneumococcal PCR, viral PCR panel as per protocol",
-      "Arrange repeat bloods in the morning: FBC, U&E, CRP, LFs, clotting profile to monitor inflammatory response and electrolytes",
-      "Ensure barrier nursing in side room is maintained; follow local meningitis notification and infeciton control policies",
-      "Document and complete statutory notification to public health for suspected bacterial meningitis and liaise with micro regarding chemoprophylaxis advice for close contacts",
-      "Escalate romptly for senior review and ITU outreach assessment if any deterioration in GCS, onset of seizures, focal neurology or haemodynamic instability"
     ]
   }
 }

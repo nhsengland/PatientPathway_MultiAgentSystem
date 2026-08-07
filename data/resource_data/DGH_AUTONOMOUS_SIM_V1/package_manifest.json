@@ -1,0 +1,74 @@
+{
+  "default_scenario_id": "baseline_dgh_7d",
+  "hospital_model_id": "DGH_AUTONOMOUS_SIM_V1",
+  "immutable": true,
+  "package_id": "DGH_AUTONOMOUS_SIM_V1",
+  "reference_files": [
+    "resource_catalog.json",
+    "ward_capability_matrix.json",
+    "clinical_resource_mapping.json",
+    "resource_requirement_rules.json",
+    "resource_duration_statistics.json",
+    "site_topology.json",
+    "site_manager_action_catalog.json"
+  ],
+  "scenarios": [
+    {
+      "expected_quality_status": "valid",
+      "fixture_kind": "tiny",
+      "folder": "tiny_golden",
+      "scenario_id": "tiny_golden"
+    },
+    {
+      "expected_quality_status": "valid",
+      "fixture_kind": "baseline",
+      "folder": "baseline_dgh_7d",
+      "scenario_id": "baseline_dgh_7d"
+    },
+    {
+      "expected_quality_status": "valid",
+      "fixture_kind": "pressure",
+      "folder": "pressure_dgh_7d",
+      "scenario_id": "pressure_dgh_7d"
+    },
+    {
+      "expected_quality_status": "valid",
+      "fixture_kind": "unsatisfiable",
+      "folder": "unsat_dgh_7d",
+      "scenario_id": "unsat_dgh_7d"
+    },
+    {
+      "expected_quality_status": "valid",
+      "fixture_kind": "event_replan",
+      "folder": "event_replan_dgh_7d",
+      "scenario_id": "event_replan_dgh_7d"
+    },
+    {
+      "expected_quality_status": "invalid",
+      "fixture_kind": "invalid_cross_model",
+      "folder": "invalid_cross_model",
+      "scenario_id": "invalid_cross_model"
+    },
+    {
+      "expected_quality_status": "invalid",
+      "fixture_kind": "stale_snapshot",
+      "folder": "stale_snapshot",
+      "scenario_id": "stale_snapshot"
+    },
+    {
+      "expected_quality_status": "invalid",
+      "fixture_kind": "missing_calendar",
+      "folder": "missing_calendar",
+      "scenario_id": "missing_calendar"
+    },
+    {
+      "expected_quality_status": "valid",
+      "fixture_kind": "unmapped_code",
+      "folder": "unmapped_code",
+      "scenario_id": "unmapped_code"
+    }
+  ],
+  "schema_version": "2.0.0",
+  "simulation_only": true,
+  "site_id": "SITE_DGH_AUTONOMOUS"
+}

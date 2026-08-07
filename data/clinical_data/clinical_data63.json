@@ -126,18 +126,6 @@
     },
     "preliminary_diagnosis": [
       "Community-acquired pneumonia (RLL) of moderate severity (CURB-65 = 1) on background of mild asthma and HTN."
-    ],
-    "management_plan": [
-      "1. Start IV amoxicillin 1 g 8-hourly as per CAP guideline (planned total course 5/7, switch to PO when appropriate).",
-      "2. Start IV clarithromycin 500 mg 12-hourly as per CAP guideline (to complete 5/7 total macrolide course).",
-      "3. Commence enoxaparin 40 mg SC OD for VTE prophylaxis, adjust if renal function subsequently abnormal.",
-      "4. Prescribe regular paracetamol 1 g QDS for pyrexia and discomfort, withhold if LFTs later abnormal.",
-      "5. Chart salbutamol nebulisers 2.5 mg up to QDS PRN for breakthrough breathlessness, O2-driven as needed.",
-      "6. Send sputum sample for MC&AS to guide antibiotic adjustment if poor response or atypical organism suspected.",
-      "7. Repeat bloods (FBC, U&E, CRP, LFTs) in morning to monitor inflammatory markers and renal/hepatic function.",
-      "8. Consider repeat CXR in 6/52 via GP/respiratory clinic to ensure radiological resolution given pneumonia and smoking history.",
-      "9. Escalate to resp/medical SpR if clinical deterioration or failure to improve on current regimen.",
-      "\"Nurse Roisin Burke\""
     ]
   }
 }

@@ -159,20 +159,6 @@
     "preliminary_diagnosis": [
       "Community-acquired pneumonia with RLL consolidation, moderate severity (CURB-65 = 1) in a patient with mild COPD, currently stable with no indication for higher-level care or ITU reeferral",
       "Differentials (less likely): Viral LRTI, early COPD exacerbation without significant bronchospasm"
-    ],
-    "management_plan": [
-      "Continue IV amoxicillin 1 g every 8 hours for 48–72 hours, then review for switch to PO regimen depending on clinical response and microbiology",
-      "Continue IV clarithromycin 500 mg every 12 hours for 48–72 hours, then review for switch to PO therapy to complete a 7-day total antibiotic course",
-      "Start enoxaparin 40 mg SC OD for VTE prophylaxis while mobility reduced",
-      "Prescribe paracetamol 1 g PO up to QDS PRN for fever or pleuritic chest discomfort (maximum 4 g per 24 hours)",
-      "Prescribe salbutamol neb 2.5 mg PRN for episodes of increased breathlessness or wheeze, in addition to existing salbutamol inhaler",
-      "Maintain O2 therapy at 2 L/min via nasal cannula initially, titrating to maintain SpO2 94–98% while avoiding hyperoxia",
-      "Chase pending COVID-19 and influenza swab results and adjust infrection control and antiviral therapy if indicated",
-      "Chase pending blood cultures and sputum culture; if organism identified, rationalise antibiotics according to sens",
-      "Request repeat CXR in 6/52 via GPor resp clinic to ensure radiological resolution given age and pneumonia site",
-      "Monitor capillary blood glucosepre-meals and at bedtime while unwell and on IV therapy, adjust metformin dosing or add sliding-scale insulin if persistent hyperglycaemia develops",
-      "Arrange senior med review on the ward today to confirm ongoing management and disposition",
-      "\"Nurse Hannah Freda Dixon (ED Triage Nurse)\""
     ]
   }
 }

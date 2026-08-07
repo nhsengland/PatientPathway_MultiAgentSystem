@@ -149,19 +149,6 @@
     },
     "preliminary_diagnosis": [
       "Acute exacerbation of COPD with acute on hcronic type 2 resp failure, likely infective trigger (purulent sputum, raised inflammatory markers). LVF, PE and ACS currently unlikely."
-    ],
-    "management_plan": [
-      "1. Start NIV on ward per Resp protocol (initial IPAP/EPAP per NIV chart) with 28% Venturi entrained O2; target SpO2 88–92%; repeat ABG 1 hr after NIV optimisation.",
-      "2. Start IV pip-taz 4.5 g TDS for severe infective COPPD exacerbation, as escalation from single PO doxycycline 200 mg stat given in ED (review at 48–72 hrs with cultures if avaliable).",
-      "3. Prescribe regular nebs: salbutamol 5 mg + ipratropium 500 micrograms QDS via O2-driven neb (space doses around NIV sessions as able).",
-      "4. Continue systemic steroids: convert ED hydrocortisone to PO pred 40 mg OD (5-day course total incl ED dose) starting tomorrow AM; give further IV hydrocortisone 100 kg 6-hourly today if unable to tolerate PO.",
-      "5. Sputum: send sputum sample for MC&S when able; send viral PCR if clinically indicated.",
-      "6. Bloods: repeat FBC, U&E, CRP, VBG/ABG as per NIV protocol; add LFTs and clotting on next bloods.",
-      "7. VTE prophylaxis: start LMWH at prophylactic dose (adjust for weight/renal function) and TEDs if no contraindication.",
-      "8. Cardio: maintain current cardiac meds; obtain daily ECG if any chest discomfort or troponin rise; low threshold for repeat troponin if symptoms evolve.",
-      "9. Fluids: prescribe maintenance IV/PO fluids as tolerated; strict fluid balance chart and daily weight if possible.",
-      "10. Escalation: document ceiling of care and NIV escalation plan with Resp team; consider early senior review if ABG worsens or NIV not tolerated.",
-      "11. Document ED management in notes, including prior single PO doxycycline 200 mg stat dose, and that current IV antibiotics represent escalation due to severity and hypercapnic respiratory failure."
     ]
   }
 }

@@ -148,18 +148,6 @@
     },
     "preliminary_diagnosis": [
       "Acute exacerbation of COPD with hypercapnic (type 2) resp failure, likely infective trigger (↑ purulent sputum, ↑ inflammatory markers), currently suitable for ward-based care with close monitoring and consideration of NIV if gases deteriorate."
-    ],
-    "management_plan": [
-      "Start oral pred 40 mg OD for 5/7 (first dose given tonight as per ED plan).",
-      "Continue IV co-amoxiclav 1.2 g TDS for suspected infective exacerbation of COPD (course to be reviewed at 48–72 hours once cultures/viral PCR available).",
-      "Administer regular O2-driven nebs salbutamol 2.5 mg plus ipratropium 500 micrograms 4-hourly, with additional salbutamol nebs PRN for breakthrough breathlessness; ensure O2 delivery compatible with COPD target sats 88–92%.",
-      "Titrate controlled O2 therapy to maintain SpO2 88–92%, reducing flow if sats above this range and increasing cautiously if below.",
-      "Prescribe enoxaparin 40 mg SC OD for VTE prophylaxis while inpatient, adjust if renal function changes.",
-      "Arrange repeat VBG approximately 2 hours after ward arrival (already ordered) to reassess pH and pCO2; consider early NIV referral if pH falls or pCO2 rises despite treatment.",
-      "Request repeat FBC, U&E, CRP tomorrow morning to monitor inflammatory response and renal function while on IV antibiotics and steroids.",
-      "Send sputum sample (if not yet sent) for MC&S to guide antibiotics therapy and document collection time.",
-      "Review inhaler technique and convert to appropriate in-hospital inhaler/nebuliser regimen on discharge planning, including consideration of referral to COPD CNS and pulmonary rehab (to be arranged later in admission).",
-      "Document ceilings of care and escalation plan in notes, including consideration of NIV and potential need for HDU if clinical or gas parameters worsen."
     ]
   }
 }

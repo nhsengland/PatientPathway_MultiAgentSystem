@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "capacity_delta": -1,
+      "effective_slot": 32,
+      "end_slot": 48,
+      "event_id": "event:ct01:outage",
+      "event_type": "resource_outage",
+      "preserves_clinical_plan_hash": true,
+      "resource_id": "DGH_CT_01",
+      "triggers_phase_two_only": true
+    },
+    {
+      "capacity_delta": -2,
+      "effective_slot": 80,
+      "end_slot": 112,
+      "event_id": "event:pacu:capacity_reduction",
+      "event_type": "capacity_reduction",
+      "preserves_clinical_plan_hash": true,
+      "resource_id": "DGH_PACU_MAIN",
+      "triggers_phase_two_only": true
+    }
+  ],
+  "schema_version": "2.0.0"
+}

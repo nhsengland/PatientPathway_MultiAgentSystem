@@ -148,20 +148,6 @@
     },
     "preliminary_diagnosis": [
       "Sepsis secondary to RLL CAP (moderate severity, CURB-65 = 2) with early AKI on background of IHD, HTN, T2DM and mild COPD."
-    ],
-    "management_plan": [
-      "1. Continue empirical IV benzylpenicillin 1.2 g six-hourly as per CAP guideline.",
-      "2. Continue IV doxycycline 100 mg BD as per CAP guideline.",
-      "3. Complete sepsis fluid resuscitation to total 2 L with IV 0.9% sodium chloride (additional 500 mL as per ED plan, adjust rate to haemodynamics and UO).",
-      "4. Start dalteparin 5000 units SC OD for VTE prophylaxis (review dose if renal function worsens).",
-      "5. Withhold ramipriluntil sepsis resolved and renal function returns towards baseline.",
-      "6. Continue other regular cardiac and diabetic medications as appropriate, but hold metformin if creatinine rises further or if haemodynamic instability develops.",
-      "7. Maintain oxygen via nasal cannula to keep SpO2 94–98%, titrate flow as needed.",
-      "8. Request repeat U&E and creatinine in the morning to monitor AKI.",
-      "9. Request repeat FBC and CRP in 24–48 hours to assess inflammatory response.",
-      "10. Chase blood culture and sputum culture results when available and adjust antibiotics according to sensitivities.",
-      "11. Arrange physio referral for chest physio and mobilisation once stable.",
-      "12. Arranbge DM review if hyperglycaemia devellops; consider CBG monitoring with sliding-scale insulin if needed."
     ]
   }
 }

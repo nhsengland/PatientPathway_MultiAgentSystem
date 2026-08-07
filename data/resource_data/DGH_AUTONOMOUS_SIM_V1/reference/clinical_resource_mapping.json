@@ -1,0 +1,795 @@
+{
+  "rows": [
+    {
+      "activity_type": "specialist_review",
+      "mapping_id": "mapping:MSC:100:specialist_review:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "GENERAL_SURGERY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "general_surgery",
+        "surgeon"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "100",
+      "source_code_system": "MSC",
+      "source_display": "General Surgery"
+    },
+    {
+      "activity_type": "specialist_review",
+      "mapping_id": "mapping:SERVICE_ID:general_surgeon_agent:specialist_review:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "GENERAL_SURGERY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "general_surgery",
+        "surgeon"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "general_surgeon_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "General Surgery Agent"
+    },
+    {
+      "activity_type": "pain_management",
+      "mapping_id": "mapping:MSC:100:pain_management:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "GENERAL_SURGERY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "general_surgery",
+        "surgeon"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "100",
+      "source_code_system": "MSC",
+      "source_display": "General Surgery"
+    },
+    {
+      "activity_type": "pain_management",
+      "mapping_id": "mapping:SERVICE_ID:general_surgeon_agent:pain_management:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "GENERAL_SURGERY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "general_surgery",
+        "surgeon"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "general_surgeon_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "General Surgery Agent"
+    },
+    {
+      "activity_type": "clinical_assessment",
+      "mapping_id": "mapping:MSC:100:clinical_assessment:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "GENERAL_SURGERY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "general_surgery",
+        "surgeon"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "100",
+      "source_code_system": "MSC",
+      "source_display": "General Surgery"
+    },
+    {
+      "activity_type": "clinical_assessment",
+      "mapping_id": "mapping:SERVICE_ID:general_surgeon_agent:clinical_assessment:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "GENERAL_SURGERY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "general_surgery",
+        "surgeon"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "general_surgeon_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "General Surgery Agent"
+    },
+    {
+      "activity_type": "preoperative_assessment",
+      "mapping_id": "mapping:MSC:100:preoperative_assessment:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "GENERAL_SURGERY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "general_surgery",
+        "surgeon"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "100",
+      "source_code_system": "MSC",
+      "source_display": "General Surgery"
+    },
+    {
+      "activity_type": "preoperative_assessment",
+      "mapping_id": "mapping:SERVICE_ID:general_surgeon_agent:preoperative_assessment:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "GENERAL_SURGERY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "general_surgery",
+        "surgeon"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "general_surgeon_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "General Surgery Agent"
+    },
+    {
+      "activity_type": "medication_prescription",
+      "mapping_id": "mapping:MSC:100:medication_prescription:pharmacy",
+      "mapping_status": "curated",
+      "operational_code": "INPATIENT_PHARMACY",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "medicines",
+        "pharmacy"
+      ],
+      "resource_domain": "pharmacy",
+      "resource_type": "pharmacy",
+      "source_code": "100",
+      "source_code_system": "MSC",
+      "source_display": "General Surgery"
+    },
+    {
+      "activity_type": "medication_prescription",
+      "mapping_id": "mapping:SERVICE_ID:general_surgeon_agent:medication_prescription:pharmacy",
+      "mapping_status": "curated",
+      "operational_code": "INPATIENT_PHARMACY",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "medicines",
+        "pharmacy"
+      ],
+      "resource_domain": "pharmacy",
+      "resource_type": "pharmacy",
+      "source_code": "general_surgeon_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "General Surgery Agent"
+    },
+    {
+      "activity_type": "vte_prophylaxis",
+      "mapping_id": "mapping:MSC:100:vte_prophylaxis:pharmacy",
+      "mapping_status": "curated",
+      "operational_code": "INPATIENT_PHARMACY",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "medicines",
+        "pharmacy"
+      ],
+      "resource_domain": "pharmacy",
+      "resource_type": "pharmacy",
+      "source_code": "100",
+      "source_code_system": "MSC",
+      "source_display": "General Surgery"
+    },
+    {
+      "activity_type": "vte_prophylaxis",
+      "mapping_id": "mapping:SERVICE_ID:general_surgeon_agent:vte_prophylaxis:pharmacy",
+      "mapping_status": "curated",
+      "operational_code": "INPATIENT_PHARMACY",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "medicines",
+        "pharmacy"
+      ],
+      "resource_domain": "pharmacy",
+      "resource_type": "pharmacy",
+      "source_code": "general_surgeon_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "General Surgery Agent"
+    },
+    {
+      "activity_type": "surgery",
+      "mapping_id": "mapping:MSC:100:surgery:theatre",
+      "mapping_status": "curated",
+      "operational_code": "100",
+      "operational_code_system": "TFC",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "main_theatre",
+        "surgery"
+      ],
+      "resource_domain": "procedure",
+      "resource_type": "theatre",
+      "source_code": "100",
+      "source_code_system": "MSC",
+      "source_display": "General Surgery"
+    },
+    {
+      "activity_type": "surgery",
+      "mapping_id": "mapping:SERVICE_ID:general_surgeon_agent:surgery:theatre",
+      "mapping_status": "curated",
+      "operational_code": "100",
+      "operational_code_system": "TFC",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "main_theatre",
+        "surgery"
+      ],
+      "resource_domain": "procedure",
+      "resource_type": "theatre",
+      "source_code": "general_surgeon_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "General Surgery Agent"
+    },
+    {
+      "activity_type": "discharge",
+      "mapping_id": "mapping:MSC:100:discharge:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "GENERAL_SURGERY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "general_surgery",
+        "surgeon"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "100",
+      "source_code_system": "MSC",
+      "source_display": "General Surgery"
+    },
+    {
+      "activity_type": "discharge",
+      "mapping_id": "mapping:SERVICE_ID:general_surgeon_agent:discharge:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "GENERAL_SURGERY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "general_surgery",
+        "surgeon"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "general_surgeon_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "General Surgery Agent"
+    },
+    {
+      "activity_type": "preoperative_assessment",
+      "mapping_id": "mapping:MSC:190:preoperative_assessment:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "ANAESTHESIA",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "190",
+      "source_code_system": "MSC",
+      "source_display": "Anaesthetics"
+    },
+    {
+      "activity_type": "preoperative_assessment",
+      "mapping_id": "mapping:SERVICE_ID:anaesthetics_agent:preoperative_assessment:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "ANAESTHESIA",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "anaesthetics_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Anaesthetics Agent"
+    },
+    {
+      "activity_type": "anaesthesia",
+      "mapping_id": "mapping:MSC:190:anaesthesia:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "ANAESTHESIA",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "190",
+      "source_code_system": "MSC",
+      "source_display": "Anaesthetics"
+    },
+    {
+      "activity_type": "anaesthesia",
+      "mapping_id": "mapping:SERVICE_ID:anaesthetics_agent:anaesthesia:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "ANAESTHESIA",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "anaesthetics_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Anaesthetics Agent"
+    },
+    {
+      "activity_type": "post_anaesthetic_recovery",
+      "mapping_id": "mapping:MSC:190:post_anaesthetic_recovery:pacu_bay",
+      "mapping_status": "curated",
+      "operational_code": "PACU",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_domain": "recovery",
+      "resource_type": "pacu_bay",
+      "source_code": "190",
+      "source_code_system": "MSC",
+      "source_display": "Anaesthetics"
+    },
+    {
+      "activity_type": "post_anaesthetic_recovery",
+      "mapping_id": "mapping:SERVICE_ID:anaesthetics_agent:post_anaesthetic_recovery:pacu_bay",
+      "mapping_status": "curated",
+      "operational_code": "PACU",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_domain": "recovery",
+      "resource_type": "pacu_bay",
+      "source_code": "anaesthetics_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Anaesthetics Agent"
+    },
+    {
+      "activity_type": "laboratory_test",
+      "mapping_id": "mapping:MSC:824:laboratory_test:laboratory",
+      "mapping_status": "curated",
+      "operational_code": "HISTOPATHOLOGY",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "histopathology"
+      ],
+      "resource_domain": "laboratory",
+      "resource_type": "laboratory",
+      "source_code": "824",
+      "source_code_system": "MSC",
+      "source_display": "Histopathology"
+    },
+    {
+      "activity_type": "laboratory_test",
+      "mapping_id": "mapping:SERVICE_ID:histopathology_agent:laboratory_test:laboratory",
+      "mapping_status": "curated",
+      "operational_code": "HISTOPATHOLOGY",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "histopathology"
+      ],
+      "resource_domain": "laboratory",
+      "resource_type": "laboratory",
+      "source_code": "histopathology_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Histopathology Agent"
+    },
+    {
+      "activity_type": "diagnostic_result_review",
+      "mapping_id": "mapping:MSC:824:diagnostic_result_review:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "HISTOPATHOLOGY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "824",
+      "source_code_system": "MSC",
+      "source_display": "Histopathology"
+    },
+    {
+      "activity_type": "diagnostic_result_review",
+      "mapping_id": "mapping:SERVICE_ID:histopathology_agent:diagnostic_result_review:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "HISTOPATHOLOGY_REVIEW",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "histopathology_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Histopathology Agent"
+    },
+    {
+      "activity_type": "preoperative_preparation",
+      "mapping_id": "mapping:MSC:950:preoperative_preparation:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "950",
+      "source_code_system": "MSC",
+      "source_display": "Nursing"
+    },
+    {
+      "activity_type": "preoperative_preparation",
+      "mapping_id": "mapping:SERVICE_ID:nurse_agent:preoperative_preparation:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "nurse_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Nursing Agent"
+    },
+    {
+      "activity_type": "fluid_nutrition_management",
+      "mapping_id": "mapping:MSC:950:fluid_nutrition_management:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "950",
+      "source_code_system": "MSC",
+      "source_display": "Nursing"
+    },
+    {
+      "activity_type": "fluid_nutrition_management",
+      "mapping_id": "mapping:SERVICE_ID:nurse_agent:fluid_nutrition_management:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "nurse_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Nursing Agent"
+    },
+    {
+      "activity_type": "nursing_monitoring",
+      "mapping_id": "mapping:MSC:950:nursing_monitoring:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "950",
+      "source_code_system": "MSC",
+      "source_display": "Nursing"
+    },
+    {
+      "activity_type": "nursing_monitoring",
+      "mapping_id": "mapping:SERVICE_ID:nurse_agent:nursing_monitoring:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "nurse_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Nursing Agent"
+    },
+    {
+      "activity_type": "nursing_care",
+      "mapping_id": "mapping:MSC:950:nursing_care:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "950",
+      "source_code_system": "MSC",
+      "source_display": "Nursing"
+    },
+    {
+      "activity_type": "nursing_care",
+      "mapping_id": "mapping:SERVICE_ID:nurse_agent:nursing_care:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "nurse_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Nursing Agent"
+    },
+    {
+      "activity_type": "medication_administration",
+      "mapping_id": "mapping:MSC:950:medication_administration:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "950",
+      "source_code_system": "MSC",
+      "source_display": "Nursing"
+    },
+    {
+      "activity_type": "medication_administration",
+      "mapping_id": "mapping:SERVICE_ID:nurse_agent:medication_administration:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "nurse_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Nursing Agent"
+    },
+    {
+      "activity_type": "discharge",
+      "mapping_id": "mapping:MSC:950:discharge:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "950",
+      "source_code_system": "MSC",
+      "source_display": "Nursing"
+    },
+    {
+      "activity_type": "discharge",
+      "mapping_id": "mapping:SERVICE_ID:nurse_agent:discharge:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "WARD_NURSING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "nurse_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Nursing Agent"
+    },
+    {
+      "activity_type": "diagnostic_imaging",
+      "mapping_id": "mapping:MSC:810:diagnostic_imaging:imaging_scanner",
+      "mapping_status": "curated",
+      "operational_code": "RADIOLOGY",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "imaging"
+      ],
+      "resource_domain": "imaging",
+      "resource_type": "imaging_scanner",
+      "source_code": "810",
+      "source_code_system": "MSC",
+      "source_display": "Radiology"
+    },
+    {
+      "activity_type": "diagnostic_imaging",
+      "mapping_id": "mapping:SERVICE_ID:radiology_agent:diagnostic_imaging:imaging_scanner",
+      "mapping_status": "curated",
+      "operational_code": "RADIOLOGY",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "imaging"
+      ],
+      "resource_domain": "imaging",
+      "resource_type": "imaging_scanner",
+      "source_code": "radiology_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Radiology Agent"
+    },
+    {
+      "activity_type": "diagnostic_result_review",
+      "mapping_id": "mapping:MSC:810:diagnostic_result_review:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "RADIOLOGY_REPORTING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "radiologist",
+        "radiology"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "810",
+      "source_code_system": "MSC",
+      "source_display": "Radiology"
+    },
+    {
+      "activity_type": "diagnostic_result_review",
+      "mapping_id": "mapping:SERVICE_ID:radiology_agent:diagnostic_result_review:workforce_team",
+      "mapping_status": "curated",
+      "operational_code": "RADIOLOGY_REPORTING",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "radiologist",
+        "radiology"
+      ],
+      "resource_domain": "workforce",
+      "resource_type": "workforce_team",
+      "source_code": "radiology_agent",
+      "source_code_system": "SERVICE_ID",
+      "source_display": "Radiology Agent"
+    },
+    {
+      "activity_type": "admission",
+      "mapping_id": "mapping:TFC:100:admission:ward_bed",
+      "mapping_status": "curated",
+      "operational_code": "100",
+      "operational_code_system": "TFC",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "general_surgery",
+        "inpatient_bed"
+      ],
+      "resource_domain": "bed",
+      "resource_type": "ward_bed",
+      "source_code": "100",
+      "source_code_system": "TFC",
+      "source_display": "General Surgery"
+    },
+    {
+      "activity_type": "surgery",
+      "mapping_id": "mapping:OPCS4:H01:surgery:theatre",
+      "mapping_status": "curated",
+      "operational_code": "H01",
+      "operational_code_system": "OPCS4",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "main_theatre",
+        "surgery"
+      ],
+      "resource_domain": "procedure",
+      "resource_type": "theatre",
+      "source_code": "H01",
+      "source_code_system": "OPCS4",
+      "source_display": "Emergency appendicectomy family"
+    },
+    {
+      "activity_type": "diagnostic_imaging",
+      "mapping_id": "mapping:NICIP:RB51:diagnostic_imaging:imaging_scanner",
+      "mapping_status": "curated",
+      "operational_code": "RB51",
+      "operational_code_system": "NICIP",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "ct"
+      ],
+      "resource_domain": "imaging",
+      "resource_type": "imaging_scanner",
+      "source_code": "RB51",
+      "source_code_system": "NICIP",
+      "source_display": "CT abdomen/pelvis"
+    },
+    {
+      "activity_type": "laboratory_test",
+      "mapping_id": "mapping:LAB_GROUP:histopathology:laboratory_test:laboratory",
+      "mapping_status": "curated",
+      "operational_code": "HISTOPATHOLOGY",
+      "operational_code_system": "LOCAL",
+      "provenance": "Curated DGH_AUTONOMOUS_SIM_V1 bridge; exact match only; no numeric-equality or fuzzy inference",
+      "required_capabilities": [
+        "histopathology"
+      ],
+      "resource_domain": "laboratory",
+      "resource_type": "laboratory",
+      "source_code": "histopathology",
+      "source_code_system": "LAB_GROUP",
+      "source_display": "Histopathology"
+    },
+    {
+      "activity_type": "admission",
+      "mapping_id": "mapping:MSC:999:unmapped",
+      "mapping_status": "unmapped",
+      "operational_code": null,
+      "operational_code_system": null,
+      "provenance": "Negative fixture; must fail closed without fuzzy matching",
+      "required_capabilities": [],
+      "resource_domain": "care_location",
+      "resource_type": "unmapped",
+      "source_code": "999",
+      "source_code_system": "MSC",
+      "source_display": "Deliberately unmapped fixture code"
+    }
+  ],
+  "schema_version": "2.0.0"
+}

@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-07-28T00:00:00Z",
+  "content_hash": "72e04a4f65eb53cc7bc13125e8fbadd05759aeae1e2184024d9028d6e436a75e",
+  "expected_quality_status": "valid",
+  "fixture_kind": "tiny",
+  "horizon_end_utc": "2026-08-04T00:00:00Z",
+  "horizon_slots": 672,
+  "horizon_start_utc": "2026-07-28T00:00:00Z",
+  "hospital_model_id": "DGH_AUTONOMOUS_SIM_V1",
+  "included_resource_ids": [
+    "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+    "DGH_WARD_GENERAL_SURGERY_WARD_01",
+    "DGH_THEATRE_EMERGENCY_01",
+    "DGH_PACU_MAIN",
+    "DGH_THEATRE_TEAM_POOL",
+    "DGH_ANAESTHETIST_POOL",
+    "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+    "DGH_WARD_NURSING_POOL",
+    "DGH_LAB_HISTOPATHOLOGY",
+    "DGH_HISTOPATHOLOGIST_POOL",
+    "DGH_PORTER_POOL"
+  ],
+  "max_snapshot_age_hours": 24,
+  "package_id": "DGH_AUTONOMOUS_SIM_V1",
+  "random_seed": 42,
+  "scenario_id": "tiny_golden",
+  "schema_version": "2.0.0",
+  "simulation_only": true,
+  "site_id": "SITE_DGH_AUTONOMOUS",
+  "slot_minutes": 15,
+  "snapshot_id": "snapshot:tiny_golden:seed42:v1",
+  "synthetic_assumptions": [
+    "All capacity values are synthetic research fixtures, not NHS claims.",
+    "The snapshot represents one target patient plus PHI-free anonymous background capacity.",
+    "Reserved capacity already includes anonymous blocks and commitments; consumers must not subtract them twice.",
+    "All scheduling slots are UTC; Europe/London is display metadata only."
+  ],
+  "timezone": "Europe/London"
+}

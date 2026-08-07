@@ -145,20 +145,6 @@
     },
     "preliminary_diagnosis": [
       "Moderate-to-severe acute exacerbation of asthma, likely triggered by atopic/allergic factors, incl SAR, without evidence of infection or alternative cardiorespiratory pathology"
-    ],
-    "management_plan": [
-      "Start oral pred 50 mg OD for a planed 5-day course (including today)",
-      "Neb salbutamol 5 mg via O2-driven neb 4-hourly",
-      "Neb ipratropium bromide 500 micrograms via O2-driven neb 4-hourly (to run with salbutamol)",
-      "Additional salbutamol neb 2.5–5 mg via O2-driven neb PRN for brekthrough wheeze or worsening breathlessness",
-      "Initiate high-dose ICS/LABA: budesonide/formoterol (Symbicort) 200/6 micrograms, 2 puffs BD via spacer as step-up preventer therapy once patient stable enough to begin inhalers alongside neb wean",
-      "Prescribe salbutamol MDI 100 micrograms, 2–4 puffs via spacer PRN for breakthrough symptoms when off nebs",
-      "PEFR monitoring o the ward pre- and post-nebs to assess response and document trend",
-      "O2 therapy via Venturi mask titrated to maintain SpO2 94–98%, with step-down as tolerated",
-      "Repeat VBG if clinical status worsens or if concern about CO2 retention develops",
-      "Consider single dose IV MgSO4 1.2–2 g over 20 minutes if poor response to regular nebs or if PEFR remains <50% predicted after treatment escalation",
-      "Review inhaler technique once stable and ensure appropriate spacer prescribed",
-      "Arrange OP resp/asthma clinic f/u after discharge for optimisation of long-term asthma control and review of preventer therapy"
     ]
   }
 }

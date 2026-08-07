@@ -155,21 +155,6 @@
     "preliminary_diagnosis": [
       "Acute exacerbation of COPD with acute on chronic type 2 resp failure, likely infective trigger (probable LRTI/viral URTI)",
       "At risk of deterioration req BiPAP NIV"
-    ],
-    "management_plan": [
-      "Start IV co-amoxiclav 1.2 g TDS for 5/7 (to replace further IV amoxicillin) for suspected infective COPD exacerbation",
-      "Continue PO doxycycline 100 mg OD to complete 5/7 antibiotic course in combination with IIV co-amoxiclav",
-      "Switch from IV hydrocortisone to PO prednisolone 40 mg OD for 5/7 starting with next scheduled steroid dose",
-      "Prescribe NEB salbutamol 2.5 mg plus ipratropium 500 micrograms via O2-driven NEB QDS, with additional PRN salbutamol NEB for breakthrough wheeze",
-      "Maintain controlled O2 therapy via Venturi mask titrated to keep SpO2 88–92%; avoid high-flow O2",
-      "Arrange repeat ABG in 2–3 h on current O2 to reassess pH and PaCO2 and determine need for bilevel NIV",
-      "If repeat ABG shows worsening acidosis (pH <7.30) and/or rising PaCO2, initiate bilevel NIV as per respiratory failure protocol after discussion with HDU/respiratory consultant",
-      "Obtain sputum sample for C&S if patient able to expectorate adequate specimen",
-      "Prescribe VTE prophylaxis with LMWH at prophylactic dose (no contraindications identified)",
-      "Prescribe PRN PO paracetamol for fever or discomfort, not exceeding 4 g/24 h",
-      "Liaise with physio for chest physio and breathing exercises once stable",
-      "Ensure inhaler teechnique and availability of usual inhalers are checked prior to TTO planning (to be actioned later in admission)",
-      "\"Nurse Mei Yu (ED Triage Nurse)\""
     ]
   }
 }

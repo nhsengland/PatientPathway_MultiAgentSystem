@@ -139,18 +139,6 @@
     },
     "preliminary_diagnosis": [
       "Severe CAP (RLL) with sepsis and type 1 resp failure, complicated by hypotension and early AKI."
-    ],
-    "management_plan": [
-      "1. Give additional 500 mL IV 0.9% NaCl bolus over 30–60 min for ongoing hypotension, then commence IV 0.9% NaCl at 75 mL/h (review with repeat U&E and urine output).",
-      "2. Continue IV ceftriaxone 2 g OD and IV clarithromycin 500 mg BD as per severe CAP protocol (adjust once cultures/micro results available and renal function clarified).",
-      "3. Start enoxaparin 40 mg SC OD for VTE prophylaxis – review dose once eGFR known from repeat U&E.",
-      "4. Maintain O2 via nasal cannula, titrate to keep SpO2 92–96% (given mild COPD) – consider ABG repeat if O2 requirement ↑.",
-      "5. Strict fluid balance chart; request hourly urine output monitoring and insert urinary catheter if still oliguric over next few hrs.",
-      "6. Order repeat bloods this morning: FBC, U&E, CRP, LFT, coag, venous lactate.",
-      "7. Escalate early to med reg/CCOT if SBP remains <100 mmHg after fluid bolus or if lacyate rises/mental state worsens.",
-      "8. Ahnalgesia/pyrexia: paracetamol PO/IV up to 1 g QDS PRN if not already given, provided LFTs remain acceptable.",
-      "9. Review need for holding ramipril and metformin in context of hypotension/AKI at first consultant/med reg review.",
-      "\"Nurse Saanvi Nayak (ED Triage Nurse)\""
     ]
   }
 }

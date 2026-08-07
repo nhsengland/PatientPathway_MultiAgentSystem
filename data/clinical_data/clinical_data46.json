@@ -141,21 +141,6 @@
     },
     "preliminary_diagnosis": [
       "Sepsis 2° severe RLL CAP (CURB-65 = 3) with stage 1 AKI in pt with T2DM, HTN, mild COPD and penicillin allergy."
-    ],
-    "management_plan": [
-      "1. Fluids: 0.9% NaCl 500 mL IV bolus over 1 hr now (already prescribed) then reassess BP, CRT, UO; consider further cautious boluses vs maintenance depending on response and AKI.",
-      "2. antibiotics: Continue IV levofloxacin 500 mg OD (renal dosing as per protocol) as main CAP cover; continue IV metronidazole as per ED plan pending micro results.",
-      "3. Meds to hold: Withhold ramipril and metformin in view of sepsis + AKI + borderline BP.",
-      "4. Oxygen: Continue O2 via nasal cannula, titrate to SpO2 94–96% (given mild COPD, no known CO2 retention); wean as tolerated.",
-      "5. Micro: Chase blood cultures, resp viral PCR, sputum sample for MC&S if pt can expectorate.",
-      "6. Renal/AKI: Strict fluid balance, insert/maintain urinary catheter if not already; target UO >0.5 mL/kg/hr; repeat U&E, lactate and VBG in a.m. or earlier if deterioration.",
-      "7. Analgesia: PRNsimple analgesia (e.g. oral paracetamol if LFTs acceptable) for pleuritic pain;avoid NSAIDs.",
-      "8. Diabetes: Use VRIII or s/c insulin sliding scale per local protocol if persistent hyperglycaemia; hold metformin as above.",
-      "9. Thromboprophylaixs: Start LMWH at renal-adjusted prophylactic dose unless contraindicated; TEDs if tolerated.",
-      "10. Escalation: Low threshold for HDU/CCU review if ongoing hypotension despite fluids, rising lactate, or increasing O2 requirement; discuss with on-call med reg if any deterioration.",
-      "11. Repeat CXR in 48–72 hrs or earlier if clinical worsening to assess for effusion/complication.",
-      "12. Inform on-call consultnat in morning handover regarding severe CAP with CURB-65 3 and AKI.",
-      "\"Nurse Peter Douglas Parsons (ED Triage Nurse)\""
     ]
   }
 }

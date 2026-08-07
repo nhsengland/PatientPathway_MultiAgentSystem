@@ -1,0 +1,2807 @@
+{
+  "rows": [
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:0:36",
+      "contains_person_identifiers": false,
+      "end_slot": 36,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 0
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:36:76",
+      "contains_person_identifiers": false,
+      "end_slot": 76,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 36
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:76:136",
+      "contains_person_identifiers": false,
+      "end_slot": 136,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 76
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:136:176",
+      "contains_person_identifiers": false,
+      "end_slot": 176,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 136
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:176:236",
+      "contains_person_identifiers": false,
+      "end_slot": 236,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 176
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:236:276",
+      "contains_person_identifiers": false,
+      "end_slot": 276,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 236
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:276:336",
+      "contains_person_identifiers": false,
+      "end_slot": 336,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 276
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:336:376",
+      "contains_person_identifiers": false,
+      "end_slot": 376,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 336
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:376:436",
+      "contains_person_identifiers": false,
+      "end_slot": 436,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 376
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:436:476",
+      "contains_person_identifiers": false,
+      "end_slot": 476,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 436
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:476:536",
+      "contains_person_identifiers": false,
+      "end_slot": 536,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 476
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:536:576",
+      "contains_person_identifiers": false,
+      "end_slot": 576,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 536
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:576:636",
+      "contains_person_identifiers": false,
+      "end_slot": 636,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 576
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_ANAESTHETIST_POOL:636:672",
+      "contains_person_identifiers": false,
+      "end_slot": 672,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "anaesthesia",
+        "anaesthetist",
+        "procedure",
+        "workforce"
+      ],
+      "resource_id": "DGH_ANAESTHETIST_POOL",
+      "start_slot": 636
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:0:14",
+      "contains_person_identifiers": false,
+      "end_slot": 14,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 0
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:14:74",
+      "contains_person_identifiers": false,
+      "end_slot": 74,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 14
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:74:114",
+      "contains_person_identifiers": false,
+      "end_slot": 114,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 74
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:114:174",
+      "contains_person_identifiers": false,
+      "end_slot": 174,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 114
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:174:214",
+      "contains_person_identifiers": false,
+      "end_slot": 214,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 174
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:214:274",
+      "contains_person_identifiers": false,
+      "end_slot": 274,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 214
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:274:314",
+      "contains_person_identifiers": false,
+      "end_slot": 314,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 274
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:314:374",
+      "contains_person_identifiers": false,
+      "end_slot": 374,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 314
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:374:414",
+      "contains_person_identifiers": false,
+      "end_slot": 414,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 374
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:414:474",
+      "contains_person_identifiers": false,
+      "end_slot": 474,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 414
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:474:514",
+      "contains_person_identifiers": false,
+      "end_slot": 514,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 474
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:514:574",
+      "contains_person_identifiers": false,
+      "end_slot": 574,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 514
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:574:614",
+      "contains_person_identifiers": false,
+      "end_slot": 614,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 574
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_GENERAL_SURGERY_CLINICIAN_POOL:614:672",
+      "contains_person_identifiers": false,
+      "end_slot": 672,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "clinical_review",
+        "general_surgery",
+        "surgeon",
+        "workforce"
+      ],
+      "resource_id": "DGH_GENERAL_SURGERY_CLINICIAN_POOL",
+      "start_slot": 614
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:0:48",
+      "contains_person_identifiers": false,
+      "end_slot": 48,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 0
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:48:68",
+      "contains_person_identifiers": false,
+      "end_slot": 68,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 48
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:68:148",
+      "contains_person_identifiers": false,
+      "end_slot": 148,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 68
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:148:168",
+      "contains_person_identifiers": false,
+      "end_slot": 168,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 148
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:168:248",
+      "contains_person_identifiers": false,
+      "end_slot": 248,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 168
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:248:268",
+      "contains_person_identifiers": false,
+      "end_slot": 268,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 248
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:268:348",
+      "contains_person_identifiers": false,
+      "end_slot": 348,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 268
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:348:368",
+      "contains_person_identifiers": false,
+      "end_slot": 368,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 348
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:368:448",
+      "contains_person_identifiers": false,
+      "end_slot": 448,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 368
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:448:468",
+      "contains_person_identifiers": false,
+      "end_slot": 468,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 448
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:468:548",
+      "contains_person_identifiers": false,
+      "end_slot": 548,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 468
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:548:568",
+      "contains_person_identifiers": false,
+      "end_slot": 568,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 548
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:568:648",
+      "contains_person_identifiers": false,
+      "end_slot": 648,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 568
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:648:668",
+      "contains_person_identifiers": false,
+      "end_slot": 668,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 648
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_HISTOPATHOLOGIST_POOL:668:672",
+      "contains_person_identifiers": false,
+      "end_slot": 672,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "histopathologist",
+        "histopathology",
+        "result_review",
+        "workforce"
+      ],
+      "resource_id": "DGH_HISTOPATHOLOGIST_POOL",
+      "start_slot": 668
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:0:6",
+      "contains_person_identifiers": false,
+      "end_slot": 6,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 0
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:6:26",
+      "contains_person_identifiers": false,
+      "end_slot": 26,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 6
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:26:106",
+      "contains_person_identifiers": false,
+      "end_slot": 106,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 26
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:106:126",
+      "contains_person_identifiers": false,
+      "end_slot": 126,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 106
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:126:206",
+      "contains_person_identifiers": false,
+      "end_slot": 206,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 126
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:206:226",
+      "contains_person_identifiers": false,
+      "end_slot": 226,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 206
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:226:306",
+      "contains_person_identifiers": false,
+      "end_slot": 306,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 226
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:306:326",
+      "contains_person_identifiers": false,
+      "end_slot": 326,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 306
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:326:406",
+      "contains_person_identifiers": false,
+      "end_slot": 406,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 326
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:406:426",
+      "contains_person_identifiers": false,
+      "end_slot": 426,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 406
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:426:506",
+      "contains_person_identifiers": false,
+      "end_slot": 506,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 426
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:506:526",
+      "contains_person_identifiers": false,
+      "end_slot": 526,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 506
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:526:606",
+      "contains_person_identifiers": false,
+      "end_slot": 606,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 526
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:606:626",
+      "contains_person_identifiers": false,
+      "end_slot": 626,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 606
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_LAB_HISTOPATHOLOGY:626:672",
+      "contains_person_identifiers": false,
+      "end_slot": 672,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "asynchronous_reporting",
+        "histopathology",
+        "laboratory"
+      ],
+      "resource_id": "DGH_LAB_HISTOPATHOLOGY",
+      "start_slot": 626
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:0:9",
+      "contains_person_identifiers": false,
+      "end_slot": 9,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 0
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:9:29",
+      "contains_person_identifiers": false,
+      "end_slot": 29,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 9
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:29:109",
+      "contains_person_identifiers": false,
+      "end_slot": 109,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 29
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:109:129",
+      "contains_person_identifiers": false,
+      "end_slot": 129,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 109
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:129:209",
+      "contains_person_identifiers": false,
+      "end_slot": 209,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 129
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:209:229",
+      "contains_person_identifiers": false,
+      "end_slot": 229,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 209
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:229:309",
+      "contains_person_identifiers": false,
+      "end_slot": 309,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 229
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:309:329",
+      "contains_person_identifiers": false,
+      "end_slot": 329,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 309
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:329:409",
+      "contains_person_identifiers": false,
+      "end_slot": 409,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 329
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:409:429",
+      "contains_person_identifiers": false,
+      "end_slot": 429,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 409
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:429:509",
+      "contains_person_identifiers": false,
+      "end_slot": 509,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 429
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:509:529",
+      "contains_person_identifiers": false,
+      "end_slot": 529,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 509
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:529:609",
+      "contains_person_identifiers": false,
+      "end_slot": 609,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 529
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:609:629",
+      "contains_person_identifiers": false,
+      "end_slot": 629,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 4,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 609
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PACU_MAIN:629:672",
+      "contains_person_identifiers": false,
+      "end_slot": 672,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "emergency_flow",
+        "pacu",
+        "postoperative_recovery"
+      ],
+      "resource_id": "DGH_PACU_MAIN",
+      "start_slot": 629
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:0:9",
+      "contains_person_identifiers": false,
+      "end_slot": 9,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 0
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:9:28",
+      "contains_person_identifiers": false,
+      "end_slot": 28,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 9
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:28:49",
+      "contains_person_identifiers": false,
+      "end_slot": 49,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 28
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:49:84",
+      "contains_person_identifiers": false,
+      "end_slot": 84,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 49
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:84:109",
+      "contains_person_identifiers": false,
+      "end_slot": 109,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 84
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:109:124",
+      "contains_person_identifiers": false,
+      "end_slot": 124,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 109
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:124:149",
+      "contains_person_identifiers": false,
+      "end_slot": 149,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 124
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:149:180",
+      "contains_person_identifiers": false,
+      "end_slot": 180,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 149
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:180:209",
+      "contains_person_identifiers": false,
+      "end_slot": 209,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 180
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:209:220",
+      "contains_person_identifiers": false,
+      "end_slot": 220,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 209
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:220:249",
+      "contains_person_identifiers": false,
+      "end_slot": 249,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 220
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:249:276",
+      "contains_person_identifiers": false,
+      "end_slot": 276,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 249
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:276:309",
+      "contains_person_identifiers": false,
+      "end_slot": 309,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 276
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:309:316",
+      "contains_person_identifiers": false,
+      "end_slot": 316,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 309
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:316:349",
+      "contains_person_identifiers": false,
+      "end_slot": 349,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 316
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:349:372",
+      "contains_person_identifiers": false,
+      "end_slot": 372,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 349
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:372:409",
+      "contains_person_identifiers": false,
+      "end_slot": 409,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 372
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:409:412",
+      "contains_person_identifiers": false,
+      "end_slot": 412,
+      "minimum_dwell_slots": 3,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 409
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:412:449",
+      "contains_person_identifiers": false,
+      "end_slot": 449,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 412
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:449:468",
+      "contains_person_identifiers": false,
+      "end_slot": 468,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 449
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:468:508",
+      "contains_person_identifiers": false,
+      "end_slot": 508,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 468
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:508:509",
+      "contains_person_identifiers": false,
+      "end_slot": 509,
+      "minimum_dwell_slots": 1,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 508
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:509:549",
+      "contains_person_identifiers": false,
+      "end_slot": 549,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 509
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:549:564",
+      "contains_person_identifiers": false,
+      "end_slot": 564,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 549
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:564:604",
+      "contains_person_identifiers": false,
+      "end_slot": 604,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 564
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:604:609",
+      "contains_person_identifiers": false,
+      "end_slot": 609,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 604
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:609:649",
+      "contains_person_identifiers": false,
+      "end_slot": 649,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 3,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 609
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:649:660",
+      "contains_person_identifiers": false,
+      "end_slot": 660,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 649
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_PORTER_POOL:660:672",
+      "contains_person_identifiers": false,
+      "end_slot": 672,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "patient_transfer",
+        "porter",
+        "transport"
+      ],
+      "resource_id": "DGH_PORTER_POOL",
+      "start_slot": 660
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:0:30",
+      "contains_person_identifiers": false,
+      "end_slot": 30,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 0
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:30:70",
+      "contains_person_identifiers": false,
+      "end_slot": 70,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 30
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:70:130",
+      "contains_person_identifiers": false,
+      "end_slot": 130,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 70
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:130:170",
+      "contains_person_identifiers": false,
+      "end_slot": 170,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 130
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:170:230",
+      "contains_person_identifiers": false,
+      "end_slot": 230,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 170
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:230:270",
+      "contains_person_identifiers": false,
+      "end_slot": 270,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 230
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:270:330",
+      "contains_person_identifiers": false,
+      "end_slot": 330,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 270
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:330:370",
+      "contains_person_identifiers": false,
+      "end_slot": 370,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 330
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:370:430",
+      "contains_person_identifiers": false,
+      "end_slot": 430,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 370
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:430:470",
+      "contains_person_identifiers": false,
+      "end_slot": 470,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 430
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:470:530",
+      "contains_person_identifiers": false,
+      "end_slot": 530,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 470
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:530:570",
+      "contains_person_identifiers": false,
+      "end_slot": 570,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 530
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:570:630",
+      "contains_person_identifiers": false,
+      "end_slot": 630,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 570
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:630:670",
+      "contains_person_identifiers": false,
+      "end_slot": 670,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 630
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_THEATRE_TEAM_POOL:670:672",
+      "contains_person_identifiers": false,
+      "end_slot": 672,
+      "minimum_dwell_slots": 2,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 2,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "procedure",
+        "theatre_team",
+        "workforce"
+      ],
+      "resource_id": "DGH_THEATRE_TEAM_POOL",
+      "start_slot": 670
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_GENERAL_SURGERY_WARD_01:0:672",
+      "contains_person_identifiers": false,
+      "end_slot": 672,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 12,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_GENERAL_SURGERY_WARD_01",
+      "start_slot": 0
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:0:38",
+      "contains_person_identifiers": false,
+      "end_slot": 38,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 25,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 0
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:38:98",
+      "contains_person_identifiers": false,
+      "end_slot": 98,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 26,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 38
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:98:138",
+      "contains_person_identifiers": false,
+      "end_slot": 138,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 25,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 98
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:138:198",
+      "contains_person_identifiers": false,
+      "end_slot": 198,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 26,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 138
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:198:238",
+      "contains_person_identifiers": false,
+      "end_slot": 238,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 25,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 198
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:238:298",
+      "contains_person_identifiers": false,
+      "end_slot": 298,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 26,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 238
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:298:338",
+      "contains_person_identifiers": false,
+      "end_slot": 338,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 25,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 298
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:338:398",
+      "contains_person_identifiers": false,
+      "end_slot": 398,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 26,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 338
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:398:438",
+      "contains_person_identifiers": false,
+      "end_slot": 438,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 25,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 398
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:438:498",
+      "contains_person_identifiers": false,
+      "end_slot": 498,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 26,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 438
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:498:538",
+      "contains_person_identifiers": false,
+      "end_slot": 538,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 25,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 498
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:538:598",
+      "contains_person_identifiers": false,
+      "end_slot": 598,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 26,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 538
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:598:638",
+      "contains_person_identifiers": false,
+      "end_slot": 638,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 25,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 598
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_NURSING_POOL:638:672",
+      "contains_person_identifiers": false,
+      "end_slot": 672,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 26,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "nursing",
+        "ward_nursing",
+        "workforce"
+      ],
+      "resource_id": "DGH_WARD_NURSING_POOL",
+      "start_slot": 638
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:0:11",
+      "contains_person_identifiers": false,
+      "end_slot": 11,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 6,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 0
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:11:91",
+      "contains_person_identifiers": false,
+      "end_slot": 91,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 5,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 11
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:91:111",
+      "contains_person_identifiers": false,
+      "end_slot": 111,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 6,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 91
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:111:191",
+      "contains_person_identifiers": false,
+      "end_slot": 191,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 5,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 111
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:191:211",
+      "contains_person_identifiers": false,
+      "end_slot": 211,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 6,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 191
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:211:291",
+      "contains_person_identifiers": false,
+      "end_slot": 291,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 5,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 211
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:291:311",
+      "contains_person_identifiers": false,
+      "end_slot": 311,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 6,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 291
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:311:391",
+      "contains_person_identifiers": false,
+      "end_slot": 391,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 5,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 311
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:391:411",
+      "contains_person_identifiers": false,
+      "end_slot": 411,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 6,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 391
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:411:491",
+      "contains_person_identifiers": false,
+      "end_slot": 491,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 5,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 411
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:491:511",
+      "contains_person_identifiers": false,
+      "end_slot": 511,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 6,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 491
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:511:591",
+      "contains_person_identifiers": false,
+      "end_slot": 591,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 5,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 511
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:591:611",
+      "contains_person_identifiers": false,
+      "end_slot": 611,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 6,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 591
+    },
+    {
+      "allowed_destination_ids": [],
+      "block_id": "anon:DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01:611:672",
+      "contains_person_identifiers": false,
+      "end_slot": 672,
+      "minimum_dwell_slots": 4,
+      "movable": false,
+      "move_cost": 0,
+      "priority_class": "routine",
+      "quantity": 5,
+      "represented_in_reserved_capacity": true,
+      "required_capabilities": [
+        "adult",
+        "inpatient_bed"
+      ],
+      "resource_id": "DGH_WARD_SURGICAL_ASSESSMENT_UNIT_SAU_01",
+      "start_slot": 611
+    }
+  ],
+  "schema_version": "2.0.0"
+}

@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m ruff check pathway_agent tests
+      - run: python -m ruff format --check pathway_agent tests
+      - run: python -m pytest -q
+
+  notebooks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install -e ".[test,notebook]"
+      - name: Execute clinical planning notebook with deterministic stub
+        env:
+          PATHWAY_AGENT_NOTEBOOK_USE_STUB: "1"
+        run: >-
+          jupyter nbconvert --to notebook --execute --inplace
+          --ExecutePreprocessor.timeout=600 notebooks/clinical_plan.ipynb
+      - name: Execute resource planning notebook with deterministic baseline
+        run: >-
+          jupyter nbconvert --to notebook --execute --inplace
+          --ExecutePreprocessor.timeout=1200 notebooks/resource_management_plan.ipynb

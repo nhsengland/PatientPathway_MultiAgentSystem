@@ -147,18 +147,6 @@
     },
     "preliminary_diagnosis": [
       "Acute infective exacerbation of COPD with acute on chronic type 2 resp failure, likely LRTI trigger. No current evidence of pneumonia or LVF."
-    ],
-    "management_plan": [
-      "1. O2: Continue controlled O2 via 28% Venturi, titrate to target SpO2 88–92%.",
-      "2. Nebs: Start O2-driven nebs salbutamol 2.5 mg + ipratropium 500 micrograms 4-hourly.",
-      "3. Steroids: Start PO pred 40 mg OD for 5/7 from morning 15/03/26; no further IV hydro.",
-      "4. antibiotics: Switch to IV co-amox 1.2 g TDS; continue IV clarithro 500 mg BD for suspected infective exacerbation; review after 48–72 h with cultures/viral PCR.",
-      "5. Bloods: Repeat U&E,CRP, FBC at 06:00 to monitor infection and renal function.",
-      "6. ABG: Repeat ABG in 3 h on current O2 to reassess PaCO2/PaO2 and need for NIV.",
-      "7. VTE prophylaxis: Continue LMWH (e.g. enoxaparin 40 mg SC OD) and TEDs unless contra-indicated.",
-      "8. Inhalers: Ensure usual inhalers charted for use once nebs weaned.",
-      "9. Smoking: Offer NRT; refer to smoking cessation service.",
-      "10. Escalation: If worsening acidosis/hypercapnia or rising RR/CO2 on repeat ABG, discuss early with Med SpR/Resp for possible NIV and higher level care review."
     ]
   }
 }

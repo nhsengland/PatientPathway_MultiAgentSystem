@@ -1,0 +1,9 @@
+{
+  "$schema": "https://langgra.ph/schema.json",
+  "dependencies": ["."],
+  "env": ".env",
+  "graphs": {
+    "clinical_planning": "./pathway_agent/clinical_plan/graph/builder.py:graph",
+    "resource_planning": "./pathway_agent/resource_management/graph/builder.py:graph"
+  }
+}

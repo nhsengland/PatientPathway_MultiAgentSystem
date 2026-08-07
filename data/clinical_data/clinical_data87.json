@@ -141,18 +141,6 @@
     },
     "preliminary_diagnosis": [
       "Sepsis secondary to RLL CAP, CURB-65 = 2, with early AKI and underlying mild COPD."
-    ],
-    "management_plan": [
-      "1. antibiotics: Continue IV pip-taz 4.5 g TDS as per ED regimen for CAP sepsis; review when cultures available.",
-      "2. Fluids: 0.9% NaCl 1,000 mL IV over next 4 h (in addition to 500 mL given in ED); reassess fluid status and renal function post-infusion.",
-      "3. AKI: Withhold ramipril; avoid NSAIDs and other nephrotoxins; repeat U&E incl Cr and urea in 12–24 h.",
-      "4. Analgesia/pyrexia: Regular paracetamol 1 g QDS PO/IV if not contraindicated; PRN opiate if pleuritic pain uncontrolled.",
-      "5. Resp support: Continue O2 to maintain SpO2 92–94% (COPD); prescribe PRN neb salbutamol 2.5–5 mg via O2-driven neb for wheeze.",
-      "6. VTE prophylaxis: Start enoxaparin 40 mg SC OD; adjust dose if eGFR falls.",
-      "7. Microbiology: Ensure blood cultures and sputum cultures tracked; follow results and de-escalate antibiotics per sensitivities.",
-      "8. Monitoring bloods: Daily FBC, U&E, CRP while unwel; consider LFT repeat if ongoing paracetamol or sepsis persists.",
-      "9. Escalation: If haemodynamic status worsens or oxygen requirement increases, discuss early with Med SpR/ICU for possible higher level care.",
-      "\"Nurse Jamie Leigh Alexander (ED Nurse)\""
     ]
   }
 }

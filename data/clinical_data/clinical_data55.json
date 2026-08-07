@@ -148,20 +148,6 @@
     },
     "preliminary_diagnosis": [
       "Acute community-acquired bacterial meningitis, likely pneumococcal, with sepsis but currently haemodynamically stable and no focal neuro deficit."
-    ],
-    "management_plan": [
-      "1. Continue empirical IV ceftriaxone 2 g OD; next dose due in the morning, prescribe for 10–14 days pending microbiology advice.",
-      "2. Continue IV ampicillin 2 g 4-hourly as adjunctive cover; review need once organism identifiefd.",
-      "3. Continue IV dexamethasone 10 mg 6-hourly ofr 4 days; first dose already given in ED.",
-      "4. Prescribe PRN IV morphine 2 mg every 2–4 hours for severe headache not controlled by paracetamol; avoid oversedation.",
-      "5. Maintain IV 0.9% NaCl as per sepsis protocol; adjust rate according to fluid balance and renal function.",
-      "6. Start enoxaparin 40 mg SC OD for VTE prophylaxis to commence later this evening once 24 hours have passed since lumbar puncture, provided no contraindications.",
-      "7. Maintain strict fluid balance chart with hourly urine output initially; insert urinary catheter only if clinically indicated.",
-      "8. Request repeat FBC, U&E, LFT, CRP, and coagulation profile in the morning.",
-      "9. Ensure blood cultures, CSF culture, Gram stain, and PCR are tracked and results reviewed promptly; adjust antibiotics according to sensitivities.",
-      "10. Maintain isolation in side room with appropriate infection control precautions for suspected bacterial meningitis.",
-      "11. Arrange formal ophthalmology review only if visual symptoms develop or fundoscopic findings change.",
-      "12. Escalate urgently to ITU outreach if any drop in GCS, haemodynamic instability, or new focal neurological signs develop."
     ]
   }
 }

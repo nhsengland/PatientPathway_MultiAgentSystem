@@ -1,0 +1,1755 @@
+{
+  "activities": [
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Typical duration for focused surgical clinical assessment and decision making",
+        "minutes_per_occurrence": 30,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-2e99f68f31680fc2eaee",
+      "activity_name": "Perform clinical assessment to confirm diagnosis of acute appendicitis",
+      "activity_type": "clinical_assessment",
+      "care_need_id": "need_clinical_assessment",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Surgical assessment unit or ward",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Preoperative assessment prior to surgery",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Monitor for clinical deterioration preoperatively"
+      ],
+      "phase_id": "phase_assessment",
+      "prerequisite_text": [],
+      "priority_provenance": [
+        "MSC:100:urgent"
+      ],
+      "resource_requirements": [
+        "Operating theatre availability"
+      ],
+      "responsible_agent_id": "general_surgeon_agent",
+      "responsible_service": "General Surgery",
+      "responsible_service_codes": [
+        "MSC:100",
+        "CodeSystem.MSC:100"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "acute_appendicitis_diagnostic_assessment",
+      "source_activity_id": "general_surgeon_agent:activity:1",
+      "timing_text": "Preoperative assessment prior to surgery",
+      "treatment_option_id": "option_common"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Typical duration for laparoscopic or open appendicectomy procedure",
+        "minutes_per_occurrence": 60,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-9f479ff8670ce169a68c",
+      "activity_name": "Perform appendicectomy surgical procedure",
+      "activity_type": "surgery",
+      "care_need_id": "need_surgical_procedure_delivery",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Operating theatre with surgical and anaesthetic support",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Urgent surgery after preoperative preparation",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Intraoperative monitoring by anaesthesia team"
+      ],
+      "phase_id": "phase_surgery_delivery",
+      "prerequisite_text": [
+        "Preoperative anaesthesia assessment completed"
+      ],
+      "priority_provenance": [
+        "MSC:100:urgent"
+      ],
+      "resource_requirements": [
+        "Post-anaesthetic recovery unit"
+      ],
+      "responsible_agent_id": "general_surgeon_agent",
+      "responsible_service": "General Surgery",
+      "responsible_service_codes": [
+        "MSC:100",
+        "CodeSystem.MSC:100"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "appendicectomy_procedure_execution",
+      "source_activity_id": "general_surgeon_agent:activity:2",
+      "timing_text": "Urgent surgery after preoperative preparation",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Brief but frequent clinical reviews required during postoperative recovery",
+        "minutes_per_occurrence": 15,
+        "occurrence_count": null,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-c880b4c6aad627f11e5d",
+      "activity_name": "Monitor patient clinical status post appendicectomy",
+      "activity_type": "postoperative_monitoring",
+      "care_need_id": "need_postoperative_monitoring",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Post-anaesthetic recovery and surgical ward",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Immediate postoperative period and ongoing inpatient stay",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Vital signs",
+        "Wound inspection",
+        "Pain assessment"
+      ],
+      "phase_id": "phase_postoperative_recovery",
+      "prerequisite_text": [
+        "Completion of surgery and anaesthetic recovery"
+      ],
+      "priority_provenance": [
+        "MSC:100:urgent"
+      ],
+      "resource_requirements": [
+        "Nursing and medical monitoring capability"
+      ],
+      "responsible_agent_id": "general_surgeon_agent",
+      "responsible_service": "General Surgery",
+      "responsible_service_codes": [
+        "MSC:100",
+        "CodeSystem.MSC:100"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "postoperative_clinical_monitoring_appendicectomy",
+      "source_activity_id": "general_surgeon_agent:activity:3",
+      "timing_text": "Immediate postoperative period and ongoing inpatient stay",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Time to prescribe and adjust analgesia regimen as required",
+        "minutes_per_occurrence": 10,
+        "occurrence_count": null,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-427ec0f89207163bff0b",
+      "activity_name": "Prescribe and manage postoperative pain relief",
+      "activity_type": "pain_management",
+      "care_need_id": "need_pain_management",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Surgical ward or inpatient setting",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Postoperative period as needed",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Pain scores",
+        "Side effects of analgesics"
+      ],
+      "phase_id": "phase_postoperative_recovery",
+      "prerequisite_text": [
+        "Postoperative monitoring ongoing"
+      ],
+      "priority_provenance": [
+        "MSC:100:urgent"
+      ],
+      "resource_requirements": [
+        "Pharmacy and nursing administration support"
+      ],
+      "responsible_agent_id": "general_surgeon_agent",
+      "responsible_service": "General Surgery",
+      "responsible_service_codes": [
+        "MSC:100",
+        "CodeSystem.MSC:100"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "postoperative_pain_management_appendicectomy",
+      "source_activity_id": "general_surgeon_agent:activity:4",
+      "timing_text": "Postoperative period as needed",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Time to assess risk and prescribe prophylaxis according to guidelines",
+        "minutes_per_occurrence": 15,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-15fb45b94d5c4e8c43d6",
+      "activity_name": "Assess VTE risk and prescribe prophylaxis",
+      "activity_type": "vte_prophylaxis",
+      "care_need_id": "need_vte_assessment_and_prophylaxis",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Preoperative assessment area or ward",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Preoperative and continued postoperatively",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Monitor for signs of VTE and bleeding"
+      ],
+      "phase_id": "phase_preoperative_preparation",
+      "prerequisite_text": [],
+      "priority_provenance": [
+        "MSC:100:urgent"
+      ],
+      "resource_requirements": [
+        "Pharmacy and nursing administration"
+      ],
+      "responsible_agent_id": "general_surgeon_agent",
+      "responsible_service": "General Surgery",
+      "responsible_service_codes": [
+        "MSC:100",
+        "CodeSystem.MSC:100"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "vte_risk_assessment_and_prophylaxis_appendicectomy",
+      "source_activity_id": "general_surgeon_agent:activity:5",
+      "timing_text": "Preoperative and continued postoperatively",
+      "treatment_option_id": "option_common"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Time to provide comprehensive education and answer patient questions",
+        "minutes_per_occurrence": 20,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-b33a8da8e7e1bb94f09a",
+      "activity_name": "Provide patient education and safety netting advice",
+      "activity_type": "patient_education",
+      "care_need_id": "need_patient_education_and_safety_netting",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Ward or outpatient setting",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Prior to discharge",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Assess comprehension and adherence"
+      ],
+      "phase_id": "phase_discharge_transition",
+      "prerequisite_text": [
+        "Patient clinically stable and ready for discharge"
+      ],
+      "priority_provenance": [
+        "MSC:100:urgent"
+      ],
+      "resource_requirements": [
+        "Educational materials and nursing support"
+      ],
+      "responsible_agent_id": "general_surgeon_agent",
+      "responsible_service": "General Surgery",
+      "responsible_service_codes": [
+        "MSC:100",
+        "CodeSystem.MSC:100"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "postoperative_patient_education_appendicectomy",
+      "source_activity_id": "general_surgeon_agent:activity:6",
+      "timing_text": "Prior to discharge",
+      "treatment_option_id": "option_common"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Time to coordinate discharge logistics and communicate with patient and services",
+        "minutes_per_occurrence": 30,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-95a69eb25172afcd06da",
+      "activity_name": "Plan and coordinate safe discharge and follow-up",
+      "activity_type": "discharge",
+      "care_need_id": "need_discharge_planning",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Ward or discharge office",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "When patient meets discharge criteria",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Monitor for post-discharge complications"
+      ],
+      "phase_id": "phase_discharge_transition",
+      "prerequisite_text": [
+        "Patient clinically stable and educated"
+      ],
+      "priority_provenance": [
+        "MSC:100:urgent"
+      ],
+      "resource_requirements": [
+        "Community nursing or outpatient services"
+      ],
+      "responsible_agent_id": "general_surgeon_agent",
+      "responsible_service": "General Surgery",
+      "responsible_service_codes": [
+        "MSC:100",
+        "CodeSystem.MSC:100"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "discharge_planning_appendicectomy",
+      "source_activity_id": "general_surgeon_agent:activity:7",
+      "timing_text": "When patient meets discharge criteria",
+      "treatment_option_id": "option_common"
+    },
+    {
+      "activation_status": "conditional",
+      "activity_duration": {
+        "estimation_rationale": "Time to prescribe and initiate antibiotic therapy per protocol",
+        "minutes_per_occurrence": 15,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-608f005bb2ae115a1897",
+      "activity_name": "Prescribe and deliver antibiotic therapy if non-operative management chosen",
+      "activity_type": "medication_prescription",
+      "care_need_id": "need_antibiotic_treatment_delivery",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Inpatient ward or hospital setting",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "As soon as decision for non-operative management made",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "condition-75578ff6add871c3293a",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Monitor for antibiotic side effects"
+      ],
+      "phase_id": "phase_acute_medical_treatment",
+      "prerequisite_text": [
+        "Decision for non-operative management"
+      ],
+      "priority_provenance": [
+        "MSC:100:urgent"
+      ],
+      "resource_requirements": [
+        "Pharmacy and nursing administration"
+      ],
+      "responsible_agent_id": "general_surgeon_agent",
+      "responsible_service": "General Surgery",
+      "responsible_service_codes": [
+        "MSC:100",
+        "CodeSystem.MSC:100"
+      ],
+      "route_ids": [
+        "nonoperative_management_route"
+      ],
+      "semantic_scope_key": "antibiotic_treatment_nonoperative_appendicitis",
+      "source_activity_id": "general_surgeon_agent:activity:8",
+      "timing_text": "As soon as decision for non-operative management made",
+      "treatment_option_id": "nonoperative_management"
+    },
+    {
+      "activation_status": "conditional",
+      "activity_duration": {
+        "estimation_rationale": "Regular clinical reviews required to monitor response and adjust treatment",
+        "minutes_per_occurrence": 15,
+        "occurrence_count": null,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-c06fd2c80a907bcc80ed",
+      "activity_name": "Monitor clinical response to non-operative antibiotic treatment",
+      "activity_type": "clinical_monitoring",
+      "care_need_id": "need_response_monitoring",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Inpatient ward or outpatient follow-up",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "During antibiotic treatment course",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "condition-94bff738990f0d01ba44",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Vital signs",
+        "Abdominal examination",
+        "Laboratory markers"
+      ],
+      "phase_id": "phase_response_monitoring",
+      "prerequisite_text": [
+        "Antibiotic treatment ongoing"
+      ],
+      "priority_provenance": [
+        "MSC:100:urgent"
+      ],
+      "resource_requirements": [
+        "Medical and nursing monitoring capability"
+      ],
+      "responsible_agent_id": "general_surgeon_agent",
+      "responsible_service": "General Surgery",
+      "responsible_service_codes": [
+        "MSC:100",
+        "CodeSystem.MSC:100"
+      ],
+      "route_ids": [
+        "route_conditional_1"
+      ],
+      "semantic_scope_key": "response_monitoring_nonoperative_appendicitis",
+      "source_activity_id": "general_surgeon_agent:activity:9",
+      "timing_text": "During antibiotic treatment course",
+      "treatment_option_id": "nonoperative_management"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Typical duration for comprehensive anaesthetic preoperative assessment including history, examination, and planning",
+        "minutes_per_occurrence": 30,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-4d01ef5f72bbddeb9931",
+      "activity_name": "Perform preoperative anaesthetic assessment and optimization for appendicectomy surgery",
+      "activity_type": "preoperative_assessment",
+      "care_need_id": "need_preoperative_readiness_assessment",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Preoperative assessment clinic or ward",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Preoperative phase before surgery",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Monitor for changes in clinical status preoperatively"
+      ],
+      "phase_id": "phase_preoperative_preparation",
+      "prerequisite_text": [
+        "Decision for operative treatment",
+        "Clinical assessment completed"
+      ],
+      "priority_provenance": [
+        "MSC:190:urgent"
+      ],
+      "resource_requirements": [
+        "Anaesthetic equipment and monitoring availability"
+      ],
+      "responsible_agent_id": "anaesthetist_agent",
+      "responsible_service": "Anaesthetics",
+      "responsible_service_codes": [
+        "MSC:190",
+        "CodeSystem.MSC:190"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "anaesthesia_preoperative_readiness_appendicectomy",
+      "source_activity_id": "anaesthetist_agent:activity:1",
+      "timing_text": "Preoperative phase before surgery",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Time required for final anaesthetic assessment and planning in preoperative area or theatre",
+        "minutes_per_occurrence": 20,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-d39faa6497e1316c21b1",
+      "activity_name": "Assess and plan anaesthesia delivery for appendicectomy surgery",
+      "activity_type": "anaesthesia",
+      "care_need_id": "need_anaesthesia_assessment",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Operating theatre or preoperative holding area",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Immediately prior to surgery",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Monitor patient vital signs preoperatively"
+      ],
+      "phase_id": "phase_anaesthesia_delivery",
+      "prerequisite_text": [
+        "Preoperative anaesthetic assessment completed"
+      ],
+      "priority_provenance": [
+        "MSC:190:urgent"
+      ],
+      "resource_requirements": [
+        "Anaesthetic drugs and monitoring equipment prepared"
+      ],
+      "responsible_agent_id": "anaesthetist_agent",
+      "responsible_service": "Anaesthetics",
+      "responsible_service_codes": [
+        "MSC:190",
+        "CodeSystem.MSC:190"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "anaesthesia_assessment_appendicectomy",
+      "source_activity_id": "anaesthetist_agent:activity:2",
+      "timing_text": "Immediately prior to surgery",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Typical duration of anaesthesia delivery for appendicectomy including induction, maintenance, and emergence",
+        "minutes_per_occurrence": 60,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-238bf7c6aac889e944dc",
+      "activity_name": "Deliver anaesthesia safely for appendicectomy surgery",
+      "activity_type": "anaesthesia",
+      "care_need_id": "need_anaesthesia_delivery",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Operating theatre with anaesthetic facilities",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "During surgery in operating theatre",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Continuous intraoperative monitoring of vital signs and anaesthetic depth"
+      ],
+      "phase_id": "phase_anaesthesia_delivery",
+      "prerequisite_text": [
+        "Anaesthetic plan documented",
+        "Patient in operating theatre"
+      ],
+      "priority_provenance": [
+        "MSC:190:urgent"
+      ],
+      "resource_requirements": [
+        "Anaesthetic drugs, airway equipment, monitoring devices"
+      ],
+      "responsible_agent_id": "anaesthetist_agent",
+      "responsible_service": "Anaesthetics",
+      "responsible_service_codes": [
+        "MSC:190",
+        "CodeSystem.MSC:190"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "anaesthesia_delivery_appendicectomy",
+      "source_activity_id": "anaesthetist_agent:activity:3",
+      "timing_text": "During surgery in operating theatre",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Typical duration for post-anaesthetic monitoring until patient is stable and awake",
+        "minutes_per_occurrence": 60,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-a9e422423312d8c56339",
+      "activity_name": "Monitor patient recovery from anaesthesia post-appendicectomy",
+      "activity_type": "post_anaesthetic_recovery",
+      "care_need_id": "need_post_anaesthetic_recovery",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Post-anaesthetic care unit (PACU) or recovery room",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Immediately post-operation in recovery area",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Continuous monitoring of airway, breathing, circulation, consciousness level"
+      ],
+      "phase_id": "phase_post_anaesthetic_recovery",
+      "prerequisite_text": [
+        "Surgery completed",
+        "Patient transferred to recovery area"
+      ],
+      "priority_provenance": [
+        "MSC:190:urgent"
+      ],
+      "resource_requirements": [
+        "Monitoring equipment and trained recovery staff"
+      ],
+      "responsible_agent_id": "anaesthetist_agent",
+      "responsible_service": "Anaesthetics",
+      "responsible_service_codes": [
+        "MSC:190",
+        "CodeSystem.MSC:190"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "post_anaesthetic_recovery_appendicectomy",
+      "source_activity_id": "anaesthetist_agent:activity:4",
+      "timing_text": "Immediately post-operation in recovery area",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Typical nursing preparation for surgery including hygiene and positioning takes approximately 30 minutes",
+        "minutes_per_occurrence": 30,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-2afef01eca6f3e8f0bfa",
+      "activity_name": "Perform preoperative nursing preparation including hygiene, positioning, and readiness checks",
+      "activity_type": "nursing_care",
+      "care_need_id": "need_nursing_preparation",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Preoperative ward or surgical admission unit",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Pre-surgery, after preoperative readiness assessment completed",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Observe patient comfort and anxiety levels during preparation"
+      ],
+      "phase_id": "phase_preoperative_preparation",
+      "prerequisite_text": [
+        "Preoperative readiness assessment completed"
+      ],
+      "priority_provenance": [
+        "MSC:950:urgent"
+      ],
+      "resource_requirements": [
+        "Access to hygiene supplies",
+        "Safe patient handling equipment"
+      ],
+      "responsible_agent_id": "nurse_agent",
+      "responsible_service": "Nursing",
+      "responsible_service_codes": [
+        "MSC:950",
+        "CodeSystem.MSC:950"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "nursing_preparation_appendicectomy",
+      "source_activity_id": "nurse_agent:activity:1",
+      "timing_text": "Pre-surgery, after preoperative readiness assessment completed",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Medication administration including preparation, patient identification, and monitoring typically takes 15 minutes per occurrence",
+        "minutes_per_occurrence": 15,
+        "occurrence_count": null,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-ffc700f3f65f136f5490",
+      "activity_name": "Administer prescribed postoperative medications including analgesics and VTE prophylaxis",
+      "activity_type": "medication_administration",
+      "care_need_id": "need_nursing_medicines_administration",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Postoperative ward or surgical inpatient unit",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "During postoperative inpatient care as per prescription",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Observe for pain relief effectiveness and side effects",
+        "Monitor vital signs as per protocol"
+      ],
+      "phase_id": "phase_postoperative_recovery",
+      "prerequisite_text": [
+        "Valid prescription from responsible clinician"
+      ],
+      "priority_provenance": [
+        "MSC:950:urgent"
+      ],
+      "resource_requirements": [
+        "Access to prescribed medications",
+        "Medication administration records"
+      ],
+      "responsible_agent_id": "nurse_agent",
+      "responsible_service": "Nursing",
+      "responsible_service_codes": [
+        "MSC:950",
+        "CodeSystem.MSC:950"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "nursing_medicines_administration_appendicectomy",
+      "source_activity_id": "nurse_agent:activity:2",
+      "timing_text": "During postoperative inpatient care as per prescription",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Regular nursing observations and care typically require about 20 minutes per session",
+        "minutes_per_occurrence": 20,
+        "occurrence_count": null,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-866688757dcdefdcef49",
+      "activity_name": "Provide bedside nursing care and monitoring during postoperative recovery",
+      "activity_type": "nursing_care",
+      "care_need_id": "need_nursing_recovery_care",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Postoperative ward or surgical inpatient unit",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Continuous during postoperative inpatient stay",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Vital signs monitoring",
+        "Wound site inspection",
+        "Pain assessment"
+      ],
+      "phase_id": "phase_postoperative_recovery",
+      "prerequisite_text": [
+        "Patient transferred to postoperative care area"
+      ],
+      "priority_provenance": [
+        "MSC:950:urgent"
+      ],
+      "resource_requirements": [
+        "Observation equipment",
+        "Documentation tools"
+      ],
+      "responsible_agent_id": "nurse_agent",
+      "responsible_service": "Nursing",
+      "responsible_service_codes": [
+        "MSC:950",
+        "CodeSystem.MSC:950"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "nursing_recovery_care_appendicectomy",
+      "source_activity_id": "nurse_agent:activity:3",
+      "timing_text": "Continuous during postoperative inpatient stay",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Medication administration for pain relief typically takes 15 minutes per occurrence",
+        "minutes_per_occurrence": 15,
+        "occurrence_count": null,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-b98259afec08aaa2e7bd",
+      "activity_name": "Administer nursing component of pain management including analgesics as prescribed",
+      "activity_type": "medication_administration",
+      "care_need_id": "need_pain_management_nursing",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Postoperative ward or surgical inpatient unit",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "As prescribed during postoperative period",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Assess pain relief effectiveness",
+        "Monitor for adverse effects"
+      ],
+      "phase_id": "phase_postoperative_recovery",
+      "prerequisite_text": [
+        "Valid analgesic prescription"
+      ],
+      "priority_provenance": [
+        "MSC:950:urgent"
+      ],
+      "resource_requirements": [
+        "Access to analgesic medications",
+        "Pain assessment tools"
+      ],
+      "responsible_agent_id": "nurse_agent",
+      "responsible_service": "Nursing",
+      "responsible_service_codes": [
+        "MSC:950",
+        "CodeSystem.MSC:950"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "pain_management_nursing_appendicectomy",
+      "source_activity_id": "nurse_agent:activity:4",
+      "timing_text": "As prescribed during postoperative period",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "VTE assessment and prophylaxis administration typically require 15 minutes per occurrence",
+        "minutes_per_occurrence": 15,
+        "occurrence_count": null,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-aa947007dea30c7c82da",
+      "activity_name": "Perform nursing component of VTE risk assessment and administer prophylaxis as prescribed",
+      "activity_type": "medication_administration",
+      "care_need_id": "need_vte_assessment_and_prophylaxis_nursing",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Preoperative and postoperative inpatient settings",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Preoperatively and continued postoperatively as prescribed",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Monitor for signs of VTE or bleeding"
+      ],
+      "phase_id": "phase_preoperative_preparation",
+      "prerequisite_text": [
+        "Valid VTE prophylaxis prescription"
+      ],
+      "priority_provenance": [
+        "MSC:950:urgent"
+      ],
+      "resource_requirements": [
+        "Access to prophylactic medications",
+        "Assessment tools"
+      ],
+      "responsible_agent_id": "nurse_agent",
+      "responsible_service": "Nursing",
+      "responsible_service_codes": [
+        "MSC:950",
+        "CodeSystem.MSC:950"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "vte_assessment_and_prophylaxis_nursing_appendicectomy",
+      "source_activity_id": "nurse_agent:activity:5",
+      "timing_text": "Preoperatively and continued postoperatively as prescribed",
+      "treatment_option_id": "option_common"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Bedside preparation and readiness checks typically take 30 minutes",
+        "minutes_per_occurrence": 30,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-abd4705168df91309982",
+      "activity_name": "Complete accountable bedside preoperative nursing preparation and readiness checks",
+      "activity_type": "preoperative_preparation",
+      "care_need_id": "need_pack_nursing_preparation",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Preoperative ward or surgical admission unit",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Pre-surgery after preoperative readiness assessment",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Observe patient tolerance and comfort"
+      ],
+      "phase_id": "phase_preoperative_preparation",
+      "prerequisite_text": [
+        "Preoperative readiness assessment completed"
+      ],
+      "priority_provenance": [
+        "MSC:950:urgent"
+      ],
+      "resource_requirements": [
+        "Preparation equipment and supplies"
+      ],
+      "responsible_agent_id": "nurse_agent",
+      "responsible_service": "Nursing",
+      "responsible_service_codes": [
+        "MSC:950",
+        "CodeSystem.MSC:950"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "pack_nursing_preparation_appendicectomy",
+      "source_activity_id": "nurse_agent:activity:6",
+      "timing_text": "Pre-surgery after preoperative readiness assessment",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Medication administration typically requires 15 minutes per occurrence",
+        "minutes_per_occurrence": 15,
+        "occurrence_count": null,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-f16ab4afb06614693423",
+      "activity_name": "Administer prescribed perioperative medicines including analgesics and prophylaxis",
+      "activity_type": "medication_administration",
+      "care_need_id": "need_pack_nursing_medicines",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Perioperative inpatient settings",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Perioperative period as prescribed",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Observe for adverse reactions and effectiveness"
+      ],
+      "phase_id": "phase_acute_medical_treatment",
+      "prerequisite_text": [
+        "Valid medication prescriptions"
+      ],
+      "priority_provenance": [
+        "MSC:950:urgent"
+      ],
+      "resource_requirements": [
+        "Access to medications and administration records"
+      ],
+      "responsible_agent_id": "nurse_agent",
+      "responsible_service": "Nursing",
+      "responsible_service_codes": [
+        "MSC:950",
+        "CodeSystem.MSC:950"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "pack_nursing_medicines_appendicectomy",
+      "source_activity_id": "nurse_agent:activity:7",
+      "timing_text": "Perioperative period as prescribed",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Postoperative nursing observations and support typically require 20 minutes per session",
+        "minutes_per_occurrence": 20,
+        "occurrence_count": null,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-590f82d64ccd906a3636",
+      "activity_name": "Provide postoperative ward nursing observations, recovery support and escalation",
+      "activity_type": "nursing_monitoring",
+      "care_need_id": "need_pack_nursing_recovery",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Post-anaesthetic recovery and surgical ward",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Immediately post-operation and during inpatient recovery",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Vital signs",
+        "Level of consciousness",
+        "Pain assessment"
+      ],
+      "phase_id": "phase_post_anaesthetic_recovery",
+      "prerequisite_text": [
+        "Patient transferred to recovery ward"
+      ],
+      "priority_provenance": [
+        "MSC:950:urgent"
+      ],
+      "resource_requirements": [
+        "Observation equipment",
+        "Documentation tools"
+      ],
+      "responsible_agent_id": "nurse_agent",
+      "responsible_service": "Nursing",
+      "responsible_service_codes": [
+        "MSC:950",
+        "CodeSystem.MSC:950"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "pack_nursing_recovery_appendicectomy",
+      "source_activity_id": "nurse_agent:activity:8",
+      "timing_text": "Immediately post-operation and during inpatient recovery",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Comprehensive discharge education typically requires 30 minutes",
+        "minutes_per_occurrence": 30,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-383e389da82245906d26",
+      "activity_name": "Provide patient-specific discharge education and recovery advice",
+      "activity_type": "patient_education",
+      "care_need_id": "need_pack_nursing_education",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Pre-discharge ward setting",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Prior to discharge",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Assess comprehension and retention"
+      ],
+      "phase_id": "phase_discharge_transition",
+      "prerequisite_text": [
+        "Patient clinically stable and ready for discharge"
+      ],
+      "priority_provenance": [
+        "MSC:950:urgent"
+      ],
+      "resource_requirements": [
+        "Educational materials",
+        "Quiet environment"
+      ],
+      "responsible_agent_id": "nurse_agent",
+      "responsible_service": "Nursing",
+      "responsible_service_codes": [
+        "MSC:950",
+        "CodeSystem.MSC:950"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "pack_nursing_education_appendicectomy",
+      "source_activity_id": "nurse_agent:activity:9",
+      "timing_text": "Prior to discharge",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Safety netting discussion typically takes 15 minutes",
+        "minutes_per_occurrence": 15,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-9d76e55ee7f077ea0725",
+      "activity_name": "Provide patient-specific postoperative safety netting and escalation instructions",
+      "activity_type": "safety_netting",
+      "care_need_id": "need_pack_nursing_safety_netting",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Pre-discharge ward setting",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "At discharge education session",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Assess patient recall and concerns"
+      ],
+      "phase_id": "phase_discharge_transition",
+      "prerequisite_text": [
+        "Patient clinically stable and ready for discharge"
+      ],
+      "priority_provenance": [
+        "MSC:950:urgent"
+      ],
+      "resource_requirements": [
+        "Written safety netting information"
+      ],
+      "responsible_agent_id": "nurse_agent",
+      "responsible_service": "Nursing",
+      "responsible_service_codes": [
+        "MSC:950",
+        "CodeSystem.MSC:950"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "pack_nursing_safety_netting_appendicectomy",
+      "source_activity_id": "nurse_agent:activity:10",
+      "timing_text": "At discharge education session",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activation_status": "conditional",
+      "activity_duration": {
+        "estimation_rationale": "Antibiotic administration typically requires 15 minutes per occurrence",
+        "minutes_per_occurrence": 15,
+        "occurrence_count": null,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-46c0fbaf92f114343166",
+      "activity_name": "Administer nursing component of antibiotic therapy if non-operative management chosen",
+      "activity_type": "medication_administration",
+      "care_need_id": "need_antibiotic_treatment_delivery_nursing",
+      "clinical_priority": "urgent",
+      "clinical_setting_or_location_need": "Inpatient ward",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "As prescribed during inpatient stay if non-operative management selected",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "condition-75578ff6add871c3293a",
+      "decision_status": "pending_responsible_clinician_confirmation",
+      "monitoring_requirements": [
+        "Observe for allergic reactions and effectiveness"
+      ],
+      "phase_id": "phase_acute_medical_treatment",
+      "prerequisite_text": [
+        "Valid antibiotic prescription"
+      ],
+      "priority_provenance": [
+        "MSC:950:urgent"
+      ],
+      "resource_requirements": [
+        "Access to antibiotics and administration records"
+      ],
+      "responsible_agent_id": "nurse_agent",
+      "responsible_service": "Nursing",
+      "responsible_service_codes": [
+        "MSC:950",
+        "CodeSystem.MSC:950"
+      ],
+      "route_ids": [
+        "nonoperative_management_route"
+      ],
+      "semantic_scope_key": "antibiotic_treatment_delivery_nursing_nonoperative",
+      "source_activity_id": "nurse_agent:activity:11",
+      "timing_text": "As prescribed during inpatient stay if non-operative management selected",
+      "treatment_option_id": "nonoperative_management"
+    },
+    {
+      "activation_status": "active",
+      "activity_duration": {
+        "estimation_rationale": "Typical time required for specimen processing, slide preparation, microscopic examination, and initial reporting in routine appendicectomy cases.",
+        "minutes_per_occurrence": 30,
+        "occurrence_count": 1,
+        "status": "estimated"
+      },
+      "activity_id": "clinical-activity-f7401ff7b6f9e50c8379",
+      "activity_name": "Process and analyze appendicectomy specimen for histopathological examination",
+      "activity_type": "laboratory_test",
+      "care_need_id": "need_specimen_handling",
+      "clinical_priority": "routine",
+      "clinical_setting_or_location_need": "Histopathology laboratory with tissue processing and microscopy capabilities",
+      "clinical_window": {
+        "earliest_start_offset_minutes": null,
+        "latest_finish_offset_minutes": null,
+        "source_text": "Post-surgical specimen receipt during surgery delivery phase",
+        "status": "CLINICAL_WINDOW_UNSPECIFIED"
+      },
+      "condition_id": "",
+      "decision_status": "recommended",
+      "monitoring_requirements": [
+        "Quality control of specimen processing"
+      ],
+      "phase_id": "phase_surgery_delivery",
+      "prerequisite_text": [
+        "Specimen collected and delivered from operating theatre"
+      ],
+      "priority_provenance": [
+        "MSC:824:routine"
+      ],
+      "resource_requirements": [
+        "Microscopy and reporting facilities"
+      ],
+      "responsible_agent_id": "histopathologist_agent",
+      "responsible_service": "Histopathology",
+      "responsible_service_codes": [
+        "MSC:824",
+        "CodeSystem.MSC:824"
+      ],
+      "route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "semantic_scope_key": "histopathology_specimen_analysis_and_reporting",
+      "source_activity_id": "histopathologist_agent:activity:1",
+      "timing_text": "Post-surgical specimen receipt during surgery delivery phase",
+      "treatment_option_id": "appendicectomy_surgery"
+    }
+  ],
+  "conditions": [
+    {
+      "activation_source": "simulation_event",
+      "condition_id": "condition-75578ff6add871c3293a",
+      "display_text": "Patient declines surgery or surgery contraindicated",
+      "source_need_ids": [
+        "need_antibiotic_treatment_delivery",
+        "need_antibiotic_treatment_delivery_nursing"
+      ],
+      "source_route_ids": [
+        "nonoperative_management_route"
+      ],
+      "state": "inactive"
+    },
+    {
+      "activation_source": "simulation_event",
+      "condition_id": "condition-94bff738990f0d01ba44",
+      "display_text": "Patient on non-operative management",
+      "source_need_ids": [
+        "need_response_monitoring"
+      ],
+      "source_route_ids": [
+        "route_conditional_1"
+      ],
+      "state": "inactive"
+    }
+  ],
+  "freeze_mode": "simulation_auto_frozen",
+  "handoff_id": "handoff-849370ab809f20ab47cd",
+  "placement_envelopes": [
+    {
+      "episode_priority": "urgent",
+      "forbidden_capabilities": [],
+      "hard_capabilities": [
+        "inpatient_bed",
+        "general_surgery"
+      ],
+      "isolation_required": false,
+      "isolation_requirements": [],
+      "lead_service": "MSC:100",
+      "maximum_transfers": 2,
+      "minimum_care_level": "inpatient_ward",
+      "minimum_dwell_minutes": 0,
+      "monitoring_requirements": [],
+      "move_allowed": true,
+      "placement_episode_id": "placement-589988a539acb464ba93",
+      "preferred_capabilities": [
+        "general_surgery"
+      ],
+      "provenance": [
+        "pathway_route:operative_appendicectomy_route",
+        "hard_capabilities:deterministic_structured_clinical_envelope",
+        "unparsed_resource_text:Operating theatre availability | Post-anaesthetic recovery unit | Nursing and medical monitoring capability | Pharmacy and nursing administration support | Pharmacy and nursing administration | Educational materials and nursing support | Community nursing or outpatient services | Anaesthetic equipment and monitoring availability | Anaesthetic drugs and monitoring equipment prepared | Anaesthetic drugs, airway equipment, monitoring devices | Monitoring equipment and trained recovery staff | Access to hygiene supplies | Safe patient handling equipment | Access to prescribed medications | Medication administration records | Observation equipment | Documentation tools | Access to analgesic medications | Pain assessment tools | Access to prophylactic medications | Assessment tools | Preparation equipment and supplies | Access to medications and administration records | Educational materials | Quiet environment | Written safety netting information | Microscopy and reporting facilities",
+        "movement_policy:simulation_default_from_route_disposition"
+      ],
+      "secondary_services": [
+        "MSC:190",
+        "MSC:950",
+        "MSC:824"
+      ],
+      "source_route_ids": [
+        "operative_appendicectomy_route"
+      ],
+      "specialist_response_requirements": [
+        "General Surgery",
+        "Anaesthetics",
+        "Nursing",
+        "Histopathology"
+      ],
+      "step_down_trigger": "CLINICAL_STEP_DOWN_TRIGGER_UNSPECIFIED"
+    },
+    {
+      "episode_priority": "urgent",
+      "forbidden_capabilities": [],
+      "hard_capabilities": [
+        "inpatient_bed",
+        "general_surgery"
+      ],
+      "isolation_required": false,
+      "isolation_requirements": [],
+      "lead_service": "MSC:100",
+      "maximum_transfers": 2,
+      "minimum_care_level": "inpatient_ward",
+      "minimum_dwell_minutes": 0,
+      "monitoring_requirements": [],
+      "move_allowed": true,
+      "placement_episode_id": "placement-fb9a471ba753dcda91a0",
+      "preferred_capabilities": [],
+      "provenance": [
+        "pathway_route:nonoperative_management_route",
+        "hard_capabilities:deterministic_structured_clinical_envelope",
+        "unparsed_resource_text:Pharmacy and nursing administration | Access to antibiotics and administration records",
+        "movement_policy:simulation_default_from_route_disposition"
+      ],
+      "secondary_services": [
+        "MSC:950"
+      ],
+      "source_route_ids": [
+        "nonoperative_management_route"
+      ],
+      "specialist_response_requirements": [
+        "General Surgery",
+        "Nursing"
+      ],
+      "step_down_trigger": "CLINICAL_STEP_DOWN_TRIGGER_UNSPECIFIED"
+    },
+    {
+      "episode_priority": "urgent",
+      "forbidden_capabilities": [],
+      "hard_capabilities": [
+        "inpatient_bed",
+        "general_surgery"
+      ],
+      "isolation_required": false,
+      "isolation_requirements": [],
+      "lead_service": "MSC:100",
+      "maximum_transfers": 2,
+      "minimum_care_level": "inpatient_ward",
+      "minimum_dwell_minutes": 0,
+      "monitoring_requirements": [],
+      "move_allowed": true,
+      "placement_episode_id": "placement-012b8d954c7c7e9ea2fe",
+      "preferred_capabilities": [],
+      "provenance": [
+        "pathway_route:route_conditional_1",
+        "hard_capabilities:deterministic_structured_clinical_envelope",
+        "unparsed_resource_text:Medical and nursing monitoring capability",
+        "movement_policy:simulation_default_from_route_disposition"
+      ],
+      "secondary_services": [],
+      "source_route_ids": [
+        "route_conditional_1"
+      ],
+      "specialist_response_requirements": [
+        "General Surgery"
+      ],
+      "step_down_trigger": "CLINICAL_STEP_DOWN_TRIGGER_UNSPECIFIED"
+    }
+  ],
+  "planning_anchor": "2026-07-28T00:00:00+00:00",
+  "provenance": {
+    "builder": "deterministic_phase1_handoff_v7",
+    "clinical_validation_status": "draft_requires_clinician_validation",
+    "human_approval_claimed": false,
+    "source_pathway_schema_version": "7.0.0",
+    "source_plan_schema_version": "7.0.0"
+  },
+  "pseudonymous_case_id": "case-41b056bd0df747b487ad",
+  "route_graph": [
+    {
+      "activity_ids": [
+        "clinical-activity-2e99f68f31680fc2eaee",
+        "clinical-activity-4d01ef5f72bbddeb9931",
+        "clinical-activity-d39faa6497e1316c21b1",
+        "clinical-activity-238bf7c6aac889e944dc",
+        "clinical-activity-9f479ff8670ce169a68c",
+        "clinical-activity-f7401ff7b6f9e50c8379",
+        "clinical-activity-a9e422423312d8c56339",
+        "clinical-activity-c880b4c6aad627f11e5d",
+        "clinical-activity-427ec0f89207163bff0b",
+        "clinical-activity-15fb45b94d5c4e8c43d6",
+        "clinical-activity-2afef01eca6f3e8f0bfa",
+        "clinical-activity-ffc700f3f65f136f5490",
+        "clinical-activity-866688757dcdefdcef49",
+        "clinical-activity-b33a8da8e7e1bb94f09a",
+        "clinical-activity-95a69eb25172afcd06da",
+        "clinical-activity-b98259afec08aaa2e7bd",
+        "clinical-activity-aa947007dea30c7c82da",
+        "clinical-activity-abd4705168df91309982",
+        "clinical-activity-f16ab4afb06614693423",
+        "clinical-activity-590f82d64ccd906a3636",
+        "clinical-activity-383e389da82245906d26",
+        "clinical-activity-9d76e55ee7f077ea0725"
+      ],
+      "care_need_ids": [
+        "need_clinical_assessment",
+        "need_preoperative_readiness_assessment",
+        "need_anaesthesia_assessment",
+        "need_anaesthesia_delivery",
+        "need_surgical_procedure_delivery",
+        "need_specimen_handling",
+        "need_post_anaesthetic_recovery",
+        "need_postoperative_monitoring",
+        "need_pain_management",
+        "need_vte_assessment_and_prophylaxis",
+        "need_nursing_preparation",
+        "need_nursing_medicines_administration",
+        "need_nursing_recovery_care",
+        "need_patient_education_and_safety_netting",
+        "need_discharge_planning",
+        "need_pain_management_nursing",
+        "need_vte_assessment_and_prophylaxis_nursing",
+        "need_pack_nursing_preparation",
+        "need_pack_nursing_medicines",
+        "need_pack_nursing_recovery",
+        "need_pack_nursing_education",
+        "need_pack_nursing_safety_netting"
+      ],
+      "condition_id": "",
+      "disposition": "admit_inpatient",
+      "phase_ids": [
+        "phase_assessment",
+        "phase_preoperative_preparation",
+        "phase_acute_medical_treatment",
+        "phase_anaesthesia_delivery",
+        "phase_surgery_delivery",
+        "phase_post_anaesthetic_recovery",
+        "phase_postoperative_recovery",
+        "phase_discharge_transition"
+      ],
+      "route_id": "operative_appendicectomy_route",
+      "route_name": "Operative appendicectomy",
+      "route_status": "active",
+      "route_type": "operative",
+      "treatment_option_id": "appendicectomy_surgery"
+    },
+    {
+      "activity_ids": [
+        "clinical-activity-608f005bb2ae115a1897",
+        "clinical-activity-46c0fbaf92f114343166"
+      ],
+      "care_need_ids": [
+        "need_antibiotic_treatment_delivery",
+        "need_antibiotic_treatment_delivery_nursing"
+      ],
+      "condition_id": "condition-75578ff6add871c3293a",
+      "disposition": "admit_inpatient",
+      "phase_ids": [
+        "phase_acute_medical_treatment"
+      ],
+      "route_id": "nonoperative_management_route",
+      "route_name": "Non-operative management with antibiotics",
+      "route_status": "conditional",
+      "route_type": "non_operative_treatment",
+      "treatment_option_id": "nonoperative_management"
+    },
+    {
+      "activity_ids": [
+        "clinical-activity-c06fd2c80a907bcc80ed"
+      ],
+      "care_need_ids": [
+        "need_response_monitoring"
+      ],
+      "condition_id": "condition-94bff738990f0d01ba44",
+      "disposition": "admit_inpatient",
+      "phase_ids": [
+        "phase_response_monitoring"
+      ],
+      "route_id": "route_conditional_1",
+      "route_name": "Conditional clinical_monitoring",
+      "route_status": "conditional",
+      "route_type": "operative",
+      "treatment_option_id": "nonoperative_management"
+    }
+  ],
+  "schema_version": "7.0.0",
+  "semantic_validation_digest": "d481dfedf16c4922860dd00499b8a3eaedbda312b262f0e36be893c7235c4792",
+  "simulation_only": true,
+  "source_plan_hash": "849370ab809f20ab47cdd3e9b4cef819fecbd00593da05f689114987340816db",
+  "temporal_edges": [
+    {
+      "edge_id": "edge-682894c18fdc8d8460c7",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-2e99f68f31680fc2eaee",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-4d01ef5f72bbddeb9931"
+    },
+    {
+      "edge_id": "edge-9676d027cee6d622f7b3",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-4d01ef5f72bbddeb9931",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-d39faa6497e1316c21b1"
+    },
+    {
+      "edge_id": "edge-f8fc8ace3b26e8b8b889",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-d39faa6497e1316c21b1",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-238bf7c6aac889e944dc"
+    },
+    {
+      "edge_id": "edge-7bce95a9139124351c7f",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-238bf7c6aac889e944dc",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-9f479ff8670ce169a68c"
+    },
+    {
+      "edge_id": "edge-e2cb967f5c3a8bfa6834",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-9f479ff8670ce169a68c",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-f7401ff7b6f9e50c8379"
+    },
+    {
+      "edge_id": "edge-b63ebcbfc7a994f59292",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-238bf7c6aac889e944dc",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-a9e422423312d8c56339"
+    },
+    {
+      "edge_id": "edge-4a607c73d7e7084a64eb",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-a9e422423312d8c56339",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-c880b4c6aad627f11e5d"
+    },
+    {
+      "edge_id": "edge-16f94e1fa43499a487e4",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-c880b4c6aad627f11e5d",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-427ec0f89207163bff0b"
+    },
+    {
+      "edge_id": "edge-60216986548e1fc257a8",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-4d01ef5f72bbddeb9931",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-2afef01eca6f3e8f0bfa"
+    },
+    {
+      "edge_id": "edge-e1a7ed79f363090b09f2",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-427ec0f89207163bff0b",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-ffc700f3f65f136f5490"
+    },
+    {
+      "edge_id": "edge-258de3eb50872ae07d2b",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-15fb45b94d5c4e8c43d6",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-ffc700f3f65f136f5490"
+    },
+    {
+      "edge_id": "edge-e3aa81ebe020954c4ffc",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-a9e422423312d8c56339",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-866688757dcdefdcef49"
+    },
+    {
+      "edge_id": "edge-f2b13ba4f8f771cc879c",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-c880b4c6aad627f11e5d",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-b33a8da8e7e1bb94f09a"
+    },
+    {
+      "edge_id": "edge-b94bef9a5842357ff068",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-b33a8da8e7e1bb94f09a",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-95a69eb25172afcd06da"
+    },
+    {
+      "edge_id": "edge-a68b9a4c468a89b13d7a",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-2e99f68f31680fc2eaee",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-608f005bb2ae115a1897"
+    },
+    {
+      "edge_id": "edge-6c14151534cce6e2d6a6",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-608f005bb2ae115a1897",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-c06fd2c80a907bcc80ed"
+    },
+    {
+      "edge_id": "edge-f2528106aa39081310de",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-c880b4c6aad627f11e5d",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-b98259afec08aaa2e7bd"
+    },
+    {
+      "edge_id": "edge-6c7027fb81c4f95537ab",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-2e99f68f31680fc2eaee",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-46c0fbaf92f114343166"
+    },
+    {
+      "edge_id": "edge-e3e70e6d1cefeafcf04f",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-4d01ef5f72bbddeb9931",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-abd4705168df91309982"
+    },
+    {
+      "edge_id": "edge-88e283c27b88419b982a",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-4d01ef5f72bbddeb9931",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-f16ab4afb06614693423"
+    },
+    {
+      "edge_id": "edge-099f29d4cc6f50cc1090",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-4d01ef5f72bbddeb9931",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-590f82d64ccd906a3636"
+    },
+    {
+      "edge_id": "edge-f8da7d406d09718b2e22",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-4d01ef5f72bbddeb9931",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-383e389da82245906d26"
+    },
+    {
+      "edge_id": "edge-be0ceeb19f40bd8967b1",
+      "hard": true,
+      "minimum_lag_minutes": 0,
+      "predecessor_activity_id": "clinical-activity-4d01ef5f72bbddeb9931",
+      "provenance": "care_need_dependency",
+      "relation": "finish_to_start",
+      "successor_activity_id": "clinical-activity-9d76e55ee7f077ea0725"
+    }
+  ],
+  "timezone": "Europe/London",
+  "unresolved_fields": [
+    "activity:clinical-activity-15fb45b94d5c4e8c43d6:clinical_window",
+    "activity:clinical-activity-238bf7c6aac889e944dc:clinical_window",
+    "activity:clinical-activity-2afef01eca6f3e8f0bfa:clinical_window",
+    "activity:clinical-activity-2e99f68f31680fc2eaee:clinical_window",
+    "activity:clinical-activity-383e389da82245906d26:clinical_window",
+    "activity:clinical-activity-427ec0f89207163bff0b:activity_duration_occurrences",
+    "activity:clinical-activity-427ec0f89207163bff0b:clinical_window",
+    "activity:clinical-activity-46c0fbaf92f114343166:activity_duration_occurrences",
+    "activity:clinical-activity-46c0fbaf92f114343166:clinical_window",
+    "activity:clinical-activity-4d01ef5f72bbddeb9931:clinical_window",
+    "activity:clinical-activity-590f82d64ccd906a3636:activity_duration_occurrences",
+    "activity:clinical-activity-590f82d64ccd906a3636:clinical_window",
+    "activity:clinical-activity-608f005bb2ae115a1897:clinical_window",
+    "activity:clinical-activity-866688757dcdefdcef49:activity_duration_occurrences",
+    "activity:clinical-activity-866688757dcdefdcef49:clinical_window",
+    "activity:clinical-activity-95a69eb25172afcd06da:clinical_window",
+    "activity:clinical-activity-9d76e55ee7f077ea0725:clinical_window",
+    "activity:clinical-activity-9f479ff8670ce169a68c:clinical_window",
+    "activity:clinical-activity-a9e422423312d8c56339:clinical_window",
+    "activity:clinical-activity-aa947007dea30c7c82da:activity_duration_occurrences",
+    "activity:clinical-activity-aa947007dea30c7c82da:clinical_window",
+    "activity:clinical-activity-abd4705168df91309982:clinical_window",
+    "activity:clinical-activity-b33a8da8e7e1bb94f09a:clinical_window",
+    "activity:clinical-activity-b98259afec08aaa2e7bd:activity_duration_occurrences",
+    "activity:clinical-activity-b98259afec08aaa2e7bd:clinical_window",
+    "activity:clinical-activity-c06fd2c80a907bcc80ed:activity_duration_occurrences",
+    "activity:clinical-activity-c06fd2c80a907bcc80ed:clinical_window",
+    "activity:clinical-activity-c880b4c6aad627f11e5d:activity_duration_occurrences",
+    "activity:clinical-activity-c880b4c6aad627f11e5d:clinical_window",
+    "activity:clinical-activity-d39faa6497e1316c21b1:clinical_window",
+    "activity:clinical-activity-f16ab4afb06614693423:activity_duration_occurrences",
+    "activity:clinical-activity-f16ab4afb06614693423:clinical_window",
+    "activity:clinical-activity-f7401ff7b6f9e50c8379:clinical_window",
+    "activity:clinical-activity-ffc700f3f65f136f5490:activity_duration_occurrences",
+    "activity:clinical-activity-ffc700f3f65f136f5490:clinical_window",
+    "placement:placement-012b8d954c7c7e9ea2fe:step_down_trigger",
+    "placement:placement-589988a539acb464ba93:step_down_trigger",
+    "placement:placement-fb9a471ba753dcda91a0:step_down_trigger"
+  ]
+}

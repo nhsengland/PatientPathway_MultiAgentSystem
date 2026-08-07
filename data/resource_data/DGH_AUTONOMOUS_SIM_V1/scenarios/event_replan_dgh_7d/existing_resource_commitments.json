@@ -1,0 +1,16 @@
+{
+  "rows": [
+    {
+      "commitment_id": "commitment:emergency_theatre:protected_case",
+      "contains_person_identifiers": false,
+      "end_slot": 15,
+      "priority_class": "critical",
+      "provisional": false,
+      "quantity": 1,
+      "represented_in_reserved_capacity": true,
+      "resource_id": "DGH_THEATRE_EMERGENCY_01",
+      "start_slot": 11
+    }
+  ],
+  "schema_version": "2.0.0"
+}

@@ -5,16 +5,20 @@ channels:
 dependencies:
   - python=3.11
   - pip
-  - pyyaml
-  - pydantic
-  - python-dotenv
-  - graphviz      
-  - pygraphviz    
-  - matplotlib
-  - ipykernel
+  - python-dotenv>=1.0
+  - ipykernel>=6
+  - nbformat>=5.10
+  - nbclient>=0.10
+  - nbconvert>=7
+  - pydantic>=2.6,<3
+  - jsonschema>=4.18
+  - pytest>=8
+  - ruff>=0.16,<0.17
+  - typing-extensions>=4.12
   - pip:
-      - langgraph
-      - langchain-openai
-      - streamlit
-      - openai
-      - tabulate
+      - a2a-sdk[http-server,sqlite]==1.1.2
+      - langgraph==1.2.10
+      - langgraph-checkpoint-sqlite==3.1.0
+      - mcp>=1.0.0,<2.0.0
+      - openai>=1.0.0
+      - ortools>=9.10.0,<10.0.0

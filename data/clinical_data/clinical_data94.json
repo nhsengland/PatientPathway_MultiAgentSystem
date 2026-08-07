@@ -141,18 +141,6 @@
     },
     "preliminary_diagnosis": [
       "Moderate acute exacerbation of COPD, likely infective, with compensated hypercapnia and early type 2 resp failure risk, no current indication for NIV."
-    ],
-    "management_plan": [
-      "1. Switch from IV hydrocortisone to PO pred 40 mg OD to complete a 5-day course (including today’s dose).",
-      "2. Continue PO doxycycline as 100 mg BD to complete a 7-day course (including 200 mg stat dose already given).",
-      "3. Chart nebs salbutamol 2.5 mg plus ipratropium 500 micrograms 4-hourly while awake for the next 24 hours, then review frequency based on clinical response.",
-      "4. Maintain controlled O2 via 28% Venturi with target SpO2 88–92%; titrate FiO2 as needed within this range.",
-      "5. Prescribe enoxaparin 40 mg SC OD for VTE prophylaxis during admission, adjust if renal funciton or weight require.",
-      "6. Arrange repeat VBG if clinical status worsens or if O2 requirement increases; otherwise repeat within 12–24 hours to monitor CO2 and pH.",
-      "7. Ensurr regular inhaled therapy (tiotropium and budesonide/formoterol) is prescribed and administered once stable from acute phase.",
-      "8. Request physio review for sputum clearance techniques and mobilisation once stable.",
-      "9. Chase pending sputum culture and blood culture results and adjust antibiotics according to sensitivities if needed.",
-      "10. Check daily U&E and FBC while on antibiotics and prophylactic LMWH, and monitor for steroid-related side effects."
     ]
   }
 }

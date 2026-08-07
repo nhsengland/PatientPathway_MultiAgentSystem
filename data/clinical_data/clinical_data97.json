@@ -150,13 +150,6 @@
     },
     "preliminary_diagnosis": [
       "Delirium secondary to lower UTI with mild pre-renal AKI in an older adult with mild cognitive imapirment."
-    ],
-    "management_plan": [
-      "1. Continue IV ceftriaxone 2 g OD for 48–72 hours as per local UTI guideline following stat dose given in ED, then review for PO step-down when stable.",
-      "2. Start IV 0.9% sodium chloride at 75 mL/hour for 12 hours for rehydration in context of pre-renal AKI, then reassess fluid status and U&E.",
-      "3. Withhold ramipril temporarily due to AKI and risk of further renal impairment.",
-      "4. Request daily U&E, creat and electrolytes for the next 48–72 hours to monitor AKI.",
-      "5. Arrange repeat urinalysis and review urine culture results when available to confirm organism and adjust antibiotics if needed."
     ]
   }
 }

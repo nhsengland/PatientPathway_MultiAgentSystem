@@ -1,4 +1,4 @@
-"""Structured output contract for PathwayCoverageAuditAgent."""
+"""Strict route-aware output contract for PathwayCoverageAuditAgent."""
 
 from __future__ import annotations
 
@@ -13,12 +13,12 @@ from pathway_agent.shared.llm.structured_outputs import (
 from pathway_agent.shared.serialization import JsonDict
 
 REQUIRED_OUTPUT: JsonDict = {
-    "review_summary": "concise global coverage and safety review",
+    "review_summary": "concise global route, service and activity coverage review",
     "audit_status": "passed or correction_required",
-    "service_selection_assessment": [
+    "route_service_assessments": [
         {
-            "domain_id": "exact pathway domain ID",
-            "assessment_status": "complete, incomplete, over_selected, conditional or not_applicable",
+            "route_id": "exact pathway route ID",
+            "assessment_status": "complete, incomplete, over_selected or conditional",
             "service_ids": [],
             "agent_ids": [],
             "reason": "patient-specific assessment",
@@ -29,22 +29,22 @@ REQUIRED_OUTPUT: JsonDict = {
             "agent_id": "exact selected agent ID",
             "service_ids": [],
             "assessment_status": "complete, incomplete, unsafe or review",
-            "covered_domain_ids": [],
-            "missing_domain_ids": [],
-            "reason": "specialty-contract assessment",
+            "covered_route_ids": [],
+            "missing_route_ids": [],
+            "reason": "route and care-need coverage assessment",
         }
     ],
     "findings": [
         {
             "finding_id": "stable finding ID",
-            "category": "pathway_need_gap, service_gap, service_overselection, activity_gap, activity_overreach, ownership_gap, status_mismatch or safety_issue",
+            "category": "route_gap, service_gap, service_overselection, activity_gap, activity_overreach, ownership_gap, status_mismatch or safety_issue",
             "severity": "blocking, warning or review",
-            "target_stage": "clinical_pathway_architect, service_identification, clinical_agent or clinician_review",
+            "target_stage": "service_identification, clinical_agent or clinician_review",
             "target_agent_ids": [],
             "affected_service_ids": [],
             "care_need_ids": [],
             "patient_evidence": "specific supplied evidence",
-            "review_rule": "versioned pathway/specialty/protocol rule",
+            "review_rule": "explicit route, registry, ownership or safety contract",
             "required_correction": "bounded correction request",
         }
     ],
@@ -54,71 +54,56 @@ REQUIRED_OUTPUT: JsonDict = {
 
 def build_output_schema(
     *,
-    domain_ids: set[str],
+    route_ids: set[str],
     service_ids: set[str],
     agent_ids: set[str],
     care_need_ids: set[str],
 ) -> StrictJSONSchema:
     schema = strict_schema_from_example(REQUIRED_OUTPUT)
     properties = schema["properties"]
-    known_domains = sorted(domain_ids)
-    known_services = sorted(service_ids)
-    known_agents = sorted(agent_ids)
-    known_needs = sorted(care_need_ids)
-    add_string_enum_definition(schema, "domain_id", known_domains)
-    add_string_enum_definition(schema, "service_id", known_services)
-    add_string_enum_definition(schema, "agent_id", known_agents)
-    add_string_enum_definition(schema, "care_need_id", known_needs)
+    add_string_enum_definition(schema, "route_id", sorted(route_ids))
+    add_string_enum_definition(schema, "service_id", sorted(service_ids))
+    add_string_enum_definition(schema, "agent_id", sorted(agent_ids))
+    add_string_enum_definition(schema, "care_need_id", sorted(care_need_ids))
 
     properties["audit_status"] = string_schema(enum=["passed", "correction_required"])
-    properties["service_selection_assessment"]["minItems"] = 1
-    service_properties = properties["service_selection_assessment"]["items"][
-        "properties"
-    ]
-    service_properties["domain_id"] = schema_ref("domain_id")
+    properties["route_service_assessments"]["minItems"] = len(route_ids)
+    properties["route_service_assessments"]["maxItems"] = len(route_ids)
+    service_properties = properties["route_service_assessments"]["items"]["properties"]
+    service_properties["route_id"] = schema_ref("route_id")
     service_properties["assessment_status"] = string_schema(
-        enum=[
-            "complete",
-            "incomplete",
-            "over_selected",
-            "conditional",
-            "not_applicable",
-        ]
+        enum=["complete", "incomplete", "over_selected", "conditional"]
     )
     service_properties["service_ids"] = ref_array_schema(
-        "service_id",
-        "Exact selected service IDs",
+        "service_id", "Exact selected service IDs"
     )
     service_properties["agent_ids"] = ref_array_schema(
-        "agent_id",
-        "Exact selected agent IDs",
+        "agent_id", "Exact selected agent IDs"
     )
 
-    properties["agent_contribution_assessments"]["minItems"] = 1
+    properties["agent_contribution_assessments"]["minItems"] = len(agent_ids)
+    properties["agent_contribution_assessments"]["maxItems"] = len(agent_ids)
     agent_properties = properties["agent_contribution_assessments"]["items"][
         "properties"
     ]
     agent_properties["agent_id"] = schema_ref("agent_id")
     agent_properties["service_ids"] = ref_array_schema(
-        "service_id",
-        "Exact selected service IDs",
+        "service_id", "Exact selected service IDs"
     )
     agent_properties["assessment_status"] = string_schema(
         enum=["complete", "incomplete", "unsafe", "review"]
     )
-    agent_properties["covered_domain_ids"] = ref_array_schema(
-        "domain_id",
-        "Exact covered pathway domain IDs",
+    agent_properties["covered_route_ids"] = ref_array_schema(
+        "route_id", "Exact routes covered by this contribution"
     )
-    agent_properties["missing_domain_ids"] = ref_array_schema(
-        "domain_id",
-        "Exact missing pathway domain IDs",
+    agent_properties["missing_route_ids"] = ref_array_schema(
+        "route_id", "Exact assigned routes not adequately covered"
     )
 
-    finding_properties = properties["findings"]["items"]["properties"]
-    finding_properties["category"] = string_schema(
+    finding = properties["findings"]["items"]["properties"]
+    finding["category"] = string_schema(
         enum=[
-            "pathway_need_gap",
+            "route_gap",
             "service_gap",
             "service_overselection",
             "activity_gap",
@@ -128,31 +113,28 @@ def build_output_schema(
             "safety_issue",
         ]
     )
-    finding_properties["severity"] = string_schema(
-        enum=["blocking", "warning", "review"]
-    )
-    finding_properties["target_stage"] = string_schema(
+    finding["severity"] = string_schema(enum=["blocking", "warning", "review"])
+    finding["target_stage"] = string_schema(
         enum=[
-            "clinical_pathway_architect",
             "service_identification",
             "clinical_agent",
             "clinician_review",
         ]
     )
-    finding_properties["target_agent_ids"] = ref_array_schema(
-        "agent_id",
-        "Exact selected agents targeted for correction",
+    finding["target_agent_ids"] = ref_array_schema(
+        "agent_id", "Exact selected agents targeted for correction"
     )
-    finding_properties["affected_service_ids"] = ref_array_schema(
-        "service_id",
-        "Exact selected services affected by the finding",
+    finding["affected_service_ids"] = ref_array_schema(
+        "service_id", "Exact selected services affected"
     )
-    finding_properties["care_need_ids"] = ref_array_schema(
-        "care_need_id",
-        "Exact pathway care-need IDs affected by the finding",
+    finding["care_need_ids"] = ref_array_schema(
+        "care_need_id", "Exact affected pathway care needs"
     )
     return StrictJSONSchema(
-        name="pathway_coverage_audit",
-        description="Strict output contract for PathwayCoverageAuditAgent",
+        name="route_pathway_coverage_audit",
+        description="Route-aware service and Clinical Agent coverage audit",
         schema=schema,
     )
+
+
+__all__ = ["REQUIRED_OUTPUT", "build_output_schema"]

@@ -18,8 +18,6 @@ async def route_after_audit(state: ClinicalGraphState) -> str:
 
 async def route_correction(state: ClinicalGraphState) -> str | list[Send]:
     stage = state["correction_stage"]
-    if stage == "clinical_pathway_architect":
-        return "correct_architect"
     if stage == "service_identification":
         return "correct_services"
     if stage == "clinical_agent":
@@ -39,7 +37,6 @@ async def route_correction(state: ClinicalGraphState) -> str | list[Send]:
                     "service_result": state["service_result"],
                     "team": state["team"],
                     "contributions": state["contributions"],
-                    "protocol_context": state["protocol_context"],
                     "specialist_agent_id": agent_id,
                     "specialist_findings": findings,
                 },
@@ -61,7 +58,6 @@ async def dispatch_specialists(state: ClinicalGraphState) -> list[Send] | str:
                 "pathway_frame": state["pathway_frame"],
                 "service_result": state["service_result"],
                 "team": state["team"],
-                "protocol_context": state["protocol_context"],
                 "specialist_member": member,
             },
         )

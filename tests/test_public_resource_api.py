@@ -597,7 +597,6 @@ def test_integrated_api_preserves_phase_one_result(
         "registry": None,
         "use_llm": True,
         "llm_client": client,
-        "protocol_context": None,
         "planning_anchor": ANCHOR,
     }
 

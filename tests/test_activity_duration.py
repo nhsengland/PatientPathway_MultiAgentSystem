@@ -14,9 +14,6 @@ from pathway_agent.clinical_plan.domain.clinical_handoff import (
     FrozenClinicalPlanHandoffV7,
     build_frozen_clinical_handoff,
 )
-from pathway_agent.clinical_plan.domain.treatment.activity_builder import (
-    activity_from_agent_output,
-)
 from pathway_agent.clinical_plan.domain.treatment.schemas import (
     ActivityDuration,
     ActivityDurationStatus,
@@ -25,7 +22,7 @@ from pathway_agent.clinical_plan.domain.treatment.schemas import (
 from pathway_agent.resource_management.domain.compiler import (
     OperationalPathwayCompiler,
 )
-from pathway_agent.shared.validation import LLMResponseError, SchemaValidationError
+from pathway_agent.shared.validation import SchemaValidationError
 from tests.structured_llm_stub import StructuredLLMStub
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -122,56 +119,6 @@ def test_activity_duration_rejects_invalid_states(
         duration.validate()
 
 
-@pytest.mark.parametrize(
-    "duration_payload",
-    [
-        {
-            "status": "estimated",
-            "minutes_per_occurrence": "30",
-            "occurrence_count": 1,
-        },
-        {
-            "status": "estimated",
-            "minutes_per_occurrence": True,
-            "occurrence_count": 1,
-        },
-        {
-            "status": "estimated",
-            "minutes_per_occurrence": 30,
-            "occurrence_count": "1",
-        },
-        {
-            "status": "estimated",
-            "minutes_per_occurrence": 30,
-        },
-    ],
-)
-def test_activity_builder_rejects_invalid_duration_payloads(
-    clinical_result,
-    duration_payload: dict,
-) -> None:
-    source = clinical_result.specialist_contributions[0].recommended_activities[0]
-    raw = deepcopy(source.to_dict())
-    duration_payload["estimation_rationale"] = (
-        "Clinical estimate under ideal availability."
-    )
-    raw["activity_duration"] = duration_payload
-
-    with pytest.raises(LLMResponseError, match="activity_duration"):
-        activity_from_agent_output(
-            raw,
-            activity_id=source.activity_id,
-            expected_agent_id=source.responsible_agent_id,
-            allowed_services={source.responsible_service},
-            assigned_needs={
-                source.care_need_id: clinical_result.pathway_frame.care_need_by_id()[
-                    source.care_need_id
-                ]
-            },
-            allowed_protocol_ids=set(),
-        )
-
-
 def test_duration_is_preserved_without_changing_typed_details(
     clinical_result,
 ) -> None:
@@ -223,21 +170,6 @@ def test_duration_is_preserved_without_changing_typed_details(
             source.activity_duration.to_dict()
         )
         assert "expected_duration_minutes" not in (frozen.clinical_window.to_dict())
-
-
-def test_invalid_duration_uses_existing_clinical_correction_pass() -> None:
-    case = json.loads((ROOT / "data/clinical_data/clinical_data1.json").read_text())
-    client = StructuredLLMStub(invalid_activity_duration_once=True)
-
-    result = generate_treatment_plan(case, llm_client=client)
-
-    stages = [call["user_payload"]["stage"] for call in client.calls]
-    assert "specialist_contribution_correction" in stages
-    assert all(
-        activity.activity_duration.status == ActivityDurationStatus.ESTIMATED
-        for contribution in result.specialist_contributions
-        for activity in contribution.recommended_activities
-    )
 
 
 def test_handoff_preserves_recurrence_without_flattening_total_duration(
@@ -300,13 +232,11 @@ def test_handoff_preserves_recurrence_without_flattening_total_duration(
     )
 
 
-def test_clinical_prompt_uses_generic_intrinsic_duration_principles() -> None:
+def test_clinical_prompt_defers_duration_and_global_sequence() -> None:
     prompt = " ".join(CLINICAL_PROMPT.split())
-    assert "For every activity, return one common activity_duration object" in (prompt)
-    assert "Use your professional specialty knowledge" in prompt
-    assert "under ideal resource availability" in prompt
-    assert "time belonging to other separately modelled activities" in (prompt)
-    assert "Do not add these fields to activity_detail" in prompt
+    assert "not a global activity sequence" in prompt
+    assert "Do not estimate execution duration" in prompt
+    assert "occurrence counts or resource availability" in prompt
 
 
 def test_v7_handoff_rejects_duration_duplicated_in_clinical_window(

@@ -29,6 +29,7 @@ from pathway_agent.resource_management.agents._shared.contracts import (
     PromptAgentConfiguration,
     PromptAgentRun,
 )
+from pathway_agent.shared.llm.client import completion_kwargs_for_agent
 
 JsonMapping = Mapping[str, Any]
 MCPQuery = Callable[
@@ -49,6 +50,10 @@ class AsyncCompatibleLLMClient(Protocol):
         *,
         system_prompt: str,
         user_payload: dict[str, Any],
+        model: str | None = None,
+        temperature: float | None = None,
+        top_p: float | None = None,
+        max_output_tokens: int | None = None,
     ) -> Mapping[str, Any] | Awaitable[Mapping[str, Any]]:
         """Return one structured JSON object."""
 
@@ -159,18 +164,20 @@ class PromptRunner:
         payload: dict[str, Any],
     ) -> Mapping[str, Any]:
         method = self.llm_client.complete_json
+        completion_kwargs = completion_kwargs_for_agent(
+            method,
+            agent_id=self.AGENT_ID,
+            system_prompt=system_prompt,
+            user_payload=payload,
+        )
         if inspect.iscoroutinefunction(method):
-            raw = await method(
-                system_prompt=system_prompt,
-                user_payload=payload,
-            )
+            raw = await method(**completion_kwargs)
         else:
             # Keep the public provider-neutral client compatible while making
             # the per-activity and per-domain fan-out genuinely concurrent.
             raw = await asyncio.to_thread(
                 method,
-                system_prompt=system_prompt,
-                user_payload=payload,
+                **completion_kwargs,
             )
             raw = await maybe_await(raw)
         if not isinstance(raw, Mapping):

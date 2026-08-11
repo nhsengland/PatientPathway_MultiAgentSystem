@@ -80,9 +80,6 @@ def build_clinical_result(state: ClinicalGraphState) -> dict:
     final_audit = state["audits"][-1]
     warnings = _dedupe(
         [
-            *state["service_result"].clinician_review_items,
-            *state["pathway_frame"].missing_information,
-            *state["pathway_frame"].clinician_review_items,
             *[
                 item
                 for audit in state["audits"]

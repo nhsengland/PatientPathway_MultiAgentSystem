@@ -41,7 +41,6 @@ class CoverageAuditFinding:
                 f"CoverageAuditFinding {self.finding_id} has invalid severity"
             )
         if self.target_stage not in {
-            "clinical_pathway_architect",
             "service_identification",
             "clinical_agent",
             "clinician_review",
@@ -72,17 +71,17 @@ class CoverageAuditFinding:
 
 
 @dataclass(slots=True)
-class ServiceSelectionAssessment:
-    domain_id: str
+class RouteServiceAssessment:
+    route_id: str
     assessment_status: str
     service_ids: list[str]
     agent_ids: list[str]
     reason: str
 
     def validate(self) -> None:
-        if not self.domain_id or not self.reason:
+        if not self.route_id or not self.reason:
             raise SchemaValidationError(
-                "ServiceSelectionAssessment requires domain and reason"
+                "RouteServiceAssessment requires route and reason"
             )
         if self.assessment_status not in {
             "complete",
@@ -91,7 +90,7 @@ class ServiceSelectionAssessment:
             "conditional",
             "not_applicable",
         }:
-            raise SchemaValidationError("ServiceSelectionAssessment has invalid status")
+            raise SchemaValidationError("RouteServiceAssessment has invalid status")
 
     def to_dict(self) -> JsonDict:
         self.validate()
@@ -103,8 +102,8 @@ class AgentContributionAssessment:
     agent_id: str
     service_ids: list[str]
     assessment_status: str
-    covered_domain_ids: list[str]
-    missing_domain_ids: list[str]
+    covered_route_ids: list[str]
+    missing_route_ids: list[str]
     reason: str
 
     def validate(self) -> None:
@@ -127,8 +126,8 @@ class PathwayCoverageAuditResult:
     round: int
     audit_status: str
     review_summary: str
-    activated_review_packs: list[str]
-    service_selection_assessment: list[ServiceSelectionAssessment]
+    review_contract_versions: list[str]
+    route_service_assessments: list[RouteServiceAssessment]
     agent_contribution_assessments: list[AgentContributionAssessment]
     findings: list[CoverageAuditFinding]
     clinician_review_items: list[str]
@@ -153,7 +152,7 @@ class PathwayCoverageAuditResult:
             raise SchemaValidationError("Audit correction requires a blocking finding")
         for item in self.findings:
             item.validate()
-        for item in self.service_selection_assessment:
+        for item in self.route_service_assessments:
             item.validate()
         for item in self.agent_contribution_assessments:
             item.validate()

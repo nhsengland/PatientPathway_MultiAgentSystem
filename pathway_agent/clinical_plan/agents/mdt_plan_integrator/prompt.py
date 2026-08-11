@@ -8,12 +8,14 @@ useful activity by default, including future diagnostics, treatment delivery, mo
 participation, recovery, discharge and follow-up. Exclude an activity only when it is a true duplicate or is
 blocked by a direct safety conflict. Complementary work by different professions is not duplication.
 
-Preserve materially different treatment options as separate treatment_paths. Include option_common
-activities in every applicable path and retain conditional activities in the path where their trigger applies.
-An active path must not contain conditional activities. A conditional path must retain the exact activation
-condition shared by its conditional activities. Copy that condition character-for-character; do not paraphrase it.
-Each path must state when it is used, its advantages, trade-offs and review needs, and must reference exact
-included activity IDs.
+Preserve every Architect route as a separate treatment_path. Use the exact route_id as path_id and include
+only candidate activities whose treatment_option_id equals that route_id. Never invent a shared or
+`option_common` path: each Architect route is already self-contained. The leading route is active; an
+alternative or contingency route remains conditional and retains the exact activation condition on its
+activities. An active path must not contain conditional activities. If a conditional care need inside a route
+has a distinct trigger, retain it as a route-scoped conditional subpath rather than mixing it into the active
+path. Each path must state when it is used, its advantages and trade-offs, and reference exact included
+activity IDs.
 
 Check the integrated plan against patient_state and selected_services. Relevant phases should form a usable
 course of care rather than stop at assessment or referral. If a planned treatment depends on a missing

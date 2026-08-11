@@ -15,11 +15,10 @@ from pathway_agent.clinical_plan.domain.clinical_semantics import (
     validate_integrated_plan_semantics,
 )
 from pathway_agent.clinical_plan.domain.pathway.schemas import (
+    CareDeliveryMode,
     ClinicalPathwayFrame,
-    PathwayDisposition,
     PathwayRoute,
     PathwayRouteStatus,
-    PathwayRouteType,
 )
 from pathway_agent.clinical_plan.domain.services.schemas import (
     ServiceIdentificationResult,
@@ -198,7 +197,7 @@ class ClinicalTemporalEdge:
     relation: str = "finish_to_start"
     minimum_lag_minutes: int = 0
     hard: bool = True
-    provenance: str = "care_need_dependency"
+    provenance: str = "clinical_activity_dependency"
 
     def validate(self) -> None:
         if (
@@ -571,7 +570,7 @@ def build_frozen_clinical_handoff(
     )
 
     route_ids_by_need: dict[str, list[str]] = {}
-    for route in pathway_frame.pathway_routes:
+    for route in pathway_frame.routes:
         for need_id in route.care_need_ids:
             route_ids_by_need.setdefault(need_id, []).append(route.route_id)
 
@@ -605,10 +604,11 @@ def build_frozen_clinical_handoff(
             condition_by_text=condition_by_text,
             activity_by_need=activity_by_need,
         )
-        for route in pathway_frame.pathway_routes
+        for route in pathway_frame.routes
     ]
     temporal_edges = _build_temporal_edges(
-        pathway_frame,
+        final_plan.integrated_activities,
+        source_to_frozen_id=source_to_frozen_id,
         activity_by_need=activity_by_need,
     )
     placement_envelopes = [
@@ -621,7 +621,7 @@ def build_frozen_clinical_handoff(
             service_result=service_result,
             pseudonymous_case_id=pseudonymous_case_id,
         )
-        for route in pathway_frame.pathway_routes
+        for route in pathway_frame.routes
         if any(
             item.route_id == route.route_id and item.activity_ids
             for item in route_graph
@@ -704,7 +704,7 @@ def _build_conditions(
 ) -> dict[str, ConditionSpec]:
     routes_by_text: dict[str, list[str]] = {}
     needs_by_text: dict[str, list[str]] = {}
-    for route in frame.pathway_routes:
+    for route in frame.routes:
         if route.route_status == PathwayRouteStatus.CONDITIONAL:
             routes_by_text.setdefault(route.activation_condition, []).append(
                 route.route_id
@@ -796,7 +796,7 @@ def _freeze_route(
         route_type=route.route_type.value,
         route_status=route.route_status.value,
         condition_id=condition.condition_id if condition else "",
-        disposition=route.disposition.value,
+        disposition=route.expected_care_delivery_sequence[-1].value,
         treatment_option_id=route.treatment_option_id,
         phase_ids=list(route.phase_ids),
         care_need_ids=list(route.care_need_ids),
@@ -805,30 +805,31 @@ def _freeze_route(
 
 
 def _build_temporal_edges(
-    frame: ClinicalPathwayFrame,
+    activities: list[ClinicalActivity],
     *,
+    source_to_frozen_id: dict[str, str],
     activity_by_need: dict[str, list[str]],
 ) -> list[ClinicalTemporalEdge]:
     edges: list[ClinicalTemporalEdge] = []
     seen: set[tuple[str, str]] = set()
-    for need in frame.care_needs:
-        for dependency_need_id in need.dependencies:
+    for activity in activities:
+        successor_id = source_to_frozen_id[activity.activity_id]
+        for dependency_need_id in activity.dependencies:
             for predecessor_id in activity_by_need.get(dependency_need_id, []):
-                for successor_id in activity_by_need.get(need.need_id, []):
-                    pair = (predecessor_id, successor_id)
-                    if pair in seen or predecessor_id == successor_id:
-                        continue
-                    seen.add(pair)
-                    edge_hash = hashlib.sha256(
-                        f"{predecessor_id}|{successor_id}".encode()
-                    ).hexdigest()[:20]
-                    edges.append(
-                        ClinicalTemporalEdge(
-                            edge_id=f"edge-{edge_hash}",
-                            predecessor_activity_id=predecessor_id,
-                            successor_activity_id=successor_id,
-                        )
+                pair = (predecessor_id, successor_id)
+                if pair in seen or predecessor_id == successor_id:
+                    continue
+                seen.add(pair)
+                edge_hash = hashlib.sha256(
+                    f"{predecessor_id}|{successor_id}".encode()
+                ).hexdigest()[:20]
+                edges.append(
+                    ClinicalTemporalEdge(
+                        edge_id=f"edge-{edge_hash}",
+                        predecessor_activity_id=predecessor_id,
+                        successor_activity_id=successor_id,
                     )
+                )
     return edges
 
 
@@ -846,20 +847,34 @@ def _build_placement_envelope(
         if activity.activity_id in frozen_route.activity_ids
     ]
     route_need_ids = set(route.care_need_ids)
-    services = [
-        service
+    route_services = [
+        (service, assignment)
         for service in service_result.selected_services
-        if route_need_ids.intersection(service.covers_need_ids)
+        for assignment in service.route_assignments
+        if assignment.route_id == route.route_id
+        and route_need_ids.intersection(assignment.supports_need_ids)
     ]
     priority_order = {"critical": 0, "urgent": 1, "routine": 2}
-    services.sort(key=lambda item: (priority_order[item.priority], item.candidate_id))
+    role_order = {"lead": 0, "core": 1, "supporting": 2}
+    route_services.sort(
+        key=lambda item: (
+            role_order[item[1].team_role],
+            priority_order[item[1].priority],
+            item[0].candidate_id,
+        )
+    )
     lead_service = (
-        services[0].candidate_id
-        if services
+        route_services[0][0].candidate_id
+        if route_services
         else route_activities[0].responsible_service
     )
     episode_priority = (
-        services[0].priority if services else route_activities[0].clinical_priority
+        min(
+            (assignment.priority for _, assignment in route_services),
+            key=priority_order.__getitem__,
+        )
+        if route_services
+        else route_activities[0].clinical_priority
     )
     resource_requirements = _dedupe(
         value
@@ -876,11 +891,7 @@ def _build_placement_envelope(
         for value in [*resource_requirements, *setting_requirements]
         if "isolat" in value.casefold()
     ]
-    inpatient = route.disposition in {
-        PathwayDisposition.ADMIT_INPATIENT,
-        PathwayDisposition.CRITICAL_CARE,
-        PathwayDisposition.OBSERVE,
-    }
+    inpatient = _route_is_inpatient(route)
     episode_hash = hashlib.sha256(
         f"{pseudonymous_case_id}|{route.route_id}".encode()
     ).hexdigest()[:20]
@@ -888,7 +899,7 @@ def _build_placement_envelope(
         placement_episode_id=f"placement-{episode_hash}",
         source_route_ids=[route.route_id],
         lead_service=lead_service,
-        secondary_services=[service.candidate_id for service in services[1:]],
+        secondary_services=[service.candidate_id for service, _ in route_services[1:]],
         episode_priority=episode_priority,
         minimum_care_level=_minimum_care_level(route),
         hard_capabilities=_structured_placement_capabilities(
@@ -933,7 +944,7 @@ def _priority_for_need(
     services = [
         service
         for service in service_result.selected_services
-        if need_id in service.covers_need_ids
+        if need_id in service.supports_need_ids
     ]
     if not services:
         raise SchemaValidationError(
@@ -954,35 +965,23 @@ def _service_codes_for_need(
     responsible_service: str,
     service_result: ServiceIdentificationResult,
 ) -> list[str]:
-    """Expose only exact, registry-selected codes to the operational compiler.
-
-    Phase 2 must never infer that equal-looking MSC and TFC numbers are the
-    same code.  The handoff therefore carries the selected code system, raw
-    code-system-qualified ID and canonical candidate ID; the resource mapping
-    table decides which exact identifier it supports.
-    """
+    """Expose only exact codes selected from the clinical service registry."""
 
     matches = [
         service
         for service in service_result.selected_services
-        if need_id in service.covers_need_ids
+        if need_id in service.supports_need_ids
         and service.service_name == responsible_service
     ]
     if not matches:
         matches = [
             service
             for service in service_result.selected_services
-            if need_id in service.covers_need_ids
+            if need_id in service.supports_need_ids
         ]
-    values: list[str] = []
-    for service in sorted(matches, key=lambda item: item.candidate_id):
-        values.extend(
-            [
-                service.candidate_id,
-                f"{service.code_system}:{service.service_code}",
-            ]
-        )
-    return _dedupe(values)
+    return _dedupe(
+        service.code for service in sorted(matches, key=lambda item: item.code)
+    )
 
 
 def _stable_activity_id(
@@ -1032,16 +1031,24 @@ def _parse_time_window(
 
 
 def _minimum_care_level(route: PathwayRoute) -> str:
-    if (
-        route.route_type == PathwayRouteType.CRITICAL_CARE
-        or route.disposition == PathwayDisposition.CRITICAL_CARE
-    ):
+    if CareDeliveryMode.CRITICAL_CARE in route.expected_care_delivery_sequence:
         return "critical_care"
-    if route.disposition == PathwayDisposition.ADMIT_INPATIENT:
+    if CareDeliveryMode.INPATIENT in route.expected_care_delivery_sequence:
         return "inpatient_ward"
-    if route.disposition == PathwayDisposition.OBSERVE:
+    if CareDeliveryMode.SHORT_STAY_OBSERVATION in route.expected_care_delivery_sequence:
         return "observation"
     return "ambulatory"
+
+
+def _route_is_inpatient(route: PathwayRoute) -> bool:
+    return bool(
+        set(route.expected_care_delivery_sequence)
+        & {
+            CareDeliveryMode.CRITICAL_CARE,
+            CareDeliveryMode.INPATIENT,
+            CareDeliveryMode.SHORT_STAY_OBSERVATION,
+        }
+    )
 
 
 def _structured_placement_capabilities(
@@ -1052,16 +1059,9 @@ def _structured_placement_capabilities(
     """Translate only closed-vocabulary clinical facts into hard capabilities."""
 
     capabilities: list[str] = []
-    if route.disposition in {
-        PathwayDisposition.ADMIT_INPATIENT,
-        PathwayDisposition.OBSERVE,
-        PathwayDisposition.CRITICAL_CARE,
-    }:
+    if _route_is_inpatient(route):
         capabilities.append("inpatient_bed")
-    if (
-        route.route_type == PathwayRouteType.CRITICAL_CARE
-        or route.disposition == PathwayDisposition.CRITICAL_CARE
-    ):
+    if CareDeliveryMode.CRITICAL_CARE in route.expected_care_delivery_sequence:
         capabilities.extend(["critical_care", "level_3"])
 
     searchable = " ".join(

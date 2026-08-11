@@ -1,364 +1,333 @@
-"""Structured output contract for one clinical specialist contribution."""
+"""Strict model-facing output contract for ClinicalAgent activity generation."""
 
 from __future__ import annotations
 
-from pathway_agent.clinical_plan.agents._shared.models import (
-    CareNeedCoverageStatus,
+from copy import deepcopy
+
+from pathway_agent.clinical_plan.domain.treatment.detail_families import (
+    ACTIVITY_TYPES_BY_DETAIL_FAMILY,
+    detail_family_for_activity,
 )
 from pathway_agent.clinical_plan.domain.treatment.schemas import (
-    ActivityActivationStatus,
-    ActivityDecisionStatus,
-    ActivityDurationStatus,
+    CLINICAL_CAPABILITIES,
+    CLINICAL_SETTINGS,
+    CLINICAL_TIMING_URGENCIES,
     TreatmentActivityType,
 )
-from pathway_agent.shared.llm.client import (
-    StrictJSONSchema,
-)
+from pathway_agent.shared.llm.client import StrictJSONSchema
 from pathway_agent.shared.llm.structured_outputs import (
     strict_schema_from_example,
     string_array_schema,
     string_schema,
 )
 from pathway_agent.shared.serialization import JsonDict
-from pathway_agent.shared.validation import (
-    DRAFT_REQUIRES_CLINICIAN_VALIDATION,
-)
 
 ACTIVITY_DETAIL_CONTRACTS: JsonDict = {
     "investigation": {
-        "detail_type": "investigation",
-        "test_or_specimen": "",
-        "urgency": "",
-        "ordering_responsibility": "",
-        "performance_responsibility": "",
-        "interpretation_responsibility": "",
-        "action_responsibility": "",
+        "test_or_specimen": "specific investigation, result or specimen",
+        "urgency": "clinical urgency",
+        "result_action": "how the result will inform the next clinical action",
     },
     "medication": {
-        "detail_type": "medication",
-        "therapeutic_intent": "",
-        "medicine_or_class": "",
-        "prescribing_responsibility": "",
-        "administration_responsibility": "",
-        "timing_window": "",
+        "therapeutic_intent": "patient-specific treatment intent",
+        "medicine_or_class": "supplied medicine or clinically justified class",
+        "timing_window": "clinical timing",
         "adjustment_or_stop_rules": [],
-        "order_specificity": "therapeutic_intent_or_class or exact_protocol_order",
-        "protocol_reference_ids": [],
     },
     "monitoring": {
-        "detail_type": "monitoring",
         "parameters": [],
-        "frequency": "",
-        "duration": "",
+        "frequency": "monitoring frequency",
+        "duration": "monitoring duration or review window",
         "targets": [],
     },
     "procedure": {
-        "detail_type": "procedure",
-        "indication": "",
-        "approach": "",
-        "contingency_plan": [],
-        "intraoperative_or_procedural_decisions": [],
-        "specimen_disposition": [],
+        "indication": "patient-specific indication",
+        "approach": "clinically appropriate approach without invented local detail",
+        "contingencies": [],
     },
     "nursing_care": {
-        "detail_type": "nursing_care",
         "care_components": [],
-        "frequency": "",
-        "documentation_requirements": [],
+        "frequency": "delivery frequency",
         "handover_requirements": [],
     },
     "fluid_nutrition": {
-        "detail_type": "fluid_nutrition",
-        "indication": "",
-        "strategy": "",
-        "balance_or_nutrition_targets": [],
+        "indication": "patient-specific indication",
+        "strategy": "clinical strategy without an invented exact order",
+        "targets": [],
         "review_conditions": [],
-        "order_specificity": "therapeutic_intent_or_class or exact_protocol_order",
-        "protocol_reference_ids": [],
     },
     "discharge_follow_up": {
-        "detail_type": "discharge_follow_up",
         "readiness_criteria": [],
         "education_items": [],
         "follow_up_actions": [],
         "safety_netting": [],
     },
     "generic": {
-        "detail_type": "generic",
-        "description": "",
-        "delivery_requirements": [],
+        "description": "type-specific clinical detail",
     },
 }
 
 
-def required_output(agent_id: str, service_names: list[str]) -> JsonDict:
-    """Visible output contract for ClinicalAgent."""
-
-    return {
-        "specialist_summary": "concise specialty contribution",
-        "clinical_reasoning": "patient-specific reasoning within registry scope",
-        "recommended_activities": [
-            {
-                "activity_key": "optional unique key local to this response",
-                "care_need_id": "exact assigned care need ID",
-                "phase_id": "exact care need phase ID",
-                "activity_name": "concrete clinical action",
-                "activity_type": "one controlled_activity_type",
-                "treatment_option_id": "option_common or a stable option-specific ID",
-                "responsible_agent_id": agent_id,
-                "responsible_service": "one exact assigned service name",
-                "domain_ids": ["copied from the assigned care need"],
-                "semantic_scope_key": "stable clinical scope used for duplicate review",
-                "accountability_role": "decision, execution, interpretation, monitoring, education or coordination",
-                "source_specificity": "patient_evidence, versioned_protocol, professional_standard or responsible_clinician_confirmation_required",
-                "clinical_purpose": "",
-                "clinical_rationale": "",
-                "decision_status": "recommended",
-                "activation_status": "active or conditional",
-                "activation_condition": "",
-                "sequence": 1,
-                "timing": "clinical timing requirement",
-                "activity_duration": {
-                    "status": "estimated",
-                    "minutes_per_occurrence": 30,
-                    "occurrence_count": 1,
-                    "estimation_rationale": (
-                        "Patient- and specialty-specific rationale for the "
-                        "resource-independent duration estimate"
+REQUIRED_OUTPUT: JsonDict = {
+    "activities": [
+        {
+            "pathway_mapping": {
+                "route_id": "exact assigned route ID",
+                "step_id": "exact step ID within that route",
+                "care_need_ids": [],
+            },
+            "activity_name": "one concrete clinical action",
+            "activity_type": "one Registry-profile activity type",
+            "clinical_rationale": "concise patient-specific rationale",
+            "responsibilities": [
+                {
+                    "responsibility_name": (
+                        "one concrete responsibility within this activity"
                     ),
-                },
-                "clinical_setting_or_location_need": "clinical setting or capability",
-                "patient_participation": [],
-                "communication_or_consent_requirements": [],
-                "prerequisites": [],
-                "dependencies": [],
+                    "responsible_personnel": ["specific professional or staff role"],
+                }
+            ],
+            "clinical_timing": {
+                "urgency": "time_critical, urgent, routine, flexible or unspecified",
+                "clinical_window": (
+                    "clinically meaningful timing requirement; empty when unspecified"
+                ),
+                "timing_rationale": ("why the timing matters; empty when unspecified"),
+            },
+            "delivery_requirements": {
+                "clinical_setting": "unspecified_clinical_setting",
+                "required_capabilities": [],
+            },
+            "completion_and_safety": {
                 "completion_criteria": [],
                 "monitoring": [],
                 "escalation_criteria": [],
-                "evidence_references": [],
-                "resource_needs_for_next_layer": [],
-                "clinician_review_items": [],
-                "activity_detail": {"detail_type": "matching typed detail"},
-            }
-        ],
-        "coverage_assessment": [
-            {
-                "care_need_id": "exact assigned care need ID",
-                "coverage_status": "included, already_completed, conditional, owned_by_other_service, information_missing or not_applicable",
-                "activity_keys": [],
-                "reason": "patient-specific coverage decision",
-                "other_owner_agent_id": "",
-                "other_owner_service": "",
-            }
-        ],
-        "domain_coverage_assessment": [
-            {
-                "domain_id": "exact mandatory_coverage_domain from specialty_profile",
-                "coverage_status": "included, already_completed, conditional, information_missing, not_applicable or owned_by_other_service",
-                "activity_keys": [],
-                "reason": "patient-specific domain coverage decision",
-            }
-        ],
-        "risks_or_safety_points": [],
-        "coordination_needs": [],
-        "validation_status": DRAFT_REQUIRES_CLINICIAN_VALIDATION,
-    }
+            },
+            "detail": {"description": "activity-type-specific clinical detail"},
+        }
+    ],
+}
 
 
-def _build_output_schema(
+def build_output_schema(
     *,
-    agent_id: str,
-    service_names: list[str],
-    assigned_needs: dict,
-    known_need_ids: set[str],
-    mandatory_domains: list[str],
-    allowed_activity_types: set[str],
-    allowed_protocol_ids: set[str],
-    known_agent_ids: list[str],
+    route_step_need_ids: dict[str, dict[str, list[str]]],
+    allowed_activity_types: list[str],
 ) -> StrictJSONSchema:
-    schema = strict_schema_from_example(required_output(agent_id, service_names))
+    if not route_step_need_ids or any(
+        not steps for steps in route_step_need_ids.values()
+    ):
+        raise ValueError("ClinicalAgent output schema requires assigned route steps")
+    if not allowed_activity_types:
+        raise ValueError("ClinicalAgent output schema requires allowed activity types")
+
+    schema = strict_schema_from_example(REQUIRED_OUTPUT)
     properties = schema["properties"]
-    need_ids = list(assigned_needs)
-    phase_ids = list(dict.fromkeys(need.phase_id for need in assigned_needs.values()))
-    option_ids = list(
-        dict.fromkeys(need.treatment_option_id for need in assigned_needs.values())
+    activities = properties["activities"]
+    activities["minItems"] = 1
+    activity = activities["items"]["properties"]
+    activity["pathway_mapping"] = _pathway_mapping_schema(route_step_need_ids)
+    activity["activity_type"] = string_schema(
+        "Activity type allowed by the selected Registry profile",
+        enum=allowed_activity_types,
     )
-    domain_ids = sorted(
-        {domain_id for need in assigned_needs.values() for domain_id in need.domain_ids}
+    activity["responsibilities"] = _responsibilities_schema()
+    activity["clinical_timing"] = _clinical_timing_schema()
+    delivery = activity["delivery_requirements"]["properties"]
+    delivery["clinical_setting"] = string_schema(enum=list(CLINICAL_SETTINGS))
+    delivery["required_capabilities"] = string_array_schema(
+        "Controlled clinical capabilities required by the resource layer",
+        enum=list(CLINICAL_CAPABILITIES),
     )
-
-    properties["recommended_activities"]["minItems"] = 1
-    activity_properties = properties["recommended_activities"]["items"]["properties"]
-    activity_properties["care_need_id"] = string_schema(
-        "Exact assigned care-need ID",
-        enum=need_ids,
-    )
-    activity_properties["phase_id"] = string_schema(
-        "Exact phase ID from the assigned care need",
-        enum=phase_ids,
-    )
-    activity_properties["activity_type"] = string_schema(
-        "Controlled activity type within the specialty profile",
-        enum=(
-            sorted(allowed_activity_types)
-            or [item.value for item in TreatmentActivityType]
-        ),
-    )
-    activity_properties["treatment_option_id"] = string_schema(
-        "Exact treatment option ID from the assigned care need",
-        enum=option_ids,
-    )
-    activity_properties["responsible_agent_id"] = string_schema(
-        "Exact selected agent ID",
-        enum=[agent_id],
-    )
-    activity_properties["responsible_service"] = string_schema(
-        "One exact assigned service name",
-        enum=service_names,
-    )
-    activity_properties["domain_ids"] = string_array_schema(
-        "Exact domains copied from the assigned care need",
-        enum=domain_ids,
-        min_items=1,
-    )
-    activity_properties["accountability_role"] = string_schema(
-        enum=[
-            "decision",
-            "execution",
-            "interpretation",
-            "monitoring",
-            "education",
-            "coordination",
-        ]
-    )
-    activity_properties["source_specificity"] = string_schema(
-        enum=[
-            "patient_evidence",
-            "versioned_protocol",
-            "professional_standard",
-            "responsible_clinician_confirmation_required",
-        ]
-    )
-    activity_properties["decision_status"] = string_schema(
-        enum=[item.value for item in ActivityDecisionStatus]
-    )
-    activity_properties["activation_status"] = string_schema(
-        enum=[item.value for item in ActivityActivationStatus]
-    )
-    activity_properties["sequence"] = {"type": "integer", "minimum": 1}
-    activity_properties["dependencies"] = string_array_schema(
-        "Exact care-need dependency IDs",
-        enum=sorted(known_need_ids),
-    )
-    activity_properties["completion_criteria"]["minItems"] = 1
-    activity_properties["activity_duration"] = _activity_duration_output_schema()
-    activity_properties["activity_detail"] = _activity_detail_output_schema(
-        allowed_protocol_ids
-    )
-
-    properties["coverage_assessment"]["minItems"] = 1
-    coverage_properties = properties["coverage_assessment"]["items"]["properties"]
-    coverage_properties["care_need_id"] = string_schema(
-        "Exact assigned care-need ID",
-        enum=need_ids,
-    )
-    coverage_properties["coverage_status"] = string_schema(
-        enum=[item.value for item in CareNeedCoverageStatus]
-    )
-    coverage_properties["other_owner_agent_id"] = string_schema(
-        enum=list(dict.fromkeys(["", *known_agent_ids]))
-    )
-
-    properties["domain_coverage_assessment"]["minItems"] = 1
-    domain_properties = properties["domain_coverage_assessment"]["items"]["properties"]
-    domain_properties["domain_id"] = string_schema(
-        "Exact mandatory specialty domain",
-        enum=mandatory_domains,
-    )
-    domain_properties["coverage_status"] = string_schema(
-        enum=[
-            "included",
-            "already_completed",
-            "conditional",
-            "information_missing",
-            "not_applicable",
-            "owned_by_other_service",
-        ]
-    )
-    properties["validation_status"] = string_schema(
-        enum=[DRAFT_REQUIRES_CLINICIAN_VALIDATION]
+    activity["completion_and_safety"]["properties"]["completion_criteria"][
+        "minItems"
+    ] = 1
+    activities["items"] = _activity_item_schema(
+        activities["items"],
+        allowed_activity_types=allowed_activity_types,
     )
     return StrictJSONSchema(
-        name="specialist_contribution",
-        description="Strict output contract for one ClinicalAgent contribution",
+        name="clinical_activities",
+        description=(
+            "Lean activity-only output for one Registry ClinicalAgent service "
+            "assignment within one independent route"
+        ),
         schema=schema,
     )
 
 
-def _activity_detail_output_schema(
-    allowed_protocol_ids: set[str],
+def _pathway_mapping_schema(
+    route_step_need_ids: dict[str, dict[str, list[str]]],
 ) -> JsonDict:
+    """Constrain every mapping to a real route/step pair from the assignment."""
+
     branches: list[JsonDict] = []
-    for detail_type, example in ACTIVITY_DETAIL_CONTRACTS.items():
-        branch = strict_schema_from_example(example)
-        branch_properties = branch["properties"]
-        branch_properties["detail_type"] = string_schema(enum=[detail_type])
-        if "order_specificity" in branch_properties:
-            branch_properties["order_specificity"] = string_schema(
-                enum=(
-                    ["therapeutic_intent_or_class", "exact_protocol_order"]
-                    if allowed_protocol_ids
-                    else ["therapeutic_intent_or_class"]
-                )
-            )
-        if "protocol_reference_ids" in branch_properties:
-            if allowed_protocol_ids:
-                branch_properties["protocol_reference_ids"] = string_array_schema(
-                    "Exact supplied protocol IDs",
-                    enum=sorted(allowed_protocol_ids),
-                )
-            else:
-                branch_properties["protocol_reference_ids"] = {
-                    "type": "array",
-                    "items": {"type": "string"},
-                    "maxItems": 0,
+    for route_id, steps in route_step_need_ids.items():
+        for step_id, care_need_ids in steps.items():
+            branch = strict_schema_from_example(
+                {
+                    "route_id": route_id,
+                    "step_id": step_id,
+                    "care_need_ids": [],
                 }
-        branches.append(branch)
+            )
+            properties = branch["properties"]
+            properties["route_id"] = string_schema(
+                "Exact assigned route ID", enum=[route_id]
+            )
+            properties["step_id"] = string_schema(
+                "Exact step ID within that route", enum=[step_id]
+            )
+            properties["care_need_ids"] = string_array_schema(
+                "Optional exact care-need mappings from this route step",
+                enum=care_need_ids,
+            )
+            branches.append(branch)
     return {
-        "description": "Typed detail matching the selected activity_type",
+        "description": "Exact assigned route/step mapping",
         "anyOf": branches,
     }
 
 
-def _activity_duration_output_schema() -> JsonDict:
-    branches: list[JsonDict] = []
-    for status in ActivityDurationStatus:
-        branch = strict_schema_from_example(
-            {
-                "status": status.value,
-                "minutes_per_occurrence": None,
-                "occurrence_count": None,
-                "estimation_rationale": "Clinical, resource-independent rationale",
-            }
+def _activity_item_schema(
+    base_activity_schema: JsonDict,
+    *,
+    allowed_activity_types: list[str],
+) -> JsonDict:
+    """Bind each allowed activity type to its sole model-facing detail structure."""
+
+    grouped_allowed_types: dict[str, list[str]] = {
+        detail_family: [] for detail_family in ACTIVITY_DETAIL_CONTRACTS
+    }
+    for value in allowed_activity_types:
+        try:
+            activity_type = TreatmentActivityType(value)
+        except ValueError as exc:
+            raise ValueError(
+                f"Unknown ClinicalAgent allowed activity type: {value}"
+            ) from exc
+        grouped_allowed_types[detail_family_for_activity(activity_type)].append(
+            activity_type.value
         )
-        branch_properties = branch["properties"]
-        branch_properties["status"] = string_schema(enum=[status.value])
-        if status == ActivityDurationStatus.ESTIMATED:
-            branch_properties["minutes_per_occurrence"] = {
-                "type": "integer",
-                "minimum": 1,
-            }
-            branch_properties["occurrence_count"] = {
-                "type": ["integer", "null"],
-                "minimum": 1,
-            }
-        elif status == ActivityDurationStatus.UNKNOWN:
-            branch_properties["occurrence_count"] = {
-                "type": ["integer", "null"],
-                "minimum": 1,
-            }
+
+    branches: list[JsonDict] = []
+    for detail_family in ACTIVITY_TYPES_BY_DETAIL_FAMILY:
+        family_activity_types = grouped_allowed_types[detail_family]
+        if not family_activity_types:
+            continue
+        branch = deepcopy(base_activity_schema)
+        properties = branch["properties"]
+        properties["activity_type"] = string_schema(
+            f"Registry activity type using {detail_family} detail fields",
+            enum=family_activity_types,
+        )
+        properties["detail"] = _detail_schema(detail_family)
         branches.append(branch)
     return {
-        "description": "Resource-independent intrinsic activity duration",
+        "description": (
+            "One activity whose controlled activity_type determines its detail fields"
+        ),
         "anyOf": branches,
     }
+
+
+def _responsibilities_schema() -> JsonDict:
+    item = strict_schema_from_example(
+        {
+            "responsibility_name": "one concrete responsibility",
+            "responsible_personnel": ["specific professional or staff role"],
+        }
+    )
+    item["properties"]["responsible_personnel"] = string_array_schema(
+        "Specific professional or staff roles required for this responsibility",
+        min_items=1,
+    )
+    return {
+        "type": "array",
+        "description": (
+            "Responsibilities that form one coherent clinical activity; split work "
+            "into separate activities when owner, timing or completion differs"
+        ),
+        "items": item,
+        "minItems": 1,
+    }
+
+
+def _clinical_timing_schema() -> JsonDict:
+    """Make urgency, clinical window and rationale one consistent choice."""
+
+    unspecified = strict_schema_from_example(
+        {
+            "urgency": "unspecified",
+            "clinical_window": "",
+            "timing_rationale": "",
+        }
+    )
+    unspecified_properties = unspecified["properties"]
+    unspecified_properties["urgency"] = string_schema(
+        "No defensible clinical timing requirement is established",
+        enum=["unspecified"],
+    )
+    unspecified_properties["clinical_window"] = string_schema(
+        "Must be empty when urgency is unspecified",
+        enum=[""],
+    )
+    unspecified_properties["timing_rationale"] = string_schema(
+        "Must be empty when urgency is unspecified",
+        enum=[""],
+    )
+
+    specified = strict_schema_from_example(
+        {
+            "urgency": "urgent",
+            "clinical_window": "clinically meaningful timing window",
+            "timing_rationale": "why this timing matters clinically",
+        }
+    )
+    specified_properties = specified["properties"]
+    specified_properties["urgency"] = string_schema(
+        "Clinical urgency intrinsic to this activity",
+        enum=[
+            value
+            for value in CLINICAL_TIMING_URGENCIES
+            if value != "unspecified"
+        ],
+    )
+    specified_properties["clinical_window"] = _non_blank_string_schema(
+        "Clinically meaningful timing window intrinsic to this activity"
+    )
+    specified_properties["timing_rationale"] = _non_blank_string_schema(
+        "Why this timing matters clinically"
+    )
+    return {
+        "description": (
+            "Either unspecified timing with empty supporting fields, or a specified "
+            "urgency with a non-blank clinical window and timing rationale"
+        ),
+        "anyOf": [unspecified, specified],
+    }
+
+
+def _non_blank_string_schema(description: str) -> JsonDict:
+    schema = string_schema(description)
+    schema["pattern"] = r"\S"
+    return schema
+
+
+def _detail_schema(detail_family: str) -> JsonDict:
+    schema = strict_schema_from_example(ACTIVITY_DETAIL_CONTRACTS[detail_family])
+    schema["description"] = (
+        f"{detail_family} clinical detail; detail_type is derived by the application"
+    )
+    if detail_family == "monitoring":
+        schema["properties"]["parameters"]["minItems"] = 1
+    elif detail_family == "nursing_care":
+        schema["properties"]["care_components"]["minItems"] = 1
+    return schema
+
+
+__all__ = [
+    "ACTIVITY_DETAIL_CONTRACTS",
+    "REQUIRED_OUTPUT",
+    "build_output_schema",
+]

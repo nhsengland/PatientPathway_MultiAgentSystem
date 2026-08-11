@@ -35,7 +35,6 @@ async def agenerate_treatment_plan(
     registry: ClinicalRegistry | None = None,
     use_llm: bool | None = None,
     llm_client: LLMClient | None = None,
-    protocol_context: list[JsonDict] | None = None,
     planning_anchor: datetime | str | None = None,
     thread_id: str | None = None,
     checkpointer: Any | None = None,
@@ -48,7 +47,6 @@ async def agenerate_treatment_plan(
     )
     initial_state = {
         "patient_input": patient_input,
-        "protocol_context": protocol_context or [],
         "planning_anchor": planning_anchor,
     }
     config = {

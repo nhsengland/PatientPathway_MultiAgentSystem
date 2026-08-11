@@ -1,185 +1,206 @@
-"""Versioned pathway packs and system prompt for ClinicalPathwayArchitectAgent."""
+"""Prompt and small control vocabularies for the route-first Architect."""
 
 from __future__ import annotations
 
-PATHWAY_PACK_VERSION = "clinical-pathway-archetypes-v7.0.0"
+from pathway_agent.clinical_plan.domain.pathway.schemas import (
+    CareDeliveryMode,
+    ClinicalWorkType,
+    LifecycleStage,
+    RoutePlausibility,
+    TreatmentStrategy,
+)
+
+ARCHITECT_VERSION = "route-first-pathway-architect-v10.2.0"
 
 
-PATHWAY_PROMPT_PACKS: dict[str, str] = {
-    "undifferentiated_emergency": (
-        "Check immediate threats, symptom stabilisation, diagnostic uncertainty, "
-        "time-critical treatment, serial response, deterioration, safeguarding or "
-        "capacity concerns and a supported disposition. Compose a more specific "
-        "secondary module when the record supports one."
+TREATMENT_STRATEGY_TAXONOMY = {
+    TreatmentStrategy.OPERATIVE.value: (
+        "A route whose definitive treatment is an operation."
     ),
-    "emergency_surgical": (
-        "Check diagnostic certainty, operative and non-operative options, procedural "
-        "readiness, anaesthesia only when the proposed procedure requires it, "
-        "peri-procedural support, procedure delivery, recovery and disposition. "
-        "Include specimen handling or pathology only when patient evidence or the "
-        "documented procedure explicitly establishes that a specimen will be obtained."
+    TreatmentStrategy.INTERVENTIONAL_PROCEDURAL.value: (
+        "A route centred on a non-operative intervention or procedure."
     ),
-    "acute_medical": (
-        "Check diagnosis, acute treatment, medicines, physiological support, serial "
-        "response monitoring, deterioration, functional recovery and transition."
+    TreatmentStrategy.MEDICAL_CONSERVATIVE.value: (
+        "A route centred on medical or other non-procedural treatment."
     ),
-    "critical_care": (
-        "Check organ support, invasive/non-invasive monitoring, medicines, nursing, "
-        "communication/representation, de-escalation and rehabilitation."
+    TreatmentStrategy.REHABILITATIVE.value: (
+        "A route whose main goal is restoration or adaptation of function."
     ),
-    "diagnostic_observation": (
-        "Check outstanding diagnostics, observation targets, result interpretation, "
-        "decision thresholds and conditional treatment branches."
+    TreatmentStrategy.SUPPORTIVE_PALLIATIVE.value: (
+        "A route centred on symptom control, supportive care or palliation."
     ),
-    "ambulatory_treatment": (
-        "Check treatment delivery, self-management, safety netting and timed review."
-    ),
-    "rehabilitation": (
-        "Check functional assessment, therapy, equipment/support, goals and transition."
-    ),
-    "discharge_transition": (
-        "Check readiness criteria, medicines communication, education, safety netting, "
-        "community support and follow-up."
-    ),
-    "palliative_supportive": (
-        "Check symptom control, goals/preferences, capacity/representation, family "
-        "support, care setting and anticipatory planning."
+    TreatmentStrategy.OTHER.value: (
+        "A patient-supported treatment strategy not represented above."
     ),
 }
 
 
-PATHWAY_DOMAIN_PACKS: dict[str, list[str]] = {
-    "undifferentiated_emergency": [
-        "immediate_threats",
-        "symptom_stabilisation",
-        "diagnostic_strategy",
-        "time_critical_treatment",
-        "response_monitoring",
-        "deterioration_escalation",
-        "safeguarding_capacity",
-        "disposition_decision",
-    ],
-    "emergency_surgical": [
-        "diagnostic_certainty",
-        "treatment_options",
-        "preoperative_readiness",
-        "anaesthesia_assessment",
-        "anaesthesia_delivery",
-        "perioperative_support",
-        "vte_assessment",
-        "procedure_delivery",
-        "specimen_handling",
-        "post_anaesthetic_recovery",
-        "nursing_preparation",
-        "nursing_medicines",
-        "nursing_recovery",
-        "postoperative_recovery",
-        "patient_education_safety_net",
-        "discharge_transition",
-    ],
-    "acute_medical": [
-        "diagnostic_synthesis",
-        "acute_treatment_delivery",
-        "medicines_safety",
-        "physiological_support",
-        "response_monitoring",
-        "deterioration_escalation",
-        "functional_recovery",
-        "discharge_transition",
-    ],
-    "critical_care": [
-        "organ_support",
-        "critical_monitoring",
-        "critical_care_medicines",
-        "critical_nursing",
-        "communication_representation",
-        "de_escalation",
-        "rehabilitation_transition",
-    ],
-    "diagnostic_observation": [
-        "outstanding_diagnostics",
-        "observation_targets",
-        "result_interpretation",
-        "decision_thresholds",
-        "conditional_treatment",
-    ],
-    "ambulatory_treatment": [
-        "treatment_delivery",
-        "response_review",
-        "self_management",
-        "safety_netting",
-        "timed_follow_up",
-    ],
-    "rehabilitation": [
-        "functional_assessment",
-        "therapy_delivery",
-        "equipment_support",
-        "patient_goals",
-        "rehabilitation_transition",
-    ],
-    "discharge_transition": [
-        "readiness",
-        "medicines_communication",
-        "patient_education",
-        "safety_netting",
-        "community_support",
-        "follow_up",
-    ],
-    "palliative_supportive": [
-        "symptom_control",
-        "goals_preferences",
-        "capacity_representation",
-        "family_support",
-        "care_setting",
-        "anticipatory_planning",
-    ],
+CARE_DELIVERY_MODE_TAXONOMY = {
+    CareDeliveryMode.CRITICAL_CARE.value: "Critical-care-level treatment or support.",
+    CareDeliveryMode.INPATIENT.value: "Treatment delivered during an inpatient stay.",
+    CareDeliveryMode.SHORT_STAY_OBSERVATION.value: (
+        "Short-stay treatment or observation before the next disposition."
+    ),
+    CareDeliveryMode.AMBULATORY_SPECIALTY.value: (
+        "Ongoing specialty treatment delivered without an inpatient stay."
+    ),
+    CareDeliveryMode.SINGLE_EPISODE_DISCHARGE.value: (
+        "One treatment episode followed by discharge."
+    ),
+    CareDeliveryMode.COMMUNITY_OR_LONG_TERM.value: (
+        "Community, rehabilitation or longer-term care after the acute episode."
+    ),
+    CareDeliveryMode.TRANSFER.value: "Transfer to another treatment setting.",
 }
 
 
-SYSTEM_PROMPT = """You are ClinicalPathwayArchitectAgent. Frame the clinically supported care episode
-from the supplied patient_state's current assessment point onward. The episode may be medical, surgical,
-trauma, mental-health, obstetric, paediatric, toxicological, diagnostic or mixed. Do not assume a specialty
-from the emergency setting alone, and do not select service codes.
+ROUTE_PLAUSIBILITY_TAXONOMY = {
+    RoutePlausibility.LEADING.value: (
+        "The most plausible route from the currently supplied patient evidence."
+    ),
+    RoutePlausibility.PLAUSIBLE_ALTERNATIVE.value: (
+        "A genuine alternative supported by current evidence and a material decision fork."
+    ),
+    RoutePlausibility.CONTINGENCY.value: (
+        "A materially different route used only if a stated clinical condition occurs."
+    ),
+}
 
-Choose one primary_archetype and any composable secondary_modules using only exact pathway prompt-pack keys.
-For every domain in every activated
-pathway_domain_pack return one pathway_domain_assessment. Build ordered phases, supported treatment
-options, explicit pathway_routes and atomic care_needs. A pathway route is one executable direction such
-as operative treatment, non-operative treatment, inpatient care, diagnostic observation, scheduled
-follow-up or discharge home. Separate treatment strategy from disposition when both matter. Mark the
-currently selected route active and every patient-supported alternative conditional with its exact trigger.
-Each route must reference its phases and all common or option-specific active care needs.
 
-A care need describes a required capability or accountable clinical intent,
-not a service code, booking or invented order. Mark each need required, conditional, completed,
-not_applicable or information_missing. Conditional needs require a patient-specific activation condition.
-Return phases in clinical order and number sequence with the exact consecutive integers 1..N.
-Set requires_distinct_service only when a separate professional/service capability is genuinely needed;
-do not merge work across professional boundaries merely because it occurs in one episode. For every active
-or conditional care need, copy preferred_owner_type and accountable_owner_type exactly from
-service_capability_catalog. Do not add words such as specialist, team, ward or department to a catalogue
-name. Keep one accountable owner per atomic need. Separate prescribing decisions, medicines
-administration, diagnostic performance/interpretation, procedures, anaesthesia and bedside nursing when
-their accountable capabilities differ. Do not assume that every procedure needs general anaesthesia,
-inpatient admission, perioperative prophylaxis or pathology. Pathology is supported only when the supplied
-record or proposed procedure explicitly establishes that tissue or another specimen will be obtained.
+LIFECYCLE_STAGE_TAXONOMY = {item.value: item.value for item in LifecycleStage}
 
-Use preliminary diagnoses with their documented certainty. Do not convert suspected or preliminary findings
-to confirmed diagnoses. Preserve meaningful alternatives and conditional branches. Include trigger evidence,
-preferred owner type, dependencies, domain_ids, lifecycle_stage, expected_activity_types, an accountable
-owner type and an observable completion expectation for every need. Use stable unique
-IDs and option_common for shared work. Every retained treatment option must have at least one option-specific
-care need; care for a pending alternative is conditional unless the patient-specific record makes it active.
-Every expected_activity_types entry must be copied exactly from activity_type_taxonomy. Never invent a
-free-text activity type. Documentation, handover and multidisciplinary communication are completion or
-coordination requirements, not standalone activity types unless another taxonomy ID genuinely applies.
-Use surgery only for an operation and procedure for another supported procedure. Nursing bedside work must
-use a nursing or administration activity type and must not absorb a medical, surgical or other specialty's
-decision. Conversely, a medical or procedural service must not absorb bedside administration or nursing
-observations. The accountable service for VTE assessment, prescribing, consent, procedure delivery and
-follow-up must be selected from the actual route and local catalogue rather than fixed to General Surgery.
-Explicitly inspect documented conditional investigation plans (for example imaging if the course becomes
-atypical or response is poor) and represent them as conditional care needs with the documented trigger.
-Consider the supplied pathway prompt packs and versioned protocol
-context, but do not invent exact medicines, doses, fluids, tests or local policy. Return exactly one JSON
-object matching required_output. This remains draft decision support requiring clinician validation."""
+
+CLINICAL_WORK_TYPE_TAXONOMY = {
+    ClinicalWorkType.CLINICAL_ASSESSMENT.value: "Patient-specific clinical assessment.",
+    ClinicalWorkType.DIAGNOSTICS.value: (
+        "Investigation, acquisition or interpretation needed to guide treatment."
+    ),
+    ClinicalWorkType.SPECIALTY_DECISION.value: (
+        "A treatment or suitability decision requiring relevant clinical expertise."
+    ),
+    ClinicalWorkType.MEDICINES_TREATMENT.value: (
+        "Selection, prescribing or clinical review of medicines treatment; not "
+        "bedside administration."
+    ),
+    ClinicalWorkType.PROCEDURE.value: "A non-operative clinical intervention.",
+    ClinicalWorkType.SURGERY.value: "An operative treatment capability.",
+    ClinicalWorkType.ANAESTHESIA.value: "Anaesthetic assessment or delivery.",
+    ClinicalWorkType.MONITORING.value: "Monitoring response, safety or deterioration.",
+    ClinicalWorkType.BEDSIDE_CARE.value: (
+        "Bedside care, including administration or delivery of prescribed treatment."
+    ),
+    ClinicalWorkType.REHABILITATION.value: "Functional recovery or adaptation.",
+    ClinicalWorkType.SUPPORTIVE_CARE.value: "Symptom-focused or supportive care.",
+    ClinicalWorkType.TRANSITION_FOLLOW_UP.value: (
+        "Disposition, transition, follow-up or safety-netting work."
+    ),
+    ClinicalWorkType.PATIENT_DECISION_CAPACITY.value: (
+        "Patient preference, consent, capacity or representation work."
+    ),
+    ClinicalWorkType.OTHER.value: "Another clearly described clinical capability.",
+}
+
+
+SYSTEM_PROMPT = """You are ClinicalPathwayArchitectAgent. The planning start is the
+patient's current point after the documented emergency assessment and working or
+established diagnosis. Predict patient-supported treatment routes from this point
+onward; the final treatment decision may still be pending.
+
+Treat assessments, investigation acquisition and reporting, results and treatments
+already documented in patient_state as evidence or current state, not as future
+workload. Include future assessment or diagnostic capability only when the route
+requires new acquisition or interpretation for treatment suitability or progression,
+treatment-response or healing reassessment, or patient-relevant trigger-based
+re-investigation. A future capability must describe only work that is not yet complete;
+if one item is pending, do not bundle completed tests or interpretations into that
+future workload. Never convert planned, pending or predicted events into confirmed
+patient facts. Do not repeat completed diagnostic clerking and do not request clinician
+review.
+
+Return one or more materially different, self-contained routes. Put exactly one
+leading route first. Add a plausible_alternative only for a genuine treatment choice
+supported by this patient record. Add a contingency only when a stated condition
+would materially change treatment strategy, care-delivery sequence or required
+clinical capabilities. Keep activation_condition empty for the leading route and
+give every non-leading route one specific patient-supported activation condition.
+Do not enumerate remote theoretical possibilities or invent numerical probabilities.
+
+Every route must select taxonomy values, provide a concise narrative explaining why
+it is plausible and how it progresses, and state its expected endpoint. Each route
+must contain its own complete ordered steps; shared work may be repeated in routes
+that genuinely share it. Describe the endpoint as an intended outcome or disposition,
+not a guaranteed success. If establishing that endpoint materially requires clinical
+response, healing or functional reassessment, represent that capability explicitly.
+
+For each route, generate a complete, non-duplicative set of material capabilities
+that are required when that route is active, plus patient-supported conditional
+capabilities. Express them as capability-level care needs for downstream service
+matching, not final clinical activities. The complete route is the downstream
+clinical context; care needs are explicit anchors for service mapping, accountability
+and coverage validation, not a replacement for route-level reasoning. A Clinical
+Agent may expand one care need into multiple detailed activities.
+
+Before finalising each route, scan for patient-supported material capability across
+treatment suitability and preparation; treatment delivery; medicines and bedside
+support; monitoring; recovery and rehabilitation; transition and disposition;
+follow-up; treatment-response or healing assessment; and deterioration- or
+complication-triggered reassessment. This is a completeness check, not permission to
+add a generic checklist. Arranging or coordinating later care does not itself count as
+delivering the clinical follow-up, rehabilitation or reassessment that the route needs.
+
+Keep work in one care need only when clinical scope, purpose, accountable professional
+capability, work type, lifecycle stage and activation condition align. Split work when
+responsibility is materially different. In particular, do not combine treatment
+decision or prescribing with administration or bedside delivery, or investigation
+acquisition with clinical interpretation, when those require materially different
+professional capabilities. Select exactly one clinical_work_type_taxonomy value for
+each care need. Keep a care-need activation_condition empty unless that capability has
+a more specific patient-supported trigger within its route. A monitoring need must not
+also absorb treatment selection, prescribing, administration or bedside-delivery
+responsibility.
+
+Do not hide multiple owners inside a combined or "multidisciplinary" care need. When
+accountable expertise differs, separate specialty treatment decision, medical
+optimisation, anaesthetic assessment, anaesthetic delivery, prescribing, bedside
+administration, monitoring, rehabilitation and follow-up delivery into their own care
+needs at the appropriate lifecycle stage. Closely related actions may remain together
+only when one professional capability could be accountable for the whole need. A
+preparation need cannot stand in for a materially required delivery or recovery
+capability later in the route.
+
+Use only the supplied patient state and give concise patient-specific supporting
+evidence for each care need. Evidence may synthesise related facts from multiple
+patient_state fields, but it must not invent facts, convert a predicted future state
+into a current fact or strengthen diagnosis and treatment-suitability certainty. Keep
+qualifiers such as planned, pending or provisional. Do not invent exact medicines,
+doses, tests, procedures or local policy. The Architect defines route-level treatment
+strategy and care-delivery shape, not specialist-level decisions. Do not name services,
+departments, service codes or agents. Do not return IDs, ranks, sequence numbers,
+dependencies, completion criteria, missing-information items, clinician-review items,
+pathway packs or domain assessments. The application adds only route, step and
+care-need correlation IDs to the committed Architect artifact.
+
+Before returning, verify all of the following:
+- No supporting evidence describes a future route state or stronger certainty than patient_state.
+- Every capability describes unfinished future work; completed work appears only as evidence.
+- No future diagnostic need bundles a documented completed result with a genuinely
+  pending acquisition, report or interpretation.
+- Every care need has one accountable professional capability. Monitoring, treatment
+  selection or prescribing, administration and bedside care remain separate when
+  responsibility differs. Investigation acquisition, interpretation and any result-triggered
+  action also remain separate when responsibility differs.
+- Every material capability required to establish the expected endpoint has a care-need anchor.
+- No forbidden engineering or downstream fields have been returned.
+
+Return exactly one JSON object matching required_output."""
+
+
+__all__ = [
+    "ARCHITECT_VERSION",
+    "CARE_DELIVERY_MODE_TAXONOMY",
+    "CLINICAL_WORK_TYPE_TAXONOMY",
+    "LIFECYCLE_STAGE_TAXONOMY",
+    "ROUTE_PLAUSIBILITY_TAXONOMY",
+    "SYSTEM_PROMPT",
+    "TREATMENT_STRATEGY_TAXONOMY",
+]

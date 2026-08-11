@@ -67,7 +67,6 @@ def build_clinical_graph(
             lambda state: planning.clinical_pathway_architect(
                 state,
                 dependencies.resolve_llm_client(),
-                dependencies.resolve_registry(),
             )
         ),
     )
@@ -113,16 +112,6 @@ def build_clinical_graph(
         ),
     )
     builder.add_node("prepare_correction", _async_node(audit.prepare_correction))
-    builder.add_node(
-        "correct_architect",
-        _threaded_node(
-            lambda state: audit.correct_architect(
-                state,
-                dependencies.resolve_llm_client(),
-                dependencies.resolve_registry(),
-            )
-        ),
-    )
     builder.add_node(
         "correct_services",
         _threaded_node(
@@ -183,13 +172,11 @@ def build_clinical_graph(
         "prepare_correction",
         route_correction,
         [
-            "correct_architect",
             "correct_services",
             "correct_specialist",
             "clinical_failure",
         ],
     )
-    builder.add_edge("correct_architect", "identify_services")
     builder.add_edge("correct_services", "derive_agent_team")
     builder.add_edge("correct_specialist", "validate_contributions")
     builder.add_edge("integrate_mdt_plan", "validate_final_plan")

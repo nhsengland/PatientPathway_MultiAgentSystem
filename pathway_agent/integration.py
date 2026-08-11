@@ -74,7 +74,6 @@ async def agenerate_integrated_patient_journey_for_case(
     use_llm: bool | None = None,
     llm_client: LLMClient | None = None,
     agent_configuration: PromptAgentConfiguration | dict[str, Any] | None = None,
-    protocol_context: list[JsonDict] | None = None,
 ) -> IntegratedPatientJourneyResult:
     """Run both stages while preserving the complete Phase 1 result.
 
@@ -97,7 +96,6 @@ async def agenerate_integrated_patient_journey_for_case(
         registry=registry,
         use_llm=use_llm,
         llm_client=llm_client,
-        protocol_context=protocol_context,
         planning_anchor=planning_anchor,
     )
     resource_plan = await agenerate_resource_plan(

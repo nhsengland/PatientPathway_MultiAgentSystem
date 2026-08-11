@@ -4,6 +4,21 @@ import json
 from pathlib import Path
 
 from pathway_agent import generate_treatment_plan
+from pathway_agent.clinical_plan.agents.pathway_architect.agent import (
+    ClinicalPathwayArchitectAgent,
+)
+from pathway_agent.clinical_plan.agents.service_identification.agent import (
+    ServiceIdentificationAgent,
+)
+from pathway_agent.clinical_plan.domain.patient.normalisation import (
+    normalise_patient_input,
+)
+from pathway_agent.clinical_plan.domain.team_derivation import (
+    derive_clinical_agent_team,
+)
+from pathway_agent.clinical_plan.infrastructure.clinical_registry import (
+    load_default_clinical_registry,
+)
 from tests.structured_llm_stub import StructuredLLMStub
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -11,19 +26,24 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def test_team_is_derived_from_service_assignments_without_mdt_model_call() -> None:
     client = StructuredLLMStub()
-    result = generate_treatment_plan(
-        json.loads((ROOT / "data/clinical_data/clinical_data1.json").read_text()),
-        llm_client=client,
+    patient = normalise_patient_input(
+        json.loads((ROOT / "data/clinical_data/clinical_data1.json").read_text())
     )
+    registry = load_default_clinical_registry()
+    frame = ClinicalPathwayArchitectAgent(llm_client=client).run(patient)
+    services = ServiceIdentificationAgent(
+        registry=registry,
+        llm_client=client,
+    ).run(patient, frame)
+    team = derive_clinical_agent_team(patient.case_id, services, registry)
+
     assert "mdt_builder" not in {call["user_payload"]["stage"] for call in client.calls}
     assigned_agents = {
-        assignment.agent_id
-        for service in result.service_identification.selected_services
-        for assignment in service.agent_assignments
+        service.agent_code for service in services.selected_services
     }
-    assert {member.agent_id for member in result.team.members} == assigned_agents
-    assert [member.rank for member in result.team.members] == list(
-        range(1, len(result.team.members) + 1)
+    assert {member.agent_id for member in team.members} == assigned_agents
+    assert [member.rank for member in team.members] == list(
+        range(1, len(team.members) + 1)
     )
 
 

@@ -46,6 +46,7 @@ from pathway_agent.clinical_plan.domain.treatment.schemas import (
 )
 from pathway_agent.shared.llm.client import (
     LLMClient,
+    complete_json_for_agent,
     ensure_json_object,
 )
 from pathway_agent.shared.validation import LLMResponseError
@@ -54,9 +55,10 @@ from pathway_agent.shared.validation import LLMResponseError
 class MDTPlanIntegratorAgent:
     """Make final activity inclusion, duplicate, conflict, and narrative decisions."""
 
+    AGENT_ID = "mdt_plan_integrator_agent"
     SYSTEM_PROMPT = SYSTEM_PROMPT
     REQUIRED_OUTPUT = REQUIRED_OUTPUT
-    PROMPT_VERSION = "mdt-plan-integrator-v7.0.0"
+    PROMPT_VERSION = "route-aware-mdt-plan-integrator-v8.0.0"
 
     def __init__(self, *, llm_client: LLMClient) -> None:
         self.llm_client = llm_client
@@ -98,7 +100,9 @@ class MDTPlanIntegratorAgent:
             selected_agent_ids=[member.agent_id for member in team.members],
         )
         data = ensure_json_object(
-            self.llm_client.complete_json(
+            complete_json_for_agent(
+                self.llm_client,
+                agent_id=self.AGENT_ID,
                 system_prompt=SYSTEM_PROMPT,
                 user_payload=payload,
                 output_schema=output_schema,

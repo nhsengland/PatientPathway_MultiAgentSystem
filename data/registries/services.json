@@ -1,0 +1,1227 @@
+[
+  {
+    "code": "100",
+    "title": "General Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES delivering surgical ACTIVITY not covered by other subspecialty areas. The majority of elective procedures, about 80 per cent, fall outside subspecialty areas."
+  },
+  {
+    "code": "101",
+    "title": "Urology",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "Surgical SERVICES for the treatment of disorders of the urinary system and male reproductive system. This includes surgery for gender dysphoria."
+  },
+  {
+    "code": "102",
+    "title": "Transplantation Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES for pre- and post-operative care for major organ transplants except heart and lung. Excludes Cardiothoracic Transplantation Service 174, corneal grafts carried out by Ophthalmology Service 130 and Blood and Bone Marrow Transplantation Service 308."
+  },
+  {
+    "code": "103",
+    "title": "Breast Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES which include surgical treatment for cancer, suspected neoplasms, indeterminate breast lesions, benign breast lumps, disorders of the nipple-areolar complex, cysts and post-cancer reconstructive, revision and symmetrising surgery. Includes breast surgery for gender dysphoria. Excludes cosmetic surgery."
+  },
+  {
+    "code": "104",
+    "title": "Colorectal Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES for the surgical treatment of disorders of the lower intestine (colon, anus and rectum)"
+  },
+  {
+    "code": "105",
+    "title": "Hepatobiliary & Pancreatic Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "Specialist surgical SERVICES for hepatobiliary and pancreatic (HPB) disorders. To be used by recognised specialist units and associated outreach SERVICES only. Excludes Transplant Surgery Service 102."
+  },
+  {
+    "code": "106",
+    "title": "Upper Gastrointestinal Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES for surgical treatment of disorders of the upper parts of the gastrointestinal tract."
+  },
+  {
+    "code": "107",
+    "title": "Vascular Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES for the surgical treatment of diseases of the vascular system."
+  },
+  {
+    "code": "108",
+    "title": "Spinal Surgery Service",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "Surgery concentrating on specialised and complex treatment of issues of the back and spine. To be used by recognised specialist units and associated outreach SERVICES only. Excludes Trauma and Orthopaedic Service 110, Orthopaedic Service 111, Trauma Surgery Service 115 and Spinal Injuries Service 323."
+  },
+  {
+    "code": "109",
+    "title": "Bariatric Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES assessing, managing and treating obesity, and specifically consideration of bariatric (weight loss) surgery. It includes PATIENTS who are obese and have, or are at risk of, other medical conditions. It does not cover preventing a PERSON from becoming overweight or obese, or lifestyle weight management programmes for a PERSON who is overweight or obese."
+  },
+  {
+    "code": "110",
+    "title": "Trauma and Orthopaedics",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES to treat injuries, congenital and acquired disorders of the bones, joints, and their associated soft tissues, including ligaments, nerves and muscles. Excludes Orthopaedic Surgery Service 111 and Spinal Surgery Service 108. For major trauma centres use Trauma Surgery Service 115."
+  },
+  {
+    "code": "111",
+    "title": "Orthopaedic Service",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES for the elective or planned surgical assessment or treatment of the musculoskeletal system. Excludes Trauma Surgery Service 115. Where there is no dedicated Orthopaedic Service use Trauma and Orthopaedic Service 110."
+  },
+  {
+    "code": "113",
+    "title": "Endocrine Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES for the surgical treatment of diseases of the thyroid and/or other endocrine glands."
+  },
+  {
+    "code": "115",
+    "title": "Trauma Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "Major trauma specialist SERVICES at a designated unit, with the specific exclusion of Spinal Surgery Service 108.\nExcludes elective or planned Orthopaedic Surgery Service 111. Where there is no major trauma centre use Trauma and Orthopaedics Service 110."
+  },
+  {
+    "code": "120",
+    "title": "Ear Nose and Throat",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "Surgical SERVICES for the assessment, diagnosis, management and treatment of ear, nose and/or throat issues. Excludes Audiology Service 840."
+  },
+  {
+    "code": "130",
+    "title": "Ophthalmology",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "The surgical treatment of disorders and diseases of the eye. Excludes Medical Ophthalmology Service 460 and Ophthalmic and Vision Science Service 461."
+  },
+  {
+    "code": "140",
+    "title": "Oral Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES for the diagnosis and surgical treatment of diseases, injuries and defects of hard and soft tissues of the mouth.\nExcludes departments delivering a SERVICE where oral surgery and maxillofacial services are mixed (i.e. an out-patient clinic accepting oral surgery and maxillofacial surgery patients); use Oral and Maxillofacial Surgery Service 145."
+  },
+  {
+    "code": "141",
+    "title": "Restorative Dentistry",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "Restorative Dentistry Service\tSERVICES providing examination and treatment of diseases of the oral cavity, the teeth and their supporting structures. Restorative Dentistry includes the dental specialties of Endodontics, Periodontics and Prosthodontics (including implantology), and its foundation is based upon how these interact in the management of cases requiring multifaceted care."
+  },
+  {
+    "code": "143",
+    "title": "Orthodontics",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the treatment of malocclusions (improper bites). Orthodontic treatment can focus on dental displacement only, or can deal with the control and modification of facial growth."
+  },
+  {
+    "code": "145",
+    "title": "Oral and Maxillofacial Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "Combined SERVICES providing diagnosis and surgical treatment of diseases, injuries and defects involving hard and soft tissues of the mouth, jaws, and neck."
+  },
+  {
+    "code": "150",
+    "title": "Neurosurgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "Surgical SERVICES for the treatment of disorders of the nervous system including the brain, spinal cord, peripheral nerves, and extra-cranial cerebrovascular system. Excludes Spinal Surgery Service 108. For major trauma centres use Trauma Surgery Service 115."
+  },
+  {
+    "code": "160",
+    "title": "Plastic Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES to correct or restore form and function. In addition to cosmetic or aesthetic surgery, plastic surgery includes many types of reconstructive surgery, and the treatment of burns. For care given within specialist burn services, use Burns Care Service 161. Excludes breast surgery for gender dysphoria, use Breast Surgery Service 103."
+  },
+  {
+    "code": "161",
+    "title": "Burns Care",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES for the surgical and non-surgical treatment of burns within recognised specialist burns units and associated outreach SERVICES only. Whilst this does not signify the CRITICAL CARE LEVEL, many PATIENTS will also come within the scope of the Critical Care Minimum Data Set."
+  },
+  {
+    "code": "172",
+    "title": "Cardiac Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES delivering surgical treatment of diseases affecting the heart. Procedures are often lengthy and complex, requiring support from advanced forms of technology during surgery and CRITICAL CARE LEVEL 2 and 3 for the PATIENT after surgery."
+  },
+  {
+    "code": "173",
+    "title": "Thoracic Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES providing surgical treatment of diseases affecting organs inside the thorax (the chest). Generally, treatment of conditions of the lungs, chest wall, and diaphragm. Predominantly this is surgical treatment of malignant disease or its effects."
+  },
+  {
+    "code": "174",
+    "title": "Cardiothoracic Transplantation",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES for pre- and post-operative care for heart and lung transplants. To be used by recognised specialist units and associated outreach services only."
+  },
+  {
+    "code": "142",
+    "title": "Paediatric Dentistry",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for dentistry with appropriate facilities and support staff."
+  },
+  {
+    "code": "171",
+    "title": "Paediatric Surgery",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for general surgery."
+  },
+  {
+    "code": "211",
+    "title": "Paediatric Urology",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for surgical treatment of disorders of the urinary system and male reproductive system."
+  },
+  {
+    "code": "212",
+    "title": "Paediatric Transplantation Surgery",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for pre- and post-operative care for major organ transplants except heart and lung. Excludes Paediatric Cardiac Surgery Service 221, Paediatric Thoracic Surgery Service 222, corneal grafts carried out by Paediatric Ophthalmology Service 216 and Blood and Bone Marrow Transplantation Service 308."
+  },
+  {
+    "code": "213",
+    "title": "Paediatric Gastrointestinal Surgery",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for surgical treatment of disorders of the gastrointestinal tract."
+  },
+  {
+    "code": "214",
+    "title": "Paediatric Trauma and Orthopaedics",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES to treat injuries, congenital and acquired disorders of the bones, joints, and their associated soft tissues, including ligaments, nerves and muscles. Excludes Trauma Surgery Service 115 and Spinal Surgery Service 108"
+  },
+  {
+    "code": "215",
+    "title": "Paediatric Ear Nose and Throat",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's surgical SERVICES for the assessment, diagnosis, management and treatment of ear, nose and/or throat issues. Excludes Audiology Service 840."
+  },
+  {
+    "code": "216",
+    "title": "Paediatric Ophthalmology",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the surgical treatment of disorders and diseases of the eye."
+  },
+  {
+    "code": "217",
+    "title": "Paediatric Oral and Maxillofacial Surgery",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children’s SERVICES providing diagnosis and surgical treatment of diseases, injuries and defects involving hard and soft tissues of the mouth, jaws, and neck.\nExcludes Paediatric Dentistry Services 142."
+  },
+  {
+    "code": "218",
+    "title": "Paediatric Neurosurgery",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the surgical treatment of disorders which affect any portion of the nervous system including the brain, spinal cord, peripheral nerves, and extra-cranial cerebrovascular system."
+  },
+  {
+    "code": "219",
+    "title": "Paediatric Plastic Surgery",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for correction or to restore form and function. In addition to cosmetic or aesthetic surgery, plastic surgery includes many types of reconstructive surgery, and the treatment of burns. For care given within specialist paediatric burn services, use Paediatric Burns Care Service 220."
+  },
+  {
+    "code": "220",
+    "title": "Paediatric Burns Care",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the surgical and non-surgical treatment of burns within recognised specialist burns units and associated outreach SERVICES only. Whilst this does not signify the CRITICAL CARE LEVEL, many PATIENTS will also come within the scope of the Critical Care Minimum Data Set."
+  },
+  {
+    "code": "221",
+    "title": "Paediatric Cardiac Surgery",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the surgical treatment of the heart or great vessels."
+  },
+  {
+    "code": "222",
+    "title": "Paediatric Thoracic Surgery",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the surgical treatment of diseases affecting organs inside the thorax (the chest). Generally, treatment of conditions of the lungs, chest wall, and diaphragm."
+  },
+  {
+    "code": "223",
+    "title": "Paediatric Epilepsy",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES by CONSULTANT paediatrician with expertise in epilepsy supported by specialist staff."
+  },
+  {
+    "code": "230",
+    "title": "Paediatric Clinical Pharmacology",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES providing advice and support locally and nationally regarding the introduction of new medicines, adverse drug reactions, poisoning and toxicity, and prescribing policies."
+  },
+  {
+    "code": "240",
+    "title": "Paediatric Palliative Medicine",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES improving the quality of life of PATIENTS and their families facing the problems associated with life-limiting illness. Prevention and relief of suffering by means of early identification, assessment and treatment of pain and other problems, physical, psychosocial and spiritual."
+  },
+  {
+    "code": "241",
+    "title": "Paediatric Pain Management",
+    "group_id": "G07",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for complex pain disorders requiring diagnosis and treatment by a specialist Multidisciplinary Team."
+  },
+  {
+    "code": "242",
+    "title": "Paediatric Intensive Care",
+    "group_id": "G07",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES only to be used by designated Paediatric Intensive Care Units."
+  },
+  {
+    "code": "250",
+    "title": "Paediatric Hepatology",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the treatment of disease of the liver."
+  },
+  {
+    "code": "251",
+    "title": "Paediatric Gastroenterology",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the treatment of disorders of the digestive system."
+  },
+  {
+    "code": "252",
+    "title": "Paediatric Endocrinology",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the treatment of disorders of the endocrine system. Excludes Paediatric Diabetes Service 263."
+  },
+  {
+    "code": "253",
+    "title": "Paediatric Clinical Haematology",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES contributing to the diagnosis and management of diseases of the blood and bone marrow. May be consultative in other specialties including intensive care. Excludes Anticoagulant Service 324."
+  },
+  {
+    "code": "254",
+    "title": "Paediatric Audio Vestibular Medicine",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the investigation, diagnosis and management of patients with disorders of balance, hearing, tinnitus and auditory communication. Excludes Audiology Service 840."
+  },
+  {
+    "code": "255",
+    "title": "Paediatric Clinical Immunology and Allergy Service",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the treatment of disorders of the immune system and allergic disease."
+  },
+  {
+    "code": "256",
+    "title": "Paediatric Infectious Diseases",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the diagnosis and treatment of contagious or communicable diseases."
+  },
+  {
+    "code": "257",
+    "title": "Paediatric Dermatology",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the treatment of diseases of the skin."
+  },
+  {
+    "code": "258",
+    "title": "Paediatric Respiratory Medicine",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the diagnosis and treatment of respiratory conditions."
+  },
+  {
+    "code": "259",
+    "title": "Paediatric Nephrology",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the diagnosis and treatment of kidney conditions and abnormalities."
+  },
+  {
+    "code": "260",
+    "title": "Paediatric Medical Oncology",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the diagnosis and treatment, typically with Chemotherapy, of PATIENTS with cancer."
+  },
+  {
+    "code": "261",
+    "title": "Paediatric Inherited Metabolic Medicine",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the diagnosis and management of inherited metabolic conditions utilising biochemistry and metabolic characteristics requiring the expertise of both the physician and chemical pathologist."
+  },
+  {
+    "code": "262",
+    "title": "Paediatric Rheumatology",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES incorporating the investigation, multidisciplinary holistic management and rehabilitation of PATIENTS with a wide spectrum of disorders of the musculoskeletal system encompassing the locomotor apparatus, bone and connective tissues and blood vessels."
+  },
+  {
+    "code": "263",
+    "title": "Paediatric Diabetic Medicine",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the diagnosis, treatment and support of PATIENTS with diabetes."
+  },
+  {
+    "code": "264",
+    "title": "Paediatric Cystic Fibrosis",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated multidisciplinary children's SERVICES concerned with the diagnosis, assessment and management of PATIENTS with cystic fibrosis. This SERVICE should be used by recognised specialist centres only."
+  },
+  {
+    "code": "270",
+    "title": "Paediatric Emergency Medicine",
+    "group_id": "G07",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES to care for PATIENTS with urgent problems delivered as part of an Emergency Care Attendance. Excludes Trauma Surgery Service 115."
+  },
+  {
+    "code": "280",
+    "title": "Paediatric Interventional Radiology",
+    "group_id": "G01",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the diagnosis and treatment of diseases utilising minimally invasive image-guided procedures. Not to be used for Diagnostic Imaging Service 812."
+  },
+  {
+    "code": "290",
+    "title": "Community Paediatrics",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "SERVICES providing assessment and care to vulnerable children, including those with developmental disorders and disabilities, complex behavioural presentations, and those at risk of abuse or are being abused. Excludes Paediatric Neurodisability Service 291."
+  },
+  {
+    "code": "291",
+    "title": "Paediatric Neurodisability",
+    "group_id": "G06",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the diagnosis and treatment of Cerebral Palsy and non-progressive handicapping neurological conditions, with or without Learning Disability/Intellectual Disability."
+  },
+  {
+    "code": "321",
+    "title": "Paediatric Cardiology",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for diseases and abnormalities of the heart. Excludes Congenital Heart Disease Service 331."
+  },
+  {
+    "code": "421",
+    "title": "Paediatric Neurology",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for diagnosis, management and medical treatment of conditions and diseases of the central nervous system, with appropriate facilities and support staff. Excludes Paediatric Epilepsy Service 223."
+  },
+  {
+    "code": "180",
+    "title": "Emergency Medicine",
+    "group_id": "G07",
+    "paediatric": false,
+    "service_comments": "SERVICES to care for PATIENTS with urgent problems delivered as part of an Emergency Care Attendance. Excludes Trauma Surgery Service 115."
+  },
+  {
+    "code": "190",
+    "title": "Anaesthetics",
+    "group_id": "G07",
+    "paediatric": false,
+    "service_comments": "SERVICES for PATIENTS being assessed for anaesthesia, as well as the provision of sedation and anaesthesia for patients undergoing interventional radiology and radiotherapy.\nThis can be used in out-patients only. Pain Management Service should be recorded as 191. Intensive Care Medicine Service should be recorded as 192."
+  },
+  {
+    "code": "191",
+    "title": "Pain Management",
+    "group_id": "G07",
+    "paediatric": false,
+    "service_comments": "ERVICES for complex pain disorders requiring diagnosis and treatment by a specialist Multidisciplinary Team"
+  },
+  {
+    "code": "192",
+    "title": "Intensive Care Medicine",
+    "group_id": "G07",
+    "paediatric": false,
+    "service_comments": "SERVICES using a body of specialist knowledge and practice concerned with the treatment of PATIENTS, with, at risk of, or recovering from potentially life-threatening failure of one or more of the body’s organ systems. It includes the provision of organ system support, the investigation, diagnosis, and treatment of acute illness, systems management and PATIENT safety, ethics, end-of-life care, and the support of families. Typically, this will refer to CRITICAL CARE LEVEL 2 and 3 beds within the scope of the Critical Care Minimum Data Set."
+  },
+  {
+    "code": "200",
+    "title": "Aviation and Space Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "Aviation and Space Medicine SERVICES study all factors affecting the PERSON in flight. This may include pre-flight preparation and checks as well as inflight care to minimise the potentially harmful effects of their abnormal environment."
+  },
+  {
+    "code": "300",
+    "title": "General Internal Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES include adults admitted as emergencies with acute medical problems, including multiple disorders. PATIENTS with problems that are not clearly within the remit of a particular medical specialty are referred for the opinion of a general physician."
+  },
+  {
+    "code": "301",
+    "title": "Gastroenterology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "Screening, diagnostic and therapeutic endoscopy SERVICES including upper and lower gastrointestinal (GI) endoscopy and hepatobiliary endoscopy. Excludes Hepatology Service 306."
+  },
+  {
+    "code": "302",
+    "title": "Endocrinology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "The treatment of disorders of the endocrine system, excluding specific Diabetes Services 307."
+  },
+  {
+    "code": "303",
+    "title": "Clinical Haematology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES contributing to the diagnosis and management of diseases of the blood and bone marrow. May be consultative in other specialties including intensive care. Excludes Anticoagulant Service 324."
+  },
+  {
+    "code": "304",
+    "title": "Clinical Physiology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "Physiological measurement. Excludes Clinical Neurophysiology Service 401, Audiology Service 840, Respiratory Physiology Service 341, Cardiac Physiology Service 675, Gastrointestinal Physiology Service 677, Urological Physiology Service 670, Vascular Physiology Service 673 and Ophthalmic and Vision Science 461."
+  },
+  {
+    "code": "305",
+    "title": "Clinical Pharmacology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES undertaking and interpreting clinical investigations including clinical trials; optimising the therapeutic use of drugs; detection and analysis of adverse drug effects; contribution to medicines evaluation and management of poisoning."
+  },
+  {
+    "code": "306",
+    "title": "Hepatology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "Medical SERVICES for the diagnosis and treatment of liver disease. Also known as liver medicine. For hepatobiliary endoscopy, use Gastroenterology Service 301"
+  },
+  {
+    "code": "307",
+    "title": "Diabetic Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "Formerly known as Diabetes Medicine.\nSERVICES to diagnose, treat and support PATIENTS with diabetes."
+  },
+  {
+    "code": "308",
+    "title": "Blood and Marrow Transplantation",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES recognised as specialist units and associated outreach services only. Includes pre- and post-operative specialised services for autologous, allogeneic or syngeneic Blood and Marrow Transplantation."
+  },
+  {
+    "code": "309",
+    "title": "Haemophilia Service",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "Specialist SERVICES for the diagnosis, treatment and management of haemophilia."
+  },
+  {
+    "code": "310",
+    "title": "Audio Vestibular Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES concerned with the diagnosis and management of hearing and balance disorders, for example tinnitus, dysacusis and communication disorders. Rehabilitative/habilitative care is delivered by Multidisciplinary Teams and is aimed at improving the well-being and quality of life of the PATIENT concerned.\nExcludes Audiology Service 840."
+  },
+  {
+    "code": "311",
+    "title": "Clinical Genetics",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the diagnosis and management of genetic disorders affecting individuals and their families."
+  },
+  {
+    "code": "314",
+    "title": "Rehabilitation Medicine",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES for the prevention, diagnosis, treatment and rehabilitation management of disabling conditions. Rehabilitation medicine is broadly divided into neurological rehabilitation, spinal cord injury, limb loss and prosthetics and/or musculoskeletal rehabilitation.\nExcludes Mental Health Recovery and Rehabilitation Service 725, Cardiac Rehabilitation Service 327, Pulmonary Rehabilitation Service 342, Orthotics Service 658 or Prosthetics Service 657."
+  },
+  {
+    "code": "315",
+    "title": "Palliative Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES improving the quality of life of PATIENTS and their families facing the problems associated with life-limiting illness and end of life care. Prevention and relief of suffering by means of early identification, assessment and treatment of pain and other physical, psychosocial and spiritual problems."
+  },
+  {
+    "code": "316",
+    "title": "Clinical Immunology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the diagnosis and management of PATIENTS with diseases resulting from disordered immunological mechanisms, and conditions in which immunological manipulations form an important part of therapy.\nAllergy SERVICES should be recorded against Allergy Service 317."
+  },
+  {
+    "code": "317",
+    "title": "Allergy Service",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the diagnosis and management of allergic disease (abnormal immune responses to external substances) and the exclusion of allergic causes in other conditions."
+  },
+  {
+    "code": "318",
+    "title": "Intermediate Care",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES encompassing a range of multidisciplinary approaches, designed to safeguard independence by maximising rehabilitation and recovery after illness or injury."
+  },
+  {
+    "code": "319",
+    "title": "Respite Care",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES providing temporary care of a dependant PERSON, providing relief for their usual caregivers"
+  },
+  {
+    "code": "320",
+    "title": "Cardiology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for PATIENTS with heart disease covering a wide range of clinical activities. Management can involve interventional treatment, cardiac imaging, preventative and therapeutic options. This includes both diagnostic and interventional procedures in the cardiac catheterisation laboratory."
+  },
+  {
+    "code": "322",
+    "title": "Clinical Microbiology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "SERVICES for the diagnosis, management and treatment of PATIENTS with diseases caused by bacteria, viruses, fungi and parasites."
+  },
+  {
+    "code": "323",
+    "title": "Spinal Injuries",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for non-surgical management of issues of the back and spine. To be used by recognised specialist units and associated outreach SERVICES only.\nExcludes Spinal Surgery Service 108"
+  },
+  {
+    "code": "324",
+    "title": "Anticoagulant Service",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES providing the monitoring and control of anticoagulant therapy, including the initiation and/or supervision of oral anticoagulant therapy and the determination of anticoagulant dosage.\nThis can be used in out-patients only"
+  },
+  {
+    "code": "325",
+    "title": "Sport and Exercise Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "Specific SERVICES providing diagnosis and management of medical problems caused by physical activity, the prevention of related injury and disease and the role of exercise in disease treatment. Excludes Trauma and Orthopaedic Service 110, Orthopaedic Surgery Service 111, and Trauma Surgery Service 115."
+  },
+  {
+    "code": "326",
+    "title": "Acute Internal Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES concerned with the assessment, diagnosis and management of adults presenting to secondary care with acute medical illness."
+  },
+  {
+    "code": "327",
+    "title": "Cardiac Rehabilitation",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES for PATIENTS recovering from heart-related conditions such as heart attacks or procedures such as coronary artery bypass surgery to ensure that they achieve their full potential in terms of physical and psychological health"
+  },
+  {
+    "code": "328",
+    "title": "Stroke Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for diagnosis, investigation, treatment and care of stroke PATIENTS. Excludes out-patients for Transient Ischaemic Attack Service 329."
+  },
+  {
+    "code": "329",
+    "title": "Transient Ischaemic Attack",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "A multidisciplinary out-patient SERVICE for rapid diagnosis and treatment of PATIENTS presenting with suspected Transient Ischaemic Attack and mini-strokes to minimise the chance of a full stroke occurring and maximise the chances of independent living after a stroke."
+  },
+  {
+    "code": "330",
+    "title": "Dermatology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the treatment of diseases of the skin."
+  },
+  {
+    "code": "331",
+    "title": "Congenital Heart Disease",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "The management and treatment of congenital heart disease, including the ongoing care of children into adulthood."
+  },
+  {
+    "code": "333",
+    "title": "Rare Disease",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for rare diseases, many of which are present at birth and are either caused by a genetic problem or deficiencies or exposures to substances around the time of conception or during pregnancy. This SERVICE should be used by designated specialist centres only."
+  },
+  {
+    "code": "335",
+    "title": "Inherited Metabolic Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the diagnosis and management of inherited metabolic conditions utilising biochemistry and metabolic characteristics requiring the expertise of both the physician and chemical pathologist."
+  },
+  {
+    "code": "340",
+    "title": "Respiratory Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the investigation, diagnosis, management and treatment of PATIENTS with respiratory complaints. Excludes acute respiratory failure and adult respiratory distress syndrome (ARDS) - Intensive Care Medicine Service 192 and Respiratory Physiology Service 341."
+  },
+  {
+    "code": "341",
+    "title": "Respiratory Physiology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "Respiratory Physiology Service\tSERVICES for the physiological measurement of the function of the respiratory system. Excludes Sleep Medicine Service 347."
+  },
+  {
+    "code": "342",
+    "title": "Pulmonary Rehabilitation",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "A multidisciplinary SERVICE for PATIENTS with chronic respiratory impairment."
+  },
+  {
+    "code": "343",
+    "title": "Adult Cystic Fibrosis",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "Multidisciplinary SERVICE concerned with the diagnosis, assessment and management of PATIENTS with cystic fibrosis. This SERVICE should be used by designated specialist centres only."
+  },
+  {
+    "code": "347",
+    "title": "Sleep Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES providing diagnosis and management of sleep disorders including parasomnias, excessive daytime sleepiness and sleep apnoea."
+  },
+  {
+    "code": "348",
+    "title": "Post-COVID-19 Syndrome",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "Multidisciplinary SERVICES for PATIENTS experiencing long-term health effects following COVID-19 infection, whether or not this was diagnosed at the time of acute illness or the patient was initially asymptomatic. Post-COVID-19 syndrome has also been known as 'long COVID'."
+  },
+  {
+    "code": "350",
+    "title": "Infectious Diseases",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the diagnosis, management and treatment of infectious diseases. Excludes Tropical Medicine Service 352."
+  },
+  {
+    "code": "352",
+    "title": "Tropical Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the diagnosis, management and treatment of diseases that are found most often in tropical or sub-tropical regions. This SERVICE should be used by designated specialist centres only. Excludes Infectious Diseases Service 350."
+  },
+  {
+    "code": "360",
+    "title": "Genitourinary Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the investigation and management of sexually transmitted infections and HIV."
+  },
+  {
+    "code": "361",
+    "title": "Renal Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for PATIENTS with acute renal failure and chronic kidney disease requiring long term care with the help of a Multidisciplinary Team. Most general medical problems in PATIENTS with kidney disease are managed by the Renal Medicine Service. Excludes acute renal replacement therapy in the critical care setting, Intensive Care Medicine Service 192."
+  },
+  {
+    "code": "370",
+    "title": "Medical Oncology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the specialised assessment and management of PATIENTS with cancer using chemotherapy. Includes treatment option discussions with PATIENTS, supervision of therapy and management of any complications of disease and/or treatment that may arise."
+  },
+  {
+    "code": "371",
+    "title": "Nuclear Medicine",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "SERVICES responsible for administration of unsealed radioactive substances to PATIENTS for the purposes of diagnosis, therapy or research."
+  },
+  {
+    "code": "400",
+    "title": "Neurology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for the diagnosis, management and medical treatment of neurological conditions. Excludes Stroke Medicine Service 328, out-patients for Transient Ischaemic Attack Service 329."
+  },
+  {
+    "code": "401",
+    "title": "Clinical Neurophysiology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "Primarily diagnostic SERVICE concerned with recording electrical activity from the nervous system to aid diagnosis, classification and management of neurological disease. Includes Electroencephalogram (EEG) and Electromyography (EMG)."
+  },
+  {
+    "code": "410",
+    "title": "Rheumatology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES incorporating the investigation, holistic management and rehabilitation of PATIENTS with a wide spectrum of disorders of the musculoskeletal system encompassing the locomotor apparatus, bone and connective tissues and blood vessels."
+  },
+  {
+    "code": "420",
+    "title": "Paediatrics",
+    "group_id": "G02",
+    "paediatric": true,
+    "service_comments": "Dedicated children's SERVICES for the treatment of patients typically aged 0 to 18 for medical conditions, however the environments and other members of the multidisciplinary service are likely to care for surgical PATIENTS too."
+  },
+  {
+    "code": "422",
+    "title": "Neonatal Critical Care",
+    "group_id": "G07",
+    "paediatric": true,
+    "service_comments": "SERVICES providing care for all babies that require on-going, enhanced medical care following birth. Neonatal critical care SERVICES are provided in a variety of settings dependent upon the interventions required for the baby and with dedicated transport services to support babies being transferred to and from neonatal care units. Use when NEONATAL LEVEL OF CARE = 1, 2 or 3. Includes Special Care Baby Units (SCBU), Local Neonatal Units (LNU) and Neonatal Intensive Care Units (NICU). Any readmission would be to Paediatric Service 420, or Paediatric Intensive Care Service 242."
+  },
+  {
+    "code": "424",
+    "title": "Well Babies",
+    "group_id": "G04",
+    "paediatric": true,
+    "service_comments": "SERVICES for healthy infants born and referenced by the Maternity record who do not require any intervention other than health screening and prophylactic healthcare. General care given by the mother/substitute with healthcare education if needed. Use when NEONATAL LEVEL OF CARE = 0 - Normal Care. Excludes Neonatal Critical Care Service 422"
+  },
+  {
+    "code": "430",
+    "title": "Elderly Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES to treat diseases and disabilities in older adults, particularly those with multiple morbidities. There is no set age at which PATIENTS may be under the care of the Elderly Medicine Service, this decision should be determined by the individual PATIENT's needs."
+  },
+  {
+    "code": "431",
+    "title": "Orthogeriatric Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "Multidisciplinary SERVICES addressing clinical and social needs in the management of PATIENTS with fragility fractures, including hip fractures. The care provided aims to be holistic and to include secondary prevention of fractures as well as acute care."
+  },
+  {
+    "code": "450",
+    "title": "Dental Medicine",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES for dental treatment carried out in a hospital setting. Includes Oral Medicine."
+  },
+  {
+    "code": "451",
+    "title": "Special Care Dentistry",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "SERVICES concerned with the improvement of the oral health of PATIENTS and groups in society who have a physical, sensory, intellectual, mental, medical, emotional or social impairment or DISABILITY or, more often, a combination of these factors. The specialty focuses on adolescents and adults only and includes the important period of transition as the adolescent moves into adulthood."
+  },
+  {
+    "code": "460",
+    "title": "Medical Ophthalmology",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "Medically-led SERVICES including assessment, investigation, diagnosis and management of inflammatory, vascular and neurological disorders affecting vision. May include public health screening, for example diabetic retinopathy screening."
+  },
+  {
+    "code": "461",
+    "title": "Ophthalmic and Vision Science",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "SERVICES providing physiological measurement of the function of the eye and vision. Includes diagnostic electrophysiology of vision, imaging and biometry."
+  },
+  {
+    "code": "501",
+    "title": "Obstetrics",
+    "group_id": "G04",
+    "paediatric": false,
+    "service_comments": "SERVICES managing high risk pregnancy and childbirth including miscarriages and stillbirths but specifically excluding planned terminations. Excludes Midwifery Service 560."
+  },
+  {
+    "code": "502",
+    "title": "Gynaecology",
+    "group_id": "G04",
+    "paediatric": false,
+    "service_comments": "SERVICES for the diagnosis, management and treatment of disorders of the female reproductive system. Includes planned terminations of pregnancy."
+  },
+  {
+    "code": "503",
+    "title": "Gynaecological Oncology",
+    "group_id": "G04",
+    "paediatric": false,
+    "service_comments": "SERVICES to treat cancers of the female reproductive system, principally involving surgical members of the Multidisciplinary Team."
+  },
+  {
+    "code": "504",
+    "title": "Community Sexual and Reproductive Health",
+    "group_id": "G04",
+    "paediatric": false,
+    "service_comments": "SERVICES supporting people to have a positive and respectful approach to sexuality and sexual relationships and to have pleasurable and safe sexual experiences, free of infection, coercion, discrimination and violence. The SERVICE also provides access to contraception and signposts Maternity Services to support pregnancy and childbirth. Excludes Genitourinary Medicine Service 360 and Midwifery Service 560."
+  },
+  {
+    "code": "505",
+    "title": "Fetal Medicine",
+    "group_id": "G04",
+    "paediatric": false,
+    "service_comments": "SERVICES providing specialist care at a designated centre for the fetus or fetuses and mother. This includes assessment of fetal growth and wellbeing; the diagnosis and management of identified fetal disorders (including fetal abnormalities); prenatal fetal intervention and surgery; and counselling and support for parents. Excludes routine maternity screening activities - Midwifery Service 560."
+  },
+  {
+    "code": "834",
+    "title": "Medical Virology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "Clinical SERVICES for the diagnosis, management and prevention of blood-borne and/or airborne viral infections."
+  },
+  {
+    "code": "656",
+    "title": "Clinical Psychology",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Mental Health Services for the assessment, management and treatment of problems including addiction, anxiety, depression, behavioural difficulties and relationship issues. Methods of assessment include psychometric tests, interviews and direct observation of behaviour. Assessment may lead to advice, counselling or therapy."
+  },
+  {
+    "code": "700",
+    "title": "Learning Disability",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Also known as Intellectual Disability Service. Mental Health Services provided to PATIENTS with a Learning Disability."
+  },
+  {
+    "code": "710",
+    "title": "Adult Mental Health",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Mental Health Services provided to adult PATIENTS for the assessment, diagnosis and treatment of mental illness and maintenance of mental health."
+  },
+  {
+    "code": "711",
+    "title": "Child and Adolescent Psychiatry",
+    "group_id": "G03",
+    "paediatric": true,
+    "service_comments": "Mental Health Services for children and young people with somatisation and complex presentations, behavioural challenges, eating disorders, mood disorders, anxiety, and other mental health presentations. Excludes Paediatric Neurodisability Service 291 and specialist Eating Disorders Service 720."
+  },
+  {
+    "code": "712",
+    "title": "Forensic Psychiatry",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Mental Health Services for the assessment, management and treatment of PATIENTS who are being held in high, medium and low secure units or prisons. This includes prevention of further harm in the community or to the individual themselves."
+  },
+  {
+    "code": "713",
+    "title": "Medical Psychotherapy",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Medical Psychotherapy Service\tFormerly known as Psychotherapy. Multidisciplinary Mental Health Services to assess, manage and treat children and adults with mental health problems using talking therapies and other psychotherapeutic techniques."
+  },
+  {
+    "code": "715",
+    "title": "Old Age Psychiatry",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Mental Health Services providing the specialised assessment, treatment and continuing care for older adults suffering a range of mental illnesses, including dementia, depression or schizophrenia. Excludes specific Dementia Assessment Service 727."
+  },
+  {
+    "code": "720",
+    "title": "Eating Disorders",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "A specialist SERVICE for the diagnosis and treatment of eating disorders including anorexia, bulimia and compulsive overeating. This is usually a multidisciplinary service which needs to consider both physical and mental health aspects of the PATIENT's care."
+  },
+  {
+    "code": "721",
+    "title": "Addiction Services",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Mental Health Services for the treatment of addictive behaviour, including substance misuse, drugs, alcohol, tobacco and gambling. Excludes PATIENTS with both severe mental illness and problematic substance misuse, Mental Health Dual Diagnosis Service 726."
+  },
+  {
+    "code": "722",
+    "title": "Liaison Psychiatry",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Mental Health Services for the provision of psychiatric treatment to PATIENTS attending acute hospitals including Out-Patient Clinics, Emergency Care Departments and admission to WARDS. Deals with the interface between physical and psychological health."
+  },
+  {
+    "code": "723",
+    "title": "Psychiatric Intensive Care",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Mental Health Services provided to vulnerable individuals with severe disturbances who are admitted to Psychiatric Intensive Care Units from mental health acute wards and forensic settings."
+  },
+  {
+    "code": "724",
+    "title": "Perinatal Mental Health",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Formerly known as Perinatal Psychiatry. Specialist Mental Health Services for the assessment, management and treatment of pre-existing or new mental health issues during pregnancy or after delivery."
+  },
+  {
+    "code": "725",
+    "title": "Mental Health Recovery and Rehabilitation",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Mental Health Services provided to support recovery from mental illness that maximises the PATIENTS' quality of life and social inclusion by encouraging their skills, promoting independence and autonomy."
+  },
+  {
+    "code": "726",
+    "title": "Mental Health Dual Diagnosis",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Mental Health Services to provide support to PATIENTS with both severe mental illness and substance misuse problems."
+  },
+  {
+    "code": "727",
+    "title": "Dementia Assessment",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Designated Mental Health Services for the assessment of PATIENTS who have or are suspected to have dementia. Dementia complicates care giving and can occur at any stage of the illness and at any age. In addition to memory impairment, dementia may include behavioural and psychological problems. For non-specific Old Age Psychiatry Service 715."
+  },
+  {
+    "code": "730",
+    "title": "Neuropsychiatry",
+    "group_id": "G03",
+    "paediatric": false,
+    "service_comments": "Mental Health Services for brain disorders and integration of psychiatry within clinical neurosciences."
+  },
+  {
+    "code": "560",
+    "title": "Midwifery Service",
+    "group_id": "G04",
+    "paediatric": false,
+    "service_comments": "SERVICES for managing antenatal and perinatal care during pregnancy, and postnatal care following delivery, provided under the direct care of a MIDWIFE. Excludes Obstetrics Service 501."
+  },
+  {
+    "code": "650",
+    "title": "Physiotherapy",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES helping PATIENTS affected by injury, illness or DISABILITY through movement and exercise, manual therapy, education and advice to manage pain and prevent disease. To encourage development and facilitate recovery, enabling maintenance of work and independence for as long as possible."
+  },
+  {
+    "code": "651",
+    "title": "Occupational Therapy",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES using specific activities to limit the effects of DISABILITY and promote independence in all aspects of daily life"
+  },
+  {
+    "code": "652",
+    "title": "Speech and Language Therapy",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES providing assessment, management and treatment of speech, language, communication and swallowing issues in PATIENTS of all ages."
+  },
+  {
+    "code": "653",
+    "title": "Podiatry",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES for the diagnosis and treatment of disorders, diseases and deformities of the feet. Excludes Podiatric Surgery Service 663."
+  },
+  {
+    "code": "654",
+    "title": "Dietetics",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES applying the science of nutrition to improve health and treat diseases/conditions by educating and giving practical, personalised advice to PATIENTS, Patient Proxies and other members of the Multidisciplinary Team. They advise on and help to maintain nutritional status during dietary interventions such as exclusion diets and to recommend nutritional supplements."
+  },
+  {
+    "code": "655",
+    "title": "Orthoptics",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES providing the diagnosis and treatment of visual problems involving eye movement and alignment."
+  },
+  {
+    "code": "657",
+    "title": "Prosthetics",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES providing gait analysis and engineering solutions to patients with limb loss. They design and provide prostheses that replicate the structural or functional characteristics of the PATIENTS absent limb. They often work autonomously or part of Multidisciplinary Teams working closely with Physiotherapists and Occupational Therapists as part of multidisciplinary amputee rehabilitation teams."
+  },
+  {
+    "code": "658",
+    "title": "Orthotics",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES providing gait analysis and engineering solutions to PATIENTS with needs of the neuro, muscular and skeletal systems. They design and provide orthoses that modify the structural or functional characteristics of the PATIENTS neuro-muscular and skeletal systems enabling patients to mobilise, eliminate gait deviations, reduce falls, reduce pain, prevent and facilitate healing of ulcers. They often work autonomously or part of Multidisciplinary Teams such as within the diabetic foot team or neuro-rehabilitation team."
+  },
+  {
+    "code": "659",
+    "title": "Drama Therapy",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES providing dramatherapy which is a form of psychological therapy focussing on the use of performance arts within the therapeutic relationship."
+  },
+  {
+    "code": "660",
+    "title": "Art Therapy",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES delivering a form of psychotherapy that uses art media as its primary mode of expression and communication. Within this context, art is not used as diagnostic tool but as a medium to address emotional issues which may be confusing and distressing."
+  },
+  {
+    "code": "661",
+    "title": "Music Therapy",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES delivering a form of psychotherapy that uses music to support psychological, emotional, cognitive, physical, communicative and/or social needs."
+  },
+  {
+    "code": "662",
+    "title": "Optometry",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "SERVICES providing the diagnosis and non-surgical treatment of disorders of the eye and vision care"
+  },
+  {
+    "code": "663",
+    "title": "Podiatric Surgery",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES involved in the complex management of the foot and ankle involving surgery under both local and general anaesthetic. Excludes Podiatry Service 653."
+  },
+  {
+    "code": "670",
+    "title": "Urological Physiology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "Diagnostic SERVICES for the study of erectile, upper and lower urinary tract function, including urodynamics."
+  },
+  {
+    "code": "673",
+    "title": "Vascular Physiology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "Diagnostic SERVICES for the study of arterial and venous circulation primarily using Doppler ultrasound but including tests such as pressure measurement and plethysmography. Excludes Cardiac Physiology Service 675."
+  },
+  {
+    "code": "675",
+    "title": "Cardiac Physiology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "SERVICES providing physiological measurements of the heart structure/function and response to therapeutic/surgical intervention through the means of a wide spectrum of non-invasive and invasive cardiac diagnostic testing. Examples include echocardiography, cardiac device management."
+  },
+  {
+    "code": "677",
+    "title": "Gastrointestinal Physiology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "SERVICES providing physiological measurement of the gastrointestinal tract. This includes standard catheter based oesophageal pH studies, oesophageal pH impedance, oesophageal manometry, ano-rectal manometry, wireless capsule studies. Excludes Gastroenterology Service 301."
+  },
+  {
+    "code": "800",
+    "title": "Clinical Oncology (Previously Radiotherapy)",
+    "group_id": "G02",
+    "paediatric": false,
+    "service_comments": "he diagnosis and treatment, typically with Radiotherapy, of PATIENTS with cancer."
+  },
+  {
+    "code": "811",
+    "title": "Interventional Radiology",
+    "group_id": "G01",
+    "paediatric": false,
+    "service_comments": "SERVICES delivering a range of techniques using radiological image guidance including X-ray fluoroscopy, ultrasound, Computerised Tomography Scan, or Magnetic Resonance Imaging Scan (MRI) to precisely target therapy. Excludes Interventional Cardiology - Cardiology Service 320, and Diagnostic Imaging Service 812."
+  },
+  {
+    "code": "812",
+    "title": "Diagnostic Imaging",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "SERVICES providing medical imaging, especially X-ray based examinations, Ultrasound scan, MRI Scan, PET Scan or CT Scan. Diagnostic imaging is used to confirm, assess and document diseases, as well as to assess responses to treatment."
+  },
+  {
+    "code": "821",
+    "title": "Blood Transfusion",
+    "group_id": "G07",
+    "paediatric": false,
+    "service_comments": "SERVICES for the safe provision and use of blood and blood components, including compatibility testing and specialist transfusion advice."
+  },
+  {
+    "code": "822",
+    "title": "Chemical Pathology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "SERVICES interpreting biochemical investigation results to assess, diagnose and treat diseases. To be used for the clinical management of PATIENTS by chemical pathology only."
+  },
+  {
+    "code": "824",
+    "title": "Histopathology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "SERVICES to diagnose disease through the examination and interpretation of tissue and cellular specimens."
+  },
+  {
+    "code": "840",
+    "title": "Audiology",
+    "group_id": "G05",
+    "paediatric": false,
+    "service_comments": "SERVICES providing physiological measurement and diagnosis of hearing disorders, and the rehabilitation of PATIENTS with hearing loss. Include hearing services activity, such as hearing tests and the fitting of hearing aids."
+  },
+  {
+    "code": "920",
+    "title": "Diabetic Education Service",
+    "group_id": "G06",
+    "paediatric": false,
+    "service_comments": "SERVICES providing dedicated small group education courses regarding self-management for diabetic PATIENTS"
+  },
+  {
+    "code": "950",
+    "title": "Nursing",
+    "group_id": "G07",
+    "paediatric": false,
+    "service_comments": "SERVICES providing nursing assessment, care, monitoring, treatment support and coordination throughout the PATIENT's hospital pathway."
+  }
+]

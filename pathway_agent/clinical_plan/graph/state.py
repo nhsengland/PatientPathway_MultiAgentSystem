@@ -44,7 +44,6 @@ class ClinicalGraphInput(TypedDict, total=False):
     """Values accepted when starting a new clinical planning run."""
 
     patient_input: JsonDict
-    protocol_context: list[JsonDict]
     planning_anchor: datetime | str | None
 
 

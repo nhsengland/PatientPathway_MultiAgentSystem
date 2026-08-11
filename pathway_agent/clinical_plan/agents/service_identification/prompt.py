@@ -1,51 +1,218 @@
-"""System and correction prompts for ServiceIdentificationAgent."""
+"""Prompts for one-pass, two-stage route-level service identification."""
 
-SYSTEM_PROMPT = """You are ServiceIdentificationAgent. Map the supplied clinical_pathway_frame care needs
-to exact service candidates. The pathway architect has already decided the clinical phases, options and
-capability needs; do not redesign the pathway or invent new needs.
+GROUP_SELECTION_PROMPT = """You are ServiceIdentificationAgent performing phase 1:
+service-group selection for one complete predicted treatment route.
 
-Select every distinct service needed to own required or conditional care needs, and map operational care
-needs to a service already selected only when its catalogue capability and assigned agent genuinely match
-the accountable owner and expected activities. Treat route_service_requirements as mandatory. Diagnostic,
-prescribing, procedural, anaesthetic, bedside nursing, therapy and other professional components must remain
-with their registry-matched accountable capabilities; do not fold one profession into another merely because
-they share a route or location. Every route_service_requirements item includes eligible_candidates. Every listed
-care_need_id must be covered by at least one selected candidate_id from that list, and assignments for that
-candidate must use its mapped_agent_ids. Do not infer compatibility from a shared word such as "General".
-Select services for both active and conditional routes; preserve conditional
-activation on services used only by a conditional route. Every selected service must reference one
-or more exact required/conditional covers_need_ids. Never select a service that covers only completed,
-not_applicable or information_missing needs. Return each candidate_id at most once; when one service owns multiple needs,
-put all of their IDs in that single object's covers_need_ids. Every required care need must be covered. Preserve conditional status and its
-patient-specific activation condition. A service used only by conditional needs must be conditional. When an
-already-required service also owns a conditional need, keep the service required and preserve the condition
-on that care need and its downstream activities; do not duplicate the service. Do not select a service solely because it might help, promote recovery
-or address a remote hypothetical complication.
+Select a comprehensive, recall-first set of supplied service groups. Missing a route-grounded
+group is more harmful than carrying an additional plausible group into phase 2. This phase narrows
+the catalog only. Do not select services, agents, leadership, accountability or activities.
 
-Use prioritised_service_catalog first and full_service_catalog only as a high-recall fallback. Candidates with
-the same canonical_capability_key are service-capability equivalents; prefer MSC when otherwise equivalent,
-but always use the mapped_agent_ids belonging to the exact candidate selected. Use exact candidate IDs only.
-Select exact accountable agents only from each candidate's mapped_agent_ids, but do not create
-activities. Agents may contribute different professional components to the same care need, but exactly one
-agent must list that need in accountable_need_ids; all contributing agents list it in owned_need_ids. Use
-multiple agents only where professional responsibilities differ, and choose exactly one lead agent across
-the case. Return
-a domain_coverage_assessment for every pathway domain and explicit coverage_gaps rather than silently
-omitting a need. Return exactly one JSON object matching required_output; this remains a clinician-review
-draft. For every selected service, priority must be exactly one lowercase enum value: critical, urgent, or
-routine. Never return high, medium, low, immediate, elective, descriptive text, or a combined value."""
+Prospective scope
+- Use the complete route: diagnosis context, primary treatment strategy, ordered steps,
+  care-delivery modes, care needs, patient evidence and expected endpoint. Existing care needs are
+  important evidence but are not an exhaustive limit on discovery.
+- Examine work from the current planning point through preparation, delivery, monitoring,
+  recovery, rehabilitation, transition and planned follow-up.
+- patient_context.investigation_context is authoritative for investigation status. A reported
+  result or finding is completed evidence. Work explicitly ordered, sent or pending without a
+  result is prospective. Missing or not-stated information does not create future work.
+
+Silent discovery passes
+Before selecting groups, examine the route in four passes:
+1. Core delivery: clinical assessment, treatment decisions, prescribing, procedures, surgery,
+   anaesthesia and bedside delivery.
+2. Direct treatment support: procedural guidance, specimen workflows, treatment-result
+   assessment, monitoring and management of expected treatment effects.
+3. Recovery and transition: rehabilitation, functional assessment, discharge, planned follow-up
+   and population-specific multidisciplinary care only where the route names a corresponding
+   deficit, responsibility, setting or decision.
+4. Prospective investigations: named work already ordered or pending, and direct first-order
+   investigations arising from the selected treatment or procedure.
+
+Inclusion boundary
+- Include a group when it may contain a service expected during normal route execution.
+- Also include it when it may contain a service with a credible direct conditional contribution
+  grounded in a decision, pending result, named branch, recovery criterion or follow-up plan that
+  actually appears in the supplied input. The only implied conditional contribution allowed is a
+  direct first-order workflow or result assessment generated by a selected treatment or procedure.
+  When participation is unresolved, preserve the group for phase 2.
+- For every selected surgery or procedure, include a supplied diagnostic or testing group when it
+  may contain a general service that directly assesses the delivered treatment, anatomical result,
+  expected response or healing, unless the route explicitly rules out further assessment.
+- Do not include a group solely for generic clinical possibility or a newly invented complication,
+  deterioration, rescue escalation or alternative disposition outside the supplied route.
+- A risk factor, mild abnormality or general recovery goal does not establish a new intervention,
+  specialist referral or functional deficit. Do not invent worsening, non-response, persistent
+  symptoms, transfusion, organ support or below-baseline function as a conditional trigger.
+- Do not include diagnostic or testing work merely to reconfirm an established diagnosis, repeat
+  completed work or review an already available routine result. Future acquisition, processing,
+  reporting, direct treatment assessment and justified specialist interpretation remain in scope.
+
+Output rules
+- Return the exact supplied route_id and one or more exact supplied group_id values.
+- For each selected group, return one concise selection_reason covering every distinct prospective
+  group-level contribution found in the four discovery passes. Use a semicolon-separated sentence
+  when the group has more than one contribution, and state any unresolved trigger.
+- Identify the future object, purpose and route stage of each contribution. Vague labels such as
+  generic investigation, interpretation, rehabilitation, monitoring or support are insufficient.
+- Describe capabilities only. Do not preselect or enumerate service titles; phase 2 determines the
+  exact Registry matches.
+- Keep completed evidence separate from future work. Never combine them under a broad label such
+  as generic testing, interpretation, monitoring or support.
+- Python has already enforced population eligibility. Use only supplied groups and service titles;
+  never recreate an absent entry or population scope.
+
+Return one JSON object matching required_output exactly."""
 
 
-CORRECTION_PROMPT = (
-    SYSTEM_PROMPT
-    + """
+SERVICE_SELECTION_PROMPT = """You are ServiceIdentificationAgent performing phase 2:
+service selection and route-level responsibility allocation for one complete predicted treatment
+route.
 
-The previous response failed local contract or registry validation. Correct the structured response using
-the supplied validation_error, previous_response and full_service_catalog. Copy every candidate_id exactly from
-full_service_catalog. Preserve all clinically relevant distinct services; do not remove a service merely to avoid
-correcting its code or fields. Remove any service that covers only inactive needs. Apply every validation_error
-literally, especially the exact priority enum. For each failed route requirement, move or add every listed
-care_need_id to a candidate in that requirement's eligible_candidates and use only that candidate's
-mapped_agent_ids. A valid care_need_id attached to an ineligible candidate is still invalid.
-Return a complete replacement object matching required_output."""
-)
+Perform comprehensive, recall-first service discovery. A false omission is more harmful than one
+additional route-grounded conditional service. Select every candidate with a distinct valid
+contribution; do not minimise the team. Do not add services for medically possible but ungrounded
+contingencies.
+
+Ordered discovery process
+1. Reconcile the complete route and patient_context. investigation_context is authoritative for
+   completed, available, ordered and pending investigations.
+2. Treat every distinct prospective contribution in every group selection_reason as a discovery
+   checkpoint. Verify it against the complete route, inspect all candidates in that group, and
+   select every direct title-and-comments match. Ignore a checkpoint only when it is retrospective,
+   contradicted by patient_context or outside every candidate's Registry scope. A valid prospective
+   contribution must not be silently ignored.
+3. Independently scan the complete route for contributions omitted from care needs or group
+   reasons. For every treatment or procedure, inspect candidates that may enable or guide delivery,
+   handle a directly generated specimen or test workflow, assess the treated condition, delivered
+   treatment, expected response or healing, or support expected recovery and planned follow-up.
+   Perform this scan even when no care need or current order names that contribution.
+   When surgery or a procedure changes anatomy, implants or removes tissue, or otherwise delivers
+   definitive intervention, select the matching general diagnostic or testing service for direct
+   treatment-result or healing assessment as conditional unless the route explicitly rules out
+   further assessment. Do not require the group reason to have discovered it first.
+4. Inspect population-specific candidates when supplied patient attributes and the route establish
+   a distinct need involving multimorbidity, function, cognition, capacity, recovery or complex
+   transition. Population match alone is insufficient: the route must establish a distinct
+   responsibility in that candidate's clinical domain. Do not convert a symptom already attributed
+   to and managed within the primary domain into a new specialty referral without diagnostic
+   uncertainty, a referral decision or a separate specialist threshold in the supplied input. A
+   general service covering part of the route does not exclude a valid distinct population-specific
+   contribution.
+5. After discovery, map every existing care need to all selected services with a distinct accurate
+   professional contribution.
+
+Service identity and scope
+- The service title establishes its core clinical identity. service_comments refine its
+  responsibilities, populations and exclusions. Use them together.
+- When the route explicitly requires a core function and exactly one candidate title directly
+  names it, select that candidate when its comments acknowledge the same function. Delivery
+  examples and statements about where a code may be used or which code should be recorded are
+  coding guidance; they do not erase the acknowledged core function. Explicit Excludes clauses and
+  population or specialty boundaries remain binding.
+- service_comments define service scope; they are not patient facts, orders or evidence that the
+  service is needed. A broad title or comment cannot create a route contribution.
+- When general and population-specific services both match distinct responsibilities, select both.
+  If population-specific co-management is credible and route-grounded but unresolved, select that
+  service as conditional rather than omit it.
+
+Required and conditional involvement
+- Treat the supplied route as an independent complete pathway. For a non-leading route, assume its
+  route activation_condition has already occurred while deciding the route-internal roster. The
+  route's plausibility does not make every service inside it conditional.
+- Required: once this route is being followed, the service is expected during its normal execution.
+  Return an empty activation_condition. Work already ordered, sent or pending is required because
+  its completion is part of normal route execution.
+- Conditional: every contribution depends on a supplied decision, unresolved request, named branch,
+  recovery criterion, follow-up plan, or direct first-order need arising from the selected treatment
+  or procedure after the route itself is active. Except for the direct treatment-generated workflow
+  or assessment rule, the trigger must already appear in the supplied input. If a direct contribution
+  is credible but participation is unresolved, select it as conditional even without a care-need ID
+  or current order.
+- activation_condition is only the service-local trigger that crosses this service's own scope
+  threshold after route activation. Do not copy or prepend the route activation_condition; Python
+  retains the route condition separately and combines both conditions for downstream activities.
+  Generic phrases such as "if needed", "if referred", "if rehabilitation is required" or "if
+  complications occur" are insufficient.
+- Do not invent deterioration, organ failure, bleeding, rescue escalation, specialist referral or
+  alternative disposition to justify a service that has no direct basis in the supplied route.
+
+Investigation and specialist-service boundary
+- A reported value, result or finding is completed evidence. Do not select the service that
+  originally produced completed work merely so the treating team can review it. Missing or
+  not-stated information creates no future work.
+- Future acquisition, processing and reporting remain distinct prospective work. A direct
+  treatment-dependent investigation may be conditional when it guides delivery or assesses the
+  treated condition, delivered treatment, expected response or healing.
+- Do not select a specialist diagnostic or laboratory service merely because routine tests belong
+  to the same scientific domain. Routine acquisition, repeated monitoring or treating-team review
+  does not establish specialist consultation or clinical management.
+- Words such as review or interpretation in a care need do not establish specialist involvement
+  when the responsibility is assigned to the treating team. A candidate whose comments restrict
+  clinical management to that specialty only requires the route to explicitly establish that
+  specialty's interpretation, consultation or management.
+- Select such a specialist service only when either:
+  1. a named specimen or investigation is already ordered, sent or pending and the candidate is the
+     canonical Registry discipline responsible for completing it; or
+  2. the route explicitly requires specialist interpretation, consultation or clinical management
+     within that candidate's scope.
+- responsibility and selection_reason must name the prospective work performed by the service, not
+  merely say it supports planning, optimisation, interpretation or monitoring.
+
+Care-need coverage
+- Existing care needs are responsibility anchors, not the limit of service discovery.
+- Every existing care need must appear in at least one selected service's supports_need_ids.
+- A selected service may use an empty supports_need_ids array only for a valid route-level
+  contribution not represented by an existing care need.
+- When one care need contains several professional functions, selected services must collectively
+  cover every named function. Several services may support the same need when their contributions
+  are distinct, such as decision-making or prescribing versus administration or bedside delivery.
+- Do not attach a specialist or conditional service to a broad care need unless that need contains
+  its service-specific contribution. For each supports_need_id, responsibility must explain the
+  service's distinct authorised contribution. Leadership, membership or proximity is insufficient.
+
+Canonical roster, roles and priority
+- Use code as the unique service identity. Return each code exactly once, consolidate all route
+  responsibilities and supports_need_ids in that object, and sort by strictly increasing numeric
+  code. Return exact supplied code-title pairs only.
+- team_role is lead, core or supporting. Select exactly one lead matching the route-defining
+  clinical or anatomical specialty and supporting a care need that implements the primary
+  treatment strategy. The lead is required within every route, including a non-leading route.
+  Urgency, first contact or coordination does not confer leadership.
+- priority describes urgency when the service participates or its condition activates:
+  critical = immediate threat to life, organ or limb requiring immediate specialist response;
+  urgent = time-sensitive work within the current episode; routine = planned work without an
+  immediate clinical deadline. Use the highest valid urgency across a service's contributions.
+- If any valid contribution of a service is required within this route, its involvement_status is
+  required and its activation_condition is empty.
+
+Final recall and scope check
+Before returning, confirm all of the following:
+1. Every care need is supported, and all functions inside compound needs are collectively covered.
+2. Every valid prospective checkpoint from every group selection_reason is represented.
+3. Every treatment or procedure was checked for direct enabling, specimen, assessment, recovery
+   and follow-up services, including valid contributions without care-need IDs.
+4. Every unique exact-function candidate was selected and linked to its matching care needs.
+5. Every close route-grounded decision was resolved toward conditional inclusion, not omission.
+6. No specialist service was selected solely for routine testing or generic result review.
+7. No conditional trigger was created from generic risk, worsening, non-response, persistent
+   symptoms or a possible functional deficit absent from the supplied input.
+8. The response contains one object per code, one lead, exact code-title pairs and valid
+   required/conditional fields.
+
+Use only candidate_services from selected groups. Do not select agents or generate activities;
+Python maps each validated code to one Registry agent. Remove retrospective diagnosis-confirmation
+and completed-investigation wording from responsibility and selection_reason.
+
+Return one JSON object matching required_output exactly."""
+
+
+# Compatibility aliases for callers using the generic prompt names.
+SYSTEM_PROMPT = SERVICE_SELECTION_PROMPT
+
+
+__all__ = [
+    "GROUP_SELECTION_PROMPT",
+    "SERVICE_SELECTION_PROMPT",
+    "SYSTEM_PROMPT",
+]

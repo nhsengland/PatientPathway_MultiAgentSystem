@@ -17,17 +17,44 @@ def _code(name: str) -> str:
     return code
 
 
-def test_clinical_notebook_awaits_the_public_graph_api() -> None:
+def test_clinical_notebook_connects_service_identification_after_architect() -> None:
+    notebook = json.loads((ROOT / "notebooks/clinical_plan.ipynb").read_text())
     code = _code("clinical_plan.ipynb")
-    assert "await agenerate_treatment_plan_for_case(" in code
+
+    assert [cell.get("id") for cell in notebook["cells"]] == [
+        "clinical-overview",
+        "clinical-setup",
+        "pathway-architect-heading",
+        "pathway-architect-run",
+        "service-identification-heading",
+        "service-identification-run",
+        "clinical-agent-activities-heading",
+        "clinical-agent-activities",
+    ]
+    assert "ClinicalPathwayArchitectAgent" in code
+    assert ".run(patient_state)" in code
+    assert "pathway_frame.to_dict()" in code
     assert "build_default_llm_client" in code
-    assert "frozen_resource_handoff" in code
-    assert "pathway_coverage_audit_history" in code
-    assert "semantic_validation" in code
-    assert "PATHWAY_AGENT_PLANNING_ANCHOR" in code
+    assert "ServiceIdentificationAgent" in code
+    assert ").run(patient_state, pathway_frame)" in code
+    assert "service_identification.to_dict()" in code
+    assert "agenerate_treatment_plan_for_case" not in code
+    assert "load_default_clinical_registry" in code
+    assert "derive_clinical_agent_team" not in code
+    assert "clinical_agent_team" not in code
+    assert "ClinicalAgent(" in code
+    assert "clinical_agent_tasks" in code
+    assert "services_for_route(route.route_id)" in code
+    assert "run_route_clinical_agent" in code
+    assert '"route_outputs": route_outputs' in code
+    assert "clinical_agent_outputs" in code
+    assert "contribution.to_dict()" in code
+    assert "PathwayCoverageAuditAgent" not in code
+    assert "frozen_resource_handoff" not in code
+    assert "pathway_coverage_audit_history" not in code
     assert "Pipeline" not in code
     assert ".application" not in code
-    assert "Thread" not in code
+    assert "ThreadPoolExecutor" in code
     assert "asyncio.run" not in code
 
 

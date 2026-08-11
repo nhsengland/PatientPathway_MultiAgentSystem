@@ -10,7 +10,6 @@ AGENT_PACKAGE_MODULES = {
     "output_schema.py",
     "parser.py",
     "prompt.py",
-    "validators.py",
 }
 
 
@@ -168,7 +167,6 @@ def test_graph_schemas_hide_internal_channels() -> None:
     assert set(clinical.get_input_jsonschema()["properties"]) == {
         "patient_input",
         "planning_anchor",
-        "protocol_context",
     }
     assert set(resource.get_input_jsonschema()["properties"]) == {
         "agent_configuration",

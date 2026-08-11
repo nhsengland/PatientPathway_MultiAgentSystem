@@ -45,27 +45,25 @@ class _IncompleteResponse:
     output: ClassVar[list[object]] = []
 
 
-class _CompleteResponse:
-    status = "completed"
-    incomplete_details = None
-    output_text = '{"ok": true}'
-    output: ClassVar[list[object]] = []
-
-
-class _AdaptiveResponses:
+class _IncompleteCapturingResponses:
     def __init__(self) -> None:
         self.output_budgets: list[int] = []
 
     def create(self, **kwargs):
         self.output_budgets.append(kwargs["max_output_tokens"])
-        if len(self.output_budgets) < 3:
-            return _IncompleteResponse()
-        return _CompleteResponse()
+        return _IncompleteResponse()
 
 
-class _AdaptiveClient:
+class _IncompleteCapturingClient:
     def __init__(self) -> None:
-        self.responses = _AdaptiveResponses()
+        self.responses = _IncompleteCapturingResponses()
+
+
+class _CompleteResponse:
+    status = "completed"
+    incomplete_details = None
+    output_text = '{"ok": true}'
+    output: ClassVar[list[object]] = []
 
 
 class _CapturingResponses:
@@ -99,20 +97,20 @@ def test_provider_wraps_transport_timeout_with_runtime_context() -> None:
         )
 
 
-def test_provider_expands_output_budget_after_max_token_truncation() -> None:
-    sdk_client = _AdaptiveClient()
+def test_provider_fails_closed_at_fixed_output_limit() -> None:
+    sdk_client = _IncompleteCapturingClient()
     client = OpenAIResponsesLLMClient(
         model="test-model",
         client=sdk_client,
-        max_output_tokens=8000,
-        max_retry_output_tokens=24000,
+        max_output_tokens=16000,
         max_retries=2,
     )
-    assert client.complete_json(
-        system_prompt="Return JSON.",
-        user_payload={"stage": "test"},
-    ) == {"ok": True}
-    assert sdk_client.responses.output_budgets == [8000, 16000, 24000]
+    with pytest.raises(LLMResponseError, match="max_output_tokens=16000"):
+        client.complete_json(
+            system_prompt="Return JSON.",
+            user_payload={"stage": "test"},
+        )
+    assert sdk_client.responses.output_budgets == [16000]
 
 
 def test_provider_sends_strict_json_schema_as_responses_text_format() -> None:
@@ -154,6 +152,53 @@ def test_provider_keeps_json_object_fallback_without_schema() -> None:
     )
 
     assert sdk_client.responses.calls[0]["text"] == {"format": {"type": "json_object"}}
+    assert sdk_client.responses.calls[0]["max_output_tokens"] == 16000
+
+
+def test_provider_allows_agent_settings_override_per_request() -> None:
+    sdk_client = _CapturingClient(_CompleteResponse())
+    client = OpenAIResponsesLLMClient(
+        model="test-model",
+        client=sdk_client,
+        max_retries=0,
+        temperature=0.1,
+    )
+
+    client.complete_json(
+        system_prompt="Return JSON.",
+        user_payload={"stage": "temperature_test"},
+        model="agent-specific-model",
+        temperature=0.65,
+        top_p=0.75,
+        max_output_tokens=4321,
+    )
+
+    request = sdk_client.responses.calls[0]
+    assert request["model"] == "agent-specific-model"
+    assert request["temperature"] == 0.65
+    assert request["top_p"] == 0.75
+    assert request["max_output_tokens"] == 4321
+
+
+def test_provider_uses_reasoning_effort_without_sampling_parameters() -> None:
+    sdk_client = _CapturingClient(_CompleteResponse())
+    client = OpenAIResponsesLLMClient(
+        model="test-model",
+        client=sdk_client,
+        max_retries=0,
+        temperature=0.1,
+    )
+
+    client.complete_json(
+        system_prompt="Return JSON.",
+        user_payload={"stage": "reasoning_test"},
+        reasoning_effort="medium",
+    )
+
+    request = sdk_client.responses.calls[0]
+    assert request["reasoning"] == {"effort": "medium"}
+    assert "temperature" not in request
+    assert "top_p" not in request
 
 
 def test_provider_retries_when_response_violates_local_schema() -> None:
@@ -178,6 +223,31 @@ def test_provider_retries_when_response_violates_local_schema() -> None:
         )
 
     assert len(sdk_client.responses.calls) == 2
+
+
+def test_request_can_disable_structured_output_validation_retries() -> None:
+    invalid_response = SimpleNamespace(
+        status="completed",
+        incomplete_details=None,
+        output_text='{"unexpected": true}',
+        output=[],
+    )
+    sdk_client = _CapturingClient(invalid_response)
+    client = OpenAIResponsesLLMClient(
+        model="test-model",
+        client=sdk_client,
+        max_retries=2,
+    )
+
+    with pytest.raises(LLMResponseError, match="structured output contract"):
+        client.complete_json(
+            system_prompt="Return JSON.",
+            user_payload={"stage": "clinical_activity_generation"},
+            output_schema=STRICT_OK_SCHEMA,
+            validation_retries=0,
+        )
+
+    assert len(sdk_client.responses.calls) == 1
 
 
 def test_provider_reports_structured_output_refusal_without_retrying() -> None:

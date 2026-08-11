@@ -42,7 +42,14 @@ def _has_structured_llm_path(
     if node is None:
         return False
     if any(
-        isinstance(item, ast.Attribute) and item.attr == "complete_json"
+        (
+            isinstance(item, ast.Attribute)
+            and item.attr == "complete_json"
+        )
+        or (
+            isinstance(item, ast.Name)
+            and item.id == "complete_json_for_agent"
+        )
         for item in ast.walk(node)
     ):
         return True

@@ -1,71 +1,57 @@
-"""Executable registry-backed ServiceIdentification Agent."""
+"""Executable two-stage, route-level ServiceIdentificationAgent."""
 
 from __future__ import annotations
 
-from typing import Any
-
+from pathway_agent.clinical_plan.agents.service_identification.eligibility import (
+    eligible_services,
+)
 from pathway_agent.clinical_plan.agents.service_identification.output_schema import (
-    REQUIRED_OUTPUT,
-    _build_output_schema,
-    _route_service_requirements_with_candidates,
+    GROUP_REQUIRED_OUTPUT,
+    SERVICE_REQUIRED_OUTPUT,
+    build_group_output_schema,
+    build_service_output_schema,
 )
 from pathway_agent.clinical_plan.agents.service_identification.parser import (
-    _derived_service_involvement,
-    _filter_services_for_active_needs,
-    _merge_exact_candidate_entries,
-    _merge_non_regressive_service_correction,
-    _normalise_accountable_assignments,
-    _normalise_case_lead_assignment,
-    _normalise_service_involvement,
-    _optional_strings,
-    _priority,
-    _required_strings,
-    _required_text,
+    build_route_service_assignments,
+    combine_route_services,
+    validate_group_selection,
 )
 from pathway_agent.clinical_plan.agents.service_identification.prompt import (
-    CORRECTION_PROMPT,
-    SYSTEM_PROMPT,
+    GROUP_SELECTION_PROMPT,
+    SERVICE_SELECTION_PROMPT,
 )
-from pathway_agent.clinical_plan.agents.service_identification.validators import (
-    validate_care_need_coverage,
-    validate_distinct_capabilities,
-    validate_route_service_requirements,
-)
+from pathway_agent.clinical_plan.domain.audit import PathwayCoverageAuditResult
 from pathway_agent.clinical_plan.domain.pathway.schemas import (
     ClinicalPathwayFrame,
+    PathwayRoute,
 )
 from pathway_agent.clinical_plan.domain.patient.schemas import PatientState
 from pathway_agent.clinical_plan.domain.services.schemas import (
-    AgentAssignment,
-    CodeSystem,
     SelectedService,
-    ServiceDomainCoverage,
     ServiceIdentificationResult,
 )
 from pathway_agent.clinical_plan.infrastructure.clinical_registry import (
     ClinicalRegistry,
+    ServiceDefinition,
 )
 from pathway_agent.shared.llm.client import (
     LLMClient,
+    complete_json_for_agent,
     ensure_json_object,
 )
 from pathway_agent.shared.serialization import JsonDict
-from pathway_agent.shared.validation import LLMResponseError, SchemaValidationError
+from pathway_agent.shared.validation import LLMResponseError
 
 
 class ServiceIdentificationAgent:
-    """Choose services directly from the complete canonical code mapping."""
+    """Select groups, services, and deterministic code-mapped agents per route."""
 
-    SYSTEM_PROMPT = SYSTEM_PROMPT
-    REQUIRED_OUTPUT = REQUIRED_OUTPUT
-    PROMPT_VERSION = "service-identification-v7.0.0"
+    AGENT_ID = "service_identification_agent"
+    SYSTEM_PROMPT = SERVICE_SELECTION_PROMPT
+    REQUIRED_OUTPUT = SERVICE_REQUIRED_OUTPUT
+    PROMPT_VERSION = "two-stage-route-service-identification-v12.0.0"
 
-    def __init__(
-        self,
-        *,
-        registry: ClinicalRegistry,
-        llm_client: LLMClient,
-    ) -> None:
+    def __init__(self, *, registry: ClinicalRegistry, llm_client: LLMClient) -> None:
         self.registry = registry
         self.llm_client = llm_client
 
@@ -74,283 +60,186 @@ class ServiceIdentificationAgent:
         patient_state: PatientState,
         pathway_frame: ClinicalPathwayFrame,
         *,
-        coverage_review: Any | None = None,
+        audit_review: PathwayCoverageAuditResult | None = None,
     ) -> ServiceIdentificationResult:
-        catalog = self.registry.service_catalog()
-        prioritised_catalog = self.registry.prioritised_service_catalog(
-            capability_types=[
-                item.capability_type for item in pathway_frame.care_needs
-            ],
-            owner_types=[
-                item.preferred_owner_type for item in pathway_frame.care_needs
-            ],
-            archetypes=[
-                pathway_frame.primary_archetype,
-                *pathway_frame.secondary_modules,
-            ],
-        )
-        payload = {
-            "stage": (
-                "service_identification_audit_correction"
-                if coverage_review is not None
-                else "service_identification"
-            ),
-            "patient_state": patient_state.to_dict(),
-            "clinical_pathway_frame": pathway_frame.to_dict(),
-            "route_service_requirements": _route_service_requirements_with_candidates(
-                pathway_frame,
-                catalog,
-            ),
-            "prioritised_service_catalog": prioritised_catalog,
-            "full_service_catalog": catalog,
-            "coverage_review": (
-                coverage_review.to_dict() if coverage_review is not None else None
-            ),
-            "required_output": REQUIRED_OUTPUT,
-        }
-        output_schema = _build_output_schema(catalog, pathway_frame)
-        data = ensure_json_object(
-            self.llm_client.complete_json(
-                system_prompt=SYSTEM_PROMPT,
-                user_payload=payload,
-                output_schema=output_schema,
-            ),
-            "service_identification",
-        )
-        try:
-            return self._parse_result(data, catalog, pathway_frame)
-        except (LLMResponseError, SchemaValidationError) as first_error:
-            correction_payload = {
-                **payload,
-                "stage": "service_identification_correction",
-                "previous_response": data,
-                "validation_error": str(first_error),
-            }
-            corrected = ensure_json_object(
-                self.llm_client.complete_json(
-                    system_prompt=CORRECTION_PROMPT,
-                    user_payload=correction_payload,
-                    output_schema=output_schema,
-                ),
-                "service_identification_correction",
+        eligible = eligible_services(patient_state, self.registry.services())
+        eligible_codes = {service.code for service in eligible}
+        group_catalog = self.registry.group_catalog(eligible_codes)
+        if not group_catalog:
+            raise LLMResponseError(
+                "Age eligibility left no service groups available for routing"
             )
-            corrected = _merge_non_regressive_service_correction(
-                data,
-                corrected,
-                active_need_ids={
-                    need.need_id for need in pathway_frame.active_service_needs()
-                },
-                catalog_by_id={str(item["candidate_id"]): item for item in catalog},
-            )
-            try:
-                return self._parse_result(corrected, catalog, pathway_frame)
-            except (LLMResponseError, SchemaValidationError) as final_error:
-                raise LLMResponseError(
-                    "ServiceIdentificationAgent response remained invalid after one "
-                    f"correction attempt: {final_error}"
-                ) from final_error
 
-    def _parse_result(
-        self,
-        data: JsonDict,
-        catalog: list[JsonDict],
-        pathway_frame: ClinicalPathwayFrame,
-    ) -> ServiceIdentificationResult:
-        selected_data = data.get("selected_services")
-        if not isinstance(selected_data, list) or not selected_data:
-            raise LLMResponseError(
-                "ServiceIdentificationAgent selected_services must be a non-empty array"
+        patient_context = _patient_context(patient_state)
+        review_data = audit_review.to_dict() if audit_review is not None else None
+        route_services: list[list[SelectedService]] = []
+        route_group_selections: dict[str, list[JsonDict]] = {}
+
+        for route in pathway_frame.routes:
+            audit_findings = _route_audit_findings(route, review_data)
+            selected_groups = self._select_groups(
+                patient_context=patient_context,
+                route=route,
+                group_catalog=group_catalog,
+                audit_findings=audit_findings,
             )
-        selected_data = _merge_exact_candidate_entries(selected_data)
-        catalog_by_id = {str(item["candidate_id"]): item for item in catalog}
-        services = [
-            self._parse_service(item, catalog_by_id, pathway_frame)
-            for item in selected_data
-            if isinstance(item, dict)
-        ]
-        if len(services) != len(selected_data):
-            raise LLMResponseError(
-                "ServiceIdentificationAgent selected_services must contain JSON objects"
+            selected_group_ids = {str(item["group_id"]) for item in selected_groups}
+            candidate_services = self.registry.services_for_groups(
+                selected_group_ids,
+                eligible_codes=eligible_codes,
             )
-        need_by_id = pathway_frame.care_need_by_id()
-        active_need_ids = {
-            need.need_id for need in pathway_frame.active_service_needs()
-        }
-        services, discarded_candidate_ids = _filter_services_for_active_needs(
-            services,
-            known_need_ids=set(need_by_id),
-            active_need_ids=active_need_ids,
-        )
-        _normalise_service_involvement(services, pathway_frame)
-        validate_distinct_capabilities(services, catalog_by_id)
-        validate_route_service_requirements(
-            services,
-            catalog_by_id,
-            pathway_frame,
-        )
-        clinician_review_items = _optional_strings(
-            data.get("clinician_review_items"), "clinician_review_items"
-        )
-        _normalise_accountable_assignments(
-            services,
-            pathway_frame,
-            self.registry,
-            catalog_by_id,
-            clinician_review_items,
-        )
-        _normalise_case_lead_assignment(
-            services,
-            pathway_frame,
-            clinician_review_items,
-        )
-        if discarded_candidate_ids:
-            clinician_review_items.append(
-                "Parser excluded service selections that covered no active care need: "
-                + ", ".join(discarded_candidate_ids)
+            if not candidate_services:
+                raise LLMResponseError(
+                    f"Selected groups for route {route.route_id} contain no eligible services"
+                )
+            catalog = [
+                _service_candidate_payload(service) for service in candidate_services
+            ]
+            route_services.append(
+                self._select_services(
+                    patient_context=patient_context,
+                    route=route,
+                    selected_groups=selected_groups,
+                    catalog=catalog,
+                    audit_findings=audit_findings,
+                )
             )
-        covered_need_ids = {
-            need_id for service in services for need_id in service.covers_need_ids
-        }
-        canonical_coverage_gaps = [
-            need.need_id
-            for need in pathway_frame.active_service_needs()
-            if need.need_id not in covered_need_ids
-        ]
+            route_group_selections[route.route_id] = selected_groups
+
         result = ServiceIdentificationResult(
-            selected_services=services,
-            case_summary=_required_text(data, "case_summary"),
-            assumptions=_optional_strings(data.get("assumptions"), "assumptions"),
-            clinician_review_items=clinician_review_items,
-            coverage_gaps=canonical_coverage_gaps,
-            domain_coverage_assessment=self._parse_domain_coverage(
-                data.get("domain_coverage_assessment"), services, pathway_frame
-            ),
+            selected_services=combine_route_services(route_services),
+            route_group_selections=route_group_selections,
         )
-        validate_care_need_coverage(result, pathway_frame)
         result.validate()
         return result
 
-    def _parse_service(
+    def _select_groups(
         self,
-        data: JsonDict,
-        catalog_by_id: dict[str, JsonDict],
-        pathway_frame: ClinicalPathwayFrame,
-    ) -> SelectedService:
-        candidate_id = _required_text(data, "candidate_id")
-        catalog_item = catalog_by_id.get(candidate_id)
-        if catalog_item is None:
-            raise LLMResponseError(
-                f"ServiceIdentificationAgent returned unknown candidate_id: {candidate_id}"
-            )
-        mapped = [str(item) for item in catalog_item["mapped_agent_ids"]]
-        assignment_data = data.get("agent_assignments")
-        if not isinstance(assignment_data, list) or not assignment_data:
-            raise LLMResponseError(
-                f"Selected service {candidate_id} requires agent_assignments"
-            )
-        assignments: list[AgentAssignment] = []
-        for item in assignment_data:
-            if not isinstance(item, dict):
-                raise LLMResponseError("agent_assignments must contain objects")
-            agent_id = _required_text(item, "agent_id")
-            if agent_id not in mapped:
-                raise LLMResponseError(
-                    f"{agent_id} is not registry-mapped to {candidate_id}"
-                )
-            assignments.append(
-                AgentAssignment(
-                    agent_id=agent_id,
-                    owned_need_ids=_required_strings(
-                        item.get("owned_need_ids"), "owned_need_ids"
-                    ),
-                    team_role=_required_text(item, "team_role").lower(),
-                    responsibility=_required_text(item, "responsibility"),
-                    accountable_need_ids=_optional_strings(
-                        item.get("accountable_need_ids"), "accountable_need_ids"
-                    ),
-                )
-            )
-        covers_need_ids = _required_strings(
-            data.get("covers_need_ids"), "covers_need_ids"
-        )
-        involvement_status, activation_condition = _derived_service_involvement(
-            covers_need_ids,
-            pathway_frame,
-        )
-        return SelectedService(
-            candidate_id=candidate_id,
-            code_system=CodeSystem(str(catalog_item["code_system"])),
-            service_code=str(catalog_item["service_code"]),
-            service_name=str(catalog_item["service_name"]),
-            clinical_reason=_required_text(data, "clinical_reason"),
-            pathway_role=_required_text(data, "pathway_role"),
-            planned_responsibility=_required_text(data, "planned_responsibility"),
-            trigger_evidence=_required_text(data, "trigger_evidence"),
-            involvement_status=involvement_status,
-            activation_condition=activation_condition,
-            severity=_required_text(data, "severity"),
-            priority=_priority(data, "priority"),
-            care_phases=_required_strings(data.get("care_phases"), "care_phases"),
-            mapped_agent_ids=mapped,
-            covers_need_ids=covers_need_ids,
-            agent_assignments=assignments,
-        )
-
-    @staticmethod
-    def _parse_domain_coverage(
-        value: Any,
-        services: list[SelectedService],
-        pathway_frame: ClinicalPathwayFrame,
-    ) -> list[ServiceDomainCoverage]:
-        if not isinstance(value, list) or any(
-            not isinstance(item, dict) for item in value
-        ):
-            raise LLMResponseError(
-                "ServiceIdentificationAgent domain_coverage_assessment must be an object array"
-            )
-        known_domains = {
-            item.domain_id: item for item in pathway_frame.pathway_domain_assessment
+        *,
+        patient_context: JsonDict,
+        route: PathwayRoute,
+        group_catalog: list[JsonDict],
+        audit_findings: list[JsonDict],
+    ) -> list[JsonDict]:
+        payload: JsonDict = {
+            "stage": (
+                "route_service_group_selection_audit_correction"
+                if audit_findings
+                else "route_service_group_selection"
+            ),
+            "patient_context": patient_context,
+            "route": route.to_dict(),
+            "group_catalog": group_catalog,
+            "required_output": GROUP_REQUIRED_OUTPUT,
         }
-        raw_by_domain = {
-            str(item.get("domain_id") or "").strip(): item
-            for item in value
-            if str(item.get("domain_id") or "").strip() in known_domains
-        }
-        result: list[ServiceDomainCoverage] = []
-        for domain_id, domain in known_domains.items():
-            care_need_ids = list(dict.fromkeys(domain.care_need_ids))
-            service_ids = [
-                service.candidate_id
-                for service in services
-                if set(service.covers_need_ids).intersection(care_need_ids)
-            ]
-            agent_ids = list(
-                dict.fromkeys(
-                    assignment.agent_id
-                    for service in services
-                    for assignment in service.agent_assignments
-                    if set(assignment.owned_need_ids).intersection(care_need_ids)
-                )
-            )
-            if domain.status.value == "conditional":
-                coverage_status = "conditional" if service_ids else "uncovered"
-            elif domain.status.value == "included":
-                coverage_status = "covered" if service_ids else "uncovered"
-            else:
-                coverage_status = domain.status.value
-            raw = raw_by_domain.get(domain_id, {})
-            rationale = str(raw.get("selection_rationale") or "").strip()
-            result.append(
-                ServiceDomainCoverage(
-                    domain_id=domain_id,
-                    care_need_ids=care_need_ids,
-                    coverage_status=coverage_status,
-                    selected_service_ids=service_ids,
-                    assigned_agent_ids=agent_ids,
-                    selection_rationale=rationale or domain.evidence_or_reason,
-                )
-            )
-        return result
+        if audit_findings:
+            payload["audit_findings"] = audit_findings
+        schema = build_group_output_schema(group_catalog, route)
+        data = ensure_json_object(
+            complete_json_for_agent(
+                self.llm_client,
+                agent_id=self.AGENT_ID,
+                system_prompt=GROUP_SELECTION_PROMPT,
+                user_payload=payload,
+                output_schema=schema,
+            ),
+            f"route_service_group_selection:{route.route_id}",
+        )
+        return validate_group_selection(data, catalog=group_catalog, route=route)
 
+    def _select_services(
+        self,
+        *,
+        patient_context: JsonDict,
+        route: PathwayRoute,
+        selected_groups: list[JsonDict],
+        catalog: list[JsonDict],
+        audit_findings: list[JsonDict],
+    ) -> list[SelectedService]:
+        payload: JsonDict = {
+            "stage": (
+                "route_service_selection_audit_correction"
+                if audit_findings
+                else "route_service_selection"
+            ),
+            "patient_context": patient_context,
+            "route": route.to_dict(),
+            "selected_groups": selected_groups,
+            "candidate_services": catalog,
+            "required_output": SERVICE_REQUIRED_OUTPUT,
+        }
+        if audit_findings:
+            payload["audit_findings"] = audit_findings
+        schema = build_service_output_schema(catalog, route)
+        selected_group_ids = {str(item["group_id"]) for item in selected_groups}
+        parse_kwargs = {
+            "catalog": catalog,
+            "route": route,
+            "registry": self.registry,
+            "selected_group_ids": selected_group_ids,
+        }
+        data = ensure_json_object(
+            complete_json_for_agent(
+                self.llm_client,
+                agent_id=self.AGENT_ID,
+                system_prompt=SERVICE_SELECTION_PROMPT,
+                user_payload=payload,
+                output_schema=schema,
+            ),
+            f"route_service_selection:{route.route_id}",
+        )
+        return build_route_service_assignments(data, **parse_kwargs)
+
+
+def _patient_context(patient_state: PatientState) -> JsonDict:
+    investigation_context = patient_state.examination_information.get(
+        "auxiliary_investigations", {}
+    )
+    return {
+        "case_id": patient_state.case_id,
+        "patient_information": dict(patient_state.patient_information),
+        "chief_complaint": patient_state.chief_complaint,
+        "preliminary_diagnosis": list(patient_state.preliminary_diagnosis),
+        "investigation_context": (
+            dict(investigation_context)
+            if isinstance(investigation_context, dict)
+            else {}
+        ),
+    }
+
+
+def _service_candidate_payload(service: ServiceDefinition) -> JsonDict:
+    """Expose only model-facing service fields after deterministic eligibility."""
+
+    return {
+        "code": service.code,
+        "title": service.title,
+        "group_id": service.group_id,
+        "service_comments": service.service_comments,
+    }
+
+
+def _route_audit_findings(
+    route: PathwayRoute,
+    review_data: JsonDict | None,
+) -> list[JsonDict]:
+    if not review_data:
+        return []
+    route_need_ids = set(route.care_need_ids)
+    result: list[JsonDict] = []
+    for raw in review_data.get("findings", []):
+        if not isinstance(raw, dict):
+            continue
+        if str(raw.get("target_stage") or "") != "service_identification":
+            continue
+        finding_need_ids = {
+            str(need_id) for need_id in raw.get("care_need_ids", []) if str(need_id)
+        }
+        if not finding_need_ids or finding_need_ids.intersection(route_need_ids):
+            result.append(dict(raw))
+    return result
+
+
+SYSTEM_PROMPT = SERVICE_SELECTION_PROMPT
 
 __all__ = ["SYSTEM_PROMPT", "ServiceIdentificationAgent"]

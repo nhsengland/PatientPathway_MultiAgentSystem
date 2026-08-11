@@ -21,7 +21,7 @@ def validate_pathway_coverage(
     blocked_need_ids = blocked_need_ids or set()
     missing = [
         need.need_id
-        for need in pathway_frame.active_service_needs()
+        for need in pathway_frame.care_needs
         if need.need_id not in covered_need_ids and need.need_id not in blocked_need_ids
     ]
     if missing:

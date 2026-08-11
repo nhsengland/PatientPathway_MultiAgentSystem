@@ -4,10 +4,12 @@ import json
 from pathlib import Path
 from typing import Any
 
+import pytest
 from jsonschema import Draft202012Validator
 
 from pathway_agent import generate_treatment_plan
 from pathway_agent.shared.llm.client import StrictJSONSchema
+from pathway_agent.shared.validation import LLMResponseError
 from tests.structured_llm_stub import StructuredLLMStub
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,9 +56,10 @@ def test_every_clinical_stage_supplies_a_valid_strict_output_schema() -> None:
     stages = {call["user_payload"]["stage"] for call in client.calls}
     assert {
         "clinical_pathway_architecture",
-        "service_identification",
+        "route_service_group_selection",
+        "route_service_selection",
         "specialist_contribution",
-        "pathway_coverage_audit",
+        "route_pathway_coverage_audit",
         "mdt_plan_integration",
     } <= stages
     for call in client.calls:
@@ -69,16 +72,15 @@ def test_every_clinical_stage_supplies_a_valid_strict_output_schema() -> None:
         _assert_strict_object_contract(schema.schema)
 
 
-def test_schema_corrections_reuse_the_original_strict_contract() -> None:
+def test_architect_correction_remains_bounded_but_clinical_agent_does_not_retry() -> None:
     client = StructuredLLMStub(
         architect_schema_correction_duplicate_routes_once=True,
-        invalid_candidate_once=True,
         invalid_clinical_activity_once=True,
     )
 
-    result = generate_treatment_plan(_load_surgical_case(), llm_client=client)
+    with pytest.raises(LLMResponseError):
+        generate_treatment_plan(_load_surgical_case(), llm_client=client)
 
-    assert result.final_validation.valid
     by_stage: dict[str, list[dict[str, Any]]] = {}
     for call in client.calls:
         by_stage.setdefault(call["user_payload"]["stage"], []).append(call)
@@ -87,20 +89,11 @@ def test_schema_corrections_reuse_the_original_strict_contract() -> None:
         by_stage["clinical_pathway_architecture_schema_correction"][0]["output_schema"]
         is by_stage["clinical_pathway_architecture"][0]["output_schema"]
     )
-    assert (
-        by_stage["service_identification_correction"][0]["output_schema"]
-        is by_stage["service_identification"][0]["output_schema"]
+    assert "route_service_selection_correction" not in by_stage
+    assert by_stage["clinical_activity_generation"]
+    assert "clinical_activity_audit_regeneration" not in by_stage
+    assert not any(
+        stage.startswith("clinical_activity") and "correction" in stage
+        for stage in by_stage
     )
-
-    specialist_correction = by_stage["specialist_contribution_correction"][0]
-    corrected_agent_id = specialist_correction["user_payload"]["selected_agent"][
-        "agent_id"
-    ]
-    original_specialist = next(
-        call
-        for call in by_stage["specialist_contribution"]
-        if call["user_payload"]["selected_agent"]["agent_id"] == corrected_agent_id
-    )
-    assert (
-        specialist_correction["output_schema"] is original_specialist["output_schema"]
-    )
+    assert "specialist_contribution_correction" not in by_stage

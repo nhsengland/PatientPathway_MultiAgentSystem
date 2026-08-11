@@ -1,61 +1,55 @@
-"""Executable clinical specialist Agent."""
+"""Executable Registry-profiled ClinicalAgent."""
 
 from __future__ import annotations
 
-import json
-
 from pathway_agent.clinical_plan.agents._shared.models import (
-    ClinicalAgentDefinition,
     ClinicalAgentTeam,
     SpecialistContribution,
     TeamMember,
 )
-from pathway_agent.clinical_plan.agents._shared.specialty_profiles import (
-    specialty_profile,
-)
 from pathway_agent.clinical_plan.agents.clinical_agent.output_schema import (
-    ACTIVITY_DETAIL_CONTRACTS,
-    _build_output_schema,
-    required_output,
+    REQUIRED_OUTPUT,
+    build_output_schema,
 )
 from pathway_agent.clinical_plan.agents.clinical_agent.parser import (
-    _merge_non_regressive_schema_correction,
-    _parse_contribution,
+    parse_contribution,
 )
 from pathway_agent.clinical_plan.agents.clinical_agent.prompt import SYSTEM_PROMPT
-from pathway_agent.clinical_plan.agents.pathway_architect.prompt import (
-    PATHWAY_PROMPT_PACKS,
+from pathway_agent.clinical_plan.domain.pathway.schemas import (
+    ClinicalPathwayFrame,
+    PathwayRoute,
 )
-from pathway_agent.clinical_plan.domain.pathway.schemas import ClinicalPathwayFrame
 from pathway_agent.clinical_plan.domain.patient.schemas import PatientState
 from pathway_agent.clinical_plan.domain.services.schemas import (
+    RouteServiceAssignment,
+    SelectedService,
     ServiceIdentificationResult,
 )
-from pathway_agent.clinical_plan.domain.treatment.schemas import (
-    TreatmentActivityType,
+from pathway_agent.clinical_plan.infrastructure.clinical_registry import (
+    ClinicalRegistry,
+    RegistryAgentDefinition,
 )
 from pathway_agent.shared.llm.client import (
     LLMClient,
+    complete_json_for_agent,
     ensure_json_object,
 )
 from pathway_agent.shared.serialization import JsonDict
-from pathway_agent.shared.validation import (
-    LLMResponseError,
-    SchemaValidationError,
-)
+from pathway_agent.shared.validation import SchemaValidationError
 
 
 class ClinicalAgent:
-    """One dynamically configured registry clinical specialist."""
+    """One unified agent dynamically scoped by frozen Registry knowledge."""
 
+    AGENT_ID = "clinical_agent"
     SYSTEM_PROMPT = SYSTEM_PROMPT
-    REQUIRED_OUTPUT = staticmethod(required_output)
-    PROMPT_VERSION = "clinical-agent-v7.0.0"
+    REQUIRED_OUTPUT = REQUIRED_OUTPUT
+    PROMPT_VERSION = "route-scoped-clinical-activity-generation-v13.1.0"
 
     def __init__(
         self,
         *,
-        definition: ClinicalAgentDefinition,
+        definition: RegistryAgentDefinition,
         llm_client: LLMClient,
     ) -> None:
         self.definition = definition
@@ -64,183 +58,226 @@ class ClinicalAgent:
     def run(
         self,
         patient_state: PatientState,
+        route: PathwayRoute,
+        service: SelectedService,
+        route_assignment: RouteServiceAssignment,
+        route_services: list[SelectedService],
+        registry: ClinicalRegistry,
+        *,
+        audit_context: JsonDict | None = None,
+    ) -> SpecialistContribution:
+        """Generate one service contribution for exactly one independent route."""
+
+        if service.agent_code != self.definition.code:
+            raise SchemaValidationError(
+                "ClinicalAgent service identity does not match the Registry definition"
+            )
+        if registry.require_agent_for_code(service.code) != self.definition:
+            raise SchemaValidationError(
+                "ClinicalAgent definition is not the frozen Registry mapping"
+            )
+        if route_assignment not in service.route_assignments:
+            raise SchemaValidationError(
+                f"Service {service.code} does not contain the supplied route assignment"
+            )
+        if route_assignment.route_id != route.route_id:
+            raise SchemaValidationError(
+                f"ClinicalAgent route {route.route_id} does not match service assignment "
+                f"{route_assignment.route_id}"
+            )
+        route_service_codes = [item.code for item in route_services]
+        if service.code not in route_service_codes:
+            raise SchemaValidationError(
+                f"ClinicalAgent service {service.code} is absent from route {route.route_id}"
+            )
+        if len(route_service_codes) != len(set(route_service_codes)):
+            raise SchemaValidationError(
+                f"ClinicalAgent route {route.route_id} contains duplicate services"
+            )
+        route_contexts = [
+            _service_assignment_context(
+                item,
+                _assignment_for_route(item, route.route_id),
+            )
+            for item in route_services
+        ]
+        agent_profile = self.definition.agent_profile()
+        payload: JsonDict = {
+            "stage": (
+                "clinical_activity_audit_regeneration"
+                if audit_context
+                else "clinical_activity_generation"
+            ),
+            "patient_context": patient_state.to_dict(),
+            "agent_profile": agent_profile.to_dict(),
+            "assignments": [_service_assignment_context(service, route_assignment)],
+            "coordination_context": {
+                "route": route.to_dict(),
+                "selected_services": route_contexts,
+                "other_agent_profiles": [
+                    {
+                        "service_code": item.code,
+                        **registry.require_agent_for_code(item.agent_code)
+                        .agent_profile()
+                        .to_dict(),
+                    }
+                    for item in route_services
+                    if item.code != service.code
+                ],
+            },
+        }
+        if audit_context:
+            payload["audit_context"] = dict(audit_context)
+        output_schema = build_output_schema(
+            route_step_need_ids={
+                route.route_id: {
+                    step.step_id: [need.need_id for need in step.care_needs]
+                    for step in route.steps
+                }
+            },
+            allowed_activity_types=list(agent_profile.allowed_activity_types),
+        )
+        data = ensure_json_object(
+            complete_json_for_agent(
+                self.llm_client,
+                agent_id=self.AGENT_ID,
+                system_prompt=SYSTEM_PROMPT,
+                user_payload=payload,
+                output_schema=output_schema,
+                validation_retries=0,
+            ),
+            "clinical_activity_generation",
+        )
+        return parse_contribution(
+            data,
+            agent_id=self.definition.code,
+            agent_profile=agent_profile,
+            service=service,
+            route_assignment=route_assignment,
+            route=route,
+        )
+
+    def run_assigned_routes(
+        self,
+        patient_state: PatientState,
         member: TeamMember,
         team: ClinicalAgentTeam,
         service_result: ServiceIdentificationResult,
         pathway_frame: ClinicalPathwayFrame,
-        protocol_context: list[JsonDict] | None = None,
-        audit_findings: list[JsonDict] | None = None,
-        previous_contribution: SpecialistContribution | None = None,
+        registry: ClinicalRegistry,
+        *,
+        audit_context: JsonDict | None = None,
     ) -> SpecialistContribution:
-        service_by_id = {
-            service.candidate_id: service
-            for service in service_result.selected_services
-        }
+        """Compatibility bridge for downstream graph stages not yet route-keyed.
+
+        Every model call is still isolated to one route and one service. The returned
+        contributions are combined only after parsing so existing Audit/Integration
+        state can continue to consume one contribution per registry agent.
+        """
+
+        if member.agent_id != self.definition.code:
+            raise SchemaValidationError(
+                "ClinicalAgent team identity does not match the Registry definition"
+            )
+        if member.agent_profile != self.definition.agent_profile():
+            raise SchemaValidationError(
+                "ClinicalAgent team profile is not the frozen Registry profile"
+            )
         assigned_services = [
-            service_by_id[candidate_id] for candidate_id in member.service_candidate_ids
+            service
+            for service in service_result.selected_services
+            if service.code in set(member.service_codes)
+            and service.agent_code == member.agent_id
         ]
-        service_names = [service.service_name for service in assigned_services]
-        assigned_need_ids = list(member.owned_need_ids)
-        need_by_id = pathway_frame.care_need_by_id()
-        assigned_needs = {need_id: need_by_id[need_id] for need_id in assigned_need_ids}
-        profile = specialty_profile(self.definition)
-        pathway_pack = PATHWAY_PROMPT_PACKS.get(
-            pathway_frame.primary_archetype,
-            "Use the supplied phases and assigned care needs without inventing a fixed pathway.",
-        )
-        payload = {
-            "stage": (
-                "specialist_contribution_audit_correction"
-                if audit_findings
-                else "specialist_contribution"
-            ),
-            "patient_state": patient_state.to_dict(),
-            "selected_agent": {
-                **self.definition.to_dict(),
-                "team_role": member.team_role.value,
-                "rank": member.rank,
-                "clinical_priority": member.clinical_priority,
-                "participation_reason": member.participation_reason,
-                "accountable_need_ids": member.accountable_need_ids,
-            },
-            "assigned_services": [service.to_dict() for service in assigned_services],
-            "clinical_pathway_frame": pathway_frame.to_dict(),
-            "assigned_care_needs": [need.to_dict() for need in assigned_needs.values()],
-            "specialty_profile": profile,
-            "pathway_prompt_pack": pathway_pack,
-            "condition_context": list(patient_state.preliminary_diagnosis),
-            "protocol_context": protocol_context or [],
-            "other_mdt_members": [
-                item.to_dict()
-                for item in team.members
-                if item.agent_id != member.agent_id
-            ],
-            "controlled_activity_types": [
-                activity_type.value for activity_type in TreatmentActivityType
-            ],
-            "activity_detail_contracts": ACTIVITY_DETAIL_CONTRACTS,
-            "required_output": required_output(member.agent_id, service_names),
-            "audit_findings": audit_findings or [],
-            "previous_contribution": (
-                previous_contribution.to_dict() if previous_contribution else None
-            ),
-        }
-        output_schema = _build_output_schema(
-            agent_id=member.agent_id,
-            service_names=service_names,
-            assigned_needs=assigned_needs,
-            known_need_ids=set(need_by_id),
-            mandatory_domains=list(profile["mandatory_coverage_domains"]),
-            allowed_activity_types=set(profile["allowed_activity_types"]),
-            allowed_protocol_ids={
-                str(item["protocol_id"]) for item in (protocol_context or [])
-            },
-            known_agent_ids=[item.agent_id for item in team.members],
-        )
-        composed_prompt = (
-            SYSTEM_PROMPT
-            + "\n\nPATHWAY PACK\n"
-            + pathway_pack
-            + "\n\nSPECIALTY PROFILE\n"
-            + json.dumps(profile, ensure_ascii=False, sort_keys=True)
-            + "\n\nCONDITION AND VERSIONED PROTOCOL PACK\n"
-            + json.dumps(
-                {
-                    "conditions": list(patient_state.preliminary_diagnosis),
-                    "protocol_context": protocol_context or [],
-                },
-                ensure_ascii=False,
-                sort_keys=True,
+        if len(assigned_services) != 1:
+            raise SchemaValidationError(
+                f"ClinicalAgent {member.agent_id} requires exactly one registry service"
             )
-            + (
-                "\n\nAUDIT CORRECTION\nReturn one complete replacement contribution. "
-                "Resolve only the supported structured findings and preserve valid prior work. "
-                "For every finding care_need_id, include at least one activity compatible "
-                "with that care need's expected_activity_types.\n"
-                + json.dumps(audit_findings, ensure_ascii=False, sort_keys=True)
-                if audit_findings
-                else ""
-            )
-        )
-        data = ensure_json_object(
-            self.llm_client.complete_json(
-                system_prompt=composed_prompt,
-                user_payload=payload,
-                output_schema=output_schema,
-            ),
-            "specialist_contribution",
-        )
-        parse_kwargs = {
-            "member": member,
-            "service_names": service_names,
-            "assigned_need_ids": assigned_need_ids,
-            "assigned_needs": assigned_needs,
-            "known_need_ids": set(need_by_id),
-            "allowed_protocol_ids": {
-                str(item["protocol_id"]) for item in (protocol_context or [])
-            },
-            "mandatory_domains": list(profile["mandatory_coverage_domains"]),
-            "allowed_activity_types": set(profile["allowed_activity_types"]),
-        }
-        try:
-            return _parse_contribution(data, **parse_kwargs)
-        except (LLMResponseError, SchemaValidationError) as first_error:
-            correction_payload = {
-                "stage": "specialist_contribution_correction",
-                "patient_state": patient_state.to_dict(),
-                "selected_agent": payload["selected_agent"],
-                "assigned_services": payload["assigned_services"],
-                "assigned_care_needs": payload["assigned_care_needs"],
-                "specialty_profile": profile,
-                "pathway_prompt_pack": pathway_pack,
-                "condition_context": payload["condition_context"],
-                "protocol_context": protocol_context or [],
-                "controlled_activity_types": payload["controlled_activity_types"],
-                "activity_detail_contracts": ACTIVITY_DETAIL_CONTRACTS,
-                "required_output": payload["required_output"],
-                "audit_findings": audit_findings or [],
-                "previous_contribution": (
-                    previous_contribution.to_dict() if previous_contribution else None
+        service = assigned_services[0]
+        route_by_id = pathway_frame.route_by_id()
+        activities = []
+        for route_assignment in service.route_assignments:
+            route = route_by_id[route_assignment.route_id]
+            contribution = self.run(
+                patient_state,
+                route,
+                service,
+                route_assignment,
+                service_result.services_for_route(route.route_id),
+                registry,
+                audit_context=_audit_context_for_route(
+                    audit_context,
+                    route.route_id,
                 ),
-                "validation_error": str(first_error),
-                "correction_instruction": (
-                    "Regenerate one concise complete replacement contribution from the "
-                    "authoritative inputs. Cover every assigned care need, correct the "
-                    "validation error literally, use a positive integer sequence for every "
-                    "activity, include a valid common activity_duration with a non-empty "
-                    "resource-independent estimation_rationale for every activity, and "
-                    "avoid repetitive activities."
-                ),
-            }
-            corrected = ensure_json_object(
-                self.llm_client.complete_json(
-                    system_prompt=(
-                        composed_prompt
-                        + "\n\nThe previous contribution failed strict schema validation. "
-                        "Correct it once using validation_error; do not add services or "
-                        "unassigned care needs."
-                    ),
-                    user_payload=correction_payload,
-                    output_schema=output_schema,
-                ),
-                "specialist_contribution_correction",
             )
-            corrected = _merge_non_regressive_schema_correction(
-                data,
-                corrected,
-                accountable_need_ids=set(member.accountable_need_ids),
-            )
-            try:
-                return _parse_contribution(corrected, **parse_kwargs)
-            except (LLMResponseError, SchemaValidationError) as final_error:
-                raise LLMResponseError(
-                    f"ClinicalAgent {member.agent_id} response remained invalid after "
-                    f"one correction attempt: {final_error}"
-                ) from final_error
+            activities.extend(contribution.activities)
+        combined = SpecialistContribution(
+            agent_id=self.definition.code,
+            activities=activities,
+        )
+        combined.validate()
+        return combined
 
 
-__all__ = [
-    "SYSTEM_PROMPT",
-    "ClinicalAgent",
-    "required_output",
-]
+def _service_assignment_context(
+    service: SelectedService,
+    assignment: RouteServiceAssignment,
+) -> JsonDict:
+    return {
+        "service": {
+            "code": service.code,
+            "title": service.title,
+        },
+        "route_assignments": [_route_assignment_context(assignment)],
+    }
+
+
+def _assignment_for_route(
+    service: SelectedService,
+    route_id: str,
+) -> RouteServiceAssignment:
+    assignments = [
+        item for item in service.route_assignments if item.route_id == route_id
+    ]
+    if len(assignments) != 1:
+        raise SchemaValidationError(
+            f"Service {service.code} requires exactly one assignment for route {route_id}"
+        )
+    return assignments[0]
+
+
+def _audit_context_for_route(
+    audit_context: JsonDict | None,
+    route_id: str,
+) -> JsonDict | None:
+    if audit_context is None:
+        return None
+    scoped = dict(audit_context)
+    previous = scoped.get("previous_activities")
+    if isinstance(previous, list):
+        scoped["previous_activities"] = [
+            item
+            for item in previous
+            if isinstance(item, dict)
+            and isinstance(item.get("pathway_mapping"), dict)
+            and item["pathway_mapping"].get("route_id") == route_id
+        ]
+    scoped["route_id"] = route_id
+    return scoped
+
+
+def _route_assignment_context(assignment: RouteServiceAssignment) -> JsonDict:
+    return {
+        "route_id": assignment.route_id,
+        "team_role": assignment.team_role,
+        "priority": assignment.priority,
+        "involvement_status": assignment.involvement_status.value,
+        "activation_condition": assignment.activation_condition,
+        "supports_need_ids": list(assignment.supports_need_ids),
+        "responsibility": assignment.responsibility,
+        "selection_reason": assignment.selection_reason,
+        "care_steps": list(assignment.care_steps),
+    }
+
+
+__all__ = ["SYSTEM_PROMPT", "ClinicalAgent"]

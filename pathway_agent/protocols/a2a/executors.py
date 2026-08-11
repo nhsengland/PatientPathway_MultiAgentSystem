@@ -30,7 +30,6 @@ class ClinicalGraphExecutor(AgentExecutor):
             payload = _request_payload(context)
             result = await agenerate_treatment_plan(
                 payload["patient_case"],
-                protocol_context=payload.get("protocol_context"),
                 planning_anchor=payload.get("planning_anchor"),
                 use_llm=payload.get("use_llm"),
                 thread_id=context.task_id,

@@ -1,4 +1,4 @@
-"""Parse PathwayCoverageAuditAgent responses into validated domain results."""
+"""Parse and deterministically normalise route-aware audit responses."""
 
 from __future__ import annotations
 
@@ -7,12 +7,11 @@ from pathway_agent.clinical_plan.agents._shared.models import (
     SpecialistContribution,
 )
 from pathway_agent.clinical_plan.agents.pathway_coverage_audit.validators import (
-    assessment_consistency_findings,
-    collect_deterministic_findings,
+    assessment_findings,
     dedupe_findings,
-    downgrade_uncorroborated_structural_findings,
+    deterministic_findings,
     normalise_agent_assessments,
-    normalise_service_assessments,
+    normalise_route_service_assessments,
     objects,
     parse_finding,
     required_text,
@@ -21,7 +20,7 @@ from pathway_agent.clinical_plan.agents.pathway_coverage_audit.validators import
 from pathway_agent.clinical_plan.domain.audit import (
     AgentContributionAssessment,
     PathwayCoverageAuditResult,
-    ServiceSelectionAssessment,
+    RouteServiceAssessment,
 )
 from pathway_agent.clinical_plan.domain.pathway.schemas import ClinicalPathwayFrame
 from pathway_agent.clinical_plan.domain.services.schemas import (
@@ -39,50 +38,48 @@ def parse_result(
     service_result: ServiceIdentificationResult,
     team: ClinicalAgentTeam,
     contributions: list[SpecialistContribution],
-    activated_packs: list[str],
+    review_contract_versions: list[str],
     previous_audits: list[PathwayCoverageAuditResult],
-    catalog_by_id: dict[str, JsonDict],
 ) -> PathwayCoverageAuditResult:
-    known_domains = {item.domain_id for item in pathway_frame.pathway_domain_assessment}
+    known_routes = set(pathway_frame.route_by_id())
     known_needs = set(pathway_frame.care_need_by_id())
     known_services = {item.candidate_id for item in service_result.selected_services}
     known_agents = {item.agent_id for item in team.members}
-    service_assessments = [
-        ServiceSelectionAssessment(
-            domain_id=required_text(item, "domain_id"),
+
+    route_assessments = [
+        RouteServiceAssessment(
+            route_id=required_text(item, "route_id"),
             assessment_status=required_text(item, "assessment_status").lower(),
             service_ids=strings(item.get("service_ids"), "service_ids"),
             agent_ids=strings(item.get("agent_ids"), "agent_ids"),
             reason=required_text(item, "reason"),
         )
         for item in objects(
-            data.get("service_selection_assessment"),
-            "service_selection_assessment",
+            data.get("route_service_assessments"), "route_service_assessments"
         )
     ]
-    if {item.domain_id for item in service_assessments} != known_domains or len(
-        service_assessments
-    ) != len(known_domains):
-        raise LLMResponseError("Audit must assess every pathway domain exactly once")
-    if any(set(item.service_ids) - known_services for item in service_assessments):
-        raise LLMResponseError("Audit service assessment references unknown service")
-    if any(set(item.agent_ids) - known_agents for item in service_assessments):
-        raise LLMResponseError("Audit service assessment references unknown agent")
-    normalise_service_assessments(
-        service_assessments,
-        pathway_frame,
-        service_result,
+    if {item.route_id for item in route_assessments} != known_routes or len(
+        route_assessments
+    ) != len(known_routes):
+        raise LLMResponseError("Audit must assess every route exactly once")
+    if any(set(item.service_ids) - known_services for item in route_assessments):
+        raise LLMResponseError("Route assessment references an unknown service")
+    if any(set(item.agent_ids) - known_agents for item in route_assessments):
+        raise LLMResponseError("Route assessment references an unknown agent")
+    normalise_route_service_assessments(
+        route_assessments, pathway_frame, service_result
     )
+
     agent_assessments = [
         AgentContributionAssessment(
             agent_id=required_text(item, "agent_id"),
             service_ids=strings(item.get("service_ids"), "service_ids"),
             assessment_status=required_text(item, "assessment_status").lower(),
-            covered_domain_ids=strings(
-                item.get("covered_domain_ids"), "covered_domain_ids"
+            covered_route_ids=strings(
+                item.get("covered_route_ids"), "covered_route_ids"
             ),
-            missing_domain_ids=strings(
-                item.get("missing_domain_ids"), "missing_domain_ids"
+            missing_route_ids=strings(
+                item.get("missing_route_ids"), "missing_route_ids"
             ),
             reason=required_text(item, "reason"),
         )
@@ -95,11 +92,15 @@ def parse_result(
         agent_assessments
     ) != len(known_agents):
         raise LLMResponseError("Audit must assess every selected agent exactly once")
-    normalise_agent_assessments(
-        agent_assessments,
-        team,
-        contributions,
-    )
+    if any(set(item.service_ids) - known_services for item in agent_assessments):
+        raise LLMResponseError("Agent assessment references an unknown service")
+    if any(
+        {*item.covered_route_ids, *item.missing_route_ids} - known_routes
+        for item in agent_assessments
+    ):
+        raise LLMResponseError("Agent assessment references an unknown route")
+    normalise_agent_assessments(agent_assessments, team, contributions, pathway_frame)
+
     model_findings = [
         parse_finding(
             item,
@@ -109,32 +110,25 @@ def parse_result(
         )
         for item in objects(data.get("findings"), "findings")
     ]
-    consistency_findings = assessment_consistency_findings(
-        round_number,
-        pathway_frame,
-        team,
-        service_assessments,
-        agent_assessments,
+    findings = dedupe_findings(
+        [
+            *model_findings,
+            *assessment_findings(
+                round_number,
+                route_assessments,
+                agent_assessments,
+                team,
+                pathway_frame,
+            ),
+            *deterministic_findings(
+                round_number,
+                pathway_frame,
+                service_result,
+                team,
+                contributions,
+            ),
+        ]
     )
-    deterministic_findings = collect_deterministic_findings(
-        round_number,
-        pathway_frame,
-        service_result,
-        team,
-        contributions,
-        catalog_by_id,
-    )
-    downgrade_uncorroborated_structural_findings(
-        model_findings,
-        deterministic_findings,
-        round_number=round_number,
-    )
-    findings = [
-        *model_findings,
-        *consistency_findings,
-        *deterministic_findings,
-    ]
-    findings = dedupe_findings(findings)
     blocking = any(item.severity == "blocking" for item in findings)
     audit_status = (
         "blocked_for_clinician_review"
@@ -154,8 +148,8 @@ def parse_result(
         round=round_number,
         audit_status=audit_status,
         review_summary=required_text(data, "review_summary"),
-        activated_review_packs=activated_packs,
-        service_selection_assessment=service_assessments,
+        review_contract_versions=review_contract_versions,
+        route_service_assessments=route_assessments,
         agent_contribution_assessments=agent_assessments,
         findings=findings,
         clinician_review_items=strings(
@@ -165,3 +159,6 @@ def parse_result(
     )
     result.validate()
     return result
+
+
+__all__ = ["parse_result"]

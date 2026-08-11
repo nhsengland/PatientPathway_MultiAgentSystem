@@ -1,0 +1,37 @@
+[
+  {
+    "group_id": "G01",
+    "group_name": "Surgical & Procedural Services",
+    "group_description": "Services providing specialist operative, invasive, or procedure-based assessment and treatment, including surgical subspecialties and interventional procedures."
+  },
+  {
+    "group_id": "G02",
+    "group_name": "Medical Specialist Services",
+    "group_description": "Services providing specialist medical assessment, diagnosis, and predominantly non-operative management of disease, including general and organ-specific medical specialties."
+  },
+  {
+    "group_id": "G03",
+    "group_name": "Mental Health & Psychological Services",
+    "group_description": "Services providing specialist assessment and treatment of psychiatric, behavioural, psychological, cognitive, or substance-related conditions."
+  },
+  {
+    "group_id": "G04",
+    "group_name": "Maternity, Gynaecology & Reproductive Health Services",
+    "group_description": "Services providing care related to pregnancy, childbirth, fetal medicine, routine newborn care linked to maternity, gynaecological conditions, and sexual or reproductive health."
+  },
+  {
+    "group_id": "G05",
+    "group_name": "Diagnostic, Pathology & Physiological Services",
+    "group_description": "Services providing specialist diagnostic investigation, imaging, laboratory pathology, physiological measurement, and interpretation of diagnostic results."
+  },
+  {
+    "group_id": "G06",
+    "group_name": "Therapy, Rehabilitation & Functional Care Services",
+    "group_description": "Services supporting rehabilitation, disability management, functional recovery, mobility, communication, nutrition, independence, assistive devices, and therapeutic education."
+  },
+  {
+    "group_id": "G07",
+    "group_name": "Acute, Perioperative & Clinical Support Services",
+    "group_description": "Services providing acute, perioperative, critical, analgesic, nursing, transfusion, and other cross-specialty support required to safely deliver hospital care."
+  }
+]

@@ -6,7 +6,9 @@ from typing import Any
 
 from pydantic import BaseModel
 
-from pathway_agent.resource_management.agents.contracts import AgentExecutionFailure
+from pathway_agent.resource_management.agents._shared.contracts import (
+    AgentExecutionFailure,
+)
 from pathway_agent.resource_management.domain.compiler import (
     OperationalPathwayCompiler,
     clinical_only_duration_decisions,
@@ -16,14 +18,17 @@ from pathway_agent.resource_management.domain.models import (
     ResourcePlanningMode,
     ResourcePlanningStatus,
 )
-from pathway_agent.resource_management.graph.engine import (
-    _locked_result_turnaround_estimates,
-    _result_turnaround_estimates,
-)
 from pathway_agent.resource_management.graph.nodes.preflight import _mcp_calls
+from pathway_agent.resource_management.graph.state import ResourceGraphState
+from pathway_agent.resource_management.orchestration.mcp_support import (
+    locked_result_turnaround_estimates,
+    result_turnaround_estimates,
+)
 
 
-def prepare_duration_fanout(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
+def prepare_duration_fanout(
+    state: ResourceGraphState, dependencies: Any
+) -> dict[str, Any]:
     try:
         engine = dependencies.create_engine(state)
         engine._validate_mode()
@@ -34,7 +39,7 @@ def prepare_duration_fanout(state: dict[str, Any], dependencies: Any) -> dict[st
                     item.activity_id: item for item in previous.duration_decisions
                 },
                 "result_turnaround_estimates": (
-                    _locked_result_turnaround_estimates(previous.entries)
+                    locked_result_turnaround_estimates(previous.entries)
                 ),
                 "duration_activity_ids": [],
                 "configuration_hash": engine._configuration_hash(
@@ -61,7 +66,7 @@ def prepare_duration_fanout(state: dict[str, Any], dependencies: Any) -> dict[st
             planning_mcp=planning_mcp,
             snapshot=state["snapshot"],
         )
-        turnaround = _result_turnaround_estimates(activity_ids, evidence)
+        turnaround = result_turnaround_estimates(activity_ids, evidence)
         if (
             not engine.enable_duration_agents
             or engine.duration_evidence_mode == "clinical_only"
@@ -91,7 +96,7 @@ def prepare_duration_fanout(state: dict[str, Any], dependencies: Any) -> dict[st
 
 
 async def run_duration_agent(
-    state: dict[str, Any], dependencies: Any
+    state: ResourceGraphState, dependencies: Any
 ) -> dict[str, Any]:
     activity_id = str(state["duration_activity_id"])
     try:
@@ -112,7 +117,7 @@ async def run_duration_agent(
         return _failure("duration_agent", exc)
 
 
-def compile_operational_pathway(state: dict[str, Any]) -> dict[str, Any]:
+def compile_operational_pathway(state: ResourceGraphState) -> dict[str, Any]:
     if state.get("failures"):
         return {}
     try:
@@ -131,7 +136,7 @@ def compile_operational_pathway(state: dict[str, Any]) -> dict[str, Any]:
             raise ValueError("planning_anchor does not match the frozen handoff")
         previous = state.get("previous_result")
         if previous is not None:
-            from pathway_agent.resource_management.graph.engine import (
+            from pathway_agent.resource_management.orchestration.engine import (
                 ResourceGraphEngine,
             )
 
@@ -162,7 +167,7 @@ def compile_operational_pathway(state: dict[str, Any]) -> dict[str, Any]:
 
 
 async def run_resource_agent(
-    state: dict[str, Any], dependencies: Any
+    state: ResourceGraphState, dependencies: Any
 ) -> dict[str, Any]:
     item = state["resource_item"]
     try:
@@ -199,7 +204,7 @@ async def run_resource_agent(
 
 
 async def coordinate_resource_proposals(
-    state: dict[str, Any], dependencies: Any
+    state: ResourceGraphState, dependencies: Any
 ) -> dict[str, Any]:
     if state.get("failures"):
         return {}

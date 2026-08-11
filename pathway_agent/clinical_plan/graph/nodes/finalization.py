@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from pathway_agent.clinical_plan.agents.mdt_plan_integrator_agent import (
+from pathway_agent.clinical_plan.agents.mdt_plan_integrator.agent import (
     MDTPlanIntegratorAgent,
 )
 from pathway_agent.clinical_plan.domain.clinical_handoff import (
@@ -80,9 +80,6 @@ def build_clinical_result(state: ClinicalGraphState) -> dict:
     final_audit = state["audits"][-1]
     warnings = _dedupe(
         [
-            *state["service_result"].clinician_review_items,
-            *state["pathway_frame"].missing_information,
-            *state["pathway_frame"].clinician_review_items,
             *[
                 item
                 for audit in state["audits"]

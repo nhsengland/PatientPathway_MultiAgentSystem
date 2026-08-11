@@ -5,10 +5,12 @@ from __future__ import annotations
 import re
 from copy import deepcopy
 from dataclasses import dataclass
+from inspect import Parameter, signature
 from typing import Any, Protocol
 
 from jsonschema import Draft202012Validator
 
+from pathway_agent.shared.llm.agent_llm_settings import llm_settings_for_agent
 from pathway_agent.shared.serialization import JsonDict
 
 
@@ -81,8 +83,83 @@ class LLMClient(Protocol):
         system_prompt: str,
         user_payload: JsonDict,
         output_schema: StrictJSONSchema | None = None,
+        model: str | None = None,
+        temperature: float | None = None,
+        top_p: float | None = None,
+        reasoning_effort: str | None = None,
+        max_output_tokens: int | None = None,
+        validation_retries: int | None = None,
     ) -> JsonDict:
         """Return one JSON object for a structured prompt."""
+
+
+def completion_kwargs_for_agent(
+    completion_method: Any,
+    *,
+    agent_id: str,
+    system_prompt: str,
+    user_payload: JsonDict,
+    output_schema: StrictJSONSchema | None = None,
+    validation_retries: int | None = None,
+) -> dict[str, Any]:
+    """Build one agent call, preserving compatibility with legacy clients."""
+
+    kwargs: dict[str, Any] = {
+        "system_prompt": system_prompt,
+        "user_payload": user_payload,
+    }
+    if output_schema is not None:
+        kwargs["output_schema"] = output_schema
+    settings = llm_settings_for_agent(agent_id)
+    overrides = {
+        "model": settings.model,
+        "temperature": settings.temperature,
+        "top_p": settings.top_p,
+        "reasoning_effort": settings.reasoning_effort,
+        "max_output_tokens": settings.max_output_tokens,
+    }
+    for keyword, value in overrides.items():
+        if value is not None and _accepts_keyword(completion_method, keyword):
+            kwargs[keyword] = value
+    if validation_retries is not None and _accepts_keyword(
+        completion_method, "validation_retries"
+    ):
+        kwargs["validation_retries"] = validation_retries
+    return kwargs
+
+
+def complete_json_for_agent(
+    llm_client: LLMClient,
+    *,
+    agent_id: str,
+    system_prompt: str,
+    user_payload: JsonDict,
+    output_schema: StrictJSONSchema | None = None,
+    validation_retries: int | None = None,
+) -> JsonDict:
+    """Complete JSON using the configured temperature for ``agent_id``."""
+
+    method = llm_client.complete_json
+    return method(
+        **completion_kwargs_for_agent(
+            method,
+            agent_id=agent_id,
+            system_prompt=system_prompt,
+            user_payload=user_payload,
+            output_schema=output_schema,
+            validation_retries=validation_retries,
+        )
+    )
+
+
+def _accepts_keyword(method: Any, keyword: str) -> bool:
+    try:
+        parameters = signature(method).parameters
+    except (TypeError, ValueError):
+        return False
+    return keyword in parameters or any(
+        parameter.kind == Parameter.VAR_KEYWORD for parameter in parameters.values()
+    )
 
 
 def ensure_json_object(value: Any, stage: str) -> JsonDict:

@@ -1,37 +1,50 @@
-"""Validate exact runtime fields used by the clinical registry."""
+"""Validate the exact runtime fields and joins used by the clinical registry."""
 
 from __future__ import annotations
 
 import re
-from collections import Counter
 
 from pathway_agent.clinical_plan.infrastructure.clinical_registry import (
+    ClinicalRegistry,
     load_default_clinical_registry,
 )
 
 
 def validate_registry() -> list[str]:
+    """Return all additional format errors after strict registry loading."""
+
+    try:
+        registry = load_default_clinical_registry()
+    except (OSError, ValueError) as error:
+        return [str(error)]
+    return _format_errors(registry)
+
+
+def _format_errors(registry: ClinicalRegistry) -> list[str]:
     errors: list[str] = []
-    registry = load_default_clinical_registry()
-    active_agents = {agent.agent_id for agent in registry.active_agent_definitions()}
-    keys: list[tuple[str, str]] = []
-    for mapping in registry.service_mappings:
-        system = str(mapping["code_system"])
-        code = str(mapping["service_code"])
-        keys.append((system, code))
-        if system not in {"MSC", "TFC"} or not re.fullmatch(r"\d{3}", code):
-            errors.append(f"Invalid service code: {system} {code}")
-        mapped_agents = registry.mapped_agent_ids(mapping)
-        if not mapped_agents:
-            errors.append(f"Service {system} {code} has no active mapped agent")
-        unknown = set(mapped_agents) - active_agents
-        if unknown:
-            errors.append(
-                f"Service {system} {code} references unknown agents: {sorted(unknown)}"
-            )
-    for key, count in Counter(keys).items():
-        if count > 1:
-            errors.append(f"Duplicate service code: {key[0]} {key[1]}")
+    groups = registry.groups()
+    services = registry.services()
+    agents = registry.agents()
+
+    for group in groups:
+        if re.fullmatch(r"G\d{2}", group.group_id) is None:
+            errors.append(f"Invalid service group ID: {group.group_id}")
+        if not any(service.group_id == group.group_id for service in services):
+            errors.append(f"Service group has no services: {group.group_id}")
+
+    for service in services:
+        if re.fullmatch(r"\d{3}", service.code) is None:
+            errors.append(f"Invalid service code: {service.code}")
+
+    service_codes = {service.code for service in services}
+    agent_codes = {agent.code for agent in agents}
+    if service_codes != agent_codes:
+        missing_agents = sorted(service_codes - agent_codes)
+        orphan_agents = sorted(agent_codes - service_codes)
+        if missing_agents:
+            errors.append(f"Services without mapped agents: {missing_agents}")
+        if orphan_agents:
+            errors.append(f"Agents without mapped services: {orphan_agents}")
     return errors
 
 
@@ -41,10 +54,14 @@ def main() -> int:
         for error in errors:
             print(f"- {error}")
         return 1
+
     registry = load_default_clinical_registry()
+    services = registry.services()
     print("Registry validation passed.")
-    print(f"Active clinical agents: {len(registry.active_agent_definitions())}")
-    print(f"Active service mappings: {len(registry.service_mappings)}")
+    print(f"Service groups: {len(registry.groups())}")
+    print(f"Services: {len(services)}")
+    print(f"Clinical agents: {len(registry.agents())}")
+    print(f"Paediatric services: {sum(item.paediatric for item in services)}")
     return 0
 
 

@@ -1,28 +1,73 @@
-"""Clinical-plan episode framing and service-coverage schemas."""
+"""Route-first clinical pathway schemas.
+
+The Architect predicts patient-supported treatment routes.  It deliberately
+does not name services, service codes or clinical agents.  Downstream stages
+resolve the route-scoped capability needs against the local registry.
+"""
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from enum import Enum
 
-from pathway_agent.shared.serialization import JsonDict, to_jsonable
+from pathway_agent.shared.serialization import JsonDict
 from pathway_agent.shared.validation import SCHEMA_VERSION, SchemaValidationError
+
+
+class RoutePlausibility(str, Enum):
+    LEADING = "leading"
+    PLAUSIBLE_ALTERNATIVE = "plausible_alternative"
+    CONTINGENCY = "contingency"
+
+
+class TreatmentStrategy(str, Enum):
+    OPERATIVE = "operative"
+    INTERVENTIONAL_PROCEDURAL = "interventional_procedural"
+    MEDICAL_CONSERVATIVE = "medical_conservative"
+    REHABILITATIVE = "rehabilitative"
+    SUPPORTIVE_PALLIATIVE = "supportive_palliative"
+    OTHER = "other"
+
+
+class CareDeliveryMode(str, Enum):
+    CRITICAL_CARE = "critical_care"
+    INPATIENT = "inpatient"
+    SHORT_STAY_OBSERVATION = "short_stay_observation"
+    AMBULATORY_SPECIALTY = "ambulatory_specialty"
+    SINGLE_EPISODE_DISCHARGE = "single_episode_discharge"
+    COMMUNITY_OR_LONG_TERM = "community_or_long_term"
+    TRANSFER = "transfer"
+
+
+class LifecycleStage(str, Enum):
+    ASSESSMENT = "assessment"
+    PREPARATION = "preparation"
+    DELIVERY = "delivery"
+    MONITORING = "monitoring"
+    RECOVERY = "recovery"
+    TRANSITION = "transition"
+
+
+class ClinicalWorkType(str, Enum):
+    CLINICAL_ASSESSMENT = "clinical_assessment"
+    DIAGNOSTICS = "diagnostics"
+    SPECIALTY_DECISION = "specialty_decision"
+    MEDICINES_TREATMENT = "medicines_treatment"
+    PROCEDURE = "procedure"
+    SURGERY = "surgery"
+    ANAESTHESIA = "anaesthesia"
+    MONITORING = "monitoring"
+    BEDSIDE_CARE = "bedside_care"
+    REHABILITATION = "rehabilitation"
+    SUPPORTIVE_CARE = "supportive_care"
+    TRANSITION_FOLLOW_UP = "transition_follow_up"
+    PATIENT_DECISION_CAPACITY = "patient_decision_capacity"
+    OTHER = "other"
 
 
 class CareNeedRequiredness(str, Enum):
     REQUIRED = "required"
     CONDITIONAL = "conditional"
-    COMPLETED = "completed"
-    NOT_APPLICABLE = "not_applicable"
-    INFORMATION_MISSING = "information_missing"
-
-
-class PathwayDomainStatus(str, Enum):
-    INCLUDED = "included"
-    COMPLETED = "completed"
-    CONDITIONAL = "conditional"
-    NOT_APPLICABLE = "not_applicable"
-    INFORMATION_MISSING = "information_missing"
 
 
 class PathwayRouteStatus(str, Enum):
@@ -30,377 +75,310 @@ class PathwayRouteStatus(str, Enum):
     CONDITIONAL = "conditional"
 
 
-class PathwayRouteType(str, Enum):
-    OPERATIVE = "operative"
-    NON_OPERATIVE_TREATMENT = "non_operative_treatment"
-    INPATIENT_CARE = "inpatient_care"
-    DIAGNOSTIC_OBSERVATION = "diagnostic_observation"
-    SCHEDULED_FOLLOW_UP = "scheduled_follow_up"
-    DISCHARGE_HOME = "discharge_home"
-    CRITICAL_CARE = "critical_care"
-    REHABILITATION = "rehabilitation"
-    SUPPORTIVE_CARE = "supportive_care"
-    OTHER = "other"
+@dataclass(slots=True)
+class CareNeed:
+    """One atomic, route-scoped clinical capability requirement."""
+
+    need_id: str
+    clinical_purpose: str
+    capability_description: str
+    work_type: str
+    supporting_patient_evidence: list[str]
+    activation_condition: str
+    route_id: str
+    step_id: str
+    lifecycle_stage: LifecycleStage
+
+    def validate(self) -> None:
+        required = {
+            "need_id": self.need_id,
+            "clinical_purpose": self.clinical_purpose,
+            "capability_description": self.capability_description,
+            "route_id": self.route_id,
+            "step_id": self.step_id,
+        }
+        missing = [name for name, value in required.items() if not str(value).strip()]
+        if missing:
+            raise SchemaValidationError(
+                f"CareNeed {self.need_id or '<unknown>'} is missing: {', '.join(missing)}"
+            )
+        if not self.work_type or not self.supporting_patient_evidence:
+            raise SchemaValidationError(
+                f"CareNeed {self.need_id} requires a work type and patient evidence"
+            )
+        if self.work_type not in {item.value for item in ClinicalWorkType}:
+            raise SchemaValidationError(
+                f"CareNeed {self.need_id} has unknown work type: {self.work_type}"
+            )
+
+    @property
+    def requiredness(self) -> CareNeedRequiredness:
+        return (
+            CareNeedRequiredness.CONDITIONAL
+            if self.activation_condition
+            else CareNeedRequiredness.REQUIRED
+        )
+
+    # Downstream activities use these route-first projections.  They avoid
+    # duplicating clinical meaning in a second pathway model.
+    @property
+    def phase_id(self) -> str:
+        return self.step_id
+
+    @property
+    def treatment_option_id(self) -> str:
+        return self.route_id
+
+    @property
+    def expected_activity_types(self) -> list[str]:
+        return [self.work_type]
+
+    @property
+    def domain_ids(self) -> list[str]:
+        return [self.lifecycle_stage.value]
+
+    def to_dict(self) -> JsonDict:
+        self.validate()
+        return {
+            "need_id": self.need_id,
+            "clinical_purpose": self.clinical_purpose,
+            "capability_description": self.capability_description,
+            "work_type": self.work_type,
+            "supporting_patient_evidence": list(self.supporting_patient_evidence),
+            "activation_condition": self.activation_condition,
+            "route_id": self.route_id,
+            "step_id": self.step_id,
+            "lifecycle_stage": self.lifecycle_stage.value,
+        }
+
+    def to_nested_dict(self) -> JsonDict:
+        result = self.to_dict()
+        for key in ("route_id", "step_id", "lifecycle_stage"):
+            result.pop(key)
+        return result
 
 
-class PathwayDisposition(str, Enum):
-    ADMIT_INPATIENT = "admit_inpatient"
-    OBSERVE = "observe"
-    DISCHARGE_HOME = "discharge_home"
-    OUTPATIENT_FOLLOW_UP = "outpatient_follow_up"
-    CRITICAL_CARE = "critical_care"
-    TRANSFER = "transfer"
-    NOT_APPLICABLE = "not_applicable"
+@dataclass(slots=True)
+class PathwayStep:
+    """One ordered part of a predicted route."""
+
+    step_id: str
+    lifecycle_stage: LifecycleStage
+    step_description: str
+    care_delivery_mode: CareDeliveryMode
+    care_needs: list[CareNeed]
+
+    def validate(self) -> None:
+        if not all([self.step_id, self.step_description]):
+            raise SchemaValidationError("PathwayStep requires id and description")
+        if not self.care_needs:
+            raise SchemaValidationError(
+                f"PathwayStep {self.step_id} requires at least one care need"
+            )
+        for need in self.care_needs:
+            need.validate()
+            if need.step_id != self.step_id:
+                raise SchemaValidationError(
+                    f"CareNeed {need.need_id} is attached to the wrong step"
+                )
+            if need.lifecycle_stage != self.lifecycle_stage:
+                raise SchemaValidationError(
+                    f"CareNeed {need.need_id} lifecycle stage differs from its step"
+                )
+
+    def to_dict(self) -> JsonDict:
+        self.validate()
+        return {
+            "step_id": self.step_id,
+            "lifecycle_stage": self.lifecycle_stage.value,
+            "step_description": self.step_description,
+            "care_delivery_mode": self.care_delivery_mode.value,
+            "care_needs": [need.to_nested_dict() for need in self.care_needs],
+        }
 
 
 @dataclass(slots=True)
 class PathwayRoute:
-    """One active or conditional route through the framed care episode."""
+    """One self-contained, patient-supported predicted treatment route."""
 
     route_id: str
-    route_name: str
-    route_type: PathwayRouteType
-    route_status: PathwayRouteStatus
+    plausibility: RoutePlausibility
     activation_condition: str
-    disposition: PathwayDisposition
-    treatment_option_id: str
-    phase_ids: list[str]
-    care_need_ids: list[str]
+    primary_treatment_strategy: TreatmentStrategy
+    route_narrative: str
+    expected_endpoint: str
+    steps: list[PathwayStep]
 
     def validate(self) -> None:
-        if not self.route_id or not self.route_name or not self.treatment_option_id:
+        required = {
+            "route_id": self.route_id,
+            "route_narrative": self.route_narrative,
+            "expected_endpoint": self.expected_endpoint,
+        }
+        missing = [name for name, value in required.items() if not str(value).strip()]
+        if missing:
             raise SchemaValidationError(
-                "PathwayRoute requires id, name and treatment option"
+                f"PathwayRoute {self.route_id or '<unknown>'} is missing: {', '.join(missing)}"
             )
-        if not self.phase_ids or not self.care_need_ids:
+        if self.plausibility == RoutePlausibility.LEADING and self.activation_condition:
             raise SchemaValidationError(
-                f"PathwayRoute {self.route_id} requires phases and care needs"
+                f"Leading PathwayRoute {self.route_id} cannot have activation_condition"
             )
-        if (
-            self.route_status == PathwayRouteStatus.CONDITIONAL
-            and not self.activation_condition
-        ):
+        if self.plausibility != RoutePlausibility.LEADING and not self.activation_condition:
             raise SchemaValidationError(
-                f"Conditional PathwayRoute {self.route_id} requires activation_condition"
+                f"Non-leading PathwayRoute {self.route_id} requires activation_condition"
             )
-        if self.route_status == PathwayRouteStatus.ACTIVE and self.activation_condition:
+        if not self.steps:
             raise SchemaValidationError(
-                f"Active PathwayRoute {self.route_id} cannot have activation_condition"
+                f"PathwayRoute {self.route_id} requires at least one step"
             )
+        for step in self.steps:
+            step.validate()
+            if any(need.route_id != self.route_id for need in step.care_needs):
+                raise SchemaValidationError(
+                    f"PathwayRoute {self.route_id} contains a care need from another route"
+                )
+
+    @property
+    def route_status(self) -> PathwayRouteStatus:
+        return (
+            PathwayRouteStatus.ACTIVE
+            if self.plausibility == RoutePlausibility.LEADING
+            else PathwayRouteStatus.CONDITIONAL
+        )
+
+    @property
+    def route_name(self) -> str:
+        """Derive the display label; it is not part of the Architect artifact."""
+
+        route_kind = self.plausibility.value.replace("_", " ").title()
+        route_strategy = self.primary_treatment_strategy.value.replace("_", " ")
+        return f"{route_kind} {route_strategy} route"
+
+    @property
+    def treatment_option_id(self) -> str:
+        return self.route_id
+
+    @property
+    def route_type(self) -> TreatmentStrategy:
+        return self.primary_treatment_strategy
+
+    @property
+    def expected_care_delivery_sequence(self) -> list[CareDeliveryMode]:
+        return [step.care_delivery_mode for step in self.steps]
+
+    @property
+    def supporting_patient_evidence(self) -> list[str]:
+        return list(
+            dict.fromkeys(
+                evidence
+                for step in self.steps
+                for need in step.care_needs
+                for evidence in need.supporting_patient_evidence
+            )
+        )
+
+    @property
+    def phase_ids(self) -> list[str]:
+        return [step.step_id for step in self.steps]
+
+    @property
+    def care_need_ids(self) -> list[str]:
+        return [need.need_id for step in self.steps for need in step.care_needs]
 
     def to_dict(self) -> JsonDict:
         self.validate()
-        return to_jsonable(self)
-
-
-@dataclass(slots=True)
-class PathwayDomainAssessment:
-    domain_id: str
-    status: PathwayDomainStatus
-    evidence_or_reason: str
-    care_need_ids: list[str] = field(default_factory=list)
-    activation_condition: str = ""
-
-    def validate(self) -> None:
-        if not self.domain_id or not self.evidence_or_reason:
-            raise SchemaValidationError(
-                "PathwayDomainAssessment requires domain and reason"
-            )
-        if (
-            self.status == PathwayDomainStatus.CONDITIONAL
-            and not self.activation_condition
-        ):
-            raise SchemaValidationError(
-                f"Conditional pathway domain {self.domain_id} requires activation_condition"
-            )
-
-    def to_dict(self) -> JsonDict:
-        self.validate()
-        return to_jsonable(self)
-
-
-@dataclass(slots=True)
-class TreatmentOption:
-    option_id: str
-    option_name: str
-    decision_status: str
-    indication_or_condition: str
-
-    def validate(self) -> None:
-        if not all(
-            [
-                self.option_id,
-                self.option_name,
-                self.decision_status,
-                self.indication_or_condition,
-            ]
-        ):
-            raise SchemaValidationError("TreatmentOption requires all fields")
-
-    def to_dict(self) -> JsonDict:
-        self.validate()
-        return to_jsonable(self)
-
-
-@dataclass(slots=True)
-class PathwayPhase:
-    phase_id: str
-    phase_name: str
-    sequence: int
-    entry_criteria: list[str]
-    exit_criteria: list[str]
-    timing: str
-
-    def validate(self) -> None:
-        if not self.phase_id or not self.phase_name or not self.timing:
-            raise SchemaValidationError("PathwayPhase requires id, name and timing")
-        if self.sequence < 1:
-            raise SchemaValidationError("PathwayPhase.sequence must be positive")
-
-    def to_dict(self) -> JsonDict:
-        self.validate()
-        return to_jsonable(self)
-
-
-@dataclass(slots=True)
-class CareNeed:
-    need_id: str
-    phase_id: str
-    capability_type: str
-    clinical_intent: str
-    requiredness: CareNeedRequiredness
-    activation_condition: str
-    trigger_evidence: str
-    preferred_owner_type: str
-    requires_distinct_service: bool
-    treatment_option_id: str
-    dependencies: list[str]
-    completion_expectation: str
-    domain_ids: list[str]
-    lifecycle_stage: str
-    expected_activity_types: list[str]
-    accountable_owner_type: str
-
-    def validate(self) -> None:
-        required = [
-            self.need_id,
-            self.phase_id,
-            self.capability_type,
-            self.clinical_intent,
-            self.trigger_evidence,
-            self.preferred_owner_type,
-            self.treatment_option_id,
-            self.completion_expectation,
-        ]
-        if not all(str(item).strip() for item in required):
-            raise SchemaValidationError(
-                f"CareNeed {self.need_id or '<unknown>'} is incomplete"
-            )
-        if (
-            not self.domain_ids
-            or not self.lifecycle_stage
-            or not self.expected_activity_types
-        ):
-            raise SchemaValidationError(
-                f"CareNeed {self.need_id} requires domains, lifecycle stage and expected activity types"
-            )
-        if not self.accountable_owner_type:
-            raise SchemaValidationError(
-                f"CareNeed {self.need_id} requires accountable_owner_type"
-            )
-        if (
-            self.requiredness == CareNeedRequiredness.REQUIRED
-            and self.activation_condition
-        ):
-            raise SchemaValidationError(
-                f"Required CareNeed {self.need_id} cannot have activation_condition"
-            )
-        if (
-            self.requiredness == CareNeedRequiredness.CONDITIONAL
-            and not self.activation_condition
-        ):
-            raise SchemaValidationError(
-                f"Conditional CareNeed {self.need_id} requires activation_condition"
-            )
-        if self.need_id in self.dependencies:
-            raise SchemaValidationError(
-                f"CareNeed {self.need_id} cannot depend on itself"
-            )
-
-    def to_dict(self) -> JsonDict:
-        self.validate()
-        return to_jsonable(self)
+        return {
+            "route_id": self.route_id,
+            "plausibility": self.plausibility.value,
+            "activation_condition": self.activation_condition,
+            "primary_treatment_strategy": self.primary_treatment_strategy.value,
+            "route_narrative": self.route_narrative,
+            "expected_endpoint": self.expected_endpoint,
+            "steps": [step.to_dict() for step in self.steps],
+        }
 
 
 @dataclass(slots=True)
 class ClinicalPathwayFrame:
+    """The complete set of predicted post-diagnosis treatment routes."""
+
     case_id: str
-    care_context: str
-    primary_archetype: str
-    secondary_modules: list[str]
-    treatment_options: list[TreatmentOption]
-    phases: list[PathwayPhase]
-    care_needs: list[CareNeed]
-    pathway_routes: list[PathwayRoute]
-    pathway_domain_assessment: list[PathwayDomainAssessment]
-    missing_information: list[str]
-    clinician_review_items: list[str]
-    prompt_pack_versions: list[str] = field(default_factory=list)
-    protocol_references: list[JsonDict] = field(default_factory=list)
-    split_need_parent_ids: dict[str, str] = field(default_factory=dict)
+    routes: list[PathwayRoute]
     schema_version: str = SCHEMA_VERSION
 
     def validate(self) -> None:
-        if not self.case_id or not self.care_context or not self.primary_archetype:
+        if not self.case_id or not self.routes:
             raise SchemaValidationError(
-                "ClinicalPathwayFrame requires case, care context and archetype"
+                "ClinicalPathwayFrame requires a case ID and at least one route"
             )
-        if not self.phases or not self.care_needs or not self.pathway_routes:
+        route_ids = [route.route_id for route in self.routes]
+        if len(route_ids) != len(set(route_ids)):
+            raise SchemaValidationError("ClinicalPathwayFrame has duplicate route IDs")
+        leading = [
+            route
+            for route in self.routes
+            if route.plausibility == RoutePlausibility.LEADING
+        ]
+        if len(leading) != 1 or self.routes[0] is not leading[0]:
             raise SchemaValidationError(
-                "ClinicalPathwayFrame requires phases, care needs and pathway routes"
+                "ClinicalPathwayFrame requires exactly one leading route in first position"
             )
-        phase_ids = [item.phase_id for item in self.phases]
-        if len(phase_ids) != len(set(phase_ids)):
-            raise SchemaValidationError("ClinicalPathwayFrame has duplicate phase IDs")
-        sequences = [item.sequence for item in self.phases]
-        if sequences != list(range(1, len(self.phases) + 1)):
-            raise SchemaValidationError(
-                "ClinicalPathwayFrame phase sequence must be consecutive"
-            )
-        need_ids = [item.need_id for item in self.care_needs]
+        for route in self.routes:
+            route.validate()
+        step_ids = [step.step_id for route in self.routes for step in route.steps]
+        if len(step_ids) != len(set(step_ids)):
+            raise SchemaValidationError("ClinicalPathwayFrame has duplicate step IDs")
+        need_ids = [need.need_id for need in self.care_needs]
         if len(need_ids) != len(set(need_ids)):
             raise SchemaValidationError(
-                "ClinicalPathwayFrame has duplicate care need IDs"
+                "ClinicalPathwayFrame has duplicate care-need IDs"
             )
-        option_ids = [item.option_id for item in self.treatment_options]
-        if len(option_ids) != len(set(option_ids)):
-            raise SchemaValidationError("ClinicalPathwayFrame has duplicate option IDs")
-        allowed_options = {"option_common", *option_ids}
-        known_phases = set(phase_ids)
-        known_needs = set(need_ids)
-        domain_ids = [item.domain_id for item in self.pathway_domain_assessment]
-        if not domain_ids or len(domain_ids) != len(set(domain_ids)):
-            raise SchemaValidationError(
-                "ClinicalPathwayFrame requires unique pathway domain assessments"
+        signatures = [
+            (
+                route.primary_treatment_strategy.value,
+                tuple(item.value for item in route.expected_care_delivery_sequence),
+                tuple(
+                    need.capability_description.casefold()
+                    for need in self.route_needs(route.route_id)
+                ),
             )
-        for phase in self.phases:
-            phase.validate()
-        for option in self.treatment_options:
-            option.validate()
-        for need in self.care_needs:
-            need.validate()
-            if need.phase_id not in known_phases:
-                raise SchemaValidationError(
-                    f"CareNeed {need.need_id} references unknown phase {need.phase_id}"
-                )
-            unknown_domains = set(need.domain_ids) - set(domain_ids)
-            if unknown_domains:
-                raise SchemaValidationError(
-                    f"CareNeed {need.need_id} references unknown domains: {sorted(unknown_domains)}"
-                )
-            if need.treatment_option_id not in allowed_options:
-                raise SchemaValidationError(
-                    f"CareNeed {need.need_id} references unknown treatment option"
-                )
-            unknown_dependencies = set(need.dependencies) - known_needs
-            if unknown_dependencies:
-                raise SchemaValidationError(
-                    f"CareNeed {need.need_id} has unknown dependencies: "
-                    f"{sorted(unknown_dependencies)}"
-                )
-        route_ids = [item.route_id for item in self.pathway_routes]
-        if len(route_ids) != len(set(route_ids)):
-            raise SchemaValidationError(
-                "ClinicalPathwayFrame has duplicate pathway route IDs"
-            )
-        routed_active_needs: set[str] = set()
-        routed_options: set[str] = set()
-        for route in self.pathway_routes:
-            route.validate()
-            unknown_route_phases = set(route.phase_ids) - known_phases
-            unknown_route_needs = set(route.care_need_ids) - known_needs
-            if unknown_route_phases or unknown_route_needs:
-                raise SchemaValidationError(
-                    f"PathwayRoute {route.route_id} has unknown references: "
-                    f"phases={sorted(unknown_route_phases)}, "
-                    f"needs={sorted(unknown_route_needs)}"
-                )
-            if route.treatment_option_id not in allowed_options:
-                raise SchemaValidationError(
-                    f"PathwayRoute {route.route_id} references unknown treatment option"
-                )
-            routed_active_needs.update(route.care_need_ids)
-            if route.treatment_option_id != "option_common":
-                routed_options.add(route.treatment_option_id)
-        unrouted_active_needs = {
-            need.need_id
-            for need in self.active_service_needs()
-            if need.need_id not in routed_active_needs
-        }
-        if unrouted_active_needs:
-            raise SchemaValidationError(
-                "ClinicalPathwayFrame has active care needs outside every route: "
-                f"{sorted(unrouted_active_needs)}"
-            )
-        represented_options = {
-            need.treatment_option_id
-            for need in self.care_needs
-            if need.treatment_option_id != "option_common"
-        }
-        unsupported_options = [
-            option.option_id
-            for option in self.treatment_options
-            if option.decision_status.strip().lower()
-            not in {
-                "not applicable",
-                "not_applicable",
-            }
-            and option.option_id not in represented_options
+            for route in self.routes
         ]
-        if unsupported_options:
+        if len(signatures) != len(set(signatures)):
             raise SchemaValidationError(
-                "ClinicalPathwayFrame treatment options lack option-specific care needs: "
-                f"{unsupported_options}"
+                "ClinicalPathwayFrame contains duplicate treatment routes"
             )
-        unrouted_options = [
-            option.option_id
-            for option in self.treatment_options
-            if option.decision_status.strip().lower()
-            not in {"not applicable", "not_applicable"}
-            and option.option_id not in routed_options
+
+    @property
+    def care_needs(self) -> list[CareNeed]:
+        return [
+            need
+            for route in self.routes
+            for step in route.steps
+            for need in step.care_needs
         ]
-        if unrouted_options:
-            raise SchemaValidationError(
-                "ClinicalPathwayFrame treatment options lack pathway routes: "
-                f"{unrouted_options}"
-            )
-        for assessment in self.pathway_domain_assessment:
-            assessment.validate()
-            unknown = set(assessment.care_need_ids) - known_needs
-            if unknown:
-                raise SchemaValidationError(
-                    f"Pathway domain {assessment.domain_id} references unknown needs: {sorted(unknown)}"
-                )
-        unknown_split_children = set(self.split_need_parent_ids) - known_needs
-        unknown_split_parents = set(self.split_need_parent_ids.values()) - known_needs
-        if unknown_split_children or unknown_split_parents:
-            raise SchemaValidationError(
-                "ClinicalPathwayFrame has invalid split-need provenance: "
-                f"children={sorted(unknown_split_children)}, "
-                f"parents={sorted(unknown_split_parents)}"
-            )
+
+    def leading_route(self) -> PathwayRoute:
+        return next(
+            route
+            for route in self.routes
+            if route.plausibility == RoutePlausibility.LEADING
+        )
 
     def care_need_by_id(self) -> dict[str, CareNeed]:
-        return {item.need_id: item for item in self.care_needs}
+        return {need.need_id: need for need in self.care_needs}
 
-    def active_service_needs(self) -> list[CareNeed]:
-        return [
-            item
-            for item in self.care_needs
-            if item.requiredness
-            in {CareNeedRequiredness.REQUIRED, CareNeedRequiredness.CONDITIONAL}
-        ]
+    def route_by_id(self) -> dict[str, PathwayRoute]:
+        return {route.route_id: route for route in self.routes}
+
+    def route_needs(self, route_id: str) -> list[CareNeed]:
+        route = self.route_by_id()[route_id]
+        return [need for step in route.steps for need in step.care_needs]
 
     def to_dict(self) -> JsonDict:
         self.validate()
-        return to_jsonable(self)
+        return {
+            "routes": [route.to_dict() for route in self.routes],
+            "schema_version": self.schema_version,
+        }

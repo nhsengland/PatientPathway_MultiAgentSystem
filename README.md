@@ -27,7 +27,10 @@ flowchart LR
 
         Architect --> Services --> Specialists --> Audit
         Audit -->|passed| MDT
-        Audit -->|blocking gap| Correction --> Architect
+        Audit -->|blocking gap| Correction
+        Correction -->|pathway gap| Architect
+        Correction -->|routing gap| Services
+        Correction -->|activity gap| Specialists
     end
 
     Handoff["Frozen, hash-verified<br/>clinical handoff"]
@@ -67,6 +70,14 @@ flowchart LR
 
 Structured validators then apply the final safety and semantic checks before producing the immutable clinical-to-resource handoff.
 
+### Clinical scope and input contract
+
+The clinical graph is designed around composable emergency-care archetypes rather than disease-specific code paths. It can frame undifferentiated emergency, acute medical, surgical, critical-care, observation, ambulatory, rehabilitation, discharge and supportive-care routes. The Architect must use exact active service names from the clinical registry, while activity permissions are derived from the selected agents' professional-role profiles.
+
+The parser performs structural normalisation only. It does not add a service, procedure, pathology request or other clinical need because a diagnosis or keyword appears in the input. Missing clinical coverage is returned to the responsible agent through the bounded audit loop and remains visible if it cannot be resolved.
+
+Clinical inputs require a top-level `case_id` and `clinical_information_input` containing `clerking_information`, `patient_information`, `history_information`, `examination_information` and a non-empty `preliminary_diagnosis` array. The content may describe a different emergency presentation, but it must retain this schema. Coverage of a new specialty also depends on an active registry service, mapped agent and clinically governed professional-role profile; passing schema validation alone is not evidence of clinical correctness.
+
 ### Resource planning agents
 
 | Agent group | Responsibility |
@@ -91,8 +102,17 @@ The agents propose and explain; deterministic components validate the handoff, e
 
 ```text
 pathway_agent/
-├── clinical_plan/          # Clinical agents, graph, domain models and API
-├── resource_management/    # Resource agents, graph, scheduler, data and MCP
+├── clinical_plan/
+│   ├── agents/             # One package per clinical Agent
+│   ├── domain/             # Clinical contracts and deterministic policy
+│   ├── graph/              # State, routing, builder and graph nodes only
+│   └── infrastructure/     # Registry and external-data adapters
+├── resource_management/
+│   ├── agents/             # One package per resource Agent role
+│   ├── domain/             # Scheduler, policy and resource contracts
+│   ├── graph/              # LangGraph assembly and thin nodes only
+│   ├── orchestration/      # Agent execution, MCP and result services
+│   └── infrastructure/     # MCP, repositories and resource data
 ├── protocols/a2a/          # Optional stage-level A2A services
 ├── runtime/                # Checkpoints and runtime errors
 ├── shared/                 # LLM, validation and serialization utilities
@@ -101,8 +121,29 @@ pathway_agent/
 data/clinical_data/         # Clinical case JSON files; clinical_data1.json is the default
 data/registries/            # Clinical service and specialist registries
 data/resource_data/         # Synthetic hospital resource scenarios
+docs/                       # Architecture, contracts, evaluation and limitations
 notebooks/                  # Clinical and resource workflow examples
+scripts/                    # Artifact preparation and maintenance commands
+tests/                      # Contract, graph, integration and regression tests
 ```
+
+Every executable Agent has the same local shape, so prompts and contracts can be
+reviewed without opening its runtime implementation:
+
+```text
+agents/<agent_name>/
+├── prompt.py               # System/correction prompts only
+├── output_schema.py        # Structured LLM output contract
+├── parser.py               # Response parsing and normalisation
+├── validators.py           # Deterministic semantic checks
+└── agent.py                # Agent execution facade
+```
+
+Cross-Agent contracts and runtime helpers live in the adjacent `_shared/`
+package. `graph/` does not own LLM clients, repositories, MCP normalization or
+result construction; resource-stage services for those concerns live in
+`orchestration/`. See [project structure](docs/project_structure.md) for the
+dependency rules and a fuller directory map.
 
 ## Installation
 
@@ -124,6 +165,12 @@ PATHWAY_AGENT_USE_LLM=1
 
 The resource graph also provides `DETERMINISTIC_BASELINE` mode for reproducible scheduling without resource-planning LLM calls.
 
+## Graph state and persistence
+
+Each graph has separate typed input, internal-state and output schemas. Fan-out branches receive only the fields needed by that branch, while runtime dependencies such as LLM clients, repositories and schedulers stay outside checkpointed state.
+
+Public API calls use a fresh in-memory checkpoint saver by default. This keeps one-shot runs isolated and prevents random thread IDs from accumulating in local SQLite databases. For a resumable run, pass an explicit saver through the API's `checkpointer` argument; the opt-in SQLite factories are available in `pathway_agent.runtime`. Durable checkpoint retention remains the caller's responsibility.
+
 ## Notebooks
 
 - `notebooks/clinical_plan.ipynb` starts with `data/clinical_data/clinical_data1.json` and exports the frozen handoff.
@@ -132,3 +179,15 @@ The resource graph also provides `DETERMINISTIC_BASELINE` mode for reproducible 
 ## A2A and MCP
 
 A2A is available as an optional stage-level interface for running the complete clinical and resource graphs as separate services. MCP is used as a read-only interface to validated resource snapshots and planning context. Local Python calls do not need to deploy separate A2A services.
+
+## Verification
+
+Run the complete regression and static checks from the project environment:
+
+```bash
+pytest -q
+ruff check pathway_agent tests
+ruff format --check pathway_agent tests
+```
+
+More detail is available in [architecture](docs/architecture.md), [contracts](docs/contracts.md), [evaluation](docs/evaluation.md), [case selection](docs/case_selection.md) and [limitations](docs/limitations.md).

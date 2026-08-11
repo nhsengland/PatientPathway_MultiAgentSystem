@@ -2,18 +2,16 @@
 
 from pathway_agent.clinical_plan.domain.services.schemas import (
     AgentAssignment,
-    CodeSystem,
+    RouteServiceAssignment,
     SelectedService,
-    ServiceDomainCoverage,
     ServiceIdentificationResult,
     ServiceInvolvementStatus,
 )
 
 __all__ = [
     "AgentAssignment",
-    "CodeSystem",
+    "RouteServiceAssignment",
     "SelectedService",
-    "ServiceDomainCoverage",
     "ServiceIdentificationResult",
     "ServiceInvolvementStatus",
 ]

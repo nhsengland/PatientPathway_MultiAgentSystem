@@ -1,1 +1,41 @@
-"""Prompt-agent layer for resource-plan generation."""
+"""Public facade for resource-planning prompt Agents."""
+
+from pathway_agent.resource_management.agents.registry import (
+    DOMAIN_AGENT_BY_RESOURCE_KIND,
+    PROMPT_AGENT_CLASSES,
+    BedAgent,
+    CriticalCareAgent,
+    ImagingAgent,
+    LaboratoryAgent,
+    OutpatientAgent,
+    PharmacyAgent,
+    ProcedureRecoveryAgent,
+    ResourcePlanCoordinatorAgent,
+    ResourcePlanExplanationAgent,
+    SiteManagerAgent,
+    TransportAgent,
+    UnconstrainedDurationAgent,
+    WorkforceMonitoringAgent,
+    assert_prompt_driven_agent_contracts,
+    prompt_profile_configuration_hash,
+)
+
+__all__ = [
+    "DOMAIN_AGENT_BY_RESOURCE_KIND",
+    "PROMPT_AGENT_CLASSES",
+    "BedAgent",
+    "CriticalCareAgent",
+    "ImagingAgent",
+    "LaboratoryAgent",
+    "OutpatientAgent",
+    "PharmacyAgent",
+    "ProcedureRecoveryAgent",
+    "ResourcePlanCoordinatorAgent",
+    "ResourcePlanExplanationAgent",
+    "SiteManagerAgent",
+    "TransportAgent",
+    "UnconstrainedDurationAgent",
+    "WorkforceMonitoringAgent",
+    "assert_prompt_driven_agent_contracts",
+    "prompt_profile_configuration_hash",
+]

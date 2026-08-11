@@ -1,6 +1,6 @@
 """Public surface for the resource-plan generation stage."""
 
-from pathway_agent.resource_management.agents.planning import (
+from pathway_agent.resource_management.agents import (
     BedAgent,
     CriticalCareAgent,
     ImagingAgent,

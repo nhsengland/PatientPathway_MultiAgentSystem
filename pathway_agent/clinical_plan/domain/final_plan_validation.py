@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from pathway_agent.clinical_plan.agents.schemas import SpecialistContribution
+from pathway_agent.clinical_plan.agents._shared.models import SpecialistContribution
 from pathway_agent.clinical_plan.domain.audit import (
     FinalValidationResult,
     PathwayCoverageAuditResult,
@@ -72,7 +72,7 @@ def validate_final_plan(
         if activity_id in candidate_by_id
     }
     missing_needs = (
-        {need.need_id for need in pathway_frame.active_service_needs()}
+        {need.need_id for need in pathway_frame.care_needs}
         - covered_need_ids
         - blocked_need_ids
     )

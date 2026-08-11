@@ -8,7 +8,6 @@ from typing import Any, Callable
 
 from langgraph.graph import END, START, StateGraph
 
-from pathway_agent.resource_management.graph.engine import ResourceGraphEngine
 from pathway_agent.resource_management.graph.nodes import (
     agent_planning,
     finalization,
@@ -18,12 +17,14 @@ from pathway_agent.resource_management.graph.nodes import (
 from pathway_agent.resource_management.graph.routing import (
     dispatch_duration_agents,
     dispatch_resource_agents,
+    route_commit_result,
     route_conflict,
     route_error,
     route_replan,
     route_request_kind,
 )
 from pathway_agent.resource_management.graph.state import (
+    ResourceGraphInput,
     ResourceGraphOutput,
     ResourceGraphState,
 )
@@ -36,6 +37,7 @@ from pathway_agent.resource_management.infrastructure.mcp_context import (
 from pathway_agent.resource_management.infrastructure.repository import (
     SimulationStateRepository,
 )
+from pathway_agent.resource_management.orchestration.engine import ResourceGraphEngine
 from pathway_agent.runtime.checkpoints import RESOURCE_RESULT_PATH
 
 
@@ -49,7 +51,7 @@ class ResourceGraphDependencies:
     repository_factory: Callable[[], SimulationStateRepository] | None = None
     scheduler: Any | None = None
 
-    def create_engine(self, state: dict[str, Any]) -> ResourceGraphEngine:
+    def create_engine(self, state: ResourceGraphState) -> ResourceGraphEngine:
         engine = ResourceGraphEngine(
             random_seed=int(state.get("random_seed", 42)),
             llm_client=self.llm_client,
@@ -70,7 +72,7 @@ class ResourceGraphDependencies:
         return engine
 
     def create_planning_mcp(
-        self, state: dict[str, Any], *, snapshot: Any | None = None
+        self, state: ResourceGraphState, *, snapshot: Any | None = None
     ) -> Any:
         handoff = state.get("canonical_handoff") or state["handoff"]
         source_hash = str(
@@ -92,7 +94,7 @@ class ResourceGraphDependencies:
             return self.repository_factory()
         return SimulationStateRepository(RESOURCE_RESULT_PATH)
 
-    def acquire_context(self, service: Any, state: dict[str, Any]) -> Any:
+    def acquire_context(self, service: Any, state: ResourceGraphState) -> Any:
         return self.context_acquirer_factory(service).acquire(
             state["canonical_handoff"], scenario_id=state["scenario_id"]
         )
@@ -104,25 +106,36 @@ def build_resource_graph(
     checkpointer: Any | None = None,
 ):
     dependencies = dependencies or ResourceGraphDependencies()
-    builder = StateGraph(ResourceGraphState, output_schema=ResourceGraphOutput)
-
-    builder.add_node("prepare_plan", preflight.prepare_plan)
-    builder.add_node("prepare_resource_event", preflight.prepare_resource_event)
-    builder.add_node(
-        "prepare_condition_activation", preflight.prepare_condition_activation
+    builder = StateGraph(
+        ResourceGraphState,
+        input_schema=ResourceGraphInput,
+        output_schema=ResourceGraphOutput,
     )
-    builder.add_node("validate_handoff", preflight.validate_handoff)
+
+    builder.add_node("prepare_plan", _async_node(preflight.prepare_plan))
+    builder.add_node(
+        "prepare_resource_event", _async_node(preflight.prepare_resource_event)
+    )
+    builder.add_node(
+        "prepare_condition_activation",
+        _async_node(preflight.prepare_condition_activation),
+    )
+    builder.add_node("validate_handoff", _async_node(preflight.validate_handoff))
     builder.add_node(
         "acquire_mcp_context",
-        lambda state: preflight.acquire_mcp_context(state, dependencies),
+        _async_node(lambda state: preflight.acquire_mcp_context(state, dependencies)),
     )
     builder.add_node(
         "validate_snapshot_identity",
-        lambda state: preflight.validate_snapshot_identity(state, dependencies),
+        _async_node(
+            lambda state: preflight.validate_snapshot_identity(state, dependencies)
+        ),
     )
     builder.add_node(
         "prepare_duration_fanout",
-        lambda state: agent_planning.prepare_duration_fanout(state, dependencies),
+        _async_node(
+            lambda state: agent_planning.prepare_duration_fanout(state, dependencies)
+        ),
     )
     builder.add_node(
         "run_duration_agent",
@@ -130,7 +143,7 @@ def build_resource_graph(
     )
     builder.add_node(
         "compile_operational_pathway",
-        agent_planning.compile_operational_pathway,
+        _async_node(agent_planning.compile_operational_pathway),
     )
     builder.add_node(
         "run_resource_agent",
@@ -144,19 +157,23 @@ def build_resource_graph(
         ),
     )
     builder.add_node(
-        "solve_schedule", lambda state: scheduling.solve_schedule(state, dependencies)
+        "solve_schedule",
+        _async_node(lambda state: scheduling.solve_schedule(state, dependencies)),
     )
-    builder.add_node("evaluate_conflict", scheduling.evaluate_conflict)
+    builder.add_node("evaluate_conflict", _async_node(scheduling.evaluate_conflict))
     builder.add_node(
         "site_manager", partial(scheduling.site_manager, dependencies=dependencies)
     )
     builder.add_node(
-        "policy_guard", lambda state: scheduling.policy_guard(state, dependencies)
+        "policy_guard",
+        _async_node(lambda state: scheduling.policy_guard(state, dependencies)),
     )
-    builder.add_node("apply_authorised_action", scheduling.apply_authorised_action)
+    builder.add_node(
+        "apply_authorised_action", _async_node(scheduling.apply_authorised_action)
+    )
     builder.add_node(
         "validate_schedule",
-        lambda state: scheduling.validate_schedule(state, dependencies),
+        _async_node(lambda state: scheduling.validate_schedule(state, dependencies)),
     )
     builder.add_node(
         "explanation_agent",
@@ -164,12 +181,15 @@ def build_resource_graph(
     )
     builder.add_node(
         "project_patient_journey",
-        lambda state: finalization.project_patient_journey(state, dependencies),
+        _async_node(
+            lambda state: finalization.project_patient_journey(state, dependencies)
+        ),
     )
     builder.add_node(
-        "commit_result", lambda state: finalization.commit_result(state, dependencies)
+        "commit_result",
+        _async_node(lambda state: finalization.commit_result(state, dependencies)),
     )
-    builder.add_node("resource_failure", finalization.resource_failure)
+    builder.add_node("resource_failure", _async_node(finalization.resource_failure))
 
     builder.add_conditional_edges(
         START,
@@ -225,7 +245,7 @@ def build_resource_graph(
     _add_error_route(builder, "project_patient_journey", "commit_result")
     builder.add_conditional_edges(
         "commit_result",
-        lambda state: "resource_failure" if state.get("failures") else "done",
+        route_commit_result,
         {"resource_failure": "resource_failure", "done": END},
     )
     builder.add_edge("resource_failure", END)
@@ -238,6 +258,15 @@ def _add_error_route(builder: Any, source: str, destination: str) -> None:
         route_error,
         {"resource_failure": "resource_failure", "continue": destination},
     )
+
+
+def _async_node(function: Callable[[ResourceGraphState], dict[str, Any]]):
+    """Make the event-loop execution policy explicit for lightweight nodes."""
+
+    async def invoke(state: ResourceGraphState) -> dict[str, Any]:
+        return function(state)
+
+    return invoke
 
 
 # LangGraph Studio imports the exact same builder used by the Python and A2A APIs.

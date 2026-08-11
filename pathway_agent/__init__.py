@@ -20,7 +20,7 @@ from pathway_agent.integration import (
     agenerate_integrated_patient_journey_for_case,
     generate_integrated_patient_journey_for_case,
 )
-from pathway_agent.resource_management.agents.contracts import (
+from pathway_agent.resource_management.agents._shared.contracts import (
     PromptAgentConfiguration,
 )
 from pathway_agent.resource_management.api import (

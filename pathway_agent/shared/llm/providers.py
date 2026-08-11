@@ -54,7 +54,6 @@ class OpenAIResponsesLLMClient:
         model: str | None = None,
         client: Any | None = None,
         max_output_tokens: int | None = None,
-        max_retry_output_tokens: int | None = None,
         max_retries: int | None = None,
         temperature: float | None = None,
     ) -> None:
@@ -65,25 +64,10 @@ class OpenAIResponsesLLMClient:
             or os.getenv("OPENAI_MODEL")
             or "gpt-4.1-mini"
         )
-        # A specialty contribution can contain several fully typed clinical
-        # activities. Four thousand tokens is routinely insufficient and can
-        # truncate otherwise valid JSON, so keep a bounded but realistic default.
-        self.max_output_tokens = max_output_tokens or int(
-            os.getenv("PATHWAY_AGENT_LLM_MAX_OUTPUT_TOKENS", "8000")
-        )
-        configured_retry_ceiling = (
-            max_retry_output_tokens
-            if max_retry_output_tokens is not None
-            else int(
-                os.getenv(
-                    "PATHWAY_AGENT_LLM_MAX_RETRY_OUTPUT_TOKENS",
-                    "24000",
-                )
-            )
-        )
-        self.max_retry_output_tokens = max(
-            self.max_output_tokens,
-            configured_retry_ceiling,
+        # Agent calls normally override this from agent_llm_settings.py. Keep the
+        # same fixed default for direct provider calls; do not silently expand it.
+        self.max_output_tokens = (
+            16000 if max_output_tokens is None else max_output_tokens
         )
         self.max_retries = (
             max_retries
@@ -96,11 +80,7 @@ class OpenAIResponsesLLMClient:
         self.timeout_seconds = float(
             os.getenv("PATHWAY_AGENT_LLM_TIMEOUT_SECONDS", "180")
         )
-        self.temperature = (
-            temperature
-            if temperature is not None
-            else float(os.getenv("PATHWAY_AGENT_LLM_TEMPERATURE", "0"))
-        )
+        self.temperature = 0.0 if temperature is None else float(temperature)
         self.client = client or self._build_client(
             timeout_seconds=self.timeout_seconds,
             max_retries=self.transport_max_retries,
@@ -112,14 +92,54 @@ class OpenAIResponsesLLMClient:
         system_prompt: str,
         user_payload: JsonDict,
         output_schema: StrictJSONSchema | None = None,
+        model: str | None = None,
+        temperature: float | None = None,
+        top_p: float | None = None,
+        reasoning_effort: str | None = None,
+        max_output_tokens: int | None = None,
+        validation_retries: int | None = None,
     ) -> JsonDict:
         base_payload = json.dumps(user_payload, ensure_ascii=True, default=str)
+        request_model = self.model if model is None else str(model).strip()
+        if not request_model:
+            raise ValueError("model must be a non-empty string")
+        request_temperature = (
+            self.temperature if temperature is None else float(temperature)
+        )
+        if not 0.0 <= request_temperature <= 2.0:
+            raise ValueError("temperature must be between 0 and 2")
+        request_top_p = None if top_p is None else float(top_p)
+        if request_top_p is not None and not 0.0 <= request_top_p <= 1.0:
+            raise ValueError("top_p must be between 0 and 1")
+        if reasoning_effort not in {None, "minimal", "low", "medium", "high"}:
+            raise ValueError(
+                "reasoning_effort must be minimal, low, medium, high, or None"
+            )
+        request_output_tokens = (
+            self.max_output_tokens if max_output_tokens is None else max_output_tokens
+        )
+        if (
+            isinstance(request_output_tokens, bool)
+            or not isinstance(request_output_tokens, int)
+            or request_output_tokens < 1
+        ):
+            raise ValueError("max_output_tokens must be a positive integer")
+        request_validation_retries = (
+            self.max_retries
+            if validation_retries is None
+            else validation_retries
+        )
+        if (
+            isinstance(request_validation_retries, bool)
+            or not isinstance(request_validation_retries, int)
+            or request_validation_retries < 0
+        ):
+            raise ValueError("validation_retries must be a non-negative integer")
         last_error: Exception | None = None
-        current_output_tokens = self.max_output_tokens
         total_input_tokens = 0
         total_output_tokens = 0
         usage_observed = False
-        for attempt in range(self.max_retries + 1):
+        for attempt in range(request_validation_retries + 1):
             retry_note = (
                 ""
                 if attempt == 0
@@ -134,26 +154,32 @@ class OpenAIResponsesLLMClient:
                 + retry_note
             )
             try:
-                response = self.client.responses.create(
-                    model=self.model,
-                    instructions=system_prompt,
-                    input=request_input,
-                    max_output_tokens=current_output_tokens,
-                    temperature=self.temperature,
-                    text={
+                request_kwargs: dict[str, Any] = {
+                    "model": request_model,
+                    "instructions": system_prompt,
+                    "input": request_input,
+                    "max_output_tokens": request_output_tokens,
+                    "text": {
                         "format": (
                             output_schema.text_format()
                             if output_schema is not None
                             else {"type": "json_object"}
                         )
                     },
-                    store=False,
-                )
+                    "store": False,
+                }
+                if reasoning_effort is None:
+                    request_kwargs["temperature"] = request_temperature
+                else:
+                    request_kwargs["reasoning"] = {"effort": reasoning_effort}
+                if request_top_p is not None and reasoning_effort is None:
+                    request_kwargs["top_p"] = request_top_p
+                response = self.client.responses.create(**request_kwargs)
             except Exception as exc:
                 if _is_openai_transport_error(exc):
                     raise LLMResponseError(
                         "OpenAI request failed after transport retries "
-                        f"(model={self.model}, timeout={self.timeout_seconds}s): "
+                        f"(model={request_model}, timeout={self.timeout_seconds}s): "
                         f"{type(exc).__name__}: {exc}"
                     ) from exc
                 raise
@@ -164,22 +190,11 @@ class OpenAIResponsesLLMClient:
                 total_output_tokens += output_tokens or 0
             incomplete_reason = _response_incomplete_reason(response)
             if incomplete_reason:
-                last_error = LLMResponseError(
+                raise LLMResponseError(
                     "OpenAI response was incomplete before a complete JSON object "
                     f"was returned (reason={incomplete_reason}, "
-                    f"max_output_tokens={current_output_tokens})"
+                    f"max_output_tokens={request_output_tokens})"
                 )
-                if (
-                    incomplete_reason == "max_output_tokens"
-                    and attempt < self.max_retries
-                    and current_output_tokens < self.max_retry_output_tokens
-                ):
-                    current_output_tokens = min(
-                        current_output_tokens * 2,
-                        self.max_retry_output_tokens,
-                    )
-                    continue
-                break
             refusal = _response_refusal(response)
             if refusal:
                 raise LLMResponseError(
@@ -210,7 +225,7 @@ class OpenAIResponsesLLMClient:
                     f"contract after safe repair: {type(exc).__name__}: {exc}; "
                     f"response={text[:500]}"
                 )
-                if attempt >= self.max_retries:
+                if attempt >= request_validation_retries:
                     raise last_error from exc
         raise LLMResponseError(
             f"OpenAI structured completion failed after retries: {last_error}"

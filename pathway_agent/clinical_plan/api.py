@@ -21,7 +21,7 @@ from pathway_agent.clinical_plan.infrastructure.clinical_registry import (
     ClinicalRegistry,
 )
 from pathway_agent.clinical_plan.result import IntegratedTreatmentPlanResult
-from pathway_agent.runtime.checkpoints import clinical_checkpoint
+from pathway_agent.runtime.checkpoints import transient_checkpoint
 from pathway_agent.runtime.errors import GraphExecutionError
 from pathway_agent.shared.llm import build_default_llm_client, llm_enabled_from_env
 from pathway_agent.shared.llm.client import LLMClient
@@ -35,7 +35,6 @@ async def agenerate_treatment_plan(
     registry: ClinicalRegistry | None = None,
     use_llm: bool | None = None,
     llm_client: LLMClient | None = None,
-    protocol_context: list[JsonDict] | None = None,
     planning_anchor: datetime | str | None = None,
     thread_id: str | None = None,
     checkpointer: Any | None = None,
@@ -48,7 +47,6 @@ async def agenerate_treatment_plan(
     )
     initial_state = {
         "patient_input": patient_input,
-        "protocol_context": protocol_context or [],
         "planning_anchor": planning_anchor,
     }
     config = {
@@ -57,21 +55,13 @@ async def agenerate_treatment_plan(
         },
         "max_concurrency": 4,
     }
-    if checkpointer is not None:
-        graph = build_clinical_graph(
-            dependencies=dependencies,
-            checkpointer=checkpointer,
-        )
-        output = await _invoke_graph(graph, initial_state, config, progress_callback)
-    else:
-        async with clinical_checkpoint() as saver:
-            graph = build_clinical_graph(
-                dependencies=dependencies,
-                checkpointer=saver,
-            )
-            output = await _invoke_graph(
-                graph, initial_state, config, progress_callback
-            )
+    graph = build_clinical_graph(
+        dependencies=dependencies,
+        checkpointer=(
+            checkpointer if checkpointer is not None else transient_checkpoint()
+        ),
+    )
+    output = await _invoke_graph(graph, initial_state, config, progress_callback)
     error = output.get("error")
     if error:
         raise GraphExecutionError(

@@ -1,4 +1,10 @@
-"""Strict local SQLite checkpointers for the two planning graphs."""
+"""Checkpoint factories for transient and explicitly durable graph runs.
+
+The public planning APIs use a fresh in-memory saver for each invocation.  SQLite
+is intentionally opt-in: persisting every one-shot run under a random thread ID
+creates checkpoints that cannot be resumed and allows the local databases to
+grow without bound.
+"""
 
 from __future__ import annotations
 
@@ -9,6 +15,7 @@ from pathlib import Path
 from typing import Any
 
 import aiosqlite
+from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
 from langgraph.checkpoint.sqlite import SqliteSaver
 from langgraph.checkpoint.sqlite.aio import AsyncSqliteSaver
@@ -22,6 +29,12 @@ RESOURCE_RESULT_PATH = (
     PROJECT_ROOT / "artifacts" / "runtime" / "resource-results.sqlite3"
 )
 A2A_TASK_ROOT = PROJECT_ROOT / "artifacts" / "a2a"
+
+
+def transient_checkpoint() -> InMemorySaver:
+    """Return an isolated, strict saver whose lifetime is one API invocation."""
+
+    return InMemorySaver(serde=_strict_serializer())
 
 
 def _prepare(path: Path) -> str:

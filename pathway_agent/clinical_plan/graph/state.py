@@ -1,11 +1,36 @@
-"""Typed state channels for the clinical planning graph."""
+"""Typed input, internal channels, and public output for the clinical graph."""
 
 from __future__ import annotations
 
-from typing import Annotated, Any, TypedDict
+from datetime import datetime
+from typing import Annotated
 
-from pathway_agent.clinical_plan.agents.schemas import SpecialistContribution
+from typing_extensions import TypedDict
+
+from pathway_agent.clinical_plan.agents._shared.models import (
+    ClinicalAgentTeam,
+    SpecialistContribution,
+    TeamMember,
+)
+from pathway_agent.clinical_plan.domain.audit import (
+    AuditCorrectionHistory,
+    FinalValidationResult,
+    PathwayCoverageAuditResult,
+)
+from pathway_agent.clinical_plan.domain.clinical_handoff import (
+    FrozenClinicalPlanHandoffV7,
+)
+from pathway_agent.clinical_plan.domain.clinical_semantics import (
+    ClinicalSemanticValidationResult,
+)
+from pathway_agent.clinical_plan.domain.pathway.schemas import ClinicalPathwayFrame
+from pathway_agent.clinical_plan.domain.patient.schemas import PatientState
+from pathway_agent.clinical_plan.domain.services.schemas import (
+    ServiceIdentificationResult,
+)
+from pathway_agent.clinical_plan.domain.treatment.schemas import ClinicalTreatmentPlan
 from pathway_agent.clinical_plan.result import IntegratedTreatmentPlanResult
+from pathway_agent.shared.serialization import JsonDict
 
 
 def merge_contributions(
@@ -15,29 +40,44 @@ def merge_contributions(
     return {**left, **right}
 
 
-class ClinicalGraphState(TypedDict, total=False):
-    patient_input: dict[str, Any]
-    protocol_context: list[dict[str, Any]]
-    planning_anchor: Any
-    patient_state: Any
-    pathway_frame: Any
-    service_result: Any
-    team: Any
+class ClinicalGraphInput(TypedDict, total=False):
+    """Values accepted when starting a new clinical planning run."""
+
+    patient_input: JsonDict
+    planning_anchor: datetime | str | None
+
+
+class ClinicalGraphError(TypedDict):
+    stage: str
+    code: str
+    message: str
+
+
+class ClinicalGraphState(ClinicalGraphInput, total=False):
+    """Serializable graph-owned state; runtime dependencies live outside it."""
+
+    patient_state: PatientState
+    pathway_frame: ClinicalPathwayFrame
+    service_result: ServiceIdentificationResult
+    team: ClinicalAgentTeam
     contributions: Annotated[dict[str, SpecialistContribution], merge_contributions]
-    audits: list[Any]
-    correction_history: list[Any]
+    audits: list[PathwayCoverageAuditResult]
+    correction_history: list[AuditCorrectionHistory]
     audit_round: int
     correction_stage: str
     correction_agent_ids: list[str]
-    final_plan: Any
-    final_validation: Any
-    semantic_validation: Any
-    frozen_handoff: Any
+    specialist_member: TeamMember
+    specialist_agent_id: str
+    specialist_findings: list[JsonDict]
+    final_plan: ClinicalTreatmentPlan
+    final_validation: FinalValidationResult
+    semantic_validation: ClinicalSemanticValidationResult
+    frozen_handoff: FrozenClinicalPlanHandoffV7
     warnings: list[str]
     result: IntegratedTreatmentPlanResult
-    error: dict[str, str] | None
+    error: ClinicalGraphError | None
 
 
 class ClinicalGraphOutput(TypedDict, total=False):
     result: IntegratedTreatmentPlanResult
-    error: dict[str, str] | None
+    error: ClinicalGraphError | None

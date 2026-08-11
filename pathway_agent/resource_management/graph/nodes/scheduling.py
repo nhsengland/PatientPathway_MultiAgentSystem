@@ -4,21 +4,27 @@ from __future__ import annotations
 
 from typing import Any
 
-from pathway_agent.resource_management.agents.contracts import (
+from pathway_agent.resource_management.agents._shared.contracts import (
     AgentExecutionFailure,
     SiteManagerDecisionKind,
 )
 from pathway_agent.resource_management.domain.models import (
     ResourcePlanningMode,
 )
-from pathway_agent.resource_management.graph.engine import _retag_proposals
 from pathway_agent.resource_management.graph.nodes.agent_planning import (
     _agent_failure,
     _failure,
 )
+from pathway_agent.resource_management.graph.state import ResourceGraphState
+from pathway_agent.resource_management.orchestration.proposal_support import (
+    retag_proposals,
+)
+from pathway_agent.resource_management.orchestration.result_support import (
+    result_status,
+)
 
 
-def solve_schedule(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
+def solve_schedule(state: ResourceGraphState, dependencies: Any) -> dict[str, Any]:
     if state.get("failures"):
         return {}
     try:
@@ -75,11 +81,11 @@ def solve_schedule(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
         return _failure("schedule_solver", exc)
 
 
-def evaluate_conflict(state: dict[str, Any]) -> dict[str, Any]:
+def evaluate_conflict(state: ResourceGraphState) -> dict[str, Any]:
     return {}
 
 
-async def site_manager(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
+async def site_manager(state: ResourceGraphState, dependencies: Any) -> dict[str, Any]:
     try:
         engine = dependencies.create_engine(state)
         if engine.mode == ResourcePlanningMode.DETERMINISTIC_BASELINE:
@@ -104,7 +110,7 @@ async def site_manager(state: dict[str, Any], dependencies: Any) -> dict[str, An
         return _failure("site_manager", exc)
 
 
-def policy_guard(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
+def policy_guard(state: ResourceGraphState, dependencies: Any) -> dict[str, Any]:
     if state.get("capacity_exhausted") or state.get("failures"):
         return {"replan_applied": False}
     try:
@@ -138,7 +144,7 @@ def policy_guard(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
                 state["pathway"], snapshot
             ).proposals
         else:
-            proposals = _retag_proposals(state["proposals"], snapshot.snapshot_id)
+            proposals = retag_proposals(state["proposals"], snapshot.snapshot_id)
         return {
             "candidate_action": action,
             "candidate_snapshot": snapshot,
@@ -149,11 +155,11 @@ def policy_guard(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
         return _failure("policy_guard", exc)
 
 
-def apply_authorised_action(state: dict[str, Any]) -> dict[str, Any]:
+def apply_authorised_action(state: ResourceGraphState) -> dict[str, Any]:
     return {"replan_applied": state.get("candidate_snapshot") is not None}
 
 
-def validate_schedule(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
+def validate_schedule(state: ResourceGraphState, dependencies: Any) -> dict[str, Any]:
     if state.get("failures"):
         return {}
     try:
@@ -161,9 +167,7 @@ def validate_schedule(state: dict[str, Any], dependencies: Any) -> dict[str, Any
         validation = engine.schedule_validator.validate(
             state["pathway"], state["final_snapshot"], state["attempt"]
         )
-        from pathway_agent.resource_management.graph.engine import _result_status
-
-        status = _result_status(
+        status = result_status(
             state["pathway"],
             state["attempt"],
             accepted_action_count=len(state.get("accepted_actions", ())),

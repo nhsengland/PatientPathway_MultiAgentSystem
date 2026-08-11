@@ -9,7 +9,7 @@ from datetime import datetime
 from typing import Any
 from uuid import uuid4
 
-from pathway_agent.resource_management.agents.contracts import (
+from pathway_agent.resource_management.agents._shared.contracts import (
     PromptAgentConfiguration,
 )
 from pathway_agent.resource_management.domain.models import (
@@ -22,7 +22,7 @@ from pathway_agent.resource_management.graph.builder import (
     ResourceGraphDependencies,
     build_resource_graph,
 )
-from pathway_agent.runtime.checkpoints import resource_checkpoint
+from pathway_agent.runtime.checkpoints import transient_checkpoint
 from pathway_agent.shared.llm import build_default_llm_client, llm_enabled_from_env
 from pathway_agent.shared.llm.client import LLMClient
 
@@ -79,12 +79,6 @@ async def agenerate_resource_plan(
         "supplied_snapshot": snapshot,
         "event": event,
         "previous_result": previous_result,
-        "mcp_calls": [],
-        "duration_decisions_by_activity": {},
-        "duration_traces": [],
-        "contract_contributions": {},
-        "resource_traces": [],
-        "failures": [],
     }
     config = {
         "configurable": {"thread_id": thread_id or f"resource:{uuid4().hex}"},
@@ -95,19 +89,13 @@ async def agenerate_resource_plan(
     )
     if graph_dependencies.llm_client is None and llm_client is not None:
         graph_dependencies.llm_client = llm_client
-    if checkpointer is not None:
-        graph = build_resource_graph(
-            dependencies=graph_dependencies,
-            checkpointer=checkpointer,
-        )
-        output = await _invoke_graph(graph, values, config, progress_callback)
-    else:
-        async with resource_checkpoint() as saver:
-            graph = build_resource_graph(
-                dependencies=graph_dependencies,
-                checkpointer=saver,
-            )
-            output = await _invoke_graph(graph, values, config, progress_callback)
+    graph = build_resource_graph(
+        dependencies=graph_dependencies,
+        checkpointer=(
+            checkpointer if checkpointer is not None else transient_checkpoint()
+        ),
+    )
+    output = await _invoke_graph(graph, values, config, progress_callback)
     return output["result"]
 
 

@@ -23,6 +23,7 @@ from pathway_agent.resource_management.domain.models import (
     ResourcePlanningMode,
     ResourcePlanningStatus,
 )
+from pathway_agent.resource_management.graph.state import ResourceGraphState
 from pathway_agent.resource_management.infrastructure.adapters import (
     ResourceSnapshotAdapter,
     SnapshotAdaptationError,
@@ -30,19 +31,19 @@ from pathway_agent.resource_management.infrastructure.adapters import (
 from pathway_agent.resource_management.infrastructure.data import ResourceDataError
 
 
-def prepare_plan(state: dict[str, Any]) -> dict[str, Any]:
+def prepare_plan(state: ResourceGraphState) -> dict[str, Any]:
     return {"request_kind": "PLAN"}
 
 
-def prepare_resource_event(state: dict[str, Any]) -> dict[str, Any]:
+def prepare_resource_event(state: ResourceGraphState) -> dict[str, Any]:
     return {"request_kind": "RESOURCE_EVENT_REPLAN"}
 
 
-def prepare_condition_activation(state: dict[str, Any]) -> dict[str, Any]:
+def prepare_condition_activation(state: ResourceGraphState) -> dict[str, Any]:
     return {"request_kind": "CONDITION_ACTIVATION_REPLAN"}
 
 
-def validate_handoff(state: dict[str, Any]) -> dict[str, Any]:
+def validate_handoff(state: ResourceGraphState) -> dict[str, Any]:
     try:
         key = state.get("idempotency_key")
         if not isinstance(key, str) or not key.strip():
@@ -103,7 +104,7 @@ def validate_handoff(state: dict[str, Any]) -> dict[str, Any]:
         }
 
 
-def acquire_mcp_context(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
+def acquire_mcp_context(state: ResourceGraphState, dependencies: Any) -> dict[str, Any]:
     """Acquire one immutable snapshot and persist only serializable context."""
 
     try:
@@ -151,7 +152,7 @@ def acquire_mcp_context(state: dict[str, Any], dependencies: Any) -> dict[str, A
 
 
 def validate_snapshot_identity(
-    state: dict[str, Any], dependencies: Any
+    state: ResourceGraphState, dependencies: Any
 ) -> dict[str, Any]:
     try:
         planning_mcp = dependencies.create_planning_mcp(

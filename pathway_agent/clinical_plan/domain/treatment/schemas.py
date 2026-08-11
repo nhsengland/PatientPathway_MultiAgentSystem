@@ -79,6 +79,51 @@ class ActivityDurationStatus(str, Enum):
     UNKNOWN = "unknown"
 
 
+CLINICAL_SETTINGS = (
+    "unspecified_clinical_setting",
+    "emergency_department",
+    "ambulatory_specialty",
+    "short_stay_observation",
+    "inpatient_ward",
+    "critical_care",
+    "operating_theatre",
+    "procedure_room",
+    "diagnostic_imaging",
+    "laboratory",
+    "rehabilitation",
+    "community",
+    "home",
+    "virtual",
+)
+
+
+CLINICAL_CAPABILITIES = (
+    "anaesthetic_support",
+    "continuous_monitoring",
+    "telemetry",
+    "transport_monitor",
+    "oxygen",
+    "isolation",
+    "negative_pressure",
+    "resuscitation",
+    "sterile_procedure",
+    "diagnostic_imaging",
+    "laboratory_testing",
+    "rehabilitation_space",
+    "medicines_administration",
+    "communication_support",
+)
+
+
+CLINICAL_TIMING_URGENCIES = (
+    "time_critical",
+    "urgent",
+    "routine",
+    "flexible",
+    "unspecified",
+)
+
+
 @dataclass(slots=True)
 class ActivityDuration:
     """Resource-independent duration metadata shared by every activity type."""
@@ -147,10 +192,7 @@ class InvestigationDetail:
     detail_type: str
     test_or_specimen: str
     urgency: str
-    ordering_responsibility: str
-    performance_responsibility: str
-    interpretation_responsibility: str
-    action_responsibility: str
+    result_action: str
 
     def validate(self) -> None:
         if self.detail_type != "investigation":
@@ -159,18 +201,9 @@ class InvestigationDetail:
             )
         if not all(
             str(item).strip()
-            for item in [
-                self.test_or_specimen,
-                self.urgency,
-                self.ordering_responsibility,
-                self.performance_responsibility,
-                self.interpretation_responsibility,
-                self.action_responsibility,
-            ]
+            for item in [self.test_or_specimen, self.urgency, self.result_action]
         ):
-            raise SchemaValidationError(
-                "InvestigationDetail requires all responsibilities"
-            )
+            raise SchemaValidationError("InvestigationDetail is incomplete")
 
 
 @dataclass(slots=True)
@@ -178,12 +211,8 @@ class MedicationDetail:
     detail_type: str
     therapeutic_intent: str
     medicine_or_class: str
-    prescribing_responsibility: str
-    administration_responsibility: str
     timing_window: str
     adjustment_or_stop_rules: list[str]
-    order_specificity: str
-    protocol_reference_ids: list[str]
 
     def validate(self) -> None:
         if self.detail_type != "medication":
@@ -195,28 +224,10 @@ class MedicationDetail:
             for item in [
                 self.therapeutic_intent,
                 self.medicine_or_class,
-                self.prescribing_responsibility,
-                self.administration_responsibility,
                 self.timing_window,
             ]
         ):
-            raise SchemaValidationError(
-                "MedicationDetail requires treatment responsibilities"
-            )
-        if self.order_specificity not in {
-            "therapeutic_intent_or_class",
-            "exact_protocol_order",
-        }:
-            raise SchemaValidationError(
-                "MedicationDetail has invalid order specificity"
-            )
-        if (
-            self.order_specificity == "exact_protocol_order"
-            and not self.protocol_reference_ids
-        ):
-            raise SchemaValidationError(
-                "Exact medication orders require protocol references"
-            )
+            raise SchemaValidationError("MedicationDetail is incomplete")
 
 
 @dataclass(slots=True)
@@ -243,9 +254,7 @@ class ProcedureDetail:
     detail_type: str
     indication: str
     approach: str
-    contingency_plan: list[str]
-    intraoperative_or_procedural_decisions: list[str]
-    specimen_disposition: list[str]
+    contingencies: list[str]
 
     def validate(self) -> None:
         if self.detail_type != "procedure":
@@ -261,7 +270,6 @@ class NursingCareDetail:
     detail_type: str
     care_components: list[str]
     frequency: str
-    documentation_requirements: list[str]
     handover_requirements: list[str]
 
     def validate(self) -> None:
@@ -280,10 +288,8 @@ class FluidNutritionDetail:
     detail_type: str
     indication: str
     strategy: str
-    balance_or_nutrition_targets: list[str]
+    targets: list[str]
     review_conditions: list[str]
-    order_specificity: str
-    protocol_reference_ids: list[str]
 
     def validate(self) -> None:
         if self.detail_type != "fluid_nutrition":
@@ -293,20 +299,6 @@ class FluidNutritionDetail:
         if not self.indication or not self.strategy:
             raise SchemaValidationError(
                 "FluidNutritionDetail requires indication and strategy"
-            )
-        if self.order_specificity not in {
-            "therapeutic_intent_or_class",
-            "exact_protocol_order",
-        }:
-            raise SchemaValidationError(
-                "FluidNutritionDetail has invalid order specificity"
-            )
-        if (
-            self.order_specificity == "exact_protocol_order"
-            and not self.protocol_reference_ids
-        ):
-            raise SchemaValidationError(
-                "Exact fluid or nutrition orders require protocol references"
             )
 
 
@@ -338,7 +330,6 @@ class DischargeFollowUpDetail:
 class GenericActivityDetail:
     detail_type: str
     description: str
-    delivery_requirements: list[str]
 
     def validate(self) -> None:
         if self.detail_type != "generic" or not self.description:
@@ -358,70 +349,141 @@ ClinicalActivityDetail = (
 
 
 @dataclass(slots=True)
+class PathwayActivityMapping:
+    route_id: str
+    step_id: str
+    care_need_ids: list[str]
+
+    def validate(self) -> None:
+        if not self.route_id or not self.step_id:
+            raise SchemaValidationError(
+                "PathwayActivityMapping requires route_id and step_id"
+            )
+        if len(self.care_need_ids) != len(set(self.care_need_ids)):
+            raise SchemaValidationError(
+                "PathwayActivityMapping has duplicate care_need_ids"
+            )
+
+
+@dataclass(slots=True)
+class ActivityTiming:
+    urgency: str
+    clinical_window: str
+    timing_rationale: str
+    duration: ActivityDuration
+
+    def validate(self) -> None:
+        if self.urgency not in CLINICAL_TIMING_URGENCIES:
+            raise SchemaValidationError("ActivityTiming has invalid urgency")
+        if self.urgency == "unspecified":
+            if self.clinical_window or self.timing_rationale:
+                raise SchemaValidationError(
+                    "Unspecified ActivityTiming cannot claim a window or rationale"
+                )
+        elif not self.clinical_window or not self.timing_rationale:
+            raise SchemaValidationError(
+                "Specified ActivityTiming requires a window and rationale"
+            )
+        self.duration.validate()
+
+
+@dataclass(slots=True)
+class ActivityResponsibility:
+    responsibility_name: str
+    responsible_personnel: list[str]
+
+    def validate(self) -> None:
+        if not self.responsibility_name.strip():
+            raise SchemaValidationError(
+                "ActivityResponsibility requires responsibility_name"
+            )
+        if not self.responsible_personnel or any(
+            not item.strip() for item in self.responsible_personnel
+        ):
+            raise SchemaValidationError(
+                "ActivityResponsibility requires specific responsible personnel"
+            )
+        if len(self.responsible_personnel) != len(set(self.responsible_personnel)):
+            raise SchemaValidationError(
+                "ActivityResponsibility has duplicate responsible personnel"
+            )
+
+
+@dataclass(slots=True)
+class ActivityDeliveryRequirements:
+    clinical_setting: str
+    required_capabilities: list[str]
+
+    def validate(self) -> None:
+        if self.clinical_setting not in CLINICAL_SETTINGS:
+            raise SchemaValidationError(
+                f"Unknown clinical setting: {self.clinical_setting}"
+            )
+        unknown = set(self.required_capabilities) - set(CLINICAL_CAPABILITIES)
+        if unknown:
+            raise SchemaValidationError(
+                f"Unknown clinical capabilities: {sorted(unknown)}"
+            )
+        if len(self.required_capabilities) != len(set(self.required_capabilities)):
+            raise SchemaValidationError(
+                "ActivityDeliveryRequirements has duplicate capabilities"
+            )
+
+
+@dataclass(slots=True)
+class ActivityDependencies:
+    care_need_ids: list[str]
+    clinical_prerequisites: list[str]
+
+    def validate(self) -> None:
+        if len(self.care_need_ids) != len(set(self.care_need_ids)):
+            raise SchemaValidationError("ActivityDependencies has duplicate care needs")
+
+
+@dataclass(slots=True)
+class ActivityCompletionAndSafety:
+    completion_criteria: list[str]
+    monitoring: list[str]
+    escalation_criteria: list[str]
+
+    def validate(self) -> None:
+        if not self.completion_criteria:
+            raise SchemaValidationError(
+                "ActivityCompletionAndSafety requires completion criteria"
+            )
+
+
+@dataclass(slots=True)
 class ClinicalActivity:
-    """One concrete clinical activity proposed by a selected ClinicalAgent."""
+    """One parsed activity plus deterministic assignment metadata."""
 
     activity_id: str
-    care_need_id: str
-    phase_id: str
+    pathway_mapping: PathwayActivityMapping
     activity_name: str
     activity_type: TreatmentActivityType
-    treatment_option_id: str
-    responsible_agent_id: str
-    responsible_service: str
-    domain_ids: list[str]
-    semantic_scope_key: str
-    accountability_role: str
-    source_specificity: str
-    clinical_purpose: str
     clinical_rationale: str
-    decision_status: ActivityDecisionStatus
+    responsibilities: list[ActivityResponsibility]
+    timing: ActivityTiming
+    delivery_requirements: ActivityDeliveryRequirements
+    dependencies: ActivityDependencies
+    completion_and_safety: ActivityCompletionAndSafety
+    detail: ClinicalActivityDetail
+    responsible_agent_id: str
+    responsible_service_code: str
+    responsible_service_name: str
+    clinical_priority: str
     activation_status: ActivityActivationStatus
     activation_condition: str
     sequence: int
-    timing: str
-    activity_duration: ActivityDuration = field(
-        default_factory=ActivityDuration,
-        kw_only=True,
-    )
-    clinical_setting_or_location_need: str
-    patient_participation: list[str]
-    communication_or_consent_requirements: list[str]
-    prerequisites: list[str] = field(default_factory=list)
-    dependencies: list[str] = field(default_factory=list)
-    completion_criteria: list[str] = field(default_factory=list)
-    monitoring: list[str] = field(default_factory=list)
-    escalation_criteria: list[str] = field(default_factory=list)
-    evidence_references: list[str] = field(default_factory=list)
-    resource_needs_for_next_layer: list[str] = field(default_factory=list)
-    clinician_review_items: list[str] = field(default_factory=list)
-    activity_detail: ClinicalActivityDetail = field(
-        default_factory=lambda: GenericActivityDetail(
-            detail_type="generic",
-            description="Clinical activity detail",
-            delivery_requirements=[],
-        )
-    )
-    integration_status: ActivityIntegrationStatus = (
-        ActivityIntegrationStatus.INCLUDED_WITH_CLINICIAN_REVIEW
-    )
 
     def validate(self) -> None:
         required = {
             "activity_id": self.activity_id,
-            "care_need_id": self.care_need_id,
-            "phase_id": self.phase_id,
             "activity_name": self.activity_name,
-            "treatment_option_id": self.treatment_option_id,
-            "responsible_agent_id": self.responsible_agent_id,
-            "responsible_service": self.responsible_service,
-            "semantic_scope_key": self.semantic_scope_key,
-            "accountability_role": self.accountability_role,
-            "source_specificity": self.source_specificity,
-            "clinical_purpose": self.clinical_purpose,
             "clinical_rationale": self.clinical_rationale,
-            "timing": self.timing,
-            "clinical_setting_or_location_need": self.clinical_setting_or_location_need,
+            "responsible_agent_id": self.responsible_agent_id,
+            "responsible_service_code": self.responsible_service_code,
+            "responsible_service_name": self.responsible_service_name,
         }
         missing = [name for name, value in required.items() if not str(value).strip()]
         if missing:
@@ -432,49 +494,61 @@ class ClinicalActivity:
             raise SchemaValidationError(
                 f"ClinicalActivity {self.activity_id} sequence must be positive"
             )
-        if not self.domain_ids:
+        if self.clinical_priority not in {"critical", "urgent", "routine"}:
             raise SchemaValidationError(
-                f"ClinicalActivity {self.activity_id} requires domain_ids"
-            )
-        if self.source_specificity not in {
-            "patient_evidence",
-            "versioned_protocol",
-            "professional_standard",
-            "responsible_clinician_confirmation_required",
-        }:
-            raise SchemaValidationError(
-                f"ClinicalActivity {self.activity_id} has invalid source_specificity"
+                f"ClinicalActivity {self.activity_id} has invalid priority"
             )
         if (
             self.activation_status == ActivityActivationStatus.CONDITIONAL
             and not self.activation_condition
         ):
             raise SchemaValidationError(
-                f"Conditional activity {self.activity_id} requires activation_condition"
+                f"Conditional activity {self.activity_id} requires a condition"
             )
-        if not self.completion_criteria:
-            raise SchemaValidationError(
-                f"ClinicalActivity {self.activity_id} requires completion criteria"
-            )
-        self.activity_duration.validate()
-        self.activity_detail.validate()
-        patient_facing_types = {
-            TreatmentActivityType.SHARED_DECISION_MAKING,
-            TreatmentActivityType.CONSENT_AND_CAPACITY,
-            TreatmentActivityType.PATIENT_EDUCATION,
-            TreatmentActivityType.SUPPORTED_SELF_MANAGEMENT,
-        }
         if (
-            self.activity_type in patient_facing_types
-            and not self.patient_participation
+            self.activation_status == ActivityActivationStatus.ACTIVE
+            and self.activation_condition
         ):
             raise SchemaValidationError(
-                f"ClinicalActivity {self.activity_id} requires patient participation details"
+                f"Active activity {self.activity_id} cannot carry a condition"
             )
+        self.pathway_mapping.validate()
+        if not self.responsibilities:
+            raise SchemaValidationError(
+                f"ClinicalActivity {self.activity_id} requires responsibilities"
+            )
+        for responsibility in self.responsibilities:
+            responsibility.validate()
+        responsibility_names = [
+            item.responsibility_name for item in self.responsibilities
+        ]
+        if len(responsibility_names) != len(set(responsibility_names)):
+            raise SchemaValidationError(
+                f"ClinicalActivity {self.activity_id} has duplicate responsibilities"
+            )
+        self.timing.validate()
+        self.delivery_requirements.validate()
+        self.dependencies.validate()
+        self.completion_and_safety.validate()
+        self.detail.validate()
 
     def to_dict(self) -> JsonDict:
         self.validate()
-        return to_jsonable(self)
+        return {
+            "pathway_mapping": to_jsonable(self.pathway_mapping),
+            "activity_name": self.activity_name,
+            "activity_type": self.activity_type.value,
+            "clinical_rationale": self.clinical_rationale,
+            "responsibilities": to_jsonable(self.responsibilities),
+            "clinical_timing": {
+                "urgency": self.timing.urgency,
+                "clinical_window": self.timing.clinical_window,
+                "timing_rationale": self.timing.timing_rationale,
+            },
+            "delivery_requirements": to_jsonable(self.delivery_requirements),
+            "completion_and_safety": to_jsonable(self.completion_and_safety),
+            "detail": to_jsonable(self.detail),
+        }
 
 
 @dataclass(slots=True)

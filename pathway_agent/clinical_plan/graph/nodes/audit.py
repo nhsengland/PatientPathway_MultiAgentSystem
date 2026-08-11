@@ -4,13 +4,10 @@ from __future__ import annotations
 
 from langgraph.types import Overwrite
 
-from pathway_agent.clinical_plan.agents.clinical_pathway_architect_agent import (
-    ClinicalPathwayArchitectAgent,
-)
-from pathway_agent.clinical_plan.agents.pathway_coverage_audit_agent import (
+from pathway_agent.clinical_plan.agents.pathway_coverage_audit.agent import (
     PathwayCoverageAuditAgent,
 )
-from pathway_agent.clinical_plan.agents.service_identification_agent import (
+from pathway_agent.clinical_plan.agents.service_identification.agent import (
     ServiceIdentificationAgent,
 )
 from pathway_agent.clinical_plan.domain.audit import AuditCorrectionHistory
@@ -32,7 +29,6 @@ def pathway_coverage_audit(state: ClinicalGraphState, llm_client, registry) -> d
         service_result=state["service_result"],
         team=state["team"],
         contributions=ordered_contributions(state),
-        protocol_context=state["protocol_context"],
         previous_audits=audits,
         correction_history=[item.to_dict() for item in history],
     )
@@ -74,16 +70,6 @@ def prepare_correction(state: ClinicalGraphState) -> dict:
     }
 
 
-def correct_architect(state: ClinicalGraphState, llm_client) -> dict:
-    corrected = ClinicalPathwayArchitectAgent(llm_client=llm_client).correct(
-        state["patient_state"],
-        state["pathway_frame"],
-        state["audits"][-1],
-        protocol_context=state["protocol_context"],
-    )
-    return {"pathway_frame": corrected, "contributions": Overwrite({})}
-
-
 def correct_services(state: ClinicalGraphState, llm_client, registry) -> dict:
     corrected = ServiceIdentificationAgent(
         registry=registry,
@@ -91,7 +77,7 @@ def correct_services(state: ClinicalGraphState, llm_client, registry) -> dict:
     ).run(
         state["patient_state"],
         state["pathway_frame"],
-        coverage_review=state["audits"][-1],
+        audit_review=state["audits"][-1],
     )
     return {"service_result": corrected, "contributions": Overwrite({})}
 
@@ -122,10 +108,9 @@ def clinical_failure(state: ClinicalGraphState) -> dict:
 
 def earliest_target_stage(audit) -> str:
     precedence = {
-        "clinical_pathway_architect": 0,
-        "service_identification": 1,
-        "clinical_agent": 2,
-        "clinician_review": 3,
+        "service_identification": 0,
+        "clinical_agent": 1,
+        "clinician_review": 2,
     }
     return min(
         (finding.target_stage for finding in audit.blocking_findings),

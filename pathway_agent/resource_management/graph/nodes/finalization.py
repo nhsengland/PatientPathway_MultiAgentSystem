@@ -6,7 +6,9 @@ from datetime import UTC, datetime
 from hashlib import sha256
 from typing import Any
 
-from pathway_agent.resource_management.agents.contracts import AgentExecutionFailure
+from pathway_agent.resource_management.agents._shared.contracts import (
+    AgentExecutionFailure,
+)
 from pathway_agent.resource_management.domain.models import (
     AgentTrace,
     MCPCallTrace,
@@ -15,22 +17,27 @@ from pathway_agent.resource_management.domain.models import (
     ResourcePlanningStatus,
     ScheduleBackend,
 )
-from pathway_agent.resource_management.graph.engine import (
-    _fresh_authority_snapshot_id,
-    _run_id,
-)
 from pathway_agent.resource_management.graph.nodes.agent_planning import (
     _agent_failure,
     _failure,
 )
 from pathway_agent.resource_management.graph.nodes.preflight import _mcp_calls
+from pathway_agent.resource_management.graph.state import ResourceGraphState
 from pathway_agent.resource_management.infrastructure.repository import (
     IdempotencyConflictError,
     SnapshotConflictError,
 )
+from pathway_agent.resource_management.orchestration.mcp_support import (
+    fresh_authority_snapshot_id,
+)
+from pathway_agent.resource_management.orchestration.result_support import (
+    run_id,
+)
 
 
-async def explanation_agent(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
+async def explanation_agent(
+    state: ResourceGraphState, dependencies: Any
+) -> dict[str, Any]:
     if state.get("failures"):
         return {}
     try:
@@ -56,7 +63,9 @@ async def explanation_agent(state: dict[str, Any], dependencies: Any) -> dict[st
         return _failure("explanation_agent", exc)
 
 
-def project_patient_journey(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
+def project_patient_journey(
+    state: ResourceGraphState, dependencies: Any
+) -> dict[str, Any]:
     if state.get("failures"):
         return {}
     try:
@@ -72,7 +81,7 @@ def project_patient_journey(state: dict[str, Any], dependencies: Any) -> dict[st
         return _failure("patient_journey", exc)
 
 
-def commit_result(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
+def commit_result(state: ResourceGraphState, dependencies: Any) -> dict[str, Any]:
     if state.get("failures"):
         return {}
     try:
@@ -82,7 +91,7 @@ def commit_result(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
             planning_mcp = dependencies.create_planning_mcp(
                 state, snapshot=state["initial_snapshot"]
             )
-            authority_id = _fresh_authority_snapshot_id(
+            authority_id = fresh_authority_snapshot_id(
                 planning_mcp, state["initial_snapshot"]
             )
             calls = _stable_mcp_calls(
@@ -118,7 +127,7 @@ def commit_result(state: dict[str, Any], dependencies: Any) -> dict[str, Any]:
         return _failure("commit_result", exc)
 
 
-def resource_failure(state: dict[str, Any]) -> dict[str, Any]:
+def resource_failure(state: ResourceGraphState) -> dict[str, Any]:
     failures = state.get("failures") or [
         {
             "status": ResourcePlanningStatus.AGENT_FAILURE.value,
@@ -161,7 +170,7 @@ def resource_failure(state: dict[str, Any]) -> dict[str, Any]:
         )
     )
     result = ResourcePlanningResult(
-        run_id=_run_id(
+        run_id=run_id(
             clinical_hash,
             snapshot_id,
             key,
@@ -210,7 +219,7 @@ def resource_failure(state: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def _success_result(state: dict[str, Any]) -> ResourcePlanningResult:
+def _success_result(state: ResourceGraphState) -> ResourcePlanningResult:
     pathway = state["pathway"]
     snapshot = state["final_snapshot"]
     attempt = state["attempt"]
@@ -220,7 +229,7 @@ def _success_result(state: dict[str, Any]) -> ResourcePlanningResult:
     )
     initial_conflict = state.get("initial_conflict")
     return ResourcePlanningResult(
-        run_id=_run_id(
+        run_id=run_id(
             pathway.clinical_plan_hash,
             snapshot.snapshot_id,
             state["idempotency_key"],
@@ -267,7 +276,7 @@ def _success_result(state: dict[str, Any]) -> ResourcePlanningResult:
     )
 
 
-def _stable_agent_traces(state: dict[str, Any]) -> tuple[AgentTrace, ...]:
+def _stable_agent_traces(state: ResourceGraphState) -> tuple[AgentTrace, ...]:
     values = [
         *state.get("duration_traces", ()),
         *state.get("resource_traces", ()),

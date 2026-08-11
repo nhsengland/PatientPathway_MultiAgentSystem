@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from pathway_agent.clinical_plan.agents.schemas import (
+from pathway_agent.clinical_plan.agents._shared.models import (
     ClinicalAgentTeam,
     SpecialistContribution,
 )

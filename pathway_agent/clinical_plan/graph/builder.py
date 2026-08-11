@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
+import asyncio
 from dataclasses import dataclass
-from typing import Any
+from typing import Any, Callable
 
 from langgraph.graph import END, START, StateGraph
 
@@ -19,6 +20,7 @@ from pathway_agent.clinical_plan.graph.routing import (
     route_correction,
 )
 from pathway_agent.clinical_plan.graph.state import (
+    ClinicalGraphInput,
     ClinicalGraphOutput,
     ClinicalGraphState,
 )
@@ -55,78 +57,100 @@ def build_clinical_graph(
 
     builder = StateGraph(
         ClinicalGraphState,
+        input_schema=ClinicalGraphInput,
         output_schema=ClinicalGraphOutput,
     )
-    builder.add_node("normalise_patient", planning.normalise_patient)
+    builder.add_node("normalise_patient", _async_node(planning.normalise_patient))
     builder.add_node(
         "clinical_pathway_architect",
-        lambda state: planning.clinical_pathway_architect(
-            state, dependencies.resolve_llm_client()
+        _threaded_node(
+            lambda state: planning.clinical_pathway_architect(
+                state,
+                dependencies.resolve_llm_client(),
+            )
         ),
     )
     builder.add_node(
         "identify_services",
-        lambda state: planning.identify_services(
-            state,
-            dependencies.resolve_llm_client(),
-            dependencies.resolve_registry(),
+        _threaded_node(
+            lambda state: planning.identify_services(
+                state,
+                dependencies.resolve_llm_client(),
+                dependencies.resolve_registry(),
+            )
         ),
     )
     builder.add_node(
         "derive_agent_team",
-        lambda state: planning.derive_agent_team(
-            state, dependencies.resolve_registry()
+        _async_node(
+            lambda state: planning.derive_agent_team(
+                state, dependencies.resolve_registry()
+            )
         ),
     )
     builder.add_node(
         "run_specialist",
-        lambda state: specialists.run_specialist(
-            state,
-            dependencies.resolve_llm_client(),
-            dependencies.resolve_registry(),
+        _threaded_node(
+            lambda state: specialists.run_specialist(
+                state,
+                dependencies.resolve_llm_client(),
+                dependencies.resolve_registry(),
+            )
         ),
     )
-    builder.add_node("validate_contributions", specialists.validate_contributions)
+    builder.add_node(
+        "validate_contributions", _async_node(specialists.validate_contributions)
+    )
     builder.add_node(
         "pathway_coverage_audit",
-        lambda state: audit.pathway_coverage_audit(
-            state,
-            dependencies.resolve_llm_client(),
-            dependencies.resolve_registry(),
+        _threaded_node(
+            lambda state: audit.pathway_coverage_audit(
+                state,
+                dependencies.resolve_llm_client(),
+                dependencies.resolve_registry(),
+            )
         ),
     )
-    builder.add_node("prepare_correction", audit.prepare_correction)
-    builder.add_node(
-        "correct_architect",
-        lambda state: audit.correct_architect(state, dependencies.resolve_llm_client()),
-    )
+    builder.add_node("prepare_correction", _async_node(audit.prepare_correction))
     builder.add_node(
         "correct_services",
-        lambda state: audit.correct_services(
-            state,
-            dependencies.resolve_llm_client(),
-            dependencies.resolve_registry(),
+        _threaded_node(
+            lambda state: audit.correct_services(
+                state,
+                dependencies.resolve_llm_client(),
+                dependencies.resolve_registry(),
+            )
         ),
     )
     builder.add_node(
         "correct_specialist",
-        lambda state: specialists.correct_specialist(
-            state,
-            dependencies.resolve_llm_client(),
-            dependencies.resolve_registry(),
+        _threaded_node(
+            lambda state: specialists.correct_specialist(
+                state,
+                dependencies.resolve_llm_client(),
+                dependencies.resolve_registry(),
+            )
         ),
     )
-    builder.add_node("clinical_failure", audit.clinical_failure)
+    builder.add_node("clinical_failure", _async_node(audit.clinical_failure))
     builder.add_node(
         "integrate_mdt_plan",
-        lambda state: finalization.integrate_mdt_plan(
-            state, dependencies.resolve_llm_client()
+        _threaded_node(
+            lambda state: finalization.integrate_mdt_plan(
+                state, dependencies.resolve_llm_client()
+            )
         ),
     )
-    builder.add_node("validate_final_plan", finalization.validate_integrated_plan)
-    builder.add_node("semantic_firewall", finalization.semantic_firewall)
-    builder.add_node("build_frozen_handoff", finalization.build_frozen_handoff)
-    builder.add_node("build_clinical_result", finalization.build_clinical_result)
+    builder.add_node(
+        "validate_final_plan", _async_node(finalization.validate_integrated_plan)
+    )
+    builder.add_node("semantic_firewall", _async_node(finalization.semantic_firewall))
+    builder.add_node(
+        "build_frozen_handoff", _async_node(finalization.build_frozen_handoff)
+    )
+    builder.add_node(
+        "build_clinical_result", _async_node(finalization.build_clinical_result)
+    )
 
     builder.add_edge(START, "normalise_patient")
     builder.add_edge("normalise_patient", "clinical_pathway_architect")
@@ -148,13 +172,11 @@ def build_clinical_graph(
         "prepare_correction",
         route_correction,
         [
-            "correct_architect",
             "correct_services",
             "correct_specialist",
             "clinical_failure",
         ],
     )
-    builder.add_edge("correct_architect", "identify_services")
     builder.add_edge("correct_services", "derive_agent_team")
     builder.add_edge("correct_specialist", "validate_contributions")
     builder.add_edge("integrate_mdt_plan", "validate_final_plan")
@@ -166,6 +188,24 @@ def build_clinical_graph(
     return builder.compile(checkpointer=checkpointer)
 
 
-# LangGraph Studio imports this object from langgraph.json. Runtime services build
-# the same graph with an explicit SQLite checkpointer.
+def _async_node(function: Callable[[ClinicalGraphState], dict[str, Any]]):
+    """Run a short deterministic node directly in the graph event loop."""
+
+    async def invoke(state: ClinicalGraphState) -> dict[str, Any]:
+        return function(state)
+
+    return invoke
+
+
+def _threaded_node(function: Callable[[ClinicalGraphState], dict[str, Any]]):
+    """Keep synchronous LLM calls off the event loop and fan-out concurrent."""
+
+    async def invoke(state: ClinicalGraphState) -> dict[str, Any]:
+        return await asyncio.to_thread(function, state)
+
+    return invoke
+
+
+# LangGraph Studio imports this object from langgraph.json. Public API calls build
+# the same graph with an isolated in-memory saver unless persistence is requested.
 graph = build_clinical_graph()

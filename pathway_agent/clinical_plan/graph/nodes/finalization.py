@@ -2,9 +2,6 @@
 
 from __future__ import annotations
 
-from pathway_agent.clinical_plan.agents.mdt_plan_integrator.agent import (
-    MDTPlanIntegratorAgent,
-)
 from pathway_agent.clinical_plan.domain.clinical_handoff import (
     build_frozen_clinical_handoff,
 )
@@ -12,47 +9,19 @@ from pathway_agent.clinical_plan.domain.clinical_semantics import (
     require_semantic_validation,
     validate_integrated_plan_semantics,
 )
-from pathway_agent.clinical_plan.domain.final_plan_validation import (
-    validate_final_plan,
+from pathway_agent.clinical_plan.graph.nodes.mdt_peer_review import (
+    ordered_revised_contributions,
+    review_route_inputs,
+    review_task_key,
 )
-from pathway_agent.clinical_plan.graph.nodes.specialists import ordered_contributions
 from pathway_agent.clinical_plan.graph.state import ClinicalGraphState
 from pathway_agent.clinical_plan.result import IntegratedTreatmentPlanResult
-from pathway_agent.shared.validation import LLMResponseError
-
-
-def integrate_mdt_plan(state: ClinicalGraphState, llm_client) -> dict:
-    plan = MDTPlanIntegratorAgent(llm_client=llm_client).run(
-        state["patient_state"],
-        state["service_result"],
-        state["team"],
-        ordered_contributions(state),
-        state["pathway_frame"],
-        state["audits"][-1],
-    )
-    return {"final_plan": plan}
-
-
-def validate_integrated_plan(state: ClinicalGraphState) -> dict:
-    contributions = ordered_contributions(state)
-    validation = validate_final_plan(
-        state["final_plan"],
-        pathway_frame=state["pathway_frame"],
-        contributions=contributions,
-        final_audit=state["audits"][-1],
-    )
-    if not validation.valid:
-        raise LLMResponseError(
-            "FinalPlanValidator rejected the integrated plan: "
-            + "; ".join(validation.errors)
-        )
-    return {"final_validation": validation}
 
 
 def semantic_firewall(state: ClinicalGraphState) -> dict:
     candidate_activities = [
         activity
-        for contribution in ordered_contributions(state)
+        for contribution in ordered_revised_contributions(state)
         for activity in contribution.recommended_activities
     ]
     validation = require_semantic_validation(
@@ -60,6 +29,7 @@ def semantic_firewall(state: ClinicalGraphState) -> dict:
             state["pathway_frame"],
             state["final_plan"],
             candidate_activities=candidate_activities,
+            integration_inputs=state["route_integration_inputs"],
         )
     )
     return {"semantic_validation": validation}
@@ -77,31 +47,31 @@ def build_frozen_handoff(state: ClinicalGraphState) -> dict:
 
 
 def build_clinical_result(state: ClinicalGraphState) -> dict:
-    final_audit = state["audits"][-1]
-    warnings = _dedupe(
-        [
-            *[
-                item
-                for audit in state["audits"]
-                for item in audit.clinician_review_items
-            ],
-            *[
-                finding.required_correction
-                for finding in final_audit.findings
-                if finding.severity != "blocking"
-            ],
-        ]
-    )
+    route_inputs = review_route_inputs(state)
+    warnings = _dedupe(state["final_plan"].clinician_review_items)
     result = IntegratedTreatmentPlanResult(
         patient_state=state["patient_state"],
         pathway_frame=state["pathway_frame"],
         service_identification=state["service_result"],
         team=state["team"],
-        specialist_contributions=ordered_contributions(state),
-        pathway_coverage_audit_history=state["audits"],
-        audit_correction_history=state["correction_history"],
+        specialist_contributions=ordered_revised_contributions(state),
+        mdt_review_snapshot=state["mdt_review_snapshot"],
+        mdt_peer_review_panels=[
+            state["mdt_peer_review_panels"][route.route_id]
+            for route in state["pathway_frame"].routes
+        ],
+        clinical_agent_route_revisions=[
+            state["mdt_route_revisions"][
+                review_task_key(route_input.route_id, agent_id)
+            ]
+            for route_input in route_inputs
+            for agent_id in route_input.reviewer_agent_ids
+        ],
+        route_integrations=[
+            state["route_integrations"][route.route_id]
+            for route in state["pathway_frame"].routes
+        ],
         final_plan=state["final_plan"],
-        final_validation=state["final_validation"],
         semantic_validation=state["semantic_validation"],
         frozen_resource_handoff=state["frozen_handoff"],
         warnings=warnings,

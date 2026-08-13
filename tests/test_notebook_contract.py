@@ -21,7 +21,12 @@ def test_clinical_notebook_connects_service_identification_after_architect() -> 
     notebook = json.loads((ROOT / "notebooks/clinical_plan.ipynb").read_text())
     code = _code("clinical_plan.ipynb")
 
-    assert [cell.get("id") for cell in notebook["cells"]] == [
+    material_cells = [
+        cell
+        for cell in notebook["cells"]
+        if cell["cell_type"] != "code" or "".join(cell["source"]).strip()
+    ]
+    assert [cell.get("id") for cell in material_cells] == [
         "clinical-overview",
         "clinical-setup",
         "pathway-architect-heading",
@@ -30,6 +35,15 @@ def test_clinical_notebook_connects_service_identification_after_architect() -> 
         "service-identification-run",
         "clinical-agent-activities-heading",
         "clinical-agent-activities",
+        "mdt-review-snapshot-heading",
+        "mdt-review-snapshot",
+        "clinical-agent-peer-review-heading",
+        "clinical-agent-peer-review",
+        "clinical-agent-revision-heading",
+        "clinical-agent-revision",
+        "mdt-route-integrator-heading",
+        "mdt-route-integrator-direct",
+        "integrated-clinical-handoff-export",
     ]
     assert "ClinicalPathwayArchitectAgent" in code
     assert ".run(patient_state)" in code
@@ -40,15 +54,36 @@ def test_clinical_notebook_connects_service_identification_after_architect() -> 
     assert "service_identification.to_dict()" in code
     assert "agenerate_treatment_plan_for_case" not in code
     assert "load_default_clinical_registry" in code
-    assert "derive_clinical_agent_team" not in code
-    assert "clinical_agent_team" not in code
+    assert "derive_clinical_agent_team" in code
+    assert "clinical_agent_team" in code
     assert "ClinicalAgent(" in code
     assert "clinical_agent_tasks" in code
-    assert "services_for_route(route.route_id)" in code
-    assert "run_route_clinical_agent" in code
-    assert '"route_outputs": route_outputs' in code
+    assert "generate_clinical_agent_activities" in code
+    assert ").generate_activities(" in code
     assert "clinical_agent_outputs" in code
     assert "contribution.to_dict()" in code
+    assert "build_mdt_review_snapshot" in code
+    assert "mdt_review_snapshot" in code
+    assert "mdt_review_snapshot.to_dict()" in code
+    assert "build_mdt_route_review_inputs" in code
+    assert "mdt_route_review_inputs" in code
+    assert "run_clinical_agent_peer_review" in code
+    assert ").peer_review(route_input)" in code
+    assert "build_mdt_peer_review_panel" in code
+    assert "mdt_peer_review_panels" in code
+    assert "mdt_peer_review_outputs" in code
+    assert "build_mdt_route_agent_revision_input" in code
+    assert "mdt_route_agent_revision_inputs" in code
+    assert "run_clinical_agent_revision" in code
+    assert ").revise_after_peer_review(revision_input)" in code
+    assert "clinical_agent_revision_results" in code
+    assert "clinical_agent_route_revisions" in code
+    assert "mdt_revision_outputs" in code
+    assert "MDTPlanIntegratorAgent" in code
+    assert "assemble_clinical_treatment_plan" in code
+    assert "build_integrated_clinical_handoff" in code
+    assert "save_integrated_clinical_handoff_json" in code
+    assert "INTEGRATED_CLINICAL_HANDOFF_PATH" in code
     assert "PathwayCoverageAuditAgent" not in code
     assert "frozen_resource_handoff" not in code
     assert "pathway_coverage_audit_history" not in code
@@ -56,6 +91,25 @@ def test_clinical_notebook_connects_service_identification_after_architect() -> 
     assert ".application" not in code
     assert "ThreadPoolExecutor" in code
     assert "asyncio.run" not in code
+
+
+def test_clinical_graph_notebook_runs_mdt_flow_without_coverage_audit() -> None:
+    code = _code("clinical_plan_graph.ipynb")
+
+    assert "build_clinical_graph" in code
+    assert "clinical_graph.astream" in code
+    assert '"validate_contributions"' in code
+    assert '"build_mdt_review_snapshot"' in code
+    assert '"run_mdt_peer_review"' in code
+    assert '"run_mdt_revision"' in code
+    assert "build_integrated_clinical_handoff" in code
+    assert "save_integrated_clinical_handoff_json" in code
+    assert "INTEGRATED_CLINICAL_HANDOFF_PATH" in code
+    assert "pathway_coverage_audit" not in code
+    assert "audit_round" not in code
+    assert "correction_history" not in code
+    assert "correct_services" not in code
+    assert "correct_specialist" not in code
 
 
 def test_resource_notebook_only_consumes_the_frozen_handoff_graph_api() -> None:

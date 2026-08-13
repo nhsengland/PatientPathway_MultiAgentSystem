@@ -11,6 +11,12 @@ AGENT_PACKAGE_MODULES = {
     "parser.py",
     "prompt.py",
 }
+CLINICAL_AGENT_MODE_MODULES = {
+    "__init__.py",
+    "output_schema.py",
+    "parser.py",
+    "prompt.py",
+}
 
 
 def test_shared_paths_resolve_from_the_project_package() -> None:
@@ -132,6 +138,22 @@ def test_each_agent_has_one_predictable_package_shape() -> None:
     for agent_root in agent_roots:
         for package in sorted(agent_root.iterdir()):
             if not package.is_dir() or package.name.startswith(("_", "__")):
+                continue
+            if package.name == "clinical_agent":
+                top_level_modules = {path.name for path in package.glob("*.py")}
+                if top_level_modules != {"__init__.py", "agent.py"}:
+                    offenders.append(
+                        f"{package.relative_to(ROOT)} has invalid mode-aware root "
+                        f"{sorted(top_level_modules)}"
+                    )
+                for mode_name in ("generation", "peer_review", "revision"):
+                    mode_root = package / mode_name
+                    present = {path.name for path in mode_root.glob("*.py")}
+                    missing = CLINICAL_AGENT_MODE_MODULES - present
+                    if missing:
+                        offenders.append(
+                            f"{mode_root.relative_to(ROOT)} missing {sorted(missing)}"
+                        )
                 continue
             present = {path.name for path in package.glob("*.py")}
             missing = AGENT_PACKAGE_MODULES - present

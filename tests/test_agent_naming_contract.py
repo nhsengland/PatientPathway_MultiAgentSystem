@@ -9,6 +9,11 @@ PROMPT_METADATA = {
     "REQUIRED_OUTPUT",
     "PROMPT_VERSION",
 }
+CLINICAL_AGENT_PROMPT_METADATA = {
+    f"{mode}_{field}"
+    for mode in ("GENERATION", "PEER_REVIEW", "REVISION")
+    for field in PROMPT_METADATA
+}
 
 
 def _assigned_names(node: ast.ClassDef) -> set[str]:
@@ -42,14 +47,8 @@ def _has_structured_llm_path(
     if node is None:
         return False
     if any(
-        (
-            isinstance(item, ast.Attribute)
-            and item.attr == "complete_json"
-        )
-        or (
-            isinstance(item, ast.Name)
-            and item.id == "complete_json_for_agent"
-        )
+        (isinstance(item, ast.Attribute) and item.attr == "complete_json")
+        or (isinstance(item, ast.Name) and item.id == "complete_json_for_agent")
         for item in ast.walk(node)
     ):
         return True
@@ -83,7 +82,12 @@ def test_every_agent_named_class_is_prompt_driven() -> None:
     failures: list[str] = []
     for name in agent_names:
         node = classes[name]
-        missing = PROMPT_METADATA - _assigned_names(node)
+        expected_metadata = (
+            CLINICAL_AGENT_PROMPT_METADATA
+            if name == "ClinicalAgent"
+            else PROMPT_METADATA
+        )
+        missing = expected_metadata - _assigned_names(node)
         if missing:
             failures.append(
                 f"{locations[name]}:{node.lineno} {name} lacks "

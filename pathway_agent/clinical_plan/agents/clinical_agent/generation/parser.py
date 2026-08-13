@@ -1,4 +1,4 @@
-"""Strict parser for ClinicalAgent activity-only responses."""
+"""Strict parser for ClinicalAgent generation-mode responses."""
 
 from __future__ import annotations
 

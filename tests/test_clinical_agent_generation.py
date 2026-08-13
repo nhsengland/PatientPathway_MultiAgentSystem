@@ -6,12 +6,16 @@ import pytest
 from jsonschema import Draft202012Validator, ValidationError
 
 from pathway_agent.clinical_plan.agents.clinical_agent.agent import ClinicalAgent
-from pathway_agent.clinical_plan.agents.clinical_agent.output_schema import (
+from pathway_agent.clinical_plan.agents.clinical_agent.generation.output_schema import (
     ACTIVITY_DETAIL_CONTRACTS,
     build_output_schema,
 )
-from pathway_agent.clinical_plan.agents.clinical_agent.parser import (
+from pathway_agent.clinical_plan.agents.clinical_agent.generation.parser import (
     parse_contribution,
+)
+from pathway_agent.clinical_plan.agents.clinical_agent.generation.prompt import (
+    PROMPT_VERSION,
+    SYSTEM_PROMPT,
 )
 from pathway_agent.clinical_plan.agents.pathway_architect.agent import (
     ClinicalPathwayArchitectAgent,
@@ -24,6 +28,9 @@ from pathway_agent.clinical_plan.domain.patient.normalisation import (
 )
 from pathway_agent.clinical_plan.domain.services.schemas import (
     ServiceInvolvementStatus,
+)
+from pathway_agent.clinical_plan.domain.team_derivation import (
+    derive_clinical_agent_team,
 )
 from pathway_agent.clinical_plan.domain.treatment.activity_builder import (
     activity_from_agent_output,
@@ -81,6 +88,25 @@ def _route_service_task(frame, services, *, route_index: int = 0):
         item for item in service.route_assignments if item.route_id == route.route_id
     )
     return route, service, route_assignment, route_services
+
+
+def test_generation_contract_requires_unique_responsibilities_and_personnel() -> None:
+    assert PROMPT_VERSION == "route-scoped-clinical-activity-generation-v14.0.1"
+    assert "every responsibility_name must be unique" in SYSTEM_PROMPT
+    assert "list each professional or staff role exactly once" in SYSTEM_PROMPT
+
+    schema = build_output_schema(
+        route_step_need_ids={"route_1": {"step_1": ["need_1"]}},
+        allowed_activity_types=["clinical_assessment"],
+    ).schema
+    activity = schema["properties"]["activities"]["items"]["anyOf"][0]
+    responsibilities = activity["properties"]["responsibilities"]
+    personnel = responsibilities["items"]["properties"]["responsible_personnel"]
+
+    assert "responsibility_name must be unique" in responsibilities["description"]
+    assert "each role must appear exactly once" in personnel["description"]
+    assert "uniqueItems" not in responsibilities
+    assert "uniqueItems" not in personnel
 
 
 def test_registry_profiles_are_static_complete_and_agent_specific() -> None:
@@ -151,7 +177,7 @@ def test_clinical_agent_uses_one_route_assignment_and_activity_only_output() -> 
     contribution = ClinicalAgent(
         definition=registry.require_agent_for_code(service.agent_code),
         llm_client=client,
-    ).run(
+    )._generate_activities_for_route(
         patient,
         route,
         service,
@@ -237,6 +263,7 @@ def test_clinical_agent_uses_one_route_assignment_and_activity_only_output() -> 
         "detail",
     }
     assert public_output["activities"][0]["responsibilities"]
+    assert "detail_type" not in public_output["activities"][0]["detail"]
     assert contribution.activities[0].responsible_agent_id == service.agent_code
     assert all(
         activity.pathway_mapping.route_id == route.route_id
@@ -273,7 +300,6 @@ def test_activity_schema_binds_activity_type_to_detail_fields() -> None:
         "clinical_timing": {
             "urgency": "routine",
             "clinical_window": "During the current clinical review",
-            "timing_rationale": "The assessment informs current management.",
         },
         "delivery_requirements": {
             "clinical_setting": "inpatient_ward",
@@ -284,7 +310,10 @@ def test_activity_schema_binds_activity_type_to_detail_fields() -> None:
             "monitoring": [],
             "escalation_criteria": [],
         },
-        "detail": {"description": "Focused patient-specific clinical assessment."},
+        "detail": {
+            "assessment_focus": ["Current patient-specific clinical state"],
+            "expected_decision_or_output": "Document the assessment outcome.",
+        },
     }
 
     validator.validate({"activities": [activity]})
@@ -298,7 +327,6 @@ def test_activity_schema_binds_activity_type_to_detail_fields() -> None:
     unspecified_timing["clinical_timing"] = {
         "urgency": "unspecified",
         "clinical_window": "",
-        "timing_rationale": "",
     }
     validator.validate({"activities": [unspecified_timing]})
 
@@ -306,22 +334,14 @@ def test_activity_schema_binds_activity_type_to_detail_fields() -> None:
         {
             "urgency": "routine",
             "clinical_window": "",
-            "timing_rationale": "The review informs routine progression.",
-        },
-        {
-            "urgency": "urgent",
-            "clinical_window": "During the current clinical review",
-            "timing_rationale": "",
         },
         {
             "urgency": "flexible",
             "clinical_window": "   ",
-            "timing_rationale": "Timing can vary without clinical harm.",
         },
         {
             "urgency": "unspecified",
             "clinical_window": "During the current clinical review",
-            "timing_rationale": "Prompt review informs current management.",
         },
     ]
     for invalid_timing in invalid_timings:
@@ -349,9 +369,7 @@ def test_activity_schema_binds_activity_type_to_detail_fields() -> None:
             validator.validate({"activities": [obsolete_activity]})
 
     obsolete_owner = deepcopy(activity)
-    obsolete_owner["responsibilities"][0]["accountable_owner"] = {
-        "agent_id": "326"
-    }
+    obsolete_owner["responsibilities"][0]["accountable_owner"] = {"agent_id": "326"}
     with pytest.raises(ValidationError):
         validator.validate({"activities": [obsolete_owner]})
 
@@ -366,9 +384,118 @@ def test_activity_schema_binds_activity_type_to_detail_fields() -> None:
         validator.validate({"activities": [wrong_detail]})
 
     redundant_discriminator = deepcopy(activity)
-    redundant_discriminator["detail"]["detail_type"] = "generic"
+    redundant_discriminator["detail"]["detail_type"] = "assessment_review"
     with pytest.raises(ValidationError):
         validator.validate({"activities": [redundant_discriminator]})
+
+    obsolete_timing_rationale = deepcopy(activity)
+    obsolete_timing_rationale["clinical_timing"]["timing_rationale"] = (
+        "Duplicate timing explanation."
+    )
+    with pytest.raises(ValidationError):
+        validator.validate({"activities": [obsolete_timing_rationale]})
+
+
+def test_monitoring_schema_owns_monitoring_content_once() -> None:
+    schema = build_output_schema(
+        route_step_need_ids={"route_1": {"step_1": ["need_1"]}},
+        allowed_activity_types=["clinical_monitoring"],
+    ).schema
+    validator = Draft202012Validator(schema)
+    activity = {
+        "pathway_mapping": {
+            "route_id": "route_1",
+            "step_id": "step_1",
+            "care_need_ids": ["need_1"],
+        },
+        "activity_name": "Monitor current clinical status",
+        "activity_type": "clinical_monitoring",
+        "clinical_rationale": "Detect clinically important deterioration.",
+        "responsibilities": [
+            {
+                "responsibility_name": "Complete and document observations.",
+                "responsible_personnel": ["Acute Medicine Physician"],
+            }
+        ],
+        "clinical_timing": {
+            "urgency": "urgent",
+            "clinical_window": "During the acute inpatient phase",
+        },
+        "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": ["continuous_monitoring"],
+        },
+        "completion_and_safety": {
+            "completion_criteria": ["Required observations documented."],
+            "monitoring": [],
+            "escalation_criteria": ["Clinical deterioration"],
+        },
+        "detail": {
+            "parameters": ["Vital signs"],
+            "frequency": "According to clinical acuity",
+            "duration": "Until sustained clinical stability",
+            "targets": ["Stable vital signs"],
+        },
+    }
+    validator.validate({"activities": [activity]})
+
+    duplicate_monitoring = deepcopy(activity)
+    duplicate_monitoring["completion_and_safety"]["monitoring"] = [
+        "Monitor vital signs"
+    ]
+    with pytest.raises(ValidationError):
+        validator.validate({"activities": [duplicate_monitoring]})
+
+
+@pytest.mark.parametrize("activity_type", list(TreatmentActivityType))
+def test_every_activity_type_has_one_valid_detail_contract(
+    activity_type: TreatmentActivityType,
+) -> None:
+    schema = build_output_schema(
+        route_step_need_ids={"route_1": {"step_1": ["need_1"]}},
+        allowed_activity_types=[activity_type.value],
+    ).schema
+    validator = Draft202012Validator(schema)
+    detail_family = detail_family_for_activity(activity_type)
+    detail = {
+        field: ["Clinically relevant item"]
+        if isinstance(example, list)
+        else str(example)
+        for field, example in ACTIVITY_DETAIL_CONTRACTS[detail_family].items()
+    }
+    activity = {
+        "pathway_mapping": {
+            "route_id": "route_1",
+            "step_id": "step_1",
+            "care_need_ids": ["need_1"],
+        },
+        "activity_name": f"Deliver {activity_type.value}",
+        "activity_type": activity_type.value,
+        "clinical_rationale": "Meet the patient-specific clinical need.",
+        "responsibilities": [
+            {
+                "responsibility_name": "Complete and document the activity.",
+                "responsible_personnel": ["Responsible Clinician"],
+            }
+        ],
+        "clinical_timing": {
+            "urgency": "unspecified",
+            "clinical_window": "",
+        },
+        "delivery_requirements": {
+            "clinical_setting": "unspecified_clinical_setting",
+            "required_capabilities": [],
+        },
+        "completion_and_safety": {
+            "completion_criteria": ["Activity completed and documented."],
+            "monitoring": [],
+            "escalation_criteria": [],
+        },
+        "detail": detail,
+    }
+
+    validator.validate({"activities": [activity]})
+    assert len(schema["properties"]["activities"]["items"]["anyOf"]) == 1
 
 
 @pytest.mark.parametrize(
@@ -391,7 +518,7 @@ def test_clinical_agent_parser_failure_does_not_retry_or_correct(
         ClinicalAgent(
             definition=registry.require_agent_for_code(service.agent_code),
             llm_client=client,
-        ).run(
+        )._generate_activities_for_route(
             patient,
             route,
             service,
@@ -417,7 +544,7 @@ def test_activity_parser_rejects_empty_responsibilities_without_repair() -> None
     contribution = ClinicalAgent(
         definition=registry.require_agent_for_code(service.agent_code),
         llm_client=client,
-    ).run(
+    )._generate_activities_for_route(
         patient,
         route,
         service,
@@ -426,7 +553,6 @@ def test_activity_parser_rejects_empty_responsibilities_without_repair() -> None
         registry,
     )
     raw = deepcopy(contribution.activities[0].to_dict())
-    raw["detail"].pop("detail_type")
     raw["responsibilities"] = []
     with pytest.raises(LLMResponseError, match="responsibilities"):
         activity_from_agent_output(
@@ -492,7 +618,7 @@ def test_unspecified_timing_cannot_claim_a_window() -> None:
     contribution = ClinicalAgent(
         definition=registry.require_agent_for_code(service.agent_code),
         llm_client=client,
-    ).run(
+    )._generate_activities_for_route(
         patient,
         route,
         service,
@@ -501,7 +627,6 @@ def test_unspecified_timing_cannot_claim_a_window() -> None:
         registry,
     )
     raw = deepcopy(contribution.activities[0].to_dict())
-    raw["detail"].pop("detail_type")
     raw["clinical_timing"]["clinical_window"] = "Within 24 hours"
 
     with pytest.raises(LLMResponseError, match="Unspecified ActivityTiming"):
@@ -534,46 +659,34 @@ def test_every_route_service_pair_runs_independently_and_keeps_route_condition()
     }
     observed_pairs: set[tuple[str, str]] = set()
 
-    for route in frame.routes:
-        route_services = services.services_for_route(route.route_id)
-        for service in route_services:
-            assignment = next(
-                item
-                for item in service.route_assignments
-                if item.route_id == route.route_id
+    team = derive_clinical_agent_team(patient.case_id, services, registry)
+    for member in team.members:
+        contribution = ClinicalAgent(
+            definition=registry.require_agent_for_code(member.agent_id),
+            llm_client=client,
+        ).generate_activities(
+            patient,
+            member,
+            team,
+            services,
+            frame,
+            registry,
+        )
+        assert contribution.agent_id == member.agent_id
+        for activity in contribution.activities:
+            route = frame.route_by_id()[activity.pathway_mapping.route_id]
+            observed_pairs.add(
+                (activity.pathway_mapping.route_id, activity.responsible_service_code)
             )
-            contribution = ClinicalAgent(
-                definition=registry.require_agent_for_code(service.agent_code),
-                llm_client=client,
-            ).run(
-                patient,
-                route,
-                service,
-                assignment,
-                route_services,
-                registry,
-            )
-            observed_pairs.add((route.route_id, service.code))
-            assert all(
-                activity.pathway_mapping.route_id == route.route_id
-                for activity in contribution.activities
-            )
-            assert all(
-                activity.activity_id.startswith(
-                    f"{route.route_id}:{service.agent_code}:activity:"
-                )
-                for activity in contribution.activities
+            assert activity.activity_id.startswith(
+                f"{route.route_id}:{member.agent_id}:activity:"
             )
             if route.activation_condition:
-                assert all(
-                    activity.activation_condition == route.activation_condition
-                    for activity in contribution.activities
-                )
+                assert activity.activation_condition == route.activation_condition
             else:
-                assert all(
+                assert (
                     activity.activation_condition == ""
                     and activity.activation_status.value == "active"
-                    for activity in contribution.activities
                 )
 
     clinical_calls = [
@@ -587,6 +700,13 @@ def test_every_route_service_pair_runs_independently_and_keeps_route_condition()
         len(call["user_payload"]["assignments"][0]["route_assignments"]) == 1
         for call in clinical_calls
     )
+
+
+def test_clinical_agent_exposes_named_generation_and_peer_review_modes() -> None:
+    assert hasattr(ClinicalAgent, "generate_activities")
+    assert hasattr(ClinicalAgent, "peer_review")
+    assert not hasattr(ClinicalAgent, "run")
+    assert not hasattr(ClinicalAgent, "run_assigned_routes")
 
 
 def test_conditional_service_activity_combines_route_and_local_conditions() -> None:
@@ -614,7 +734,7 @@ def test_conditional_service_activity_combines_route_and_local_conditions() -> N
     contribution = ClinicalAgent(
         definition=registry.require_agent_for_code(service.agent_code),
         llm_client=client,
-    ).run(
+    )._generate_activities_for_route(
         patient,
         route,
         conditional_service,

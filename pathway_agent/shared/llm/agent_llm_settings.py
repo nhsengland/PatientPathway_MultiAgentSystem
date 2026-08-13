@@ -7,12 +7,10 @@ from dataclasses import dataclass
 
 @dataclass(frozen=True, slots=True)
 class AgentLLMSettings:
-    """Request settings that one agent sends to the LLM provider."""
-
     model: str | None = None
     temperature: float = 0.1
     top_p: float | None = None
-    reasoning_effort: str | None = None
+    reasoning_effort: str | None = "medium"
     max_output_tokens: int = 16000
 
 
@@ -45,22 +43,20 @@ CLINICAL_AGENT_LLM_SETTINGS: dict[str, AgentLLMSettings] = {
         max_output_tokens=16000,
     ),
     "clinical_agent": AgentLLMSettings(
-        model=None,
+        model="gpt-5.6-luna",
         temperature=0.1,
         top_p=None,
-        max_output_tokens=16000,
-    ),
-    "pathway_coverage_audit_agent": AgentLLMSettings(
-        model=None,
-        temperature=0.2,
-        top_p=None,
-        max_output_tokens=16000,
+        max_output_tokens=32000,
     ),
     "mdt_plan_integrator_agent": AgentLLMSettings(
         model=None,
-        temperature=0.1,
+        temperature=0.0,
         top_p=None,
-        max_output_tokens=16000,
+        reasoning_effort="medium",
+        # The agent returns every final route activity plus lineage and flow.
+        # Route fan-out bounds each call, while this cap avoids truncating a
+        # clinically dense single-route result.
+        max_output_tokens=32000,
     ),
 }
 

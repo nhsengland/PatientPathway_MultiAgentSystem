@@ -50,17 +50,16 @@ def _enum_value_count(node: Any) -> int:
 def test_every_clinical_stage_supplies_a_valid_strict_output_schema() -> None:
     client = StructuredLLMStub()
 
-    result = generate_treatment_plan(_load_surgical_case(), llm_client=client)
-
-    assert result.final_validation.valid
+    generate_treatment_plan(_load_surgical_case(), llm_client=client)
     stages = {call["user_payload"]["stage"] for call in client.calls}
     assert {
         "clinical_pathway_architecture",
         "route_service_group_selection",
         "route_service_selection",
-        "specialist_contribution",
-        "route_pathway_coverage_audit",
-        "mdt_plan_integration",
+        "clinical_activity_generation",
+        "mdt_peer_review",
+        "mdt_peer_review_revision",
+        "route_mdt_activity_integration",
     } <= stages
     for call in client.calls:
         schema = call["output_schema"]
@@ -91,7 +90,6 @@ def test_architect_correction_remains_bounded_but_clinical_agent_does_not_retry(
     )
     assert "route_service_selection_correction" not in by_stage
     assert by_stage["clinical_activity_generation"]
-    assert "clinical_activity_audit_regeneration" not in by_stage
     assert not any(
         stage.startswith("clinical_activity") and "correction" in stage
         for stage in by_stage

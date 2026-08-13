@@ -1,4 +1,4 @@
-"""Derive the clinical team from audited service assignments."""
+"""Derive the clinical team from validated service assignments."""
 
 from __future__ import annotations
 

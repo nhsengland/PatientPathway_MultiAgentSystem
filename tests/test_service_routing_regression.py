@@ -8,6 +8,18 @@ from pathway_agent.clinical_plan.agents.pathway_architect.agent import (
 from pathway_agent.clinical_plan.agents.service_identification.agent import (
     ServiceIdentificationAgent,
 )
+from pathway_agent.clinical_plan.agents.service_identification.parser import (
+    build_route_service_assignments,
+)
+from pathway_agent.clinical_plan.domain.pathway.schemas import (
+    CareDeliveryMode,
+    CareNeed,
+    LifecycleStage,
+    PathwayRoute,
+    PathwayStep,
+    RoutePlausibility,
+    TreatmentStrategy,
+)
 from pathway_agent.clinical_plan.domain.patient.normalisation import (
     normalise_patient_input,
 )
@@ -82,30 +94,6 @@ class _SharedNeedStub(StructuredLLMStub):
                 *supporting["supports_need_ids"],
                 shared_need_id,
             ]
-        return result
-
-
-class _WrongPrimaryLeadOnceStub(StructuredLLMStub):
-    """Return a structurally valid but primary-capability-misaligned lead once."""
-
-    def _route_service_identification(self, payload):
-        result = super()._route_service_identification(payload)
-        if (
-            payload["stage"] == "route_service_selection"
-            and payload["route"]["primary_treatment_strategy"] == "operative"
-        ):
-            current_lead = next(
-                service
-                for service in result["selected_services"]
-                if service["team_role"] == "lead"
-            )
-            wrong_lead = next(
-                service
-                for service in result["selected_services"]
-                if service["code"] != current_lead["code"]
-            )
-            current_lead["team_role"] = "core"
-            wrong_lead["team_role"] = "lead"
         return result
 
 
@@ -201,6 +189,91 @@ def _generate_core(preliminary_diagnosis: str):
         registry=load_default_clinical_registry(), llm_client=client
     ).run(patient, frame)
     return frame, services
+
+
+def _conservative_fracture_route() -> PathwayRoute:
+    route_id = "route_001"
+    step_id = f"{route_id}_step_001"
+    stage = LifecycleStage.DELIVERY
+    return PathwayRoute(
+        route_id=route_id,
+        plausibility=RoutePlausibility.LEADING,
+        activation_condition="",
+        primary_treatment_strategy=TreatmentStrategy.MEDICAL_CONSERVATIVE,
+        route_narrative="Deliver non-operative fracture management.",
+        expected_endpoint="Symptoms controlled and ongoing care arranged.",
+        steps=[
+            PathwayStep(
+                step_id=step_id,
+                lifecycle_stage=stage,
+                step_description="Decide and deliver non-operative treatment.",
+                care_delivery_mode=CareDeliveryMode.INPATIENT,
+                care_needs=[
+                    CareNeed(
+                        need_id=f"{step_id}_need_001",
+                        clinical_purpose="Establish the non-operative fracture plan.",
+                        capability_description=(
+                            "Orthopaedic decision on non-operative fracture management."
+                        ),
+                        work_type="specialty_decision",
+                        supporting_patient_evidence=["Confirmed displaced hip fracture."],
+                        activation_condition="",
+                        route_id=route_id,
+                        step_id=step_id,
+                        lifecycle_stage=stage,
+                    ),
+                    CareNeed(
+                        need_id=f"{step_id}_need_002",
+                        clinical_purpose="Control fracture-related pain.",
+                        capability_description=(
+                            "Prescribe and review non-operative symptom treatment."
+                        ),
+                        work_type="medicines_treatment",
+                        supporting_patient_evidence=["Severe fracture-related pain."],
+                        activation_condition="",
+                        route_id=route_id,
+                        step_id=step_id,
+                        lifecycle_stage=stage,
+                    ),
+                ],
+            )
+        ],
+    )
+
+
+def _conservative_fracture_service_output(route: PathwayRoute) -> dict:
+    decision_need_id, medicines_need_id = route.care_need_ids
+    return {
+        "route_id": route.route_id,
+        "selected_services": [
+            {
+                "code": "110",
+                "title": "Trauma and Orthopaedics",
+                "team_role": "lead",
+                "priority": "urgent",
+                "involvement_status": "required",
+                "activation_condition": "",
+                "supports_need_ids": [decision_need_id],
+                "responsibility": "Lead non-operative fracture management.",
+                "selection_reason": (
+                    "The service owns the fracture treatment decision."
+                ),
+            },
+            {
+                "code": "326",
+                "title": "Acute Internal Medicine",
+                "team_role": "core",
+                "priority": "urgent",
+                "involvement_status": "required",
+                "activation_condition": "",
+                "supports_need_ids": [medicines_need_id],
+                "responsibility": "Prescribe and review symptom treatment.",
+                "selection_reason": (
+                    "The service contributes the route's medicines treatment."
+                ),
+            },
+        ],
+    }
 
 
 def test_fracture_routes_to_trauma_and_orthopaedics_not_general_surgery() -> None:
@@ -436,32 +509,47 @@ def test_route_wide_service_can_be_selected_without_forced_need_mapping() -> Non
     )
 
 
-def test_invalid_primary_lead_fails_closed_without_service_retry() -> None:
-    patient = normalise_patient_input(
-        {
-            "case_id": "primary-capability-lead",
-            "clinical_information_input": {
-                "clerking_information": {},
-                "patient_information": {},
-                "history_information": {},
-                "examination_information": {},
-                "preliminary_diagnosis": ["Confirmed displaced hip fracture"],
-            },
-        }
-    )
-    client = _WrongPrimaryLeadOnceStub()
-    frame = ClinicalPathwayArchitectAgent(llm_client=client).run(patient)
-    with pytest.raises(LLMResponseError):
-        ServiceIdentificationAgent(
-            registry=load_default_clinical_registry(), llm_client=client
-        ).run(patient, frame)
-    service_stages = [
-        call["user_payload"]["stage"]
-        for call in client.calls
-        if call["user_payload"]["stage"].startswith("route_service_")
+def test_conservative_route_lead_can_own_decision_while_another_service_owns_medicines() -> None:
+    registry = load_default_clinical_registry()
+    route = _conservative_fracture_route()
+    catalog = [
+        registry.require_service(code).to_dict() for code in ("110", "326")
     ]
 
-    assert service_stages == [
-        "route_service_group_selection",
-        "route_service_selection",
+    services = build_route_service_assignments(
+        _conservative_fracture_service_output(route),
+        catalog=catalog,
+        route=route,
+        registry=registry,
+        selected_group_ids={"G01", "G02"},
+    )
+
+    lead = next(
+        service
+        for service in services
+        if service.route_assignments[0].team_role == "lead"
+    )
+    assert lead.code == "110"
+    assert lead.route_assignments[0].supports_need_ids == [route.care_need_ids[0]]
+
+
+def test_lead_service_must_support_at_least_one_route_need() -> None:
+    registry = load_default_clinical_registry()
+    route = _conservative_fracture_route()
+    output = _conservative_fracture_service_output(route)
+    output["selected_services"][0]["supports_need_ids"] = []
+    catalog = [
+        registry.require_service(code).to_dict() for code in ("110", "326")
     ]
+
+    with pytest.raises(
+        LLMResponseError,
+        match="lead service must support at least one route care need",
+    ):
+        build_route_service_assignments(
+            output,
+            catalog=catalog,
+            route=route,
+            registry=registry,
+            selected_group_ids={"G01", "G02"},
+        )

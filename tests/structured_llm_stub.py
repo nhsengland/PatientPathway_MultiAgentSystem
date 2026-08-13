@@ -49,20 +49,11 @@ class StructuredLLMStub:
             "clinical_pathway_architecture_schema_correction",
         }:
             return self._route_first_pathway_architecture(user_payload)
-        if stage in {
-            "route_service_group_selection",
-            "route_service_group_selection_audit_correction",
-        }:
+        if stage == "route_service_group_selection":
             return self._route_service_group_selection(user_payload)
-        if stage in {
-            "route_service_selection",
-            "route_service_selection_audit_correction",
-        }:
+        if stage == "route_service_selection":
             return self._route_service_identification(user_payload)
-        if stage in {
-            "clinical_activity_generation",
-            "clinical_activity_audit_regeneration",
-        }:
+        if stage == "clinical_activity_generation":
             contribution = self._specialist_contribution(user_payload)
             if (
                 self.invalid_clinical_activity_once
@@ -79,13 +70,12 @@ class StructuredLLMStub:
                 contribution["activities"][0]["clinical_timing"]["urgency"] = "invalid"
                 self.invalid_clinical_timing_once = False
             return contribution
-        if stage in {
-            "route_pathway_coverage_audit",
-            "route_pathway_coverage_audit_schema_correction",
-        }:
-            return self._route_pathway_coverage_audit(user_payload)
-        if stage == "mdt_plan_integration":
-            return self._integration(user_payload)
+        if stage == "mdt_peer_review":
+            return self._mdt_peer_review(user_payload)
+        if stage == "mdt_peer_review_revision":
+            return self._mdt_peer_review_revision(user_payload)
+        if stage == "route_mdt_activity_integration":
+            return self._route_integration(user_payload)
         if stage.startswith("unconstrained_duration"):
             return self._resource_duration(user_payload)
         if stage.startswith("resource_domain_"):
@@ -560,159 +550,188 @@ class StructuredLLMStub:
                 )
         return {"activities": activities}
 
-    def _integration(self, payload: JsonDict) -> JsonDict:
-        activities = payload["candidate_activities"]
-        activity_ids = [item["activity_id"] for item in activities]
-        routes = payload["clinical_pathway_frame"]["routes"]
-        treatment_paths = []
-        for route in routes:
-            path_name = (
-                f"{route['plausibility'].replace('_', ' ').title()} "
-                f"{route['primary_treatment_strategy'].replace('_', ' ')} route"
-            )
-            advantages = (
-                [route["activation_condition"]] if route["activation_condition"] else []
-            )
-            route_activities = [
-                item
-                for item in activities
-                if item["treatment_option_id"] == route["route_id"]
-            ]
-            active = [
-                item
-                for item in route_activities
-                if item["activation_status"] == "active"
-            ]
-            if active:
-                treatment_paths.append(
-                    {
-                        "path_id": route["route_id"],
-                        "path_name": path_name,
-                        "when_to_use": route["route_narrative"],
-                        "path_status": "active",
-                        "activation_condition": "",
-                        "activity_ids": [item["activity_id"] for item in active],
-                        "advantages": advantages,
-                        "tradeoffs_or_limitations": [],
-                        "clinician_review_items": [],
-                    }
-                )
-            conditional_by_trigger: dict[str, list[str]] = {}
-            for item in route_activities:
-                if item["activation_status"] == "conditional":
-                    conditional_by_trigger.setdefault(
-                        item["activation_condition"], []
-                    ).append(item["activity_id"])
-            for index, (condition, conditional_ids) in enumerate(
-                conditional_by_trigger.items(), start=1
-            ):
-                path_id = (
-                    route["route_id"]
-                    if not active and len(conditional_by_trigger) == 1
-                    else f"{route['route_id']}__conditional_{index}"
-                )
-                treatment_paths.append(
-                    {
-                        "path_id": path_id,
-                        "path_name": path_name,
-                        "when_to_use": condition,
-                        "path_status": "conditional",
-                        "activation_condition": condition,
-                        "activity_ids": conditional_ids,
-                        "advantages": advantages,
-                        "tradeoffs_or_limitations": [],
-                        "clinician_review_items": [],
-                    }
-                )
+    @staticmethod
+    def _mdt_peer_review(payload: JsonDict) -> JsonDict:
+        review_input = payload["review_input"]
+        activities = [
+            activity
+            for contribution in review_input["contributions"]
+            for activity in contribution["activities"]
+        ]
         return {
-            "patient_summary": "Patient requires the selected registry-routed clinical management.",
-            "mdt_summary": "Selected specialists contributed route-scoped activities to one draft plan.",
-            "included_activity_ids": activity_ids,
-            "treatment_paths": treatment_paths,
-            "duplicate_activities": [],
-            "primary_treatment_plan": [
+            "reviewer_summary": (
+                "All selected services and generated activities were reviewed "
+                "within the supplied immutable route input."
+            ),
+            "service_assessments": [
                 {
-                    "text": item["activity_name"],
-                    "source_activity_ids": [item["activity_id"]],
+                    "service_code": service["code"],
+                    "recommendation": "keep",
+                    "issue_types": [],
+                    "related_service_codes": [],
+                    "affected_care_need_ids": [],
+                    "reason": (
+                        "The service has a distinct patient-supported purpose in "
+                        "the reviewed pathway."
+                    ),
+                    "suggested_change": "",
                 }
-                for item in activities
+                for service in review_input["selected_services"]
             ],
-            "monitoring_and_escalation": [
+            "activity_assessments": [
                 {
-                    "text": "Monitor response and escalate deterioration.",
-                    "source_activity_ids": [activities[0]["activity_id"]],
+                    "activity_id": activity["activity_id"],
+                    "recommendation": "keep",
+                    "issue_types": [],
+                    "related_activity_ids": [],
+                    "reason": (
+                        "The activity is supported, coherently owned and not "
+                        "duplicated in the reviewed snapshot."
+                    ),
+                    "suggested_change": "",
                 }
+                for activity in activities
             ],
-            "post_treatment_or_follow_up_plan": [
-                {
-                    "text": "Review treatment response and arrange indicated follow-up.",
-                    "source_activity_ids": [activities[-1]["activity_id"]],
-                }
-            ],
-            "clinician_review_items": [],
-            "conflict_summaries": [],
+            "coverage_gaps": [],
         }
 
-    def _route_pathway_coverage_audit(self, payload: JsonDict) -> JsonDict:
-        frame = payload["clinical_pathway_frame"]
-        route_selections = payload["route_service_selections"]["route_selections"]
-        team = payload["selected_team"]["members"]
-        need_route = {
-            need["need_id"]: route["route_id"]
-            for route in frame["routes"]
-            for step in route["steps"]
-            for need in step["care_needs"]
-        }
-        route_assessments = []
-        for route in frame["routes"]:
-            selection = next(
-                item
-                for item in route_selections
-                if item["route_id"] == route["route_id"]
-            )
-            selected_services = selection["selected_services"]
-            route_assessments.append(
-                {
-                    "route_id": route["route_id"],
-                    "assessment_status": (
-                        "complete"
-                        if route["plausibility"] == "leading"
-                        else "conditional"
-                    ),
-                    "service_ids": [item["code"] for item in selected_services],
-                    "agent_ids": list(
-                        dict.fromkeys(
-                            assignment["agent_id"]
-                            for service in selected_services
-                            for assignment in service["selected_agents"]
-                        )
-                    ),
-                    "reason": "All route care needs have route-scoped service ownership.",
-                }
-            )
+    @staticmethod
+    def _mdt_peer_review_revision(payload: JsonDict) -> JsonDict:
+        revision_input = payload["revision_input"]
+        original_activities = revision_input["original_activities"]
         return {
-            "review_summary": "Route, service, contribution and safety audit completed.",
-            "audit_status": "passed",
-            "route_service_assessments": route_assessments,
-            "agent_contribution_assessments": [
-                {
-                    "agent_id": member["agent_id"],
-                    "service_ids": member["service_candidate_ids"],
-                    "assessment_status": "complete",
-                    "covered_route_ids": list(
-                        dict.fromkeys(
-                            need_route[need_id] for need_id in member["owned_need_ids"]
-                        )
-                    ),
-                    "missing_route_ids": [],
-                    "reason": "Contribution covers its assigned route care needs.",
-                }
-                for member in team
+            "service_disposition": {
+                "decision": "retain",
+                "reason": (
+                    "The selected service remains clinically appropriate for this "
+                    "route after considering all supplied peer-review threads."
+                ),
+            },
+            "revision_summary": (
+                "The complete route-local contribution was retained without a "
+                "material activity change."
+            ),
+            "activities": [
+                {key: value for key, value in activity.items() if key != "activity_id"}
+                for activity in original_activities
             ],
-            "findings": [],
-            "clinician_review_items": [],
+            "activity_change_records": [
+                {
+                    "output_activity_position": position,
+                    "source_activity_id": activity["activity_id"],
+                    "change_summary": "",
+                    "change_reason": "",
+                    "basis_review_thread_ids": [],
+                }
+                for position, activity in enumerate(original_activities, start=1)
+            ],
+            "removed_activities": [],
         }
 
+    def _route_integration(self, payload: JsonDict) -> JsonDict:
+        """Return a source-preserving result for one route integration call."""
+
+        integration_input = payload["integration_input"]
+        route = integration_input["route_context"]
+        candidates = integration_input["revised_activities"]
+        activity_ids = [item["activity_id"] for item in candidates]
+
+        final_activities = []
+        activities_by_step: dict[str, list[str]] = {}
+        for candidate in candidates:
+            activity_id = candidate["activity_id"]
+            clinical_content = dict(candidate["clinical_content"])
+            # Duration is an immutable deterministic field in the integration
+            # input, not part of the ClinicalAgent-compatible model schema.
+            clinical_content["clinical_timing"] = {
+                key: value
+                for key, value in clinical_content["clinical_timing"].items()
+                if key != "duration"
+            }
+            final_activities.append(
+                {
+                    "activity_id": activity_id,
+                    "source_activity_ids": [activity_id],
+                    "activity": clinical_content,
+                }
+            )
+            step_id = clinical_content["pathway_mapping"]["step_id"]
+            activities_by_step.setdefault(step_id, []).append(activity_id)
+
+        flow_steps = []
+        preceding_activity_ids: list[str] = []
+        for route_step in route["steps"]:
+            step_ids = activities_by_step.get(route_step["step_id"], [])
+            if not step_ids:
+                continue
+            step_number = len(flow_steps) + 1
+            execution_relationship = (
+                "single" if len(step_ids) == 1 else "independent_parallel"
+            )
+            entry_relations = []
+            if preceding_activity_ids:
+                entry_relations = [
+                    {
+                        "predecessor_activity_id": preceding_activity_ids[-1],
+                        "successor_activity_ids": step_ids,
+                        "relation": "finish_to_start",
+                        "strength": "required",
+                        "reason": (
+                            "The preceding route step must be completed before this "
+                            "route step begins."
+                        ),
+                    }
+                ]
+            flow_steps.append(
+                {
+                    "step_number": step_number,
+                    "route_step_id": route_step["step_id"],
+                    "step_name": route_step["step_description"],
+                    "activity_groups": [
+                        {
+                            "execution_relationship": execution_relationship,
+                            "activity_ids": step_ids,
+                            "parallelism_reason": (
+                                "These distinct route-local activities have no "
+                                "source-stated dependency on one another."
+                                if len(step_ids) > 1
+                                else ""
+                            ),
+                        }
+                    ],
+                    "entry_relations": entry_relations,
+                    "ordering_reason": (
+                        "This is the first populated Architect route step."
+                        if not preceding_activity_ids
+                        else "This preserves the Architect route-step order."
+                    ),
+                }
+            )
+            preceding_activity_ids = step_ids
+
+        return {
+            "route_plan_summary": {
+                "text": (
+                    "All final revised activities were retained and arranged in "
+                    "the current route's clinical step order."
+                ),
+                "source_activity_ids": activity_ids,
+            },
+            "final_activities": final_activities,
+            "integration_changes": [],
+            "clinical_flow": {
+                "flow_steps": flow_steps,
+                "cross_step_parallel_groups": [],
+                "ordering_summary": {
+                    "text": (
+                        "Activities follow the Architect route-step order; activities "
+                        "within the same populated step may proceed independently."
+                    ),
+                    "source_activity_ids": activity_ids,
+                },
+            },
+            "unresolved_integration_issues": [],
+        }
 
 def _service_title_for_need(need: JsonDict, patient_text: str) -> str:
     capability_text = " ".join(
@@ -785,7 +804,6 @@ def _lean_activity_for_need(
         "clinical_timing": {
             "urgency": "unspecified",
             "clinical_window": "",
-            "timing_rationale": "",
         },
         "delivery_requirements": {
             "clinical_setting": "unspecified_clinical_setting",
@@ -793,7 +811,17 @@ def _lean_activity_for_need(
         },
         "completion_and_safety": {
             "completion_criteria": [f"Complete and document: {purpose}"],
-            "monitoring": ["Monitor response and deterioration when relevant."],
+            "monitoring": (
+                []
+                if activity_type
+                in {
+                    "nursing_monitoring",
+                    "clinical_monitoring",
+                    "postoperative_monitoring",
+                    "post_anaesthetic_recovery",
+                }
+                else ["Monitor response and deterioration when relevant."]
+            ),
             "escalation_criteria": ["Escalate clinically significant deterioration."],
         },
         "detail": _lean_activity_detail(activity_type, purpose),
@@ -808,15 +836,11 @@ def _lean_activity_detail(activity_type: str, purpose: str) -> JsonDict:
         "diagnostic_test",
     }:
         return {
-            "test_or_specimen": purpose,
-            "urgency": "as clinically indicated",
+            "diagnostic_subject": purpose,
             "result_action": "Review the result and act on clinically significant findings.",
         }
     if activity_type in {
         "medication_prescription",
-        "medication_administration",
-        "medication_review",
-        "medication_reconciliation",
         "medication",
         "pain_management",
         "vte_prophylaxis",
@@ -824,8 +848,21 @@ def _lean_activity_detail(activity_type: str, purpose: str) -> JsonDict:
         return {
             "therapeutic_intent": purpose,
             "medicine_or_class": "Clinically appropriate medicine or class",
-            "timing_window": "as clinically indicated",
             "adjustment_or_stop_rules": ["Review response and adverse effects."],
+        }
+    if activity_type == "medication_administration":
+        return {
+            "therapeutic_intent": purpose,
+            "medicine_or_class": "Prescribed medicine or class",
+            "administration_requirements": [
+                "Verify the prescription and administer safely."
+            ],
+        }
+    if activity_type in {"medication_review", "medication_reconciliation"}:
+        return {
+            "medicines_scope": ["Current and planned medicines"],
+            "review_focus": [purpose],
+            "decision_output": "Document the medicines review decision.",
         }
     if activity_type in {
         "nursing_monitoring",
@@ -841,7 +878,6 @@ def _lean_activity_detail(activity_type: str, purpose: str) -> JsonDict:
         }
     if activity_type in {"surgery", "procedure", "anaesthesia"}:
         return {
-            "indication": purpose,
             "approach": "Clinically appropriate approach",
             "contingencies": ["Escalate or change approach if clinically required."],
         }
@@ -855,7 +891,6 @@ def _lean_activity_detail(activity_type: str, purpose: str) -> JsonDict:
         }
     if activity_type == "fluid_nutrition_management":
         return {
-            "indication": purpose,
             "strategy": "Clinically appropriate fluid or nutrition strategy",
             "targets": ["Maintain clinically appropriate balance"],
             "review_conditions": ["Review response and relevant observations."],
@@ -872,5 +907,28 @@ def _lean_activity_detail(activity_type: str, purpose: str) -> JsonDict:
             "education_items": [purpose],
             "follow_up_actions": ["Arrange indicated review."],
             "safety_netting": ["Explain deterioration signs and contact route."],
+        }
+    if activity_type in {
+        "clinical_assessment",
+        "specialist_review",
+        "preoperative_assessment",
+    }:
+        return {
+            "assessment_focus": [purpose],
+            "expected_decision_or_output": "Document the assessment outcome.",
+        }
+    if activity_type in {
+        "non_pharmacological_treatment",
+        "rehabilitation",
+        "palliative_or_supportive_care",
+    }:
+        return {
+            "intervention_components": [purpose],
+            "intended_outcomes": ["Achieve the patient-specific treatment goal."],
+        }
+    if activity_type in {"shared_decision_making", "consent_and_capacity"}:
+        return {
+            "discussion_or_assessment_focus": [purpose],
+            "decision_or_consent_output": "Document the decision or consent outcome.",
         }
     return {"description": purpose}

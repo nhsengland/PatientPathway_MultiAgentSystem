@@ -14,14 +14,16 @@ ACTIVITY_TYPES_BY_DETAIL_FAMILY = MappingProxyType(
             TreatmentActivityType.DIAGNOSTIC_IMAGING,
             TreatmentActivityType.DIAGNOSTIC_RESULT_REVIEW,
         ),
-        "medication": (
+        "medication_plan": (
             TreatmentActivityType.MEDICATION,
-            TreatmentActivityType.MEDICATION_RECONCILIATION,
             TreatmentActivityType.MEDICATION_PRESCRIPTION,
-            TreatmentActivityType.MEDICATION_ADMINISTRATION,
-            TreatmentActivityType.MEDICATION_REVIEW,
             TreatmentActivityType.PAIN_MANAGEMENT,
             TreatmentActivityType.VTE_PROPHYLAXIS,
+        ),
+        "medication_administration": (TreatmentActivityType.MEDICATION_ADMINISTRATION,),
+        "medication_review": (
+            TreatmentActivityType.MEDICATION_RECONCILIATION,
+            TreatmentActivityType.MEDICATION_REVIEW,
         ),
         "monitoring": (
             TreatmentActivityType.CLINICAL_MONITORING,
@@ -46,17 +48,21 @@ ACTIVITY_TYPES_BY_DETAIL_FAMILY = MappingProxyType(
             TreatmentActivityType.PATIENT_EDUCATION,
             TreatmentActivityType.SUPPORTED_SELF_MANAGEMENT,
         ),
-        "generic": (
+        "assessment_review": (
             TreatmentActivityType.CLINICAL_ASSESSMENT,
             TreatmentActivityType.SPECIALIST_REVIEW,
-            TreatmentActivityType.NON_PHARMACOLOGICAL_TREATMENT,
             TreatmentActivityType.PREOPERATIVE_ASSESSMENT,
+        ),
+        "therapeutic_support": (
+            TreatmentActivityType.NON_PHARMACOLOGICAL_TREATMENT,
             TreatmentActivityType.REHABILITATION,
             TreatmentActivityType.PALLIATIVE_OR_SUPPORTIVE_CARE,
+        ),
+        "decision_consent": (
             TreatmentActivityType.SHARED_DECISION_MAKING,
             TreatmentActivityType.CONSENT_AND_CAPACITY,
-            TreatmentActivityType.OTHER,
         ),
+        "generic": (TreatmentActivityType.OTHER,),
     }
 )
 

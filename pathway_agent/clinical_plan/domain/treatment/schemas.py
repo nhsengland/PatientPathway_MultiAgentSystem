@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from enum import Enum
+from typing import Any
 
 from pathway_agent.shared.ids import utc_now_iso
 from pathway_agent.shared.serialization import JsonDict, to_jsonable
@@ -190,8 +191,7 @@ class ActivityDuration:
 @dataclass(slots=True)
 class InvestigationDetail:
     detail_type: str
-    test_or_specimen: str
-    urgency: str
+    diagnostic_subject: str
     result_action: str
 
     def validate(self) -> None:
@@ -200,34 +200,69 @@ class InvestigationDetail:
                 "InvestigationDetail.detail_type must be investigation"
             )
         if not all(
-            str(item).strip()
-            for item in [self.test_or_specimen, self.urgency, self.result_action]
+            str(item).strip() for item in [self.diagnostic_subject, self.result_action]
         ):
             raise SchemaValidationError("InvestigationDetail is incomplete")
 
 
 @dataclass(slots=True)
-class MedicationDetail:
+class MedicationPlanDetail:
     detail_type: str
     therapeutic_intent: str
     medicine_or_class: str
-    timing_window: str
     adjustment_or_stop_rules: list[str]
 
     def validate(self) -> None:
-        if self.detail_type != "medication":
+        if self.detail_type != "medication_plan":
             raise SchemaValidationError(
-                "MedicationDetail.detail_type must be medication"
+                "MedicationPlanDetail.detail_type must be medication_plan"
             )
         if not all(
             str(item).strip()
-            for item in [
-                self.therapeutic_intent,
-                self.medicine_or_class,
-                self.timing_window,
-            ]
+            for item in [self.therapeutic_intent, self.medicine_or_class]
         ):
-            raise SchemaValidationError("MedicationDetail is incomplete")
+            raise SchemaValidationError("MedicationPlanDetail is incomplete")
+
+
+@dataclass(slots=True)
+class MedicationAdministrationDetail:
+    detail_type: str
+    therapeutic_intent: str
+    medicine_or_class: str
+    administration_requirements: list[str]
+
+    def validate(self) -> None:
+        if self.detail_type != "medication_administration":
+            raise SchemaValidationError(
+                "MedicationAdministrationDetail.detail_type must be "
+                "medication_administration"
+            )
+        if (
+            not self.therapeutic_intent.strip()
+            or not self.medicine_or_class.strip()
+            or not self.administration_requirements
+        ):
+            raise SchemaValidationError("MedicationAdministrationDetail is incomplete")
+
+
+@dataclass(slots=True)
+class MedicationReviewDetail:
+    detail_type: str
+    medicines_scope: list[str]
+    review_focus: list[str]
+    decision_output: str
+
+    def validate(self) -> None:
+        if self.detail_type != "medication_review":
+            raise SchemaValidationError(
+                "MedicationReviewDetail.detail_type must be medication_review"
+            )
+        if (
+            not self.medicines_scope
+            or not self.review_focus
+            or not self.decision_output
+        ):
+            raise SchemaValidationError("MedicationReviewDetail is incomplete")
 
 
 @dataclass(slots=True)
@@ -252,17 +287,14 @@ class MonitoringDetail:
 @dataclass(slots=True)
 class ProcedureDetail:
     detail_type: str
-    indication: str
     approach: str
     contingencies: list[str]
 
     def validate(self) -> None:
         if self.detail_type != "procedure":
             raise SchemaValidationError("ProcedureDetail.detail_type must be procedure")
-        if not self.indication or not self.approach:
-            raise SchemaValidationError(
-                "ProcedureDetail requires indication and approach"
-            )
+        if not self.approach:
+            raise SchemaValidationError("ProcedureDetail requires approach")
 
 
 @dataclass(slots=True)
@@ -286,7 +318,6 @@ class NursingCareDetail:
 @dataclass(slots=True)
 class FluidNutritionDetail:
     detail_type: str
-    indication: str
     strategy: str
     targets: list[str]
     review_conditions: list[str]
@@ -296,10 +327,8 @@ class FluidNutritionDetail:
             raise SchemaValidationError(
                 "FluidNutritionDetail.detail_type must be fluid_nutrition"
             )
-        if not self.indication or not self.strategy:
-            raise SchemaValidationError(
-                "FluidNutritionDetail requires indication and strategy"
-            )
+        if not self.strategy:
+            raise SchemaValidationError("FluidNutritionDetail requires strategy")
 
 
 @dataclass(slots=True)
@@ -327,6 +356,54 @@ class DischargeFollowUpDetail:
 
 
 @dataclass(slots=True)
+class AssessmentReviewDetail:
+    detail_type: str
+    assessment_focus: list[str]
+    expected_decision_or_output: str
+
+    def validate(self) -> None:
+        if self.detail_type != "assessment_review":
+            raise SchemaValidationError(
+                "AssessmentReviewDetail.detail_type must be assessment_review"
+            )
+        if not self.assessment_focus or not self.expected_decision_or_output:
+            raise SchemaValidationError("AssessmentReviewDetail is incomplete")
+
+
+@dataclass(slots=True)
+class TherapeuticSupportDetail:
+    detail_type: str
+    intervention_components: list[str]
+    intended_outcomes: list[str]
+
+    def validate(self) -> None:
+        if self.detail_type != "therapeutic_support":
+            raise SchemaValidationError(
+                "TherapeuticSupportDetail.detail_type must be therapeutic_support"
+            )
+        if not self.intervention_components or not self.intended_outcomes:
+            raise SchemaValidationError("TherapeuticSupportDetail is incomplete")
+
+
+@dataclass(slots=True)
+class DecisionConsentDetail:
+    detail_type: str
+    discussion_or_assessment_focus: list[str]
+    decision_or_consent_output: str
+
+    def validate(self) -> None:
+        if self.detail_type != "decision_consent":
+            raise SchemaValidationError(
+                "DecisionConsentDetail.detail_type must be decision_consent"
+            )
+        if (
+            not self.discussion_or_assessment_focus
+            or not self.decision_or_consent_output
+        ):
+            raise SchemaValidationError("DecisionConsentDetail is incomplete")
+
+
+@dataclass(slots=True)
 class GenericActivityDetail:
     detail_type: str
     description: str
@@ -338,12 +415,17 @@ class GenericActivityDetail:
 
 ClinicalActivityDetail = (
     InvestigationDetail
-    | MedicationDetail
+    | MedicationPlanDetail
+    | MedicationAdministrationDetail
+    | MedicationReviewDetail
     | MonitoringDetail
     | ProcedureDetail
     | NursingCareDetail
     | FluidNutritionDetail
     | DischargeFollowUpDetail
+    | AssessmentReviewDetail
+    | TherapeuticSupportDetail
+    | DecisionConsentDetail
     | GenericActivityDetail
 )
 
@@ -369,20 +451,19 @@ class PathwayActivityMapping:
 class ActivityTiming:
     urgency: str
     clinical_window: str
-    timing_rationale: str
     duration: ActivityDuration
 
     def validate(self) -> None:
         if self.urgency not in CLINICAL_TIMING_URGENCIES:
             raise SchemaValidationError("ActivityTiming has invalid urgency")
         if self.urgency == "unspecified":
-            if self.clinical_window or self.timing_rationale:
+            if self.clinical_window:
                 raise SchemaValidationError(
-                    "Unspecified ActivityTiming cannot claim a window or rationale"
+                    "Unspecified ActivityTiming cannot claim a clinical window"
                 )
-        elif not self.clinical_window or not self.timing_rationale:
+        elif not self.clinical_window:
             raise SchemaValidationError(
-                "Specified ActivityTiming requires a window and rationale"
+                "Specified ActivityTiming requires a clinical window"
             )
         self.duration.validate()
 
@@ -475,6 +556,74 @@ class ClinicalActivity:
     activation_status: ActivityActivationStatus
     activation_condition: str
     sequence: int
+    decision_status: ActivityDecisionStatus = ActivityDecisionStatus.RECOMMENDED
+    integration_status: ActivityIntegrationStatus = ActivityIntegrationStatus.INCLUDED
+
+    @property
+    def care_need_id(self) -> str:
+        """Compatibility projection for consumers that require one primary need."""
+
+        return self.pathway_mapping.care_need_ids[0]
+
+    @property
+    def treatment_option_id(self) -> str:
+        return self.pathway_mapping.route_id
+
+    @property
+    def phase_id(self) -> str:
+        return self.pathway_mapping.step_id
+
+    @property
+    def responsible_service(self) -> str:
+        return self.responsible_service_name
+
+    @property
+    def semantic_scope_key(self) -> str:
+        return "|".join(
+            (
+                self.pathway_mapping.route_id,
+                self.pathway_mapping.step_id,
+                ",".join(self.pathway_mapping.care_need_ids),
+                self.activity_type.value,
+                self.responsible_agent_id,
+            )
+        )
+
+    @property
+    def activity_duration(self) -> ActivityDuration:
+        return self.timing.duration
+
+    @activity_duration.setter
+    def activity_duration(self, value: ActivityDuration) -> None:
+        self.timing.duration = value
+
+    @property
+    def activity_detail(self) -> ClinicalActivityDetail:
+        return self.detail
+
+    @property
+    def clinical_setting_or_location_need(self) -> str:
+        return self.delivery_requirements.clinical_setting
+
+    @property
+    def resource_needs_for_next_layer(self) -> list[str]:
+        return self.delivery_requirements.required_capabilities
+
+    @property
+    def monitoring(self) -> list[str]:
+        return self.completion_and_safety.monitoring
+
+    @property
+    def prerequisites(self) -> list[str]:
+        return self.dependencies.clinical_prerequisites
+
+    @property
+    def patient_participation(self) -> list[str]:
+        return []
+
+    @property
+    def communication_or_consent_requirements(self) -> list[str]:
+        return []
 
     def validate(self) -> None:
         required = {
@@ -534,6 +683,8 @@ class ClinicalActivity:
 
     def to_dict(self) -> JsonDict:
         self.validate()
+        detail_payload = to_jsonable(self.detail)
+        detail_payload.pop("detail_type", None)
         return {
             "pathway_mapping": to_jsonable(self.pathway_mapping),
             "activity_name": self.activity_name,
@@ -543,11 +694,27 @@ class ClinicalActivity:
             "clinical_timing": {
                 "urgency": self.timing.urgency,
                 "clinical_window": self.timing.clinical_window,
-                "timing_rationale": self.timing.timing_rationale,
             },
             "delivery_requirements": to_jsonable(self.delivery_requirements),
             "completion_and_safety": to_jsonable(self.completion_and_safety),
-            "detail": to_jsonable(self.detail),
+            "detail": detail_payload,
+        }
+
+    def to_runtime_dict(self) -> JsonDict:
+        """Return model content plus graph-assigned identity and ownership metadata."""
+
+        return {
+            "activity_id": self.activity_id,
+            **self.to_dict(),
+            "dependencies": to_jsonable(self.dependencies),
+            "responsible_agent_id": self.responsible_agent_id,
+            "responsible_service_code": self.responsible_service_code,
+            "responsible_service_name": self.responsible_service_name,
+            "clinical_priority": self.clinical_priority,
+            "activation_status": self.activation_status.value,
+            "activation_condition": self.activation_condition,
+            "sequence": self.sequence,
+            "treatment_option_id": self.treatment_option_id,
         }
 
 
@@ -618,28 +785,133 @@ class TreatmentPath:
 
 @dataclass(slots=True)
 class ClinicalTreatmentPlan:
-    """Final output assembled from MDTPlanIntegratorAgent decisions."""
+    """Deterministically assembled set of independently integrated routes."""
 
     case_id: str
     diagnosis_for_planning: list[str]
-    patient_summary: str
     selected_services: list[JsonDict]
     selected_agents: list[JsonDict]
-    mdt_summary: str
-    integrated_activities: list[ClinicalActivity]
-    treatment_paths: list[TreatmentPath]
-    primary_treatment_plan: list[JsonDict]
-    monitoring_and_escalation: list[JsonDict]
-    post_treatment_or_follow_up_plan: list[JsonDict]
-    clinician_review_items: list[str]
+    # ``IntegratedRoutePlan`` owns ``ClinicalActivity`` and therefore imports
+    # this module.  Keeping this one aggregate boundary runtime-generic avoids
+    # a circular forward reference in LangGraph/Pydantic JSON-schema building;
+    # ``validate`` still enforces every route plan's concrete contract.
+    route_plans: list[Any]
     clinical_requirements_for_next_layer: ClinicalRequirementsForResourceManagement
-    activity_integration_decisions: list[JsonDict] = field(default_factory=list)
-    conflict_summaries: list[JsonDict] = field(default_factory=list)
-    hard_safety_blocks: list[str] = field(default_factory=list)
     validation_status: str = DRAFT_REQUIRES_CLINICIAN_VALIDATION
     requires_clinician_validation: bool = True
     generated_at: str = field(default_factory=utc_now_iso)
     schema_version: str = SCHEMA_VERSION
+
+    @property
+    def integrated_activities(self) -> list[ClinicalActivity]:
+        return [
+            activity
+            for route_plan in self.route_plans
+            for activity in route_plan.final_activities
+        ]
+
+    @property
+    def patient_summary(self) -> str:
+        return "; ".join(self.diagnosis_for_planning)
+
+    @property
+    def mdt_summary(self) -> str:
+        return " ".join(item.route_plan_summary for item in self.route_plans)
+
+    @property
+    def treatment_paths(self) -> list[TreatmentPath]:
+        return [
+            TreatmentPath(
+                path_id=item.route_id,
+                path_name=f"Integrated route {item.route_id}",
+                when_to_use=item.route_plan_summary,
+                path_status=item.route_status,
+                activation_condition=item.activation_condition,
+                activity_ids=item.activity_ids,
+                clinician_review_items=[
+                    issue.description
+                    for issue in item.unresolved_integration_issues
+                ],
+            )
+            for item in self.route_plans
+        ]
+
+    @property
+    def primary_treatment_plan(self) -> list[JsonDict]:
+        return [
+            {
+                "text": step.step_name,
+                "source_activity_ids": list(step.activity_ids),
+            }
+            for route_plan in self.route_plans
+            for step in route_plan.clinical_flow.flow_steps
+        ]
+
+    @property
+    def monitoring_and_escalation(self) -> list[JsonDict]:
+        monitoring_types = {
+            TreatmentActivityType.NURSING_MONITORING,
+            TreatmentActivityType.CLINICAL_MONITORING,
+            TreatmentActivityType.POSTOPERATIVE_MONITORING,
+            TreatmentActivityType.POST_ANAESTHETIC_RECOVERY,
+            TreatmentActivityType.SAFETY_NETTING,
+        }
+        return [
+            {
+                "text": item.activity_name,
+                "source_activity_ids": [item.activity_id],
+            }
+            for item in self.integrated_activities
+            if item.activity_type in monitoring_types
+        ]
+
+    @property
+    def post_treatment_or_follow_up_plan(self) -> list[JsonDict]:
+        follow_up_types = {
+            TreatmentActivityType.REHABILITATION,
+            TreatmentActivityType.DISCHARGE,
+            TreatmentActivityType.FOLLOW_UP,
+            TreatmentActivityType.SAFETY_NETTING,
+            TreatmentActivityType.SUPPORTED_SELF_MANAGEMENT,
+        }
+        return [
+            {
+                "text": item.activity_name,
+                "source_activity_ids": [item.activity_id],
+            }
+            for item in self.integrated_activities
+            if item.activity_type in follow_up_types
+        ]
+
+    @property
+    def clinician_review_items(self) -> list[str]:
+        return list(
+            dict.fromkeys(
+                issue.description
+                for route_plan in self.route_plans
+                for issue in route_plan.unresolved_integration_issues
+            )
+        )
+
+    @property
+    def activity_integration_decisions(self) -> list[JsonDict]:
+        return [
+            change.to_dict()
+            for route_plan in self.route_plans
+            for change in route_plan.integration_changes
+        ]
+
+    @property
+    def conflict_summaries(self) -> list[JsonDict]:
+        return []
+
+    @property
+    def hard_safety_blocks(self) -> list[str]:
+        return [
+            issue.description
+            for route_plan in self.route_plans
+            for issue in route_plan.blocking_issues
+        ]
 
     def validate(self) -> None:
         if not self.case_id or not self.diagnosis_for_planning:
@@ -650,9 +922,9 @@ class ClinicalTreatmentPlan:
             raise SchemaValidationError(
                 "ClinicalTreatmentPlan requires selected services and agents"
             )
-        if not self.integrated_activities or not self.primary_treatment_plan:
+        if not self.route_plans or not self.integrated_activities:
             raise SchemaValidationError(
-                "ClinicalTreatmentPlan requires activities and a primary plan"
+                "ClinicalTreatmentPlan requires independently integrated routes"
             )
         if self.validation_status != DRAFT_REQUIRES_CLINICIAN_VALIDATION:
             raise SchemaValidationError(
@@ -662,6 +934,17 @@ class ClinicalTreatmentPlan:
             raise SchemaValidationError(
                 "ClinicalTreatmentPlan must require clinician validation"
             )
+        route_ids = [item.route_id for item in self.route_plans]
+        if len(route_ids) != len(set(route_ids)):
+            raise SchemaValidationError(
+                "ClinicalTreatmentPlan contains duplicate integrated route IDs"
+            )
+        for route_plan in self.route_plans:
+            route_plan.validate()
+            if route_plan.blocking_issues:
+                raise SchemaValidationError(
+                    f"Integrated route {route_plan.route_id} has blocking issues"
+                )
         activity_ids = [activity.activity_id for activity in self.integrated_activities]
         if len(activity_ids) != len(set(activity_ids)):
             raise SchemaValidationError(
@@ -669,29 +952,39 @@ class ClinicalTreatmentPlan:
             )
         for activity in self.integrated_activities:
             activity.validate()
-        if not self.treatment_paths:
-            raise SchemaValidationError(
-                "ClinicalTreatmentPlan requires at least one treatment path"
-            )
-        path_ids = [path.path_id for path in self.treatment_paths]
-        if len(path_ids) != len(set(path_ids)):
-            raise SchemaValidationError(
-                "ClinicalTreatmentPlan contains duplicate treatment path IDs"
-            )
-        referenced_ids = set()
         for path in self.treatment_paths:
             path.validate()
-            unknown = set(path.activity_ids) - set(activity_ids)
-            if unknown:
-                raise SchemaValidationError(
-                    f"TreatmentPath {path.path_id} references unknown activities: {sorted(unknown)}"
-                )
-            referenced_ids.update(path.activity_ids)
-        if referenced_ids != set(activity_ids):
-            raise SchemaValidationError(
-                "ClinicalTreatmentPlan treatment paths do not represent every integrated activity"
-            )
 
     def to_dict(self) -> JsonDict:
         self.validate()
-        return to_jsonable(self)
+        return {
+            "case_id": self.case_id,
+            "diagnosis_for_planning": list(self.diagnosis_for_planning),
+            "patient_summary": self.patient_summary,
+            "selected_services": list(self.selected_services),
+            "selected_agents": list(self.selected_agents),
+            "mdt_summary": self.mdt_summary,
+            "route_plans": [item.to_dict() for item in self.route_plans],
+            "integrated_activities": [
+                item.to_runtime_dict() for item in self.integrated_activities
+            ],
+            "treatment_paths": [item.to_dict() for item in self.treatment_paths],
+            "primary_treatment_plan": list(self.primary_treatment_plan),
+            "monitoring_and_escalation": list(self.monitoring_and_escalation),
+            "post_treatment_or_follow_up_plan": list(
+                self.post_treatment_or_follow_up_plan
+            ),
+            "clinician_review_items": list(self.clinician_review_items),
+            "clinical_requirements_for_next_layer": (
+                self.clinical_requirements_for_next_layer.to_dict()
+            ),
+            "activity_integration_decisions": list(
+                self.activity_integration_decisions
+            ),
+            "conflict_summaries": [],
+            "hard_safety_blocks": list(self.hard_safety_blocks),
+            "validation_status": self.validation_status,
+            "requires_clinician_validation": self.requires_clinician_validation,
+            "generated_at": self.generated_at,
+            "schema_version": self.schema_version,
+        }

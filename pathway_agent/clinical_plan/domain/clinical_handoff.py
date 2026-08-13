@@ -1,7 +1,8 @@
-"""Frozen, pseudonymous clinical-to-resource execution contract."""
+"""Frozen clinical outputs and the legacy V7 clinical-to-resource contract."""
 
 from __future__ import annotations
 
+import copy
 import hashlib
 import json
 import re
@@ -31,6 +32,408 @@ from pathway_agent.clinical_plan.domain.treatment.schemas import (
 )
 from pathway_agent.shared.serialization import JsonDict, to_jsonable
 from pathway_agent.shared.validation import SCHEMA_VERSION, SchemaValidationError
+
+INTEGRATED_CLINICAL_HANDOFF_SCHEMA_VERSION = "integrated-clinical-plan/1.0.0"
+
+
+@dataclass(frozen=True, slots=True)
+class FrozenIntegratedRoutePlanV1:
+    """Resource-agnostic snapshot of one validated Integrator route result."""
+
+    route_id: str
+    route_status: str
+    activation_condition: str
+    final_activities: tuple[JsonDict, ...]
+    clinical_flow: JsonDict
+
+    @property
+    def activity_ids(self) -> tuple[str, ...]:
+        return tuple(
+            str(activity.get("activity_id") or "") for activity in self.final_activities
+        )
+
+    def validate(self) -> None:
+        if not self.route_id or self.route_status not in {"active", "conditional"}:
+            raise SchemaValidationError(
+                "FrozenIntegratedRoutePlanV1 has invalid route identity"
+            )
+        if self.route_status == "conditional" and not self.activation_condition:
+            raise SchemaValidationError(
+                f"Conditional integrated route {self.route_id} requires activation"
+            )
+        if self.route_status == "active" and self.activation_condition:
+            raise SchemaValidationError(
+                f"Active integrated route {self.route_id} cannot have activation"
+            )
+        if not self.final_activities or not all(self.activity_ids):
+            raise SchemaValidationError(
+                f"Integrated route {self.route_id} requires identified final activities"
+            )
+        if len(self.activity_ids) != len(set(self.activity_ids)):
+            raise SchemaValidationError(
+                f"Integrated route {self.route_id} repeats a final activity"
+            )
+
+        for activity in self.final_activities:
+            mapping = _integrated_mapping(
+                activity.get("pathway_mapping"),
+                f"activity {activity.get('activity_id')} pathway_mapping",
+            )
+            if str(mapping.get("route_id") or "") != self.route_id:
+                raise SchemaValidationError(
+                    f"Integrated activity {activity.get('activity_id')} is outside "
+                    f"route {self.route_id}"
+                )
+        _validate_frozen_clinical_flow(
+            self.clinical_flow,
+            route_id=self.route_id,
+            expected_activity_ids=self.activity_ids,
+        )
+
+    def to_dict(self) -> JsonDict:
+        self.validate()
+        return {
+            "route_id": self.route_id,
+            "route_status": self.route_status,
+            "activation_condition": self.activation_condition,
+            "final_activities": copy.deepcopy(list(self.final_activities)),
+            "clinical_flow": copy.deepcopy(self.clinical_flow),
+        }
+
+
+@dataclass(frozen=True, slots=True)
+class FrozenIntegratedClinicalPlanHandoffV1:
+    """Frozen clinical output containing only final activities and clinical flow.
+
+    This contract deliberately preserves the Integrator's route-local clinical
+    semantics without projecting them into resource-scheduling concepts.
+    """
+
+    handoff_id: str
+    pseudonymous_case_id: str
+    clinical_content_hash: str
+    routes: tuple[FrozenIntegratedRoutePlanV1, ...]
+    validation_status: str
+    requires_clinician_validation: bool
+    frozen_at: str
+    schema_version: str = INTEGRATED_CLINICAL_HANDOFF_SCHEMA_VERSION
+
+    @classmethod
+    def from_dict(
+        cls,
+        data: Mapping[str, object],
+    ) -> FrozenIntegratedClinicalPlanHandoffV1:
+        if not isinstance(data, Mapping):
+            raise SchemaValidationError(
+                "Integrated clinical handoff must be mapping-compatible"
+            )
+        routes = []
+        for position, value in enumerate(
+            _integrated_sequence(data.get("routes"), "routes"),
+            start=1,
+        ):
+            route = _integrated_mapping(value, f"routes[{position}]")
+            activities = tuple(
+                copy.deepcopy(
+                    _integrated_mapping(
+                        activity, f"routes[{position}].final_activities"
+                    )
+                )
+                for activity in _integrated_sequence(
+                    route.get("final_activities"),
+                    f"routes[{position}].final_activities",
+                )
+            )
+            routes.append(
+                FrozenIntegratedRoutePlanV1(
+                    route_id=str(route.get("route_id") or ""),
+                    route_status=str(route.get("route_status") or ""),
+                    activation_condition=str(route.get("activation_condition") or ""),
+                    final_activities=activities,
+                    clinical_flow=copy.deepcopy(
+                        _integrated_mapping(
+                            route.get("clinical_flow"),
+                            f"routes[{position}].clinical_flow",
+                        )
+                    ),
+                )
+            )
+        handoff = cls(
+            handoff_id=str(data.get("handoff_id") or ""),
+            pseudonymous_case_id=str(data.get("pseudonymous_case_id") or ""),
+            clinical_content_hash=str(data.get("clinical_content_hash") or ""),
+            routes=tuple(routes),
+            validation_status=str(data.get("validation_status") or ""),
+            requires_clinician_validation=(
+                data.get("requires_clinician_validation") is True
+            ),
+            frozen_at=str(data.get("frozen_at") or ""),
+            schema_version=str(data.get("schema_version") or ""),
+        )
+        handoff.validate()
+        return handoff
+
+    @property
+    def final_activities(self) -> tuple[JsonDict, ...]:
+        return tuple(
+            activity for route in self.routes for activity in route.final_activities
+        )
+
+    def validate(self) -> None:
+        if (
+            not self.handoff_id
+            or not self.pseudonymous_case_id
+            or len(self.clinical_content_hash) != 64
+            or not self.validation_status
+            or not self.routes
+        ):
+            raise SchemaValidationError(
+                "FrozenIntegratedClinicalPlanHandoffV1 is incomplete"
+            )
+        if self.schema_version != INTEGRATED_CLINICAL_HANDOFF_SCHEMA_VERSION:
+            raise SchemaValidationError(
+                "Integrated clinical handoff has an unsupported schema version"
+            )
+        if not self.requires_clinician_validation:
+            raise SchemaValidationError(
+                "Integrated clinical handoff must preserve clinician validation status"
+            )
+        frozen_at = datetime.fromisoformat(self.frozen_at)
+        if frozen_at.tzinfo is None or frozen_at.utcoffset() is None:
+            raise SchemaValidationError(
+                "Integrated clinical handoff frozen_at must be timezone-aware"
+            )
+        route_ids = [route.route_id for route in self.routes]
+        if len(route_ids) != len(set(route_ids)):
+            raise SchemaValidationError(
+                "Integrated clinical handoff contains duplicate route IDs"
+            )
+        for route in self.routes:
+            route.validate()
+        activity_ids = [
+            activity_id for route in self.routes for activity_id in route.activity_ids
+        ]
+        if len(activity_ids) != len(set(activity_ids)):
+            raise SchemaValidationError(
+                "Integrated clinical handoff contains duplicate global activity IDs"
+            )
+
+        computed_hash = compute_integrated_clinical_handoff_hash_v1(self)
+        if self.clinical_content_hash != computed_hash:
+            raise SchemaValidationError(
+                "Integrated clinical handoff content hash does not match its routes"
+            )
+        if self.handoff_id != f"clinical-handoff-{computed_hash[:20]}":
+            raise SchemaValidationError(
+                "Integrated clinical handoff ID does not match its content hash"
+            )
+
+    def to_dict(self) -> JsonDict:
+        self.validate()
+        return {
+            "handoff_id": self.handoff_id,
+            "pseudonymous_case_id": self.pseudonymous_case_id,
+            "clinical_content_hash": self.clinical_content_hash,
+            "routes": [route.to_dict() for route in self.routes],
+            "validation_status": self.validation_status,
+            "requires_clinician_validation": self.requires_clinician_validation,
+            "frozen_at": self.frozen_at,
+            "schema_version": self.schema_version,
+        }
+
+
+def canonical_integrated_clinical_handoff_payload_v1(
+    handoff_or_payload: object,
+) -> JsonDict:
+    """Return the resource-agnostic Integrator content covered by the hash."""
+
+    raw = to_jsonable(handoff_or_payload)
+    if not isinstance(raw, Mapping):
+        raise SchemaValidationError(
+            "Integrated clinical handoff hash input must be mapping-compatible"
+        )
+    schema_version = str(raw.get("schema_version") or "")
+    if schema_version != INTEGRATED_CLINICAL_HANDOFF_SCHEMA_VERSION:
+        raise SchemaValidationError(
+            "Integrated clinical handoff hash input has an unsupported schema version"
+        )
+    routes = raw.get("routes")
+    if not isinstance(routes, list) or not routes:
+        raise SchemaValidationError(
+            "Integrated clinical handoff hash input requires routes"
+        )
+    return {
+        "pseudonymous_case_id": str(raw.get("pseudonymous_case_id") or ""),
+        "routes": copy.deepcopy(routes),
+        "validation_status": str(raw.get("validation_status") or ""),
+        "requires_clinician_validation": (
+            raw.get("requires_clinician_validation") is True
+        ),
+        "schema_version": schema_version,
+    }
+
+
+def compute_integrated_clinical_handoff_hash_v1(
+    handoff_or_payload: object,
+) -> str:
+    return _canonical_hash(
+        canonical_integrated_clinical_handoff_payload_v1(handoff_or_payload)
+    )
+
+
+def build_integrated_clinical_handoff(
+    final_plan: ClinicalTreatmentPlan,
+    *,
+    frozen_at: datetime | str | None = None,
+) -> FrozenIntegratedClinicalPlanHandoffV1:
+    """Freeze validated Integrator activities and flows without resource projection."""
+
+    final_plan.validate()
+    routes = []
+    for route_plan in final_plan.route_plans:
+        route_plan.validate()
+        routes.append(
+            FrozenIntegratedRoutePlanV1(
+                route_id=route_plan.route_id,
+                route_status=route_plan.route_status,
+                activation_condition=route_plan.activation_condition,
+                final_activities=tuple(
+                    copy.deepcopy(activity.to_runtime_dict())
+                    for activity in route_plan.final_activities
+                ),
+                clinical_flow=copy.deepcopy(route_plan.clinical_flow.to_dict()),
+            )
+        )
+
+    pseudonymous_case_id = (
+        "case-" + hashlib.sha256(final_plan.case_id.encode("utf-8")).hexdigest()[:20]
+    )
+    canonical_payload = {
+        "pseudonymous_case_id": pseudonymous_case_id,
+        "routes": [route.to_dict() for route in routes],
+        "validation_status": final_plan.validation_status,
+        "requires_clinician_validation": final_plan.requires_clinician_validation,
+        "schema_version": INTEGRATED_CLINICAL_HANDOFF_SCHEMA_VERSION,
+    }
+    clinical_content_hash = compute_integrated_clinical_handoff_hash_v1(
+        canonical_payload
+    )
+    handoff = FrozenIntegratedClinicalPlanHandoffV1(
+        handoff_id=f"clinical-handoff-{clinical_content_hash[:20]}",
+        pseudonymous_case_id=pseudonymous_case_id,
+        clinical_content_hash=clinical_content_hash,
+        routes=tuple(routes),
+        validation_status=final_plan.validation_status,
+        requires_clinician_validation=final_plan.requires_clinician_validation,
+        frozen_at=_normalise_integrated_frozen_at(frozen_at),
+    )
+    handoff.validate()
+    return handoff
+
+
+def _validate_frozen_clinical_flow(
+    flow: Mapping[str, object],
+    *,
+    route_id: str,
+    expected_activity_ids: tuple[str, ...],
+) -> None:
+    known_ids = set(expected_activity_ids)
+    flow_ids: list[str] = []
+    flow_steps = _integrated_sequence(
+        flow.get("flow_steps"), "clinical_flow.flow_steps"
+    )
+    if not flow_steps:
+        raise SchemaValidationError(f"Integrated route {route_id} has no flow steps")
+    for step_position, step_value in enumerate(flow_steps, start=1):
+        step = _integrated_mapping(
+            step_value, f"clinical_flow.flow_steps[{step_position}]"
+        )
+        groups = _integrated_sequence(
+            step.get("activity_groups"),
+            f"clinical_flow.flow_steps[{step_position}].activity_groups",
+        )
+        if not groups:
+            raise SchemaValidationError(
+                f"Integrated route {route_id} has an empty flow activity group"
+            )
+        for group_position, group_value in enumerate(groups, start=1):
+            group = _integrated_mapping(
+                group_value,
+                "clinical_flow.flow_steps"
+                f"[{step_position}].activity_groups[{group_position}]",
+            )
+            activity_ids = _integrated_text_sequence(
+                group.get("activity_ids"), "clinical flow activity_ids"
+            )
+            flow_ids.extend(activity_ids)
+        for relation_value in _integrated_sequence(
+            step.get("entry_relations"),
+            f"clinical_flow.flow_steps[{step_position}].entry_relations",
+        ):
+            relation = _integrated_mapping(relation_value, "clinical flow relation")
+            referenced_ids = {
+                str(relation.get("predecessor_activity_id") or ""),
+                *_integrated_text_sequence(
+                    relation.get("successor_activity_ids"),
+                    "clinical flow successor_activity_ids",
+                ),
+            }
+            if "" in referenced_ids or referenced_ids - known_ids:
+                raise SchemaValidationError(
+                    f"Integrated route {route_id} flow relation has unknown activities"
+                )
+
+    if tuple(flow_ids) != expected_activity_ids:
+        raise SchemaValidationError(
+            f"Integrated route {route_id} flow order differs from final activities"
+        )
+    for group_value in _integrated_sequence(
+        flow.get("cross_step_parallel_groups"),
+        "clinical_flow.cross_step_parallel_groups",
+    ):
+        group = _integrated_mapping(group_value, "clinical flow parallel group")
+        activity_ids = set(
+            _integrated_text_sequence(
+                group.get("activity_ids"), "parallel group activity_ids"
+            )
+        )
+        if not activity_ids or activity_ids - known_ids:
+            raise SchemaValidationError(
+                f"Integrated route {route_id} parallel group has unknown activities"
+            )
+
+
+def _integrated_mapping(value: object, location: str) -> JsonDict:
+    if not isinstance(value, Mapping):
+        raise SchemaValidationError(f"{location} must be an object")
+    return {str(key): child for key, child in value.items()}
+
+
+def _integrated_sequence(value: object, location: str) -> list[object]:
+    if not isinstance(value, (list, tuple)):
+        raise SchemaValidationError(f"{location} must be an array")
+    return list(value)
+
+
+def _integrated_text_sequence(value: object, location: str) -> list[str]:
+    values = _integrated_sequence(value, location)
+    result = [str(item).strip() for item in values]
+    if not result or not all(result) or len(result) != len(set(result)):
+        raise SchemaValidationError(f"{location} must contain unique non-empty IDs")
+    return result
+
+
+def _normalise_integrated_frozen_at(value: datetime | str | None) -> str:
+    if value is None:
+        parsed = datetime.now(UTC)
+    elif isinstance(value, datetime):
+        parsed = value
+    else:
+        parsed = datetime.fromisoformat(value)
+    if parsed.tzinfo is None or parsed.utcoffset() is None:
+        raise SchemaValidationError("frozen_at must be timezone-aware")
+    return parsed.astimezone(UTC).isoformat()
+
 
 _CANONICAL_CLINICAL_PLAN_FIELDS_V7 = (
     "pseudonymous_case_id",
@@ -208,7 +611,9 @@ class ClinicalTemporalEdge:
             raise SchemaValidationError("ClinicalTemporalEdge requires IDs")
         if self.predecessor_activity_id == self.successor_activity_id:
             raise SchemaValidationError("ClinicalTemporalEdge cannot be a self-edge")
-        if self.relation != "finish_to_start" or self.minimum_lag_minutes < 0:
+        if self.relation not in {"finish_to_start", "start_to_start"}:
+            raise SchemaValidationError("ClinicalTemporalEdge has invalid relation")
+        if self.minimum_lag_minutes < 0 or not self.provenance.strip():
             raise SchemaValidationError("ClinicalTemporalEdge has invalid semantics")
 
     def to_dict(self) -> JsonDict:
@@ -245,6 +650,8 @@ class FrozenClinicalActivity:
     resource_requirements: list[str]
     monitoring_requirements: list[str]
     prerequisite_text: list[str]
+    care_need_ids: list[str] = field(default_factory=list, kw_only=True)
+    allow_parallel: bool = field(default=False, kw_only=True)
 
     def validate(self) -> None:
         required = (
@@ -278,6 +685,16 @@ class FrozenClinicalActivity:
         if self.activation_status == "active" and self.condition_id:
             raise SchemaValidationError(
                 f"Active frozen activity {self.activity_id} cannot have condition_id"
+            )
+        # ``care_need_id`` remains the V7 compatibility field. Newly generated
+        # handoffs also carry the complete mapping, while hand-constructed V7
+        # fixtures/clients that omit it remain valid.
+        if self.care_need_ids and (
+            self.care_need_id not in self.care_need_ids
+            or len(self.care_need_ids) != len(set(self.care_need_ids))
+        ):
+            raise SchemaValidationError(
+                f"Frozen activity {self.activity_id} has invalid care-need mappings"
             )
         self.activity_duration.validate()
         self.clinical_window.validate()
@@ -409,6 +826,8 @@ class FrozenClinicalPlanHandoffV7:
         activities = []
         for item in data.get("activities", []):
             row = dict(item)
+            row.setdefault("care_need_ids", [str(row.get("care_need_id") or "")])
+            row.setdefault("allow_parallel", False)
             duration = row.get("activity_duration")
             if not isinstance(duration, Mapping):
                 raise SchemaValidationError(
@@ -569,11 +988,6 @@ def build_frozen_clinical_handoff(
         "case-" + hashlib.sha256(pathway_frame.case_id.encode("utf-8")).hexdigest()[:20]
     )
 
-    route_ids_by_need: dict[str, list[str]] = {}
-    for route in pathway_frame.routes:
-        for need_id in route.care_need_ids:
-            route_ids_by_need.setdefault(need_id, []).append(route.route_id)
-
     condition_by_text = _build_conditions(pathway_frame)
     source_to_frozen_id = {
         activity.activity_id: _stable_activity_id(
@@ -582,11 +996,17 @@ def build_frozen_clinical_handoff(
         )
         for activity in final_plan.integrated_activities
     }
+    parallel_activity_ids = {
+        activity_id
+        for route_plan in final_plan.route_plans
+        for activity_id in route_plan.clinical_flow.parallel_activity_ids
+    }
     activities = [
         _freeze_activity(
             activity,
             frozen_activity_id=source_to_frozen_id[activity.activity_id],
-            route_ids=sorted(route_ids_by_need.get(activity.care_need_id, [])),
+            route_ids=[activity.pathway_mapping.route_id],
+            allow_parallel=activity.activity_id in parallel_activity_ids,
             condition_by_text=condition_by_text,
             service_result=service_result,
         )
@@ -594,9 +1014,8 @@ def build_frozen_clinical_handoff(
     ]
     activity_by_need: dict[str, list[str]] = {}
     for activity in activities:
-        activity_by_need.setdefault(activity.care_need_id, []).append(
-            activity.activity_id
-        )
+        for need_id in activity.care_need_ids:
+            activity_by_need.setdefault(need_id, []).append(activity.activity_id)
 
     route_graph = [
         _freeze_route(
@@ -607,9 +1026,8 @@ def build_frozen_clinical_handoff(
         for route in pathway_frame.routes
     ]
     temporal_edges = _build_temporal_edges(
-        final_plan.integrated_activities,
+        final_plan.route_plans,
         source_to_frozen_id=source_to_frozen_id,
-        activity_by_need=activity_by_need,
     )
     placement_envelopes = [
         _build_placement_envelope(
@@ -731,18 +1149,27 @@ def _freeze_activity(
     *,
     frozen_activity_id: str,
     route_ids: list[str],
+    allow_parallel: bool,
     condition_by_text: dict[str, ConditionSpec],
     service_result: ServiceIdentificationResult,
 ) -> FrozenClinicalActivity:
+    care_need_ids = list(activity.pathway_mapping.care_need_ids)
+    if not care_need_ids:
+        raise SchemaValidationError(
+            f"Activity {activity.activity_id} must map to at least one care need "
+            "before the resource handoff"
+        )
+    primary_need_id = care_need_ids[0]
     priority, priority_provenance = _priority_for_need(
-        activity.care_need_id,
+        primary_need_id,
         service_result,
     )
     condition = condition_by_text.get(activity.activation_condition)
     return FrozenClinicalActivity(
         activity_id=frozen_activity_id,
         source_activity_id=activity.activity_id,
-        care_need_id=activity.care_need_id,
+        care_need_id=primary_need_id,
+        care_need_ids=care_need_ids,
         route_ids=route_ids,
         phase_id=activity.phase_id,
         activity_name=activity.activity_name,
@@ -751,7 +1178,7 @@ def _freeze_activity(
         responsible_agent_id=activity.responsible_agent_id,
         responsible_service=activity.responsible_service,
         responsible_service_codes=_service_codes_for_need(
-            activity.care_need_id,
+            primary_need_id,
             activity.responsible_service,
             service_result,
         ),
@@ -761,18 +1188,19 @@ def _freeze_activity(
         decision_status=activity.decision_status.value,
         activation_status=activity.activation_status.value,
         condition_id=condition.condition_id if condition else "",
-        timing_text=activity.timing,
+        timing_text=activity.timing.clinical_window or activity.timing.urgency,
         activity_duration=ActivityDuration(
             status=activity.activity_duration.status,
             minutes_per_occurrence=(activity.activity_duration.minutes_per_occurrence),
             occurrence_count=activity.activity_duration.occurrence_count,
             estimation_rationale=(activity.activity_duration.estimation_rationale),
         ),
-        clinical_window=_parse_time_window(activity.timing),
+        clinical_window=_parse_time_window(activity.timing.clinical_window),
         clinical_setting_or_location_need=(activity.clinical_setting_or_location_need),
         resource_requirements=list(activity.resource_needs_for_next_layer),
         monitoring_requirements=list(activity.monitoring),
         prerequisite_text=list(activity.prerequisites),
+        allow_parallel=allow_parallel,
     )
 
 
@@ -805,31 +1233,39 @@ def _freeze_route(
 
 
 def _build_temporal_edges(
-    activities: list[ClinicalActivity],
+    route_plans: list[object],
     *,
     source_to_frozen_id: dict[str, str],
-    activity_by_need: dict[str, list[str]],
 ) -> list[ClinicalTemporalEdge]:
+    """Project only required Integrator flow relations into execution gates."""
+
     edges: list[ClinicalTemporalEdge] = []
-    seen: set[tuple[str, str]] = set()
-    for activity in activities:
-        successor_id = source_to_frozen_id[activity.activity_id]
-        for dependency_need_id in activity.dependencies:
-            for predecessor_id in activity_by_need.get(dependency_need_id, []):
-                pair = (predecessor_id, successor_id)
-                if pair in seen or predecessor_id == successor_id:
+    seen: set[tuple[str, str, str]] = set()
+    for route_plan in route_plans:
+        for flow_step in route_plan.clinical_flow.flow_steps:
+            for relation in flow_step.entry_relations:
+                if relation.strength != "required":
                     continue
-                seen.add(pair)
-                edge_hash = hashlib.sha256(
-                    f"{predecessor_id}|{successor_id}".encode()
-                ).hexdigest()[:20]
-                edges.append(
-                    ClinicalTemporalEdge(
-                        edge_id=f"edge-{edge_hash}",
-                        predecessor_activity_id=predecessor_id,
-                        successor_activity_id=successor_id,
+                predecessor_id = source_to_frozen_id[relation.predecessor_activity_id]
+                for successor_source_id in relation.successor_activity_ids:
+                    successor_id = source_to_frozen_id[successor_source_id]
+                    key = (predecessor_id, successor_id, relation.relation)
+                    if key in seen or predecessor_id == successor_id:
+                        continue
+                    seen.add(key)
+                    edge_hash = hashlib.sha256("|".join(key).encode()).hexdigest()[:20]
+                    edges.append(
+                        ClinicalTemporalEdge(
+                            edge_id=f"edge-{edge_hash}",
+                            predecessor_activity_id=predecessor_id,
+                            successor_activity_id=successor_id,
+                            relation=relation.relation,
+                            hard=True,
+                            provenance=(
+                                f"route_mdt_activity_integration:{route_plan.route_id}"
+                            ),
+                        )
                     )
-                )
     return edges
 
 
@@ -990,7 +1426,7 @@ def _stable_activity_id(
 ) -> str:
     identity = {
         "pseudonymous_case_id": pseudonymous_case_id,
-        "care_need_id": activity.care_need_id,
+        "care_need_ids": list(activity.pathway_mapping.care_need_ids),
         "responsible_agent_id": activity.responsible_agent_id,
         "semantic_scope_key": activity.semantic_scope_key,
         "activity_type": activity.activity_type.value,

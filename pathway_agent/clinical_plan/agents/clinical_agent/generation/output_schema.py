@@ -1,4 +1,4 @@
-"""Strict model-facing output contract for ClinicalAgent activity generation."""
+"""Strict model-facing output contract for ClinicalAgent generation mode."""
 
 from __future__ import annotations
 
@@ -24,15 +24,23 @@ from pathway_agent.shared.serialization import JsonDict
 
 ACTIVITY_DETAIL_CONTRACTS: JsonDict = {
     "investigation": {
-        "test_or_specimen": "specific investigation, result or specimen",
-        "urgency": "clinical urgency",
+        "diagnostic_subject": "specific investigation, result or specimen",
         "result_action": "how the result will inform the next clinical action",
     },
-    "medication": {
+    "medication_plan": {
         "therapeutic_intent": "patient-specific treatment intent",
-        "medicine_or_class": "supplied medicine or clinically justified class",
-        "timing_window": "clinical timing",
+        "medicine_or_class": "medicine or clinically justified class",
         "adjustment_or_stop_rules": [],
+    },
+    "medication_administration": {
+        "therapeutic_intent": "patient-specific treatment intent",
+        "medicine_or_class": "prescribed medicine or clinically justified class",
+        "administration_requirements": [],
+    },
+    "medication_review": {
+        "medicines_scope": [],
+        "review_focus": [],
+        "decision_output": "medicines decision produced by the review",
     },
     "monitoring": {
         "parameters": [],
@@ -41,7 +49,6 @@ ACTIVITY_DETAIL_CONTRACTS: JsonDict = {
         "targets": [],
     },
     "procedure": {
-        "indication": "patient-specific indication",
         "approach": "clinically appropriate approach without invented local detail",
         "contingencies": [],
     },
@@ -51,7 +58,6 @@ ACTIVITY_DETAIL_CONTRACTS: JsonDict = {
         "handover_requirements": [],
     },
     "fluid_nutrition": {
-        "indication": "patient-specific indication",
         "strategy": "clinical strategy without an invented exact order",
         "targets": [],
         "review_conditions": [],
@@ -62,8 +68,20 @@ ACTIVITY_DETAIL_CONTRACTS: JsonDict = {
         "follow_up_actions": [],
         "safety_netting": [],
     },
+    "assessment_review": {
+        "assessment_focus": [],
+        "expected_decision_or_output": "decision or output produced by the assessment",
+    },
+    "therapeutic_support": {
+        "intervention_components": [],
+        "intended_outcomes": [],
+    },
+    "decision_consent": {
+        "discussion_or_assessment_focus": [],
+        "decision_or_consent_output": "decision, consent or capacity output",
+    },
     "generic": {
-        "description": "type-specific clinical detail",
+        "description": "precise detail for activity_type other",
     },
 }
 
@@ -92,7 +110,6 @@ REQUIRED_OUTPUT: JsonDict = {
                 "clinical_window": (
                     "clinically meaningful timing requirement; empty when unspecified"
                 ),
-                "timing_rationale": ("why the timing matters; empty when unspecified"),
             },
             "delivery_requirements": {
                 "clinical_setting": "unspecified_clinical_setting",
@@ -222,6 +239,14 @@ def _activity_item_schema(
             enum=family_activity_types,
         )
         properties["detail"] = _detail_schema(detail_family)
+        if detail_family == "monitoring":
+            safety_monitoring = string_array_schema(
+                "Must be empty because monitoring content belongs in monitoring detail"
+            )
+            safety_monitoring["maxItems"] = 0
+            properties["completion_and_safety"]["properties"]["monitoring"] = (
+                safety_monitoring
+            )
         branches.append(branch)
     return {
         "description": (
@@ -239,14 +264,16 @@ def _responsibilities_schema() -> JsonDict:
         }
     )
     item["properties"]["responsible_personnel"] = string_array_schema(
-        "Specific professional or staff roles required for this responsibility",
+        "Specific professional or staff roles required for this responsibility; "
+        "each role must appear exactly once with no duplicate values",
         min_items=1,
     )
     return {
         "type": "array",
         "description": (
-            "Responsibilities that form one coherent clinical activity; split work "
-            "into separate activities when owner, timing or completion differs"
+            "Responsibilities that form one coherent clinical activity; each "
+            "responsibility_name must be unique within the activity; split work into "
+            "separate activities when owner, timing or completion differs"
         ),
         "items": item,
         "minItems": 1,
@@ -254,13 +281,12 @@ def _responsibilities_schema() -> JsonDict:
 
 
 def _clinical_timing_schema() -> JsonDict:
-    """Make urgency, clinical window and rationale one consistent choice."""
+    """Make urgency and clinical window one consistent choice."""
 
     unspecified = strict_schema_from_example(
         {
             "urgency": "unspecified",
             "clinical_window": "",
-            "timing_rationale": "",
         }
     )
     unspecified_properties = unspecified["properties"]
@@ -272,37 +298,24 @@ def _clinical_timing_schema() -> JsonDict:
         "Must be empty when urgency is unspecified",
         enum=[""],
     )
-    unspecified_properties["timing_rationale"] = string_schema(
-        "Must be empty when urgency is unspecified",
-        enum=[""],
-    )
-
     specified = strict_schema_from_example(
         {
             "urgency": "urgent",
             "clinical_window": "clinically meaningful timing window",
-            "timing_rationale": "why this timing matters clinically",
         }
     )
     specified_properties = specified["properties"]
     specified_properties["urgency"] = string_schema(
         "Clinical urgency intrinsic to this activity",
-        enum=[
-            value
-            for value in CLINICAL_TIMING_URGENCIES
-            if value != "unspecified"
-        ],
+        enum=[value for value in CLINICAL_TIMING_URGENCIES if value != "unspecified"],
     )
     specified_properties["clinical_window"] = _non_blank_string_schema(
         "Clinically meaningful timing window intrinsic to this activity"
     )
-    specified_properties["timing_rationale"] = _non_blank_string_schema(
-        "Why this timing matters clinically"
-    )
     return {
         "description": (
-            "Either unspecified timing with empty supporting fields, or a specified "
-            "urgency with a non-blank clinical window and timing rationale"
+            "Either unspecified timing with an empty clinical window, or a specified "
+            "urgency with a non-blank clinical window"
         ),
         "anyOf": [unspecified, specified],
     }
@@ -319,8 +332,27 @@ def _detail_schema(detail_family: str) -> JsonDict:
     schema["description"] = (
         f"{detail_family} clinical detail; detail_type is derived by the application"
     )
-    if detail_family == "monitoring":
-        schema["properties"]["parameters"]["minItems"] = 1
+    if detail_family in {
+        "monitoring",
+        "medication_administration",
+        "medication_review",
+        "assessment_review",
+        "therapeutic_support",
+        "decision_consent",
+    }:
+        non_empty_array_field = {
+            "monitoring": "parameters",
+            "medication_administration": "administration_requirements",
+            "medication_review": "medicines_scope",
+            "assessment_review": "assessment_focus",
+            "therapeutic_support": "intervention_components",
+            "decision_consent": "discussion_or_assessment_focus",
+        }[detail_family]
+        schema["properties"][non_empty_array_field]["minItems"] = 1
+    if detail_family == "therapeutic_support":
+        schema["properties"]["intended_outcomes"]["minItems"] = 1
+    elif detail_family == "medication_review":
+        schema["properties"]["review_focus"]["minItems"] = 1
     elif detail_family == "nursing_care":
         schema["properties"]["care_components"]["minItems"] = 1
     return schema

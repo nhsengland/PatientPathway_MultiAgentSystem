@@ -23,9 +23,13 @@ def normalise_patient(state: ClinicalGraphState) -> dict:
     return {
         "patient_state": normalise_patient_input(state["patient_input"]),
         "contributions": Overwrite({}),
-        "audits": [],
-        "correction_history": [],
-        "audit_round": 0,
+        "mdt_review_snapshot": {},
+        "mdt_peer_review_opinions": Overwrite({}),
+        "mdt_peer_review_panels": {},
+        "mdt_route_revisions": Overwrite({}),
+        "revised_contributions": {},
+        "route_integration_inputs": {},
+        "route_integrations": Overwrite({}),
         "error": None,
     }
 

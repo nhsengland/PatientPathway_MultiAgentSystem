@@ -47,7 +47,7 @@ def test_team_is_derived_from_service_assignments_without_mdt_model_call() -> No
     )
 
 
-def test_integrator_preserves_every_audited_activity_without_rewriting() -> None:
+def test_integrator_preserves_every_revised_activity_without_rewriting() -> None:
     result = generate_treatment_plan(
         json.loads((ROOT / "data/clinical_data/clinical_data1.json").read_text()),
         llm_client=StructuredLLMStub(),
@@ -62,7 +62,6 @@ def test_integrator_preserves_every_audited_activity_without_rewriting() -> None
         for activity in result.final_plan.integrated_activities
     }
     assert integrated == candidate_by_id
-    assert result.final_validation.checks["no_unexplained_activity_loss"]
 
 
 def test_final_narratives_are_grounded_in_integrated_activity_ids() -> None:
@@ -82,14 +81,3 @@ def test_final_narratives_are_grounded_in_integrated_activity_ids() -> None:
         for item in section:
             assert item["text"]
             assert set(item["source_activity_ids"]) <= activity_ids
-    assert result.final_validation.checks["narratives_are_activity_grounded"]
-
-
-def test_audit_retains_clinician_review_requirement_in_final_plan() -> None:
-    result = generate_treatment_plan(
-        json.loads((ROOT / "data/clinical_data/clinical_data1.json").read_text()),
-        llm_client=StructuredLLMStub(),
-    )
-    audit_items = set(result.pathway_coverage_audit_history[-1].clinician_review_items)
-    assert audit_items <= set(result.final_plan.clinician_review_items)
-    assert result.final_validation.checks["audit_items_preserved"]

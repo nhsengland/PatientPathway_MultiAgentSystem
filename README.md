@@ -21,16 +21,14 @@ flowchart LR
         Architect["Clinical Pathway<br/>Architect"]
         Services["Service<br/>Identification"]
         Specialists["Dynamic Specialist Team<br/>(parallel)"]
-        Audit["Pathway Coverage<br/>Audit"]
-        Correction["Targeted<br/>Correction"]
-        MDT["MDT Plan<br/>Integrator"]
+        Snapshot["Immutable MDT<br/>Review Snapshot"]
+        Review["Route-local MDT Peer Review<br/>(parallel)"]
+        Revise["Route-agent Revision<br/>(parallel)"]
+        Integrators["Route-level MDT Integrators<br/>(one parallel call per route)"]
+        Assemble["Deterministic Final-plan<br/>Assembly + Validation"]
 
-        Architect --> Services --> Specialists --> Audit
-        Audit -->|passed| MDT
-        Audit -->|blocking gap| Correction
-        Correction -->|pathway gap| Architect
-        Correction -->|routing gap| Services
-        Correction -->|activity gap| Specialists
+        Architect --> Services --> Specialists --> Snapshot
+        Snapshot --> Review --> Revise --> Integrators --> Assemble
     end
 
     Handoff["Frozen, hash-verified<br/>clinical handoff"]
@@ -52,7 +50,7 @@ flowchart LR
     Journey["Resource plan<br/>+ patient journey"]
 
     Input --> Architect
-    MDT --> Handoff --> Duration
+    Assemble --> Handoff --> Duration
     Explain --> Journey
     MCP["Read-only MCP<br/>resource context"] -.-> Duration
     MCP -.-> Domains
@@ -65,8 +63,9 @@ flowchart LR
 | Clinical Pathway Architect | Converts the patient case into phases, care needs, dependencies and possible pathway routes. |
 | Service Identification Agent | Maps those needs to appropriate hospital services and selects accountable specialties. |
 | Dynamic Specialist Team | Runs only the registry-selected clinical agents, in parallel, to propose specialty-specific activities and safety considerations. |
-| Pathway Coverage Audit Agent | Checks coverage and consistency; unresolved gaps enter a bounded, targeted correction loop. |
-| MDT Plan Integrator Agent | Reconciles specialist contributions into one coherent treatment plan. |
+| MDT Peer Review | Reviews the immutable generation baseline by running every route-selected Clinical Agent once, in parallel, as a source-attributed reviewer. |
+| Route-agent Revision | Runs every route-selected Clinical Agent once more, in parallel, to return its complete reviewed route-local replacement. |
+| MDT Plan Integrator Agent | Runs independently once per route over final revised activities, resolves true duplicates, preserves lineage and produces a clinically justified partial order with explicit parallel groups. |
 
 Structured validators then apply the final safety and semantic checks before producing the immutable clinical-to-resource handoff.
 
@@ -74,7 +73,7 @@ Structured validators then apply the final safety and semantic checks before pro
 
 The clinical graph is designed around composable emergency-care archetypes rather than disease-specific code paths. It can frame undifferentiated emergency, acute medical, surgical, critical-care, observation, ambulatory, rehabilitation, discharge and supportive-care routes. The Architect must use exact active service names from the clinical registry, while activity permissions are derived from the selected agents' professional-role profiles.
 
-The parser performs structural normalisation only. It does not add a service, procedure, pathology request or other clinical need because a diagnosis or keyword appears in the input. Missing clinical coverage is returned to the responsible agent through the bounded audit loop and remains visible if it cannot be resolved.
+The parser performs structural normalisation only. It does not add a service, procedure, pathology request or other clinical need because a diagnosis or keyword appears in the input. MDT peer review and route-agent revision are the clinical challenge-and-correction boundary; the Integrator cannot manufacture missing work.
 
 Clinical inputs require a top-level `case_id` and `clinical_information_input` containing `clerking_information`, `patient_information`, `history_information`, `examination_information` and a non-empty `preliminary_diagnosis` array. The content may describe a different emergency presentation, but it must retain this schema. Coverage of a new specialty also depends on an active registry service, mapped agent and clinically governed professional-role profile; passing schema validation alone is not evidence of clinical correctness.
 
@@ -92,10 +91,10 @@ The agents propose and explain; deterministic components validate the handoff, e
 
 ## Key design choices
 
-- **Two canonical graphs:** the Python API, notebooks, LangGraph Studio and optional A2A services all use the same clinical and resource graph builders.
+- **Two canonical graphs:** the Python API, LangGraph Studio and optional A2A services use the same clinical and resource graph builders; the clinical notebook remains a standalone stage-inspection workflow.
 - **Dynamic fan-out:** clinical specialists and resource agents are selected for the case and run concurrently rather than invoking every available agent.
 - **Explicit boundary:** only a frozen, schema-versioned and hash-verified handoff crosses from clinical planning to resource planning.
-- **Bounded correction:** clinical coverage gaps and resource capacity conflicts can trigger controlled retries, with terminal failures kept visible.
+- **One bounded MDT round:** peer review is followed by one complete route-agent revision, then immutable route-local integration; resource capacity conflicts use their own controlled replanning path.
 - **Auditable data access:** resource agents use immutable scenario snapshots through a read-only MCP interface.
 
 ## Project layout

@@ -15,7 +15,6 @@ def test_every_agent_group_has_an_explicit_llm_configuration() -> None:
         "clinical_pathway_architect_agent",
         "service_identification_agent",
         "clinical_agent",
-        "pathway_coverage_audit_agent",
         "mdt_plan_integrator_agent",
     }
 
@@ -33,6 +32,14 @@ def test_service_identification_uses_luna_for_scope_reconciliation() -> None:
     assert settings.model == "gpt-5.6-luna"
     assert settings.temperature == 0.0
     assert settings.reasoning_effort == "medium"
+
+
+def test_route_integrator_uses_deterministic_high_capacity_settings() -> None:
+    settings = CLINICAL_AGENT_LLM_SETTINGS["mdt_plan_integrator_agent"]
+
+    assert settings.temperature == 0.0
+    assert settings.reasoning_effort == "medium"
+    assert settings.max_output_tokens == 32000
 
 
 def test_agent_temperature_is_forwarded_when_client_supports_it(monkeypatch) -> None:

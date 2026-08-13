@@ -4,10 +4,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from pathway_agent.clinical_plan.domain.pathway.schemas import (
-    PathwayRoute,
-    TreatmentStrategy,
-)
+from pathway_agent.clinical_plan.domain.pathway.schemas import PathwayRoute
 from pathway_agent.clinical_plan.domain.services.schemas import (
     AgentAssignment,
     RouteServiceAssignment,
@@ -19,28 +16,6 @@ from pathway_agent.clinical_plan.infrastructure.clinical_registry import (
 )
 from pathway_agent.shared.serialization import JsonDict
 from pathway_agent.shared.validation import LLMResponseError
-
-_PRIMARY_WORK_TYPE_TIERS: dict[TreatmentStrategy, tuple[set[str], ...]] = {
-    TreatmentStrategy.OPERATIVE: ({"surgery"}, {"specialty_decision"}),
-    TreatmentStrategy.INTERVENTIONAL_PROCEDURAL: (
-        {"procedure"},
-        {"specialty_decision"},
-    ),
-    TreatmentStrategy.MEDICAL_CONSERVATIVE: (
-        {"medicines_treatment"},
-        {"specialty_decision"},
-        {"clinical_assessment"},
-    ),
-    TreatmentStrategy.REHABILITATIVE: (
-        {"rehabilitation"},
-        {"specialty_decision"},
-    ),
-    TreatmentStrategy.SUPPORTIVE_PALLIATIVE: (
-        {"supportive_care"},
-        {"specialty_decision"},
-    ),
-    TreatmentStrategy.OTHER: (),
-}
 
 
 def validate_group_selection(
@@ -249,47 +224,14 @@ def build_route_service_assignments(
     ]
     if len(lead_services) != 1:
         raise LLMResponseError(f"Route {route_id} requires exactly one lead service")
-
-    primary_work_type_tiers = _PRIMARY_WORK_TYPE_TIERS[route.primary_treatment_strategy]
-    if primary_work_type_tiers:
-        route_defining_need_ids = _first_matching_need_ids(
-            route, primary_work_type_tiers
+    if not lead_services[0].route_assignments[0].supports_need_ids:
+        raise LLMResponseError(
+            f"Route {route_id} lead service must support at least one route care need"
         )
-        if not route_defining_need_ids:
-            raise LLMResponseError(
-                f"Route {route_id} has no care need representing primary strategy "
-                f"{route.primary_treatment_strategy.value}"
-            )
-        lead_supported_need_ids = set(
-            lead_services[0].route_assignments[0].supports_need_ids
-        )
-        if not lead_supported_need_ids.intersection(route_defining_need_ids):
-            raise LLMResponseError(
-                f"Route {route_id} lead service must support a route-defining primary "
-                f"treatment need from {sorted(route_defining_need_ids)}"
-            )
 
     for service in parsed:
         service.validate()
     return parsed
-
-
-def _first_matching_need_ids(
-    route: PathwayRoute,
-    work_type_tiers: tuple[set[str], ...],
-) -> set[str]:
-    """Prefer direct treatment work, with broader decision work as fallback."""
-
-    for work_types in work_type_tiers:
-        matches = {
-            need.need_id
-            for step in route.steps
-            for need in step.care_needs
-            if need.work_type in work_types
-        }
-        if matches:
-            return matches
-    return set()
 
 
 def combine_route_services(

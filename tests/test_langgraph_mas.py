@@ -3,12 +3,10 @@ from __future__ import annotations
 import asyncio
 from pathlib import Path
 
-import pytest
 from google.protobuf.json_format import MessageToDict
 from starlette.testclient import TestClient
 
 from pathway_agent.clinical_plan.api import generate_treatment_plan
-from pathway_agent.clinical_plan.domain.audit import CoverageAuditFinding
 from pathway_agent.clinical_plan.graph.builder import build_clinical_graph
 from pathway_agent.clinical_plan.graph.state import merge_contributions
 from pathway_agent.protocols.a2a.cards import (
@@ -18,39 +16,28 @@ from pathway_agent.protocols.a2a.cards import (
 from pathway_agent.protocols.a2a.server import create_a2a_app
 from pathway_agent.resource_management.graph.builder import build_resource_graph
 from pathway_agent.resource_management.graph.state import merge_by_key
-from pathway_agent.shared.validation import SchemaValidationError
 
 
-def test_clinical_graph_contains_bounded_audit_and_send_nodes() -> None:
+def test_clinical_graph_contains_generation_and_mdt_send_nodes() -> None:
     nodes = set(build_clinical_graph().get_graph().nodes)
     assert {
         "derive_agent_team",
         "run_specialist",
+        "build_mdt_review_snapshot",
+        "run_mdt_peer_review",
+        "collect_mdt_peer_review_panels",
+        "run_mdt_revision",
+        "assemble_revised_contributions",
+        "validate_revised_contributions",
+        "build_frozen_handoff",
+    } <= nodes
+    assert {
         "pathway_coverage_audit",
         "prepare_correction",
         "correct_services",
         "correct_specialist",
-        "build_frozen_handoff",
-    } <= nodes
-    assert "correct_architect" not in nodes
-
-
-def test_audit_cannot_target_the_immutable_architect() -> None:
-    finding = CoverageAuditFinding(
-        finding_id="immutable_architect",
-        category="route_gap",
-        severity="blocking",
-        target_stage="clinical_pathway_architect",
-        target_agent_ids=[],
-        affected_service_ids=[],
-        care_need_ids=[],
-        patient_evidence="Supplied patient evidence.",
-        review_rule="The committed pathway frame is immutable.",
-        required_correction="Request external review without regenerating the frame.",
-    )
-
-    with pytest.raises(SchemaValidationError, match="invalid target stage"):
-        finding.validate()
+        "validate_final_plan",
+    }.isdisjoint(nodes)
 
 
 def test_resource_graph_contains_all_request_and_commit_nodes() -> None:

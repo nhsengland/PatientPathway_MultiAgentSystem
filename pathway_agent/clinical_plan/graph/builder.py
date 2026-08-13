@@ -9,15 +9,17 @@ from typing import Any, Callable
 from langgraph.graph import END, START, StateGraph
 
 from pathway_agent.clinical_plan.graph.nodes import (
-    audit,
     finalization,
+    mdt_integration,
+    mdt_peer_review,
     planning,
     specialists,
 )
 from pathway_agent.clinical_plan.graph.routing import (
+    dispatch_mdt_peer_reviews,
+    dispatch_mdt_revisions,
+    dispatch_route_integrations,
     dispatch_specialists,
-    route_after_audit,
-    route_correction,
 )
 from pathway_agent.clinical_plan.graph.state import (
     ClinicalGraphInput,
@@ -101,21 +103,29 @@ def build_clinical_graph(
     builder.add_node(
         "validate_contributions", _async_node(specialists.validate_contributions)
     )
+    builder.add_node("clinical_failure", _async_node(specialists.clinical_failure))
     builder.add_node(
-        "pathway_coverage_audit",
+        "build_mdt_review_snapshot",
+        _async_node(mdt_peer_review.build_review_snapshot),
+    )
+    builder.add_node(
+        "run_mdt_peer_review",
         _threaded_node(
-            lambda state: audit.pathway_coverage_audit(
+            lambda state: mdt_peer_review.run_peer_review(
                 state,
                 dependencies.resolve_llm_client(),
                 dependencies.resolve_registry(),
             )
         ),
     )
-    builder.add_node("prepare_correction", _async_node(audit.prepare_correction))
     builder.add_node(
-        "correct_services",
+        "collect_mdt_peer_review_panels",
+        _async_node(mdt_peer_review.collect_peer_review_panels),
+    )
+    builder.add_node(
+        "run_mdt_revision",
         _threaded_node(
-            lambda state: audit.correct_services(
+            lambda state: mdt_peer_review.run_revision(
                 state,
                 dependencies.resolve_llm_client(),
                 dependencies.resolve_registry(),
@@ -123,26 +133,32 @@ def build_clinical_graph(
         ),
     )
     builder.add_node(
-        "correct_specialist",
-        _threaded_node(
-            lambda state: specialists.correct_specialist(
-                state,
-                dependencies.resolve_llm_client(),
-                dependencies.resolve_registry(),
-            )
-        ),
+        "assemble_revised_contributions",
+        _async_node(mdt_peer_review.assemble_revised_contributions),
     )
-    builder.add_node("clinical_failure", _async_node(audit.clinical_failure))
     builder.add_node(
-        "integrate_mdt_plan",
+        "validate_revised_contributions",
+        _async_node(mdt_peer_review.validate_revised_contributions),
+    )
+    builder.add_node(
+        "build_route_integration_inputs",
+        _async_node(mdt_integration.build_route_integration_inputs),
+    )
+    builder.add_node(
+        "run_route_mdt_integration",
         _threaded_node(
-            lambda state: finalization.integrate_mdt_plan(
+            lambda state: mdt_integration.run_route_integration(
                 state, dependencies.resolve_llm_client()
             )
         ),
     )
     builder.add_node(
-        "validate_final_plan", _async_node(finalization.validate_integrated_plan)
+        "collect_route_integrations",
+        _async_node(mdt_integration.collect_route_integrations),
+    )
+    builder.add_node(
+        "assemble_final_clinical_plan",
+        _async_node(mdt_integration.assemble_final_plan),
     )
     builder.add_node("semantic_firewall", _async_node(finalization.semantic_firewall))
     builder.add_node(
@@ -162,25 +178,35 @@ def build_clinical_graph(
         ["run_specialist", "clinical_failure"],
     )
     builder.add_edge("run_specialist", "validate_contributions")
-    builder.add_edge("validate_contributions", "pathway_coverage_audit")
+    builder.add_edge("validate_contributions", "build_mdt_review_snapshot")
     builder.add_conditional_edges(
-        "pathway_coverage_audit",
-        route_after_audit,
-        ["integrate_mdt_plan", "prepare_correction", "clinical_failure"],
+        "build_mdt_review_snapshot",
+        dispatch_mdt_peer_reviews,
+        ["run_mdt_peer_review"],
+    )
+    builder.add_edge("run_mdt_peer_review", "collect_mdt_peer_review_panels")
+    builder.add_conditional_edges(
+        "collect_mdt_peer_review_panels",
+        dispatch_mdt_revisions,
+        ["run_mdt_revision"],
+    )
+    builder.add_edge("run_mdt_revision", "assemble_revised_contributions")
+    builder.add_edge(
+        "assemble_revised_contributions", "validate_revised_contributions"
+    )
+    builder.add_edge(
+        "validate_revised_contributions", "build_route_integration_inputs"
     )
     builder.add_conditional_edges(
-        "prepare_correction",
-        route_correction,
-        [
-            "correct_services",
-            "correct_specialist",
-            "clinical_failure",
-        ],
+        "build_route_integration_inputs",
+        dispatch_route_integrations,
+        ["run_route_mdt_integration"],
     )
-    builder.add_edge("correct_services", "derive_agent_team")
-    builder.add_edge("correct_specialist", "validate_contributions")
-    builder.add_edge("integrate_mdt_plan", "validate_final_plan")
-    builder.add_edge("validate_final_plan", "semantic_firewall")
+    builder.add_edge("run_route_mdt_integration", "collect_route_integrations")
+    builder.add_edge(
+        "collect_route_integrations", "assemble_final_clinical_plan"
+    )
+    builder.add_edge("assemble_final_clinical_plan", "semantic_firewall")
     builder.add_edge("semantic_firewall", "build_frozen_handoff")
     builder.add_edge("build_frozen_handoff", "build_clinical_result")
     builder.add_edge("build_clinical_result", END)

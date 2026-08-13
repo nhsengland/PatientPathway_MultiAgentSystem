@@ -7,7 +7,7 @@ from pathlib import Path
 import pytest
 
 from pathway_agent import generate_treatment_plan
-from pathway_agent.clinical_plan.agents.clinical_agent.prompt import (
+from pathway_agent.clinical_plan.agents.clinical_agent.generation.prompt import (
     SYSTEM_PROMPT as CLINICAL_PROMPT,
 )
 from pathway_agent.clinical_plan.domain.clinical_handoff import (
@@ -119,7 +119,7 @@ def test_activity_duration_rejects_invalid_states(
         duration.validate()
 
 
-def test_duration_is_preserved_without_changing_typed_details(
+def test_unknown_clinical_duration_is_preserved_without_changing_typed_details(
     clinical_result,
 ) -> None:
     candidates = {
@@ -129,9 +129,9 @@ def test_duration_is_preserved_without_changing_typed_details(
     }
     assert candidates
     assert all(
-        activity.activity_duration.status == ActivityDurationStatus.ESTIMATED
-        and activity.activity_duration.minutes_per_occurrence == 30
-        and activity.activity_duration.occurrence_count == 1
+        activity.activity_duration.status == ActivityDurationStatus.UNKNOWN
+        and activity.activity_duration.minutes_per_occurrence is None
+        and activity.activity_duration.occurrence_count is None
         for activity in candidates.values()
     )
     assert all(
@@ -145,24 +145,11 @@ def test_duration_is_preserved_without_changing_typed_details(
         for activity in candidates.values()
         if isinstance(activity.activity_detail, MonitoringDetail)
     )
-    monitoring_payload = monitoring.to_dict()
-    assert monitoring_payload["activity_duration"] == {
-        "status": "estimated",
-        "minutes_per_occurrence": 30,
-        "occurrence_count": 1,
-        "estimation_rationale": (
-            "Structured clinical stub estimate under ideal immediate "
-            "resource availability."
-        ),
-    }
-    assert set(monitoring_payload["activity_detail"]) == {
-        "detail_type",
-        "parameters",
-        "frequency",
-        "duration",
-        "targets",
-    }
-    assert monitoring_payload["activity_detail"]["duration"]
+    assert monitoring.activity_duration.estimation_rationale == (
+        "Execution duration is intentionally not estimated by ClinicalAgent."
+    )
+    assert monitoring.activity_detail.detail_type == "monitoring"
+    assert monitoring.activity_detail.duration
     source_by_id = {activity.activity_id: activity for activity in candidates.values()}
     for frozen in clinical_result.frozen_resource_handoff.activities:
         source = source_by_id[frozen.source_activity_id]

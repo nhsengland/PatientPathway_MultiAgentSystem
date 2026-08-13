@@ -118,6 +118,12 @@ class SpecialistContribution:
     agent_id: str
     activities: list[ClinicalActivity]
 
+    @property
+    def recommended_activities(self) -> list[ClinicalActivity]:
+        """Backward-compatible alias for the canonical activity collection."""
+
+        return self.activities
+
     def validate(self) -> None:
         if not self.agent_id:
             raise SchemaValidationError("SpecialistContribution requires agent_id")

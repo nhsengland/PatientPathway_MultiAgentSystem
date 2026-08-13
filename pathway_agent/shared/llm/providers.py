@@ -62,7 +62,7 @@ class OpenAIResponsesLLMClient:
             model
             or os.getenv("PATHWAY_AGENT_OPENAI_MODEL")
             or os.getenv("OPENAI_MODEL")
-            or "gpt-4.1-mini"
+            or "gpt-5.6-luna"
         )
         # Agent calls normally override this from agent_llm_settings.py. Keep the
         # same fixed default for direct provider calls; do not silently expand it.
@@ -78,7 +78,7 @@ class OpenAIResponsesLLMClient:
             os.getenv("PATHWAY_AGENT_LLM_TRANSPORT_MAX_RETRIES", "2")
         )
         self.timeout_seconds = float(
-            os.getenv("PATHWAY_AGENT_LLM_TIMEOUT_SECONDS", "180")
+            os.getenv("PATHWAY_AGENT_LLM_TIMEOUT_SECONDS", "300")
         )
         self.temperature = 0.0 if temperature is None else float(temperature)
         self.client = client or self._build_client(

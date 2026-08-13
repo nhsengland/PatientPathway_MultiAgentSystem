@@ -10,13 +10,18 @@ from __future__ import annotations
 
 import hashlib
 import json
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 from dataclasses import dataclass, field
 from typing import Any
 
+from pathway_agent.clinical_plan.domain.mdt_integration.input_schemas import (
+    MDTRouteIntegrationInput,
+)
+from pathway_agent.clinical_plan.domain.mdt_integration.validation import (
+    validate_integrated_route_plan,
+)
 from pathway_agent.clinical_plan.domain.pathway.schemas import ClinicalPathwayFrame
 from pathway_agent.clinical_plan.domain.treatment.schemas import (
-    ActivityActivationStatus,
     ClinicalActivity,
     ClinicalTreatmentPlan,
 )
@@ -313,7 +318,7 @@ def validate_specialist_contributions_semantics(
     warnings = (
         [
             "No ClinicalAgent activity mapped to these upstream care needs; this is "
-            f"an audit signal, not a generation failure: {sorted(unmapped_need_ids)}"
+            f"a validation signal, not a generation failure: {sorted(unmapped_need_ids)}"
         ]
         if unmapped_need_ids
         else []
@@ -326,149 +331,69 @@ def validate_integrated_plan_semantics(
     plan: ClinicalTreatmentPlan,
     *,
     candidate_activities: Iterable[ClinicalActivity] = (),
+    integration_inputs: Mapping[str, MDTRouteIntegrationInput] | None = None,
 ) -> ClinicalSemanticValidationResult:
-    """Validate safety exclusion and executable-route invariants after integration."""
+    """Validate route isolation, source accounting, lineage and clinical flow."""
 
-    activities = list(plan.integrated_activities)
-    errors = _activity_contract_errors(frame, activities)
-    integrated_ids = {activity.activity_id for activity in activities}
-    candidate_by_id = {
-        activity.activity_id: activity for activity in candidate_activities
-    }
-    hard_blocked_ids = {
-        str(activity_id)
-        for conflict in plan.conflict_summaries
-        if bool(conflict.get("hard_safety_block"))
-        for activity_id in conflict.get("affected_activity_ids", [])
-    }
-    leaked_integrated = hard_blocked_ids.intersection(integrated_ids)
-    if leaked_integrated:
+    errors = _activity_contract_errors(frame, plan.integrated_activities)
+    expected_route_ids = [item.route_id for item in frame.routes]
+    observed_route_ids = [item.route_id for item in plan.route_plans]
+    if observed_route_ids != expected_route_ids:
         errors.append(
-            f"Hard-blocked activities remain integrated: {sorted(leaked_integrated)}"
+            "Integrated route order differs from the authoritative Architect routes"
         )
 
-    path_activity_ids: set[str] = set()
-    for path in plan.treatment_paths:
-        unknown = set(path.activity_ids) - integrated_ids
-        if unknown:
-            errors.append(
-                f"Treatment path {path.path_id} references unavailable activities: "
-                f"{sorted(unknown)}"
-            )
-        leaked = hard_blocked_ids.intersection(path.activity_ids)
-        if leaked:
-            errors.append(
-                f"Treatment path {path.path_id} contains hard-blocked activities: "
-                f"{sorted(leaked)}"
-            )
-        path_activity_ids.update(path.activity_ids)
-        path_route_ids = {
-            activity.treatment_option_id
-            for activity in activities
-            if activity.activity_id in path.activity_ids
-        }
-        if len(path_route_ids) > 1:
-            errors.append(
-                f"Treatment path {path.path_id} mixes Architect routes: "
-                f"{sorted(path_route_ids)}"
-            )
-        elif path_route_ids:
-            route_id = next(iter(path_route_ids))
-            if path.path_id != route_id and not path.path_id.startswith(
-                f"{route_id}__"
-            ):
-                errors.append(
-                    f"Treatment path {path.path_id} does not preserve route ID "
-                    f"{route_id}"
-                )
-        if path.path_status == "active":
-            conditional = [
-                activity_id
-                for activity_id in path.activity_ids
-                if activity_id in integrated_ids
-                and next(
-                    activity
-                    for activity in activities
-                    if activity.activity_id == activity_id
-                ).activation_status
-                == ActivityActivationStatus.CONDITIONAL
-            ]
-            if conditional:
-                errors.append(
-                    f"Active treatment path {path.path_id} contains conditional "
-                    f"activities: {sorted(conditional)}"
-                )
+    activity_ids = [item.activity_id for item in plan.integrated_activities]
+    if len(activity_ids) != len(set(activity_ids)):
+        errors.append("Integrated plan contains duplicate final activity IDs")
 
-    unrouted_activity_ids = integrated_ids - path_activity_ids
-    if unrouted_activity_ids:
-        errors.append(
-            "Integrated activities are outside every treatment path: "
-            f"{sorted(unrouted_activity_ids)}"
-        )
-
-    for section_name, items in (
-        ("primary_treatment_plan", plan.primary_treatment_plan),
-        ("monitoring_and_escalation", plan.monitoring_and_escalation),
-        ("post_treatment_or_follow_up_plan", plan.post_treatment_or_follow_up_plan),
+    candidate_ids = {item.activity_id for item in candidate_activities}
+    consumed_ids = [
+        source_id
+        for route_plan in plan.route_plans
+        for lineage in route_plan.activity_lineage
+        for source_id in lineage.source_activity_ids
+    ]
+    if candidate_ids and (
+        set(consumed_ids) != candidate_ids
+        or len(consumed_ids) != len(set(consumed_ids))
     ):
-        for item in items:
-            source_ids = {str(value) for value in item.get("source_activity_ids", [])}
-            leaked = source_ids.intersection(hard_blocked_ids)
-            if leaked:
-                errors.append(
-                    f"{section_name} contains hard-blocked activity sources: "
-                    f"{sorted(leaked)}"
-                )
-            unknown = source_ids - integrated_ids
-            if unknown:
-                errors.append(
-                    f"{section_name} contains unknown activity sources: "
-                    f"{sorted(unknown)}"
-                )
+        errors.append("Integrated plan does not account exactly once for every revision")
 
-    blocked_need_ids = {
-        candidate_by_id[activity_id].care_need_id
-        for activity_id in hard_blocked_ids
-        if activity_id in candidate_by_id
-    }
-    covered_need_ids = {activity.care_need_id for activity in activities}
-    missing_need_ids = (
-        {need.need_id for need in frame.care_needs}
-        - covered_need_ids
-        - blocked_need_ids
-    )
-    if missing_need_ids:
-        errors.append(
-            "Integrated plan lost executable care needs without a hard block: "
-            f"{sorted(missing_need_ids)}"
-        )
+    if integration_inputs is not None:
+        if set(integration_inputs) != set(expected_route_ids):
+            errors.append("Integration input set differs from Architect routes")
+        for route_plan in plan.route_plans:
+            route_input = integration_inputs.get(route_plan.route_id)
+            if route_input is None:
+                continue
+            try:
+                validate_integrated_route_plan(
+                    route_plan,
+                    route_input,
+                    reject_blocking_issues=True,
+                )
+            except SchemaValidationError as exc:
+                errors.append(str(exc))
+    elif any(route_plan.blocking_issues for route_plan in plan.route_plans):
+        errors.append("Integrated plan contains blocking route issues")
 
     checks = {
-        "activity_contracts_preserved": not any(
-            "activity" in error.lower()
-            and ("activation" in error.lower() or "branch fields" in error.lower())
-            for error in errors
+        "activity_contracts_valid": not any(
+            "Activity" in error or "activity" in error for error in errors
         ),
-        "hard_blocked_activities_excluded": not any(
-            "hard-blocked" in error.lower() for error in errors
-        ),
-        "active_paths_exclude_conditionals": not any(
-            "active treatment path" in error.lower() for error in errors
-        ),
-        "all_activities_routed": not unrouted_activity_ids,
-        "architect_routes_preserved": not any(
-            "Architect routes" in error or "preserve route ID" in error
-            for error in errors
-        ),
-        "all_unblocked_needs_covered": not missing_need_ids,
-        "narratives_reference_integrated_activities": not any(
-            section in error
-            for error in errors
-            for section in (
-                "primary_treatment_plan",
-                "monitoring_and_escalation",
-                "post_treatment_or_follow_up_plan",
+        "architect_route_order_preserved": observed_route_ids == expected_route_ids,
+        "activity_ids_globally_unique": len(activity_ids) == len(set(activity_ids)),
+        "all_revised_sources_accounted_once": (
+            not candidate_ids
+            or (
+                set(consumed_ids) == candidate_ids
+                and len(consumed_ids) == len(set(consumed_ids))
             )
+        ),
+        "route_integrations_valid": not errors,
+        "no_blocking_integration_issues": not any(
+            route_plan.blocking_issues for route_plan in plan.route_plans
         ),
     }
     return _result("integrated_clinical_plan", checks, errors)

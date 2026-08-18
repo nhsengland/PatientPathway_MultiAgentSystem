@@ -12,7 +12,9 @@ data/resource_data/runtime/
 
 # Keep generated run state local. Only the stable copies prepared for an NHS
 # release are eligible for Git tracking.
-/artifacts/
+/artifacts/*
+!/artifacts/integrated_clinical_handoffs/
+!/artifacts/integrated_clinical_handoffs/**
 
 
 

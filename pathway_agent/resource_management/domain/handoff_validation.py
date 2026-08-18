@@ -279,6 +279,27 @@ class HandoffValidator:
                         f"activity {activity_id} guard does not match route {route_id}"
                     )
             result[activity_id] = activity
+        for activity_id, activity in result.items():
+            parallel_ids = _text_tuple(activity.get("parallel_activity_ids"))
+            if len(parallel_ids) != len(set(parallel_ids)) or activity_id in parallel_ids:
+                raise HandoffValidationError(
+                    f"activity {activity_id} has invalid parallel activity IDs"
+                )
+            unknown = set(parallel_ids) - set(result)
+            if unknown:
+                raise HandoffValidationError(
+                    f"activity {activity_id} references unknown parallel activities "
+                    f"{sorted(unknown)}"
+                )
+            for parallel_id in parallel_ids:
+                reciprocal = set(
+                    _text_tuple(result[parallel_id].get("parallel_activity_ids"))
+                )
+                if activity_id not in reciprocal:
+                    raise HandoffValidationError(
+                        f"parallel authorisation between {activity_id} and "
+                        f"{parallel_id} must be symmetric"
+                    )
         return result
 
     @staticmethod
@@ -330,6 +351,15 @@ class HandoffValidator:
             raise HandoffValidationError(
                 "handoff temporal dependency graph contains a cycle"
             )
+        for activity_id, activity in activity_by_id.items():
+            for parallel_id in _text_tuple(activity.get("parallel_activity_ids")):
+                if _has_path(graph, activity_id, parallel_id) or _has_path(
+                    graph, parallel_id, activity_id
+                ):
+                    raise HandoffValidationError(
+                        f"parallel authorisation between {activity_id} and "
+                        f"{parallel_id} conflicts with a temporal dependency path"
+                    )
 
     @staticmethod
     def _validate_placements(
@@ -539,3 +569,17 @@ def _has_cycle(graph: Mapping[str, list[str]]) -> bool:
         return False
 
     return any(visit(node) for node in graph)
+
+
+def _has_path(graph: Mapping[str, list[str]], start: str, target: str) -> bool:
+    pending = list(graph.get(start, ()))
+    visited: set[str] = set()
+    while pending:
+        node = pending.pop()
+        if node == target:
+            return True
+        if node in visited:
+            continue
+        visited.add(node)
+        pending.extend(successor for successor in graph.get(node, ()) if successor not in visited)
+    return False

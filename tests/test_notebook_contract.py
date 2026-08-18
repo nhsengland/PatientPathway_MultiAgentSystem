@@ -17,6 +17,12 @@ def _code(name: str) -> str:
     return code
 
 
+def _cell_code(name: str, cell_id: str) -> str:
+    notebook = json.loads((ROOT / "notebooks" / name).read_text())
+    cell = next(item for item in notebook["cells"] if item.get("id") == cell_id)
+    return "".join(cell["source"])
+
+
 def test_clinical_notebook_connects_service_identification_after_architect() -> None:
     notebook = json.loads((ROOT / "notebooks/clinical_plan.ipynb").read_text())
     code = _code("clinical_plan.ipynb")
@@ -42,7 +48,9 @@ def test_clinical_notebook_connects_service_identification_after_architect() -> 
         "clinical-agent-revision-heading",
         "clinical-agent-revision",
         "mdt-route-integrator-heading",
+        "mdt-route-integrator-v5-reload",
         "mdt-route-integrator-direct",
+        "integrated-clinical-handoff-heading",
         "integrated-clinical-handoff-export",
     ]
     assert "ClinicalPathwayArchitectAgent" in code
@@ -80,6 +88,9 @@ def test_clinical_notebook_connects_service_identification_after_architect() -> 
     assert "clinical_agent_route_revisions" in code
     assert "mdt_revision_outputs" in code
     assert "MDTPlanIntegratorAgent" in code
+    assert "activity_ordering" in code
+    assert "activity_flow_normalization" not in code
+    assert "route-mdt-activity-integrator-v5.0.0" in code
     assert "assemble_clinical_treatment_plan" in code
     assert "build_integrated_clinical_handoff" in code
     assert "save_integrated_clinical_handoff_json" in code
@@ -91,6 +102,18 @@ def test_clinical_notebook_connects_service_identification_after_architect() -> 
     assert ".application" not in code
     assert "ThreadPoolExecutor" in code
     assert "asyncio.run" not in code
+
+    integrator_cell = _cell_code(
+        "clinical_plan.ipynb", "mdt-route-integrator-direct"
+    )
+    handoff_cell = _cell_code(
+        "clinical_plan.ipynb", "integrated-clinical-handoff-export"
+    )
+    assert '"route_integrations": mdt_route_integration_outputs' in integrator_cell
+    assert '"route_integration_inputs"' not in integrator_cell
+    assert '"final_clinical_plan"' not in integrator_cell
+    assert "assemble_clinical_treatment_plan" not in integrator_cell
+    assert "assemble_clinical_treatment_plan" in handoff_cell
 
 
 def test_clinical_graph_notebook_runs_mdt_flow_without_coverage_audit() -> None:
@@ -110,6 +133,18 @@ def test_clinical_graph_notebook_runs_mdt_flow_without_coverage_audit() -> None:
     assert "correction_history" not in code
     assert "correct_services" not in code
     assert "correct_specialist" not in code
+
+    integrator_cell = _cell_code(
+        "clinical_plan_graph.ipynb", "mdt-route-integration-graph-run"
+    )
+    handoff_cell = _cell_code(
+        "clinical_plan_graph.ipynb", "integrated-clinical-handoff-graph-export"
+    )
+    assert '"route_integrations"' in integrator_cell
+    assert '"route_integration_inputs"' not in integrator_cell
+    assert "show_stage_trace=False" in integrator_cell
+    assert "final_plan_state = await run_graph_stage" in handoff_cell
+    assert "show_stage_trace=False" in handoff_cell
 
 
 def test_resource_notebook_only_consumes_the_frozen_handoff_graph_api() -> None:

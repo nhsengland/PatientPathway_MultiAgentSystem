@@ -4,24 +4,22 @@ from __future__ import annotations
 
 import copy
 import re
-import unicodedata
-from collections import Counter
-from collections.abc import Mapping
 from typing import Any
 
+from pathway_agent.clinical_plan.domain.mdt_integration.activity_ordering import (
+    order_route_activities,
+)
 from pathway_agent.clinical_plan.domain.mdt_integration.input_schemas import (
     MDTRouteIntegrationInput,
 )
 from pathway_agent.clinical_plan.domain.mdt_integration.schemas import (
+    ActivityFlowEdge,
     ActivityIntegrationChange,
-    ClinicalFlowStep,
-    CrossStepParallelGroup,
-    FlowActivityGroup,
-    FlowEntryRelation,
     IntegratedActivityLineage,
     IntegratedRoutePlan,
     IntegrationFieldChange,
-    RouteClinicalFlow,
+    ParallelActivityGroup,
+    RouteActivityFlow,
     UnresolvedIntegrationIssue,
 )
 from pathway_agent.clinical_plan.domain.mdt_integration.validation import (
@@ -40,20 +38,26 @@ from pathway_agent.shared.validation import LLMResponseError, SchemaValidationEr
 
 _OUTPUT_FIELDS = {
     "route_plan_summary",
-    "final_activities",
-    "integration_changes",
-    "clinical_flow",
+    "activity_decisions",
+    "activity_flow",
     "unresolved_integration_issues",
 }
-_ACTIVITY_WRAPPER_FIELDS = {"activity_id", "source_activity_ids", "activity"}
-_CHANGE_FIELDS = {
-    "decision",
-    "canonical_activity_id",
-    "source_activity_ids",
-    "suppressed_activity_ids",
-    "change_summary",
-    "decision_reason",
-    "field_changes",
+_ACTIVITY_DECISION_FIELDS = {
+    "retained": {"integration_action", "activity_id"},
+    "select_canonical": {
+        "integration_action",
+        "activity_id",
+        "source_activity_ids",
+        "decision_reason",
+    },
+    "consolidate_duplicates": {
+        "integration_action",
+        "activity_id",
+        "source_activity_ids",
+        "decision_reason",
+        "field_changes",
+        "activity",
+    },
 }
 _FIELD_CHANGE_FIELDS = {
     "field_path",
@@ -72,138 +76,6 @@ _MODEL_CONTENT_FIELDS = (
     "completion_and_safety",
     "detail",
 )
-_SINGLE_SOURCE_STRICT_TEXT_PATHS = frozenset(
-    {
-        "pathway_mapping.route_id",
-        "pathway_mapping.step_id",
-        "activity_name",
-        "activity_type",
-        "clinical_timing.urgency",
-        "delivery_requirements.clinical_setting",
-    }
-)
-_SINGLE_SOURCE_EXACT_ARRAY_PATHS = frozenset(
-    {
-        "pathway_mapping.care_need_ids",
-        "delivery_requirements.required_capabilities",
-    }
-)
-_NEGATION_TOKENS = frozenset(
-    {
-        "avoid",
-        "avoided",
-        "contraindicated",
-        "exclude",
-        "excluded",
-        "never",
-        "no",
-        "not",
-        "omit",
-        "omitted",
-        "without",
-    }
-)
-_LATERALITY_TOKENS = frozenset({"bilateral", "left", "right", "unilateral"})
-_FREQUENCY_AND_URGENCY_TOKENS = frozenset(
-    {
-        "continuous",
-        "critical",
-        "daily",
-        "flexible",
-        "fortnightly",
-        "hourly",
-        "immediate",
-        "immediately",
-        "monthly",
-        "prn",
-        "routine",
-        "stat",
-        "time-critical",
-        "twice",
-        "urgent",
-        "weekly",
-    }
-)
-_DIRECTIONAL_ACTION_TOKENS = frozenset(
-    {
-        "administer",
-        "administered",
-        "continue",
-        "continued",
-        "decrease",
-        "decreased",
-        "discontinue",
-        "discontinued",
-        "escalate",
-        "escalated",
-        "hold",
-        "increase",
-        "increased",
-        "start",
-        "started",
-        "stop",
-        "stopped",
-        "withhold",
-        "withheld",
-    }
-)
-_ADMINISTRATION_ROUTE_TOKENS = frozenset(
-    {
-        "inhaled",
-        "intramuscular",
-        "intravenous",
-        "oral",
-        "subcutaneous",
-        "sublingual",
-        "topical",
-    }
-)
-_CONDITIONAL_TOKENS = frozenset({"except", "if", "only", "unless", "when"})
-_MEASUREMENT_UNIT_TOKENS = frozenset(
-    {
-        "cm",
-        "day",
-        "days",
-        "g",
-        "hour",
-        "hours",
-        "kg",
-        "l",
-        "mcg",
-        "mg",
-        "min",
-        "mins",
-        "minute",
-        "minutes",
-        "ml",
-        "mm",
-        "mmol",
-        "month",
-        "months",
-        "week",
-        "weeks",
-    }
-)
-_TEMPORAL_STAGE_TOKENS = frozenset(
-    {
-        "intraoperative",
-        "postoperative",
-        "postprocedural",
-        "preoperative",
-        "preprocedural",
-    }
-)
-_PROTECTED_TOKEN_GROUPS = (
-    _NEGATION_TOKENS,
-    _LATERALITY_TOKENS,
-    _FREQUENCY_AND_URGENCY_TOKENS,
-    _DIRECTIONAL_ACTION_TOKENS,
-    _ADMINISTRATION_ROUTE_TOKENS,
-    _CONDITIONAL_TOKENS,
-    _MEASUREMENT_UNIT_TOKENS,
-)
-_TOKEN_PATTERN = re.compile(r"\d+(?:\.\d+)?|[a-z]+(?:-[a-z]+)*|%")
-_NUMBER_PATTERN = re.compile(r"\d+(?:\.\d+)?")
 
 
 def parse_route_integration(
@@ -216,15 +88,7 @@ def parse_route_integration(
     _require_exact_fields(data, _OUTPUT_FIELDS, "integration output")
     candidate_by_id = integration_input.candidate_by_id
 
-    raw_changes = _parse_raw_changes(data["integration_changes"], candidate_by_id)
-    change_by_canonical = {
-        _required_text(item, "canonical_activity_id"): item
-        for item in raw_changes
-    }
-    if len(change_by_canonical) != len(raw_changes):
-        raise LLMResponseError("Integrator returned duplicate canonical change records")
-
-    raw_final = _object_array(data["final_activities"], "final_activities")
+    raw_final = _object_array(data["activity_decisions"], "activity_decisions")
     if not raw_final:
         raise LLMResponseError("Integrator must return final activities")
     final_activities: list[ClinicalActivity] = []
@@ -234,8 +98,14 @@ def parse_route_integration(
     seen_final_wrappers: dict[str, tuple[int, JsonDict]] = {}
 
     for raw_position, wrapper in enumerate(raw_final, start=1):
-        location = f"final_activities[{raw_position}]"
-        _require_exact_fields(wrapper, _ACTIVITY_WRAPPER_FIELDS, location)
+        location = f"activity_decisions[{raw_position}]"
+        action = _required_text(wrapper, "integration_action")
+        expected_fields = _ACTIVITY_DECISION_FIELDS.get(action)
+        if expected_fields is None:
+            raise LLMResponseError(
+                f"Unknown final activity integration action: {action}"
+            )
+        _require_exact_fields(wrapper, expected_fields, location)
         final_id = _required_text(wrapper, "activity_id")
         if final_id not in candidate_by_id:
             raise LLMResponseError(
@@ -243,25 +113,26 @@ def parse_route_integration(
             )
         previous = seen_final_wrappers.get(final_id)
         if previous is not None:
-            first_position, first_wrapper = previous
-            if wrapper == first_wrapper:
-                continue
-            differing_fields = sorted(
-                field
-                for field in _ACTIVITY_WRAPPER_FIELDS
-                if wrapper[field] != first_wrapper[field]
-            )
+            first_position, _ = previous
             raise LLMResponseError(
-                f"Integrator returned conflicting final activity {final_id} at "
-                f"positions {first_position} and {raw_position}; differing fields="
-                f"{differing_fields}"
+                f"Integrator repeated final activity decision {final_id} at "
+                f"positions {first_position} and {raw_position}"
             )
         seen_final_wrappers[final_id] = (raw_position, wrapper)
         position = len(final_activities) + 1
-        source_ids = _required_strings(
-            wrapper["source_activity_ids"],
-            f"{location}.source_activity_ids",
+        source_ids = (
+            [final_id]
+            if action == "retained"
+            else _required_strings(
+                wrapper["source_activity_ids"],
+                f"{location}.source_activity_ids",
+            )
         )
+        if action != "retained" and len(source_ids) < 2:
+            raise LLMResponseError(
+                f"Final activity {final_id} action {action} requires at least "
+                "two source activities"
+            )
         unknown_sources = set(source_ids) - set(candidate_by_id)
         if unknown_sources:
             raise LLMResponseError(
@@ -281,49 +152,33 @@ def parse_route_integration(
         canonical = candidate_by_id[final_id]
         source_activities = [candidate_by_id[item] for item in source_ids]
         _require_compatible_sources(canonical, source_activities)
-        activity_payload = _object(
-            wrapper["activity"], f"{location}.activity"
-        )
-        final_activity = _build_final_activity(
-            activity_payload,
-            canonical=canonical,
-            integration_input=integration_input,
-            sequence=position,
-        )
-        changed_fields = _changed_fields(canonical, final_activity)
-        raw_change = change_by_canonical.pop(final_id, None)
-
-        if len(source_ids) == 1:
-            if raw_change is not None:
-                raise LLMResponseError(
-                    f"Retained activity {final_id} cannot have a change record"
-                )
-            protected_changed_paths = _protected_single_source_change_paths(
+        if action == "retained":
+            final_activity = _copy_retained_activity(
                 canonical,
-                final_activity,
+                sequence=position,
             )
-            if protected_changed_paths:
-                raise LLMResponseError(
-                    f"Single-source activity {final_id} changed protected or structural "
-                    f"content: {protected_changed_paths}; exact top-level fields="
-                    f"{sorted(changed_fields)}"
-                )
-            if changed_fields:
+            changed_fields: list[str] = []
+        else:
+            if action == "select_canonical":
                 final_activity = _copy_retained_activity(
                     canonical,
                     sequence=position,
                 )
                 changed_fields = []
-            action = "retained"
-        else:
-            if raw_change is None:
-                raise LLMResponseError(
-                    f"Multi-source activity {final_id} requires a change record"
+            else:
+                activity_payload = _object(wrapper["activity"], f"{location}.activity")
+                final_activity = _build_final_activity(
+                    activity_payload,
+                    canonical=canonical,
+                    integration_input=integration_input,
+                    sequence=position,
                 )
+                changed_fields = _changed_fields(canonical, final_activity)
             change = _materialise_change(
-                raw_change,
+                wrapper,
                 route_id=integration_input.route_id,
                 position=len(changes) + 1,
+                decision=action,
                 expected_final_id=final_id,
                 expected_source_ids=source_ids,
                 actual_changed_fields=changed_fields,
@@ -332,7 +187,6 @@ def parse_route_integration(
                 final_activity=final_activity,
             )
             changes.append(change)
-            action = change.decision
 
         lineage.append(
             IntegratedActivityLineage(
@@ -352,11 +206,6 @@ def parse_route_integration(
         )
         final_activities.append(final_activity)
 
-    if change_by_canonical:
-        raise LLMResponseError(
-            "Integration changes are not represented by final activities: "
-            f"{sorted(change_by_canonical)}"
-        )
     candidate_ids = set(candidate_by_id)
     if set(consumed_sources) != candidate_ids or len(consumed_sources) != len(
         set(consumed_sources)
@@ -371,8 +220,10 @@ def parse_route_integration(
         )
 
     final_by_id = {item.activity_id: item for item in final_activities}
-    flow = _parse_flow(data["clinical_flow"], integration_input, final_by_id)
-    flattened_ids = list(flow.activity_ids)
+    flow, ordered_ids = _parse_activity_flow(
+        data["activity_flow"], integration_input, final_by_id
+    )
+    flattened_ids = list(ordered_ids)
     for sequence, activity_id in enumerate(flattened_ids, start=1):
         final_by_id[activity_id].sequence = sequence
     final_activities = [final_by_id[item] for item in flattened_ids]
@@ -380,13 +231,7 @@ def parse_route_integration(
     lineage = [lineage_by_id[item] for item in flattened_ids]
 
     summary = _object(data["route_plan_summary"], "route_plan_summary")
-    _require_exact_fields(
-        summary, {"text", "source_activity_ids"}, "route_plan_summary"
-    )
-    summary_sources = _required_strings(
-        summary["source_activity_ids"], "route_plan_summary.source_activity_ids"
-    )
-    _require_ids(summary_sources, set(final_by_id), "route_plan_summary")
+    _require_exact_fields(summary, {"text"}, "route_plan_summary")
 
     issues = _parse_issues(
         data["unresolved_integration_issues"],
@@ -397,11 +242,11 @@ def parse_route_integration(
         route_status=integration_input.route.route_status.value,
         activation_condition=integration_input.route.activation_condition,
         route_plan_summary=_required_text(summary, "text"),
-        route_plan_summary_source_activity_ids=summary_sources,
+        route_plan_summary_source_activity_ids=list(flattened_ids),
         final_activities=final_activities,
         activity_lineage=lineage,
         integration_changes=changes,
-        clinical_flow=flow,
+        activity_flow=flow,
         unresolved_integration_issues=issues,
         source_input_hash=integration_input.revised_route_content_hash,
         input_version=integration_input.input_version,
@@ -463,7 +308,7 @@ def _copy_retained_activity(
     *,
     sequence: int,
 ) -> ClinicalActivity:
-    """Return an exact canonical activity for a retained single-source result."""
+    """Copy canonical content for an action that does not consolidate fields."""
 
     activity = copy.deepcopy(canonical)
     activity.sequence = sequence
@@ -477,6 +322,7 @@ def _materialise_change(
     *,
     route_id: str,
     position: int,
+    decision: str,
     expected_final_id: str,
     expected_source_ids: list[str],
     actual_changed_fields: list[str],
@@ -484,30 +330,24 @@ def _materialise_change(
     sources: list[ClinicalActivity],
     final_activity: ClinicalActivity,
 ) -> ActivityIntegrationChange:
-    decision = _required_text(raw, "decision")
-    canonical_id = _required_text(raw, "canonical_activity_id")
+    canonical_id = _required_text(raw, "activity_id")
     source_ids = _required_strings(
-        raw["source_activity_ids"], "integration_changes.source_activity_ids"
+        raw["source_activity_ids"], "activity_decisions.source_activity_ids"
     )
-    suppressed = _required_strings(
-        raw["suppressed_activity_ids"],
-        "integration_changes.suppressed_activity_ids",
-    )
+    suppressed = [item for item in source_ids if item != canonical_id]
     if canonical_id != expected_final_id or source_ids != expected_source_ids:
         raise LLMResponseError(
-            f"Integration change for {expected_final_id} differs from final lineage"
+            f"Activity decision for {expected_final_id} differs from final lineage"
         )
-    if set(suppressed) != set(source_ids) - {canonical_id}:
-        raise LLMResponseError(
-            f"Integration change for {expected_final_id} has invalid suppressed IDs"
-        )
-    raw_field_changes = _object_array(
-        raw["field_changes"], "integration_changes.field_changes"
+    raw_field_changes = (
+        _object_array(raw["field_changes"], "activity_decisions.field_changes")
+        if decision == "consolidate_duplicates"
+        else []
     )
     field_changes: list[IntegrationFieldChange] = []
     for item in raw_field_changes:
         _require_exact_fields(
-            item, _FIELD_CHANGE_FIELDS, "integration_changes.field_changes[]"
+            item, _FIELD_CHANGE_FIELDS, "activity_decisions.field_changes[]"
         )
         field_change = IntegrationFieldChange(
             field_path=_required_text(item, "field_path"),
@@ -515,7 +355,7 @@ def _materialise_change(
             source_activity_ids=tuple(
                 _required_strings(
                     item["source_activity_ids"],
-                    "integration_changes.field_changes.source_activity_ids",
+                    "activity_decisions.field_changes.source_activity_ids",
                 )
             ),
             reason=_required_text(item, "reason"),
@@ -558,7 +398,11 @@ def _materialise_change(
         canonical_activity_id=canonical_id,
         source_activity_ids=tuple(source_ids),
         suppressed_activity_ids=tuple(suppressed),
-        change_summary=_required_text(raw, "change_summary"),
+        change_summary=(
+            f"Selected canonical source {canonical_id} without content changes."
+            if decision == "select_canonical"
+            else "Consolidated duplicate sources into the canonical activity."
+        ),
         decision_reason=_required_text(raw, "decision_reason"),
         field_changes=tuple(field_changes),
     )
@@ -630,155 +474,103 @@ def _is_source_bounded(final_value: Any, source_values: list[Any]) -> bool:
     return final_value in source_values
 
 
-def _parse_flow(
+def _parse_activity_flow(
     value: Any,
     integration_input: MDTRouteIntegrationInput,
     final_by_id: dict[str, ClinicalActivity],
-) -> RouteClinicalFlow:
-    data = _object(value, "clinical_flow")
+) -> tuple[RouteActivityFlow, tuple[str, ...]]:
+    data = _object(value, "activity_flow")
     _require_exact_fields(
         data,
-        {"flow_steps", "cross_step_parallel_groups", "ordering_summary"},
-        "clinical_flow",
+        {"edges", "parallel_groups"},
+        "activity_flow",
     )
-    steps: list[ClinicalFlowStep] = []
-    group_position = 0
-    for raw_step in _object_array(data["flow_steps"], "clinical_flow.flow_steps"):
-        _require_exact_fields(
-            raw_step,
-            {
-                "step_number",
-                "route_step_id",
-                "step_name",
-                "activity_groups",
-                "entry_relations",
-                "ordering_reason",
-            },
-            "clinical_flow.flow_steps[]",
-        )
-        step_number = _positive_int(raw_step["step_number"], "step_number")
-        groups: list[FlowActivityGroup] = []
-        for raw_group in _object_array(
-            raw_step["activity_groups"], "clinical_flow.activity_groups"
-        ):
-            _require_exact_fields(
-                raw_group,
-                {
-                    "execution_relationship",
-                    "activity_ids",
-                    "parallelism_reason",
-                },
-                "clinical_flow.activity_groups[]",
-            )
-            group_position += 1
-            ids = _required_strings(
-                raw_group["activity_ids"], "clinical_flow.activity_groups.activity_ids"
-            )
-            _require_ids(ids, set(final_by_id), "clinical_flow.activity_groups")
-            groups.append(
-                FlowActivityGroup(
-                    group_id=(
-                        f"{integration_input.route_id}:flow:group:{group_position:03d}"
-                    ),
-                    execution_relationship=_required_text(
-                        raw_group, "execution_relationship"
-                    ),
-                    activity_ids=tuple(ids),
-                    parallelism_reason=str(
-                        raw_group.get("parallelism_reason") or ""
-                    ).strip(),
-                )
-            )
-        relations = tuple(
-            _parse_entry_relation(item, set(final_by_id))
-            for item in _object_array(
-                raw_step["entry_relations"], "clinical_flow.entry_relations"
-            )
-        )
-        steps.append(
-            ClinicalFlowStep(
-                flow_step_id=(
-                    f"{integration_input.route_id}:flow:step:{step_number:03d}"
-                ),
-                step_number=step_number,
-                route_step_id=_required_text(raw_step, "route_step_id"),
-                step_name=_required_text(raw_step, "step_name"),
-                activity_groups=tuple(groups),
-                entry_relations=relations,
-                ordering_reason=_required_text(raw_step, "ordering_reason"),
-            )
-        )
-    parallel_groups: list[CrossStepParallelGroup] = []
+    known_ids = set(final_by_id)
+    edges = tuple(
+        _parse_activity_flow_edge(item, known_ids)
+        for item in _object_array(data["edges"], "activity_flow.edges")
+    )
+    parallel_groups: list[ParallelActivityGroup] = []
     for position, raw in enumerate(
-        _object_array(
-            data["cross_step_parallel_groups"],
-            "clinical_flow.cross_step_parallel_groups",
-        ),
+        _object_array(data["parallel_groups"], "activity_flow.parallel_groups"),
         start=1,
     ):
         _require_exact_fields(
             raw,
-            {"activity_ids", "relationship", "reason"},
-            "clinical_flow.cross_step_parallel_groups[]",
+            {"activity_ids", "reason"},
+            "activity_flow.parallel_groups[]",
         )
-        ids = _required_strings(
-            raw["activity_ids"], "cross_step_parallel_groups.activity_ids"
-        )
-        _require_ids(ids, set(final_by_id), "cross_step_parallel_groups")
+        ids = _required_strings(raw["activity_ids"], "parallel_groups.activity_ids")
+        _require_ids(ids, known_ids, "activity_flow.parallel_groups")
         parallel_groups.append(
-            CrossStepParallelGroup(
+            ParallelActivityGroup(
                 group_id=(
-                    f"{integration_input.route_id}:flow:parallel:{position:03d}"
+                    f"{integration_input.route_id}:activity-flow:parallel:{position:03d}"
                 ),
                 activity_ids=tuple(ids),
-                relationship=_required_text(raw, "relationship"),
                 reason=_required_text(raw, "reason"),
             )
         )
-    summary = _object(data["ordering_summary"], "clinical_flow.ordering_summary")
-    _require_exact_fields(
-        summary, {"text", "source_activity_ids"}, "clinical_flow.ordering_summary"
+    activity_order = {
+        activity.activity_id: position
+        for position, activity in enumerate(integration_input.revised_activities)
+        if activity.activity_id in final_by_id
+    }
+    flow = RouteActivityFlow(
+        edges=edges,
+        parallel_groups=tuple(parallel_groups),
+        activity_ids=tuple(final_by_id),
+        entry_activity_ids=tuple(final_by_id),
+        terminal_activity_ids=tuple(final_by_id),
+        ordering_layers=(tuple(final_by_id),),
     )
-    summary_ids = _required_strings(
-        summary["source_activity_ids"],
-        "clinical_flow.ordering_summary.source_activity_ids",
-    )
-    _require_ids(summary_ids, set(final_by_id), "clinical_flow.ordering_summary")
-    return RouteClinicalFlow(
-        flow_steps=tuple(steps),
-        cross_step_parallel_groups=tuple(parallel_groups),
-        ordering_summary=_required_text(summary, "text"),
-        ordering_summary_source_activity_ids=tuple(summary_ids),
-    )
+    try:
+        flow, ordered_ids = order_route_activities(
+            route_id=integration_input.route_id,
+            activities=list(final_by_id.values()),
+            activity_flow=flow,
+            activity_order=activity_order,
+            route_activation_condition=integration_input.route.activation_condition,
+        )
+    except SchemaValidationError as exc:
+        raise LLMResponseError(f"Integrator activity flow is invalid: {exc}") from exc
+    return flow, ordered_ids
 
 
-def _parse_entry_relation(
+def _parse_activity_flow_edge(
     raw: JsonDict,
     known_final_ids: set[str],
-) -> FlowEntryRelation:
+) -> ActivityFlowEdge:
     _require_exact_fields(
         raw,
         {
-            "predecessor_activity_id",
-            "successor_activity_ids",
+            "from_activity_id",
+            "to_activity_id",
             "relation",
-            "strength",
+            "condition",
             "reason",
         },
-        "clinical_flow.entry_relations[]",
+        "activity_flow.edges[]",
     )
-    predecessor = _required_text(raw, "predecessor_activity_id")
-    successors = _required_strings(
-        raw["successor_activity_ids"], "entry_relations.successor_activity_ids"
+    predecessor = _required_text(raw, "from_activity_id")
+    successor = _required_text(raw, "to_activity_id")
+    _require_ids(
+        [predecessor, successor],
+        known_final_ids,
+        "activity_flow.edges",
     )
-    _require_ids([predecessor, *successors], known_final_ids, "entry_relations")
-    return FlowEntryRelation(
-        predecessor_activity_id=predecessor,
-        successor_activity_ids=tuple(successors),
+    edge = ActivityFlowEdge(
+        from_activity_id=predecessor,
+        to_activity_id=successor,
         relation=_required_text(raw, "relation"),
-        strength=_required_text(raw, "strength"),
+        condition=_text(raw, "condition"),
         reason=_required_text(raw, "reason"),
     )
+    try:
+        edge.validate()
+    except SchemaValidationError as exc:
+        raise LLMResponseError(f"Invalid activity flow edge: {exc}") from exc
+    return edge
 
 
 def _parse_issues(
@@ -822,27 +614,6 @@ def _parse_issues(
     return issues
 
 
-def _parse_raw_changes(
-    value: Any,
-    candidates: dict[str, ClinicalActivity],
-) -> list[JsonDict]:
-    changes = _object_array(value, "integration_changes")
-    for item in changes:
-        _require_exact_fields(item, _CHANGE_FIELDS, "integration_changes[]")
-        ids = [
-            _required_text(item, "canonical_activity_id"),
-            *_required_strings(
-                item["source_activity_ids"], "integration_changes.source_activity_ids"
-            ),
-            *_required_strings(
-                item["suppressed_activity_ids"],
-                "integration_changes.suppressed_activity_ids",
-            ),
-        ]
-        _require_ids(ids, set(candidates), "integration_changes")
-    return changes
-
-
 def _require_compatible_sources(
     canonical: ClinicalActivity,
     sources: list[ClinicalActivity],
@@ -877,146 +648,6 @@ def _changed_fields(
         if source_data[field] != final_data[field]:
             result.append(field)
     return result
-
-
-def _protected_single_source_change_paths(
-    source: ClinicalActivity,
-    final: ClinicalActivity,
-) -> list[str]:
-    """Return non-canonicalisable scope, structure, or protected-fact changes."""
-
-    source_data = source.to_dict()
-    final_data = final.to_dict()
-    source_content = {
-        "pathway_mapping": {
-            "route_id": source_data["pathway_mapping"]["route_id"],
-            "step_id": source_data["pathway_mapping"]["step_id"],
-            "care_need_ids": source_data["pathway_mapping"]["care_need_ids"],
-        },
-        **{field: source_data[field] for field in _MODEL_CONTENT_FIELDS[1:]},
-    }
-    final_content = {
-        "pathway_mapping": {
-            "route_id": final_data["pathway_mapping"]["route_id"],
-            "step_id": final_data["pathway_mapping"]["step_id"],
-            "care_need_ids": final_data["pathway_mapping"]["care_need_ids"],
-        },
-        **{field: final_data[field] for field in _MODEL_CONTENT_FIELDS[1:]},
-    }
-    return _protected_single_source_paths(source_content, final_content)
-
-
-def _protected_single_source_paths(
-    source: Any,
-    revised: Any,
-    path: str = "",
-) -> list[str]:
-    """Allow disposable prose drift while protecting structure and clinical facts."""
-
-    if source == revised:
-        return []
-    if isinstance(source, Mapping) and isinstance(revised, Mapping):
-        result: list[str] = []
-        for key in sorted(set(source) | set(revised)):
-            child_path = f"{path}.{key}" if path else str(key)
-            if key not in source or key not in revised:
-                result.append(child_path)
-            else:
-                result.extend(
-                    _protected_single_source_paths(
-                        source[key],
-                        revised[key],
-                        child_path,
-                    )
-                )
-        return result
-    if isinstance(source, list) and isinstance(revised, list):
-        return _protected_single_source_list_paths(source, revised, path=path)
-    if isinstance(source, str) and isinstance(revised, str):
-        if path in _SINGLE_SOURCE_STRICT_TEXT_PATHS:
-            return (
-                [] if _normalised_text(source) == _normalised_text(revised) else [path]
-            )
-        return (
-            [path]
-            if _protected_facts_changed(_tokens(source), _tokens(revised))
-            else []
-        )
-    return [path]
-
-
-def _protected_single_source_list_paths(
-    source: list[Any],
-    revised: list[Any],
-    *,
-    path: str,
-) -> list[str]:
-    if len(source) != len(revised):
-        return [path]
-    if path in _SINGLE_SOURCE_EXACT_ARRAY_PATHS or path.endswith(
-        ".responsible_personnel"
-    ):
-        if not all(isinstance(item, str) for item in (*source, *revised)):
-            return [path]
-        source_values = Counter(_normalised_text(item) for item in source)
-        revised_values = Counter(_normalised_text(item) for item in revised)
-        return [] if source_values == revised_values else [path]
-    if all(isinstance(item, str) for item in (*source, *revised)):
-        source_values = Counter(_normalised_text(item) for item in source)
-        revised_values = Counter(_normalised_text(item) for item in revised)
-        if source_values == revised_values:
-            return []
-        return (
-            [path]
-            if any(
-                _protected_facts_changed(_tokens(old), _tokens(new))
-                for old, new in zip(source, revised, strict=True)
-            )
-            else []
-        )
-    if all(isinstance(item, Mapping) for item in (*source, *revised)):
-        result: list[str] = []
-        for index, (old, new) in enumerate(zip(source, revised, strict=True)):
-            result.extend(
-                _protected_single_source_paths(
-                    old,
-                    new,
-                    f"{path}[{index}]",
-                )
-            )
-        return result
-    return [path]
-
-
-def _protected_facts_changed(
-    source_tokens: tuple[str, ...],
-    revised_tokens: tuple[str, ...],
-) -> bool:
-    source_set = set(source_tokens)
-    revised_set = set(revised_tokens)
-    if {token for token in source_tokens if _NUMBER_PATTERN.fullmatch(token)} != {
-        token for token in revised_tokens if _NUMBER_PATTERN.fullmatch(token)
-    }:
-        return True
-    if any(
-        source_set.intersection(group) != revised_set.intersection(group)
-        for group in _PROTECTED_TOKEN_GROUPS
-    ):
-        return True
-
-    source_stages = source_set.intersection(_TEMPORAL_STAGE_TOKENS)
-    revised_stages = revised_set.intersection(_TEMPORAL_STAGE_TOKENS)
-    return source_stages != revised_stages
-
-
-def _normalised_text(value: str) -> str:
-    normalised = unicodedata.normalize("NFKC", value).casefold()
-    return " ".join(_tokens(normalised))
-
-
-def _tokens(value: str) -> tuple[str, ...]:
-    normalised = unicodedata.normalize("NFKC", value).casefold()
-    return tuple(_TOKEN_PATTERN.findall(normalised))
 
 
 def _field_value(data: JsonDict, path: str) -> Any:
@@ -1055,6 +686,13 @@ def _required_text(data: JsonDict, field: str) -> str:
     return value
 
 
+def _text(data: JsonDict, field: str) -> str:
+    value = data.get(field)
+    if not isinstance(value, str):
+        raise LLMResponseError(f"Integrator field {field} must be a string")
+    return value.strip()
+
+
 def _strings(value: Any, field: str) -> list[str]:
     if not isinstance(value, list):
         raise LLMResponseError(f"Integrator {field} must be an array")
@@ -1077,12 +715,6 @@ def _require_ids(values: list[str], known: set[str], field: str) -> None:
         raise LLMResponseError(
             f"Integrator {field} references unknown IDs: {sorted(unknown)}"
         )
-
-
-def _positive_int(value: Any, field: str) -> int:
-    if isinstance(value, bool) or not isinstance(value, int) or value < 1:
-        raise LLMResponseError(f"Integrator {field} must be a positive integer")
-    return value
 
 
 __all__ = ["parse_route_integration"]

@@ -634,104 +634,59 @@ class StructuredLLMStub:
         integration_input = payload["integration_input"]
         route = integration_input["route_context"]
         candidates = integration_input["revised_activities"]
-        activity_ids = [item["activity_id"] for item in candidates]
 
-        final_activities = []
+        activity_decisions = []
         activities_by_step: dict[str, list[str]] = {}
         for candidate in candidates:
             activity_id = candidate["activity_id"]
-            clinical_content = dict(candidate["clinical_content"])
-            # Duration is an immutable deterministic field in the integration
-            # input, not part of the ClinicalAgent-compatible model schema.
-            clinical_content["clinical_timing"] = {
-                key: value
-                for key, value in clinical_content["clinical_timing"].items()
-                if key != "duration"
-            }
-            final_activities.append(
+            activity_decisions.append(
                 {
+                    "integration_action": "retained",
                     "activity_id": activity_id,
-                    "source_activity_ids": [activity_id],
-                    "activity": clinical_content,
                 }
             )
-            step_id = clinical_content["pathway_mapping"]["step_id"]
+            step_id = candidate["clinical_content"]["pathway_mapping"]["step_id"]
             activities_by_step.setdefault(step_id, []).append(activity_id)
 
-        flow_steps = []
+        edges = []
         preceding_activity_ids: list[str] = []
         for route_step in route["steps"]:
             step_ids = activities_by_step.get(route_step["step_id"], [])
             if not step_ids:
                 continue
-            step_number = len(flow_steps) + 1
-            execution_relationship = (
-                "single" if len(step_ids) == 1 else "independent_parallel"
-            )
-            entry_relations = []
             if preceding_activity_ids:
-                entry_relations = [
+                edges.extend(
                     {
-                        "predecessor_activity_id": preceding_activity_ids[-1],
-                        "successor_activity_ids": step_ids,
-                        "relation": "finish_to_start",
-                        "strength": "required",
+                        "from_activity_id": predecessor_id,
+                        "to_activity_id": successor_id,
+                        "relation": "required_before",
+                        "condition": "",
                         "reason": (
                             "The preceding route step must be completed before this "
                             "route step begins."
                         ),
                     }
-                ]
-            flow_steps.append(
-                {
-                    "step_number": step_number,
-                    "route_step_id": route_step["step_id"],
-                    "step_name": route_step["step_description"],
-                    "activity_groups": [
-                        {
-                            "execution_relationship": execution_relationship,
-                            "activity_ids": step_ids,
-                            "parallelism_reason": (
-                                "These distinct route-local activities have no "
-                                "source-stated dependency on one another."
-                                if len(step_ids) > 1
-                                else ""
-                            ),
-                        }
-                    ],
-                    "entry_relations": entry_relations,
-                    "ordering_reason": (
-                        "This is the first populated Architect route step."
-                        if not preceding_activity_ids
-                        else "This preserves the Architect route-step order."
-                    ),
-                }
-            )
+                    for predecessor_id in preceding_activity_ids
+                    for successor_id in step_ids
+                )
             preceding_activity_ids = step_ids
 
         return {
             "route_plan_summary": {
                 "text": (
-                    "All final revised activities were retained and arranged in "
-                    "the current route's clinical step order."
+                    "All final revised activities were retained. The route progresses "
+                    "through its clinical steps, permits explicitly grouped work to "
+                    "overlap, and ends with the activities in its final populated step."
                 ),
-                "source_activity_ids": activity_ids,
             },
-            "final_activities": final_activities,
-            "integration_changes": [],
-            "clinical_flow": {
-                "flow_steps": flow_steps,
-                "cross_step_parallel_groups": [],
-                "ordering_summary": {
-                    "text": (
-                        "Activities follow the Architect route-step order; activities "
-                        "within the same populated step may proceed independently."
-                    ),
-                    "source_activity_ids": activity_ids,
-                },
+            "activity_decisions": activity_decisions,
+            "activity_flow": {
+                "edges": edges,
+                "parallel_groups": [],
             },
             "unresolved_integration_issues": [],
         }
+
 
 def _service_title_for_need(need: JsonDict, patient_text: str) -> str:
     capability_text = " ".join(

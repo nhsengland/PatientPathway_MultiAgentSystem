@@ -9,7 +9,7 @@ decisions.
 from __future__ import annotations
 
 import json
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 from datetime import UTC, datetime, timedelta
 from enum import Enum
 from hashlib import sha256
@@ -303,7 +303,7 @@ class OperationalActivity(StrictModel):
     activation_status: str = "active"
     condition_id: str | None = None
     informational: bool = False
-    allow_parallel: bool = False
+    parallel_activity_ids: tuple[str, ...] = ()
     earliest_start: datetime
     latest_finish: datetime | None = None
     clinical_window_status: str = "CLINICAL_WINDOW_UNSPECIFIED"
@@ -342,6 +342,11 @@ class OperationalActivity(StrictModel):
             raise ValueError("conditional activity requires condition_id")
         if self.mapping_status not in {"mapped", "not_required", "unmapped"}:
             raise ValueError("invalid mapping_status")
+        if (
+            self.activity_id in self.parallel_activity_ids
+            or len(self.parallel_activity_ids) != len(set(self.parallel_activity_ids))
+        ):
+            raise ValueError("invalid parallel activity IDs")
         bad = [
             requirement.requirement_id
             for requirement in self.requirements
@@ -462,7 +467,35 @@ class CompiledPathway(StrictModel):
         for activity in self.activities:
             if activity.condition_id and activity.condition_id not in condition_ids:
                 raise ValueError(f"unknown condition {activity.condition_id}")
+            unknown_parallel = set(activity.parallel_activity_ids) - known
+            if unknown_parallel:
+                raise ValueError(
+                    f"unknown parallel activities for {activity.activity_id}: "
+                    f"{sorted(unknown_parallel)}"
+                )
+        activity_by_id = {activity.activity_id: activity for activity in self.activities}
+        for activity in self.activities:
+            for parallel_id in activity.parallel_activity_ids:
+                if activity.activity_id not in activity_by_id[
+                    parallel_id
+                ].parallel_activity_ids:
+                    raise ValueError(
+                        f"parallel authorisation between {activity.activity_id} and "
+                        f"{parallel_id} must be symmetric"
+                    )
         _validate_dag(known, self.temporal_edges)
+        successors: dict[str, set[str]] = {activity_id: set() for activity_id in known}
+        for edge in self.temporal_edges:
+            successors[edge.predecessor_activity_id].add(edge.successor_activity_id)
+        for activity in self.activities:
+            for parallel_id in activity.parallel_activity_ids:
+                if _has_path(successors, activity.activity_id, parallel_id) or _has_path(
+                    successors, parallel_id, activity.activity_id
+                ):
+                    raise ValueError(
+                        f"parallel authorisation between {activity.activity_id} and "
+                        f"{parallel_id} conflicts with a temporal dependency path"
+                    )
         return self
 
 
@@ -1055,3 +1088,21 @@ def _validate_dag(node_ids: Iterable[str], edges: Iterable[TemporalEdge]) -> Non
                 ready.sort()
     if visited != len(indegree):
         raise ValueError("temporal dependency graph contains a cycle")
+
+
+def _has_path(
+    successors: Mapping[str, set[str]],
+    start: str,
+    target: str,
+) -> bool:
+    pending = list(successors[start])
+    visited: set[str] = set()
+    while pending:
+        node = pending.pop()
+        if node == target:
+            return True
+        if node in visited:
+            continue
+        visited.add(node)
+        pending.extend(successors[node] - visited)
+    return False

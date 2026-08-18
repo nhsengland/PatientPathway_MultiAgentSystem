@@ -559,10 +559,15 @@ class ScheduleValidator:
             for entry in attempt.entries
             if entry.start_slot is not None
             and entry.end_slot is not None
-            and not activities[entry.activity_id].allow_parallel
         )
-        for previous, current in itertools.pairwise(patient_intervals):
-            if current[0] < previous[1]:
+        for previous, current in itertools.combinations(patient_intervals, 2):
+            previous_activity = activities[previous[2]]
+            current_activity = activities[current[2]]
+            overlap_authorised = (
+                current[2] in previous_activity.parallel_activity_ids
+                and previous[2] in current_activity.parallel_activity_ids
+            )
+            if current[0] < previous[1] and not overlap_authorised:
                 violations.append(
                     f"patient overlap between {previous[2]} and {current[2]}"
                 )

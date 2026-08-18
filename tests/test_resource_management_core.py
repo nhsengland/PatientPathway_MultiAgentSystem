@@ -411,6 +411,30 @@ def test_relative_window_offsets_and_patient_unary_are_enforced() -> None:
     assert first.planned_end <= ANCHOR + timedelta(minutes=120)
 
 
+def test_patient_overlap_is_authorised_only_for_the_explicit_activity_pair() -> None:
+    ct = _activity("activity:ct", "diagnostic_imaging")
+    mri = _activity("activity:mri", "diagnostic_imaging")
+    xray = _activity("activity:xray", "diagnostic_imaging")
+    ct["parallel_activity_ids"] = [mri["activity_id"]]
+    mri["parallel_activity_ids"] = [ct["activity_id"]]
+    handoff = _handoff(ct, mri, xray)
+    snapshot = _snapshot(_resource("scanner:1", ResourceKind.IMAGING, capacity=3))
+
+    result = _baseline_graph().run(
+        handoff,
+        snapshot=snapshot,
+        mapping_rules=(_rule("diagnostic_imaging", ResourceKind.IMAGING),),
+        idempotency_key="pairwise-parallelism",
+    )
+
+    entries = {entry.activity_id: entry for entry in result.entries}
+    assert entries[ct["activity_id"]].start_slot == entries[mri["activity_id"]].start_slot
+    assert entries[xray["activity_id"]].start_slot >= max(
+        entries[ct["activity_id"]].end_slot,
+        entries[mri["activity_id"]].end_slot,
+    )
+
+
 def test_unmapped_active_activity_fails_closed() -> None:
     result = _baseline_graph().run(
         _handoff(_activity("activity:unknown", "other")),

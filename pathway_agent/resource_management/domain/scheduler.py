@@ -9,7 +9,7 @@ from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import dataclass
 from datetime import datetime, timedelta
 from hashlib import sha256
-from itertools import product
+from itertools import combinations, product
 
 from pathway_agent.resource_management.domain.models import (
     ActivityDisposition,
@@ -101,7 +101,10 @@ class GlobalScheduleSolver:
         available = snapshot.capacity_index()
         entries: dict[str, ScheduleEntry] = {}
         conflicts: list[ConflictItem] = []
-        patient_intervals: list[tuple[int, int]] = []
+        patient_intervals: list[tuple[int, int, str]] = []
+        activity_by_id = {
+            activity.activity_id: activity for activity in pathway.activities
+        }
         condition_states = {
             condition.condition_id: condition.state for condition in pathway.conditions
         }
@@ -163,8 +166,12 @@ class GlobalScheduleSolver:
             selected: _BundleOption | None = None
             for start in range(earliest, latest_start + 1):
                 end = start + duration_slots
-                if not activity.allow_parallel and _overlaps_any(
-                    start, end, patient_intervals
+                if _overlaps_disallowed_activity(
+                    activity,
+                    start,
+                    end,
+                    patient_intervals,
+                    activity_by_id,
                 ):
                     continue
                 allocations = _select_available_allocations(
@@ -207,8 +214,13 @@ class GlobalScheduleSolver:
                 for slot in range(allocation.start_slot, allocation.end_slot):
                     key = (allocation.resource_id, slot)
                     available[key] = available.get(key, 0) - allocation.quantity
-            if not activity.allow_parallel:
-                patient_intervals.append((selected.start_slot, selected.end_slot))
+            patient_intervals.append(
+                (
+                    selected.start_slot,
+                    selected.end_slot,
+                    activity.activity_id,
+                )
+            )
             entry = _scheduled_entry(activity, selected, snapshot)
             entries[activity.activity_id] = entry
             previous = previous_by_activity.get(activity.activity_id)
@@ -327,17 +339,19 @@ class GlobalScheduleSolver:
         for key, terms in resource_usage.items():
             model.Add(sum(terms) <= max(0, base_capacity.get(key, 0)))
 
-        # A target patient cannot occupy two non-parallel activities.
-        for slot in range(snapshot.horizon_slots):
-            terms = []
-            for activity in schedulable:
-                if activity.allow_parallel:
-                    continue
-                for index, option in enumerate(all_options[activity.activity_id]):
-                    if option.start_slot <= slot < option.end_slot:
-                        terms.append(option_vars[(activity.activity_id, index)])
-            if terms:
-                model.Add(sum(terms) <= 1)
+        # Overlap is authorised per activity pair, never as a global flag.
+        for first, second in combinations(schedulable, 2):
+            if _activities_can_overlap(first, second):
+                continue
+            for slot in range(snapshot.horizon_slots):
+                terms = [
+                    option_vars[(activity.activity_id, index)]
+                    for activity in (first, second)
+                    for index, option in enumerate(all_options[activity.activity_id])
+                    if option.start_slot <= slot < option.end_slot
+                ]
+                if terms:
+                    model.Add(sum(terms) <= 1)
 
         for edge in pathway.temporal_edges:
             predecessor = edge.predecessor_activity_id
@@ -1072,9 +1086,28 @@ def _topological_order(
     return tuple(ordered)
 
 
-def _overlaps_any(start: int, end: int, intervals: Iterable[tuple[int, int]]) -> bool:
+def _activities_can_overlap(
+    first: OperationalActivity,
+    second: OperationalActivity,
+) -> bool:
+    return (
+        second.activity_id in first.parallel_activity_ids
+        and first.activity_id in second.parallel_activity_ids
+    )
+
+
+def _overlaps_disallowed_activity(
+    activity: OperationalActivity,
+    start: int,
+    end: int,
+    intervals: Iterable[tuple[int, int, str]],
+    activity_by_id: Mapping[str, OperationalActivity],
+) -> bool:
     return any(
-        start < other_end and other_start < end for other_start, other_end in intervals
+        start < other_end
+        and other_start < end
+        and not _activities_can_overlap(activity, activity_by_id[other_activity_id])
+        for other_start, other_end, other_activity_id in intervals
     )
 
 

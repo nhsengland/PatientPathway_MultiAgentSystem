@@ -287,7 +287,11 @@ class OperationalPathwayCompiler:
             activation_status=activation_status,
             condition_id=condition_id,
             informational=informational,
-            allow_parallel=bool(raw.get("allow_parallel", False)),
+            parallel_activity_ids=tuple(
+                str(value)
+                for value in _sequence(raw.get("parallel_activity_ids"))
+                if str(value).strip()
+            ),
             earliest_start=earliest,
             latest_finish=latest,
             clinical_window_status=window_status,

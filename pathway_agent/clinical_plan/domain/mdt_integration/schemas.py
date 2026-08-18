@@ -9,19 +9,12 @@ from pathway_agent.shared.serialization import JsonDict, to_jsonable
 from pathway_agent.shared.validation import SCHEMA_VERSION, SchemaValidationError
 
 INTEGRATION_ACTIONS = ("retained", "select_canonical", "consolidate_duplicates")
+ACTIVITY_FLOW_RELATIONS = ("required_before", "conditional_before")
 FIELD_CHANGE_OPERATIONS = (
     "select_source_value",
     "union_and_deduplicate",
     "source_bounded_rewrite",
 )
-FLOW_RELATIONS = ("finish_to_start", "start_to_start")
-FLOW_STRENGTHS = ("required", "recommended")
-EXECUTION_RELATIONSHIPS = (
-    "single",
-    "independent_parallel",
-    "coordinated_parallel",
-)
-CROSS_STEP_RELATIONSHIPS = ("background_continuous",)
 INTEGRATION_ISSUE_TYPES = (
     "duplicate_ambiguity",
     "temporal_conflict",
@@ -89,13 +82,9 @@ class ActivityIntegrationChange:
                 "Integration suppressed activities must be all non-canonical sources"
             )
         if self.decision == "select_canonical" and self.field_changes:
-            raise SchemaValidationError(
-                "select_canonical cannot contain field changes"
-            )
+            raise SchemaValidationError("select_canonical cannot contain field changes")
         if self.decision == "consolidate_duplicates" and not self.field_changes:
-            raise SchemaValidationError(
-                "consolidate_duplicates requires field changes"
-            )
+            raise SchemaValidationError("consolidate_duplicates requires field changes")
         for item in self.field_changes:
             item.validate()
 
@@ -155,101 +144,43 @@ class IntegratedActivityLineage:
 
 
 @dataclass(frozen=True, slots=True)
-class FlowEntryRelation:
-    predecessor_activity_id: str
-    successor_activity_ids: tuple[str, ...]
+class ActivityFlowEdge:
+    from_activity_id: str
+    to_activity_id: str
     relation: str
-    strength: str
+    condition: str
     reason: str
 
     def validate(self) -> None:
         if (
-            not self.predecessor_activity_id
-            or not self.successor_activity_ids
-            or self.relation not in FLOW_RELATIONS
-            or self.strength not in FLOW_STRENGTHS
+            not self.from_activity_id
+            or not self.to_activity_id
+            or self.relation not in ACTIVITY_FLOW_RELATIONS
             or not self.reason.strip()
         ):
-            raise SchemaValidationError("FlowEntryRelation is incomplete")
-        if self.predecessor_activity_id in self.successor_activity_ids:
-            raise SchemaValidationError("Flow entry relation cannot contain a self-edge")
-        if len(self.successor_activity_ids) != len(set(self.successor_activity_ids)):
-            raise SchemaValidationError("Flow entry relation has duplicate successors")
-
-    def to_dict(self) -> JsonDict:
-        self.validate()
-        return to_jsonable(self)
-
-
-@dataclass(frozen=True, slots=True)
-class FlowActivityGroup:
-    group_id: str
-    execution_relationship: str
-    activity_ids: tuple[str, ...]
-    parallelism_reason: str
-
-    def validate(self) -> None:
-        if (
-            not self.group_id
-            or self.execution_relationship not in EXECUTION_RELATIONSHIPS
-            or not self.activity_ids
-        ):
-            raise SchemaValidationError("FlowActivityGroup is incomplete")
-        if len(self.activity_ids) != len(set(self.activity_ids)):
-            raise SchemaValidationError("Flow activity group has duplicate activities")
-        if self.execution_relationship == "single":
-            if len(self.activity_ids) != 1 or self.parallelism_reason:
-                raise SchemaValidationError("Single flow group has invalid parallelism")
-        elif len(self.activity_ids) < 2 or not self.parallelism_reason.strip():
+            raise SchemaValidationError("ActivityFlowEdge is incomplete")
+        if self.from_activity_id == self.to_activity_id:
+            raise SchemaValidationError("Activity flow edge cannot be a self-edge")
+        if self.relation == "required_before" and self.condition:
             raise SchemaValidationError(
-                "Parallel flow group requires multiple activities and a reason"
+                "required_before activity flow edge cannot carry a condition"
             )
-
-    def to_dict(self) -> JsonDict:
-        self.validate()
-        return to_jsonable(self)
-
-
-@dataclass(frozen=True, slots=True)
-class ClinicalFlowStep:
-    flow_step_id: str
-    step_number: int
-    route_step_id: str
-    step_name: str
-    activity_groups: tuple[FlowActivityGroup, ...]
-    entry_relations: tuple[FlowEntryRelation, ...]
-    ordering_reason: str
+        if self.relation == "conditional_before" and not self.condition.strip():
+            raise SchemaValidationError(
+                "conditional_before activity flow edge requires a condition"
+            )
 
     @property
-    def activity_ids(self) -> tuple[str, ...]:
-        return tuple(
-            activity_id
-            for group in self.activity_groups
-            for activity_id in group.activity_ids
-        )
+    def predecessor_activity_id(self) -> str:
+        """Compatibility projection for hard temporal dependencies."""
 
-    def validate(self) -> None:
-        if (
-            not self.flow_step_id
-            or self.step_number < 1
-            or not self.route_step_id
-            or not self.step_name.strip()
-            or not self.activity_groups
-            or not self.ordering_reason.strip()
-        ):
-            raise SchemaValidationError("ClinicalFlowStep is incomplete")
-        for item in self.activity_groups:
-            item.validate()
-        for item in self.entry_relations:
-            item.validate()
-        if len(self.activity_ids) != len(set(self.activity_ids)):
-            raise SchemaValidationError("Clinical flow step repeats an activity")
-        if self.step_number == 1 and self.entry_relations:
-            raise SchemaValidationError("First clinical flow step cannot have entry edges")
-        if self.step_number > 1 and not self.entry_relations:
-            raise SchemaValidationError(
-                "Later clinical flow steps require an explicit entry relation"
-            )
+        return self.from_activity_id
+
+    @property
+    def successor_activity_id(self) -> str:
+        """Compatibility projection for hard temporal dependencies."""
+
+        return self.to_activity_id
 
     def to_dict(self) -> JsonDict:
         self.validate()
@@ -257,22 +188,16 @@ class ClinicalFlowStep:
 
 
 @dataclass(frozen=True, slots=True)
-class CrossStepParallelGroup:
+class ParallelActivityGroup:
     group_id: str
     activity_ids: tuple[str, ...]
-    relationship: str
     reason: str
 
     def validate(self) -> None:
-        if (
-            not self.group_id
-            or len(self.activity_ids) < 2
-            or self.relationship not in CROSS_STEP_RELATIONSHIPS
-            or not self.reason.strip()
-        ):
-            raise SchemaValidationError("CrossStepParallelGroup is incomplete")
+        if not self.group_id or len(self.activity_ids) < 2 or not self.reason.strip():
+            raise SchemaValidationError("ParallelActivityGroup is incomplete")
         if len(self.activity_ids) != len(set(self.activity_ids)):
-            raise SchemaValidationError("Cross-step parallel group has duplicate IDs")
+            raise SchemaValidationError("Parallel group has duplicate activities")
 
     def to_dict(self) -> JsonDict:
         self.validate()
@@ -280,102 +205,96 @@ class CrossStepParallelGroup:
 
 
 @dataclass(frozen=True, slots=True)
-class RouteClinicalFlow:
-    flow_steps: tuple[ClinicalFlowStep, ...]
-    cross_step_parallel_groups: tuple[CrossStepParallelGroup, ...]
-    ordering_summary: str
-    ordering_summary_source_activity_ids: tuple[str, ...]
+class RouteActivityFlow:
+    edges: tuple[ActivityFlowEdge, ...]
+    parallel_groups: tuple[ParallelActivityGroup, ...]
+    activity_ids: tuple[str, ...]
+    entry_activity_ids: tuple[str, ...]
+    terminal_activity_ids: tuple[str, ...]
+    ordering_layers: tuple[tuple[str, ...], ...]
 
     @property
-    def activity_ids(self) -> tuple[str, ...]:
+    def linear_order(self) -> tuple[str, ...]:
+        """Stable topological display order derived by Python."""
+
         return tuple(
-            activity_id
-            for step in self.flow_steps
-            for activity_id in step.activity_ids
+            activity_id for layer in self.ordering_layers for activity_id in layer
         )
 
     @property
-    def parallel_activity_ids(self) -> tuple[str, ...]:
-        """Activities explicitly authorised to overlap by the Integrator."""
+    def dependencies(self) -> tuple[ActivityFlowEdge, ...]:
+        """Hard temporal dependencies safe for the resource handoff."""
 
-        return tuple(
-            dict.fromkeys(
-                [
-                    activity_id
-                    for step in self.flow_steps
-                    for group in step.activity_groups
-                    if group.execution_relationship != "single"
-                    for activity_id in group.activity_ids
-                ]
-                + [
-                    activity_id
-                    for group in self.cross_step_parallel_groups
-                    for activity_id in group.activity_ids
-                ]
-            )
-        )
+        return tuple(edge for edge in self.edges if edge.relation == "required_before")
 
     def validate(self, *, expected_activity_ids: set[str]) -> None:
-        if not self.flow_steps or not self.ordering_summary.strip():
-            raise SchemaValidationError("RouteClinicalFlow is incomplete")
-        numbers = [item.step_number for item in self.flow_steps]
-        if numbers != list(range(1, len(self.flow_steps) + 1)):
-            raise SchemaValidationError("Clinical flow step numbers must be consecutive")
-        for item in self.flow_steps:
-            item.validate()
-        flow_step_ids = [item.flow_step_id for item in self.flow_steps]
-        if len(flow_step_ids) != len(set(flow_step_ids)):
-            raise SchemaValidationError("Clinical flow contains duplicate step IDs")
-        if len(self.activity_ids) != len(set(self.activity_ids)):
-            raise SchemaValidationError("Clinical flow schedules an activity twice")
-        if set(self.activity_ids) != expected_activity_ids:
-            missing = sorted(expected_activity_ids - set(self.activity_ids))
-            unknown = sorted(set(self.activity_ids) - expected_activity_ids)
+        if (
+            not self.activity_ids
+            or not self.entry_activity_ids
+            or not self.terminal_activity_ids
+            or not self.ordering_layers
+        ):
             raise SchemaValidationError(
-                f"Clinical flow activity partition differs: missing={missing}, "
-                f"unknown={unknown}"
+                "RouteActivityFlow requires derived graph ordering metadata"
             )
-        summary_sources = set(self.ordering_summary_source_activity_ids)
-        if not summary_sources or summary_sources - expected_activity_ids:
-            raise SchemaValidationError("Clinical flow summary has invalid sources")
-        parallel_group_ids = [
-            item.group_id for item in self.cross_step_parallel_groups
-        ]
+        if set(self.activity_ids) != expected_activity_ids:
+            raise SchemaValidationError(
+                "Activity flow node set differs from activities"
+            )
+        if len(self.activity_ids) != len(set(self.activity_ids)):
+            raise SchemaValidationError("Activity flow repeats a graph node")
+        if len(self.entry_activity_ids) != len(set(self.entry_activity_ids)):
+            raise SchemaValidationError("Activity flow repeats an entry activity")
+        if len(self.terminal_activity_ids) != len(set(self.terminal_activity_ids)):
+            raise SchemaValidationError("Activity flow repeats a terminal activity")
+        if set(self.entry_activity_ids) - expected_activity_ids:
+            raise SchemaValidationError(
+                "Activity flow entry references unknown activities"
+            )
+        if set(self.terminal_activity_ids) - expected_activity_ids:
+            raise SchemaValidationError(
+                "Activity flow terminal references unknown activities"
+            )
+        edge_pairs: list[tuple[str, str]] = []
+        for edge in self.edges:
+            edge.validate()
+            edge_pairs.append((edge.from_activity_id, edge.to_activity_id))
+            if {edge.from_activity_id, edge.to_activity_id} - expected_activity_ids:
+                raise SchemaValidationError(
+                    "Activity flow edge references unknown activities"
+                )
+        if len(edge_pairs) != len(set(edge_pairs)):
+            raise SchemaValidationError("Activity flow repeats a directed edge")
+        parallel_group_ids = [item.group_id for item in self.parallel_groups]
         if len(parallel_group_ids) != len(set(parallel_group_ids)):
             raise SchemaValidationError(
-                "Clinical flow contains duplicate cross-step group IDs"
+                "Clinical flow contains duplicate parallel group IDs"
             )
-        known_flow_ids = set(self.activity_ids)
-        for step in self.flow_steps:
-            for relation in step.entry_relations:
-                referenced_ids = {
-                    relation.predecessor_activity_id,
-                    *relation.successor_activity_ids,
-                }
-                if referenced_ids - known_flow_ids:
-                    raise SchemaValidationError(
-                        "Clinical flow entry relation references unknown activities"
-                    )
-        for item in self.cross_step_parallel_groups:
+        for item in self.parallel_groups:
             item.validate()
             if set(item.activity_ids) - expected_activity_ids:
                 raise SchemaValidationError(
                     f"Parallel group {item.group_id} references unknown activities"
                 )
+        flattened_layers = tuple(
+            activity_id for layer in self.ordering_layers for activity_id in layer
+        )
+        if flattened_layers != tuple(self.activity_ids):
+            raise SchemaValidationError(
+                "Activity flow ordering layers differ from its stable activity order"
+            )
 
     def to_dict(self) -> JsonDict:
         return {
-            "flow_steps": [item.to_dict() for item in self.flow_steps],
-            "cross_step_parallel_groups": [
-                item.to_dict() for item in self.cross_step_parallel_groups
-            ],
-            "ordering_summary": {
-                "text": self.ordering_summary,
-                "source_activity_ids": list(
-                    self.ordering_summary_source_activity_ids
-                ),
-            },
+            "edges": [item.to_dict() for item in self.edges],
+            "parallel_groups": [item.to_dict() for item in self.parallel_groups],
         }
+
+
+# Compatibility aliases for code that imports the v2 type names.
+FlowDependencyEdge = ActivityFlowEdge
+RequiredActivityTransition = ActivityFlowEdge
+RouteClinicalFlow = RouteActivityFlow
 
 
 @dataclass(frozen=True, slots=True)
@@ -413,7 +332,7 @@ class IntegratedRoutePlan:
     final_activities: list[ClinicalActivity]
     activity_lineage: list[IntegratedActivityLineage]
     integration_changes: list[ActivityIntegrationChange]
-    clinical_flow: RouteClinicalFlow
+    activity_flow: RouteActivityFlow
     unresolved_integration_issues: list[UnresolvedIntegrationIssue]
     source_input_hash: str
     input_version: str
@@ -432,6 +351,12 @@ class IntegratedRoutePlan:
             for item in self.unresolved_integration_issues
             if item.severity == "blocking"
         ]
+
+    @property
+    def clinical_flow(self) -> RouteActivityFlow:
+        """Compatibility alias while downstream handoffs migrate to activity_flow."""
+
+        return self.activity_flow
 
     def validate(self) -> None:
         if (
@@ -523,7 +448,7 @@ class IntegratedRoutePlan:
         summary_sources = set(self.route_plan_summary_source_activity_ids)
         if not summary_sources or summary_sources - known_ids:
             raise SchemaValidationError("Route summary has invalid activity sources")
-        self.clinical_flow.validate(expected_activity_ids=known_ids)
+        self.activity_flow.validate(expected_activity_ids=known_ids)
 
     def to_dict(self) -> JsonDict:
         self.validate()
@@ -544,7 +469,7 @@ class IntegratedRoutePlan:
             "integration_changes": [
                 item.to_dict() for item in self.integration_changes
             ],
-            "clinical_flow": self.clinical_flow.to_dict(),
+            "activity_flow": self.activity_flow.to_dict(),
             "unresolved_integration_issues": [
                 item.to_dict() for item in self.unresolved_integration_issues
             ],
@@ -557,22 +482,20 @@ class IntegratedRoutePlan:
 
 
 __all__ = [
-    "CROSS_STEP_RELATIONSHIPS",
-    "EXECUTION_RELATIONSHIPS",
+    "ACTIVITY_FLOW_RELATIONS",
     "FIELD_CHANGE_OPERATIONS",
-    "FLOW_RELATIONS",
-    "FLOW_STRENGTHS",
     "INTEGRATION_ACTIONS",
     "INTEGRATION_ISSUE_SEVERITIES",
     "INTEGRATION_ISSUE_TYPES",
+    "ActivityFlowEdge",
     "ActivityIntegrationChange",
-    "ClinicalFlowStep",
-    "CrossStepParallelGroup",
-    "FlowActivityGroup",
-    "FlowEntryRelation",
+    "FlowDependencyEdge",
     "IntegratedActivityLineage",
     "IntegratedRoutePlan",
     "IntegrationFieldChange",
+    "ParallelActivityGroup",
+    "RequiredActivityTransition",
+    "RouteActivityFlow",
     "RouteClinicalFlow",
     "UnresolvedIntegrationIssue",
 ]

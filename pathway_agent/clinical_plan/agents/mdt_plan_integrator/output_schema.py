@@ -11,11 +11,8 @@ from pathway_agent.clinical_plan.domain.mdt_integration.input_schemas import (
     MDTRouteIntegrationInput,
 )
 from pathway_agent.clinical_plan.domain.mdt_integration.schemas import (
-    CROSS_STEP_RELATIONSHIPS,
-    EXECUTION_RELATIONSHIPS,
+    ACTIVITY_FLOW_RELATIONS,
     FIELD_CHANGE_OPERATIONS,
-    FLOW_RELATIONS,
-    FLOW_STRENGTHS,
     INTEGRATION_ISSUE_SEVERITIES,
     INTEGRATION_ISSUE_TYPES,
 )
@@ -43,68 +40,17 @@ INTEGRATION_FIELD_PATHS = (
 
 REQUIRED_OUTPUT: JsonDict = {
     "route_plan_summary": {
-        "text": "concise route-level integration summary",
-        "source_activity_ids": ["exact final activity IDs"],
+        "text": "concise final-activity and overall clinical-flow summary",
     },
-    "final_activities": [
+    "activity_decisions": [
         {
+            "integration_action": "retained",
             "activity_id": "exact canonical revised activity ID",
-            "source_activity_ids": ["exact revised activity IDs"],
-            "activity": {
-                "pathway_mapping": {
-                    "route_id": "exact route ID",
-                    "step_id": "exact route step ID",
-                    "care_need_ids": [],
-                },
-                "activity_name": "one concrete clinical action",
-                "activity_type": "controlled activity type",
-                "clinical_rationale": "patient-specific rationale",
-                "responsibilities": [
-                    {
-                        "responsibility_name": "one concrete responsibility",
-                        "responsible_personnel": ["professional role"],
-                    }
-                ],
-                "clinical_timing": {
-                    "urgency": "urgency",
-                    "clinical_window": "clinical timing window",
-                },
-                "delivery_requirements": {
-                    "clinical_setting": "controlled clinical setting",
-                    "required_capabilities": [],
-                },
-                "completion_and_safety": {
-                    "completion_criteria": [],
-                    "monitoring": [],
-                    "escalation_criteria": [],
-                },
-                "detail": {"description": "activity-type-specific detail"},
-            },
         }
     ],
-    "integration_changes": [],
-    "clinical_flow": {
-        "flow_steps": [
-            {
-                "step_number": 1,
-                "route_step_id": "exact route step ID",
-                "step_name": "clinician-readable flow step name",
-                "activity_groups": [
-                    {
-                        "execution_relationship": "single",
-                        "activity_ids": ["exact final activity IDs"],
-                        "parallelism_reason": "empty for single; reason for parallel",
-                    }
-                ],
-                "entry_relations": [],
-                "ordering_reason": "why these activities occupy this flow position",
-            }
-        ],
-        "cross_step_parallel_groups": [],
-        "ordering_summary": {
-            "text": "summary of clinical sequencing and parallelism",
-            "source_activity_ids": ["exact final activity IDs"],
-        },
+    "activity_flow": {
+        "edges": [],
+        "parallel_groups": [],
     },
     "unresolved_integration_issues": [],
 }
@@ -114,9 +60,7 @@ def build_output_schema(
     integration_input: MDTRouteIntegrationInput,
 ) -> StrictJSONSchema:
     integration_input.validate()
-    candidate_ids = [
-        item.activity_id for item in integration_input.revised_activities
-    ]
+    candidate_ids = [item.activity_id for item in integration_input.revised_activities]
     step_need_ids = {
         integration_input.route_id: {
             step.step_id: [need.need_id for need in step.care_needs]
@@ -140,44 +84,25 @@ def build_output_schema(
 
     schema = strict_schema_from_example(REQUIRED_OUTPUT)
     properties = schema["properties"]
-    add_string_enum_definition(schema, "candidate_activity_id", candidate_ids)
-    add_string_enum_definition(
-        schema,
-        "route_step_id",
-        [step.step_id for step in integration_input.route.steps],
+    properties["route_plan_summary"]["properties"]["text"] = _non_blank_string_schema(
+        "Two to four source-grounded sentences covering the route entry, major "
+        "required progression, meaningful parallel work, conditional branches and "
+        "rejoins, and terminal activities without repeating an ID list"
     )
+    add_string_enum_definition(schema, "candidate_activity_id", candidate_ids)
     add_string_enum_definition(
         schema,
         "care_need_id",
         list(integration_input.route.care_need_ids),
     )
 
-    summary = properties["route_plan_summary"]["properties"]
-    summary["source_activity_ids"] = ref_array_schema(
-        "candidate_activity_id", min_items=1
+    properties["activity_decisions"] = _activity_decisions_schema(
+        generation_activity_item
     )
 
-    final_item = properties["final_activities"]["items"]
-    final_item["properties"]["activity_id"] = schema_ref(
-        "candidate_activity_id"
-    )
-    final_item["properties"]["source_activity_ids"] = ref_array_schema(
-        "candidate_activity_id", min_items=1
-    )
-    final_item["properties"]["activity"] = generation_activity_item
-    properties["final_activities"]["description"] = (
-        "Final route activities with exactly one entry per activity_id; do not repeat "
-        "an activity_id"
-    )
-    properties["final_activities"]["minItems"] = 1
-
-    properties["integration_changes"] = _integration_changes_schema()
-    flow = properties["clinical_flow"]["properties"]
-    flow["flow_steps"] = _flow_steps_schema()
-    flow["cross_step_parallel_groups"] = _cross_step_parallel_schema()
-    flow["ordering_summary"]["properties"]["source_activity_ids"] = (
-        ref_array_schema("candidate_activity_id", min_items=1)
-    )
+    flow = properties["activity_flow"]["properties"]
+    flow["edges"] = _activity_edges_schema()
+    flow["parallel_groups"] = _parallel_groups_schema()
     properties["unresolved_integration_issues"] = _issues_schema()
     return StrictJSONSchema(
         name="route_mdt_activity_integration",
@@ -188,7 +113,73 @@ def build_output_schema(
     )
 
 
-def _integration_changes_schema() -> JsonDict:
+def _activity_decisions_schema(generation_activity_item: JsonDict) -> JsonDict:
+    retained = {
+        "type": "object",
+        "properties": {
+            "integration_action": string_schema(enum=["retained"]),
+            "activity_id": schema_ref("candidate_activity_id"),
+        },
+        "required": ["integration_action", "activity_id"],
+        "additionalProperties": False,
+    }
+    select_canonical = {
+        "type": "object",
+        "properties": {
+            "integration_action": string_schema(enum=["select_canonical"]),
+            "activity_id": schema_ref("candidate_activity_id"),
+            "source_activity_ids": ref_array_schema(
+                "candidate_activity_id", min_items=2
+            ),
+            "decision_reason": string_schema(
+                "Why these sources are duplicates and this canonical source wins"
+            ),
+        },
+        "required": [
+            "integration_action",
+            "activity_id",
+            "source_activity_ids",
+            "decision_reason",
+        ],
+        "additionalProperties": False,
+    }
+    consolidate = {
+        "type": "object",
+        "properties": {
+            "integration_action": string_schema(enum=["consolidate_duplicates"]),
+            "activity_id": schema_ref("candidate_activity_id"),
+            "source_activity_ids": ref_array_schema(
+                "candidate_activity_id", min_items=2
+            ),
+            "decision_reason": string_schema(
+                "Why these sources are true duplicates and require consolidation"
+            ),
+            "field_changes": _field_changes_schema(),
+            "activity": generation_activity_item,
+        },
+        "required": [
+            "integration_action",
+            "activity_id",
+            "source_activity_ids",
+            "decision_reason",
+            "field_changes",
+            "activity",
+        ],
+        "additionalProperties": False,
+    }
+    return {
+        "type": "array",
+        "items": {"anyOf": [retained, select_canonical, consolidate]},
+        "minItems": 1,
+        "description": (
+            "One decision per final canonical activity. retained emits only its ID; "
+            "select_canonical emits IDs and its reason; only "
+            "consolidate_duplicates emits changed clinical activity content"
+        ),
+    }
+
+
+def _field_changes_schema() -> JsonDict:
     field_change = {
         "type": "object",
         "properties": {
@@ -207,115 +198,67 @@ def _integration_changes_schema() -> JsonDict:
         ],
         "additionalProperties": False,
     }
-    return object_array_schema(
-        {
-            "decision": string_schema(
-                enum=["select_canonical", "consolidate_duplicates"]
-            ),
-            "canonical_activity_id": schema_ref("candidate_activity_id"),
-            "source_activity_ids": ref_array_schema(
-                "candidate_activity_id", min_items=2
-            ),
-            "suppressed_activity_ids": ref_array_schema(
-                "candidate_activity_id", min_items=1
-            ),
-            "change_summary": string_schema("Concise integration change summary"),
-            "decision_reason": string_schema(
-                "Why these sources are true duplicates and this canonical source wins"
-            ),
-            "field_changes": {"type": "array", "items": field_change},
-        },
-        description="Only actual duplicate selection or consolidation decisions",
-    )
+    return {"type": "array", "items": field_change, "minItems": 1}
 
 
-def _flow_steps_schema() -> JsonDict:
-    group = {
-        "type": "object",
-        "properties": {
-            "execution_relationship": string_schema(
-                enum=EXECUTION_RELATIONSHIPS
-            ),
-            "activity_ids": ref_array_schema(
-                "candidate_activity_id", min_items=1
-            ),
-            "parallelism_reason": string_schema(
-                "Empty for single; explicit clinical reason for parallel work"
-            ),
-        },
-        "required": [
-            "execution_relationship",
-            "activity_ids",
-            "parallelism_reason",
-        ],
-        "additionalProperties": False,
-    }
-    entry = {
-        "type": "object",
-        "properties": {
-            "predecessor_activity_id": schema_ref("candidate_activity_id"),
-            "successor_activity_ids": ref_array_schema(
-                "candidate_activity_id", min_items=1
-            ),
-            "relation": string_schema(enum=FLOW_RELATIONS),
-            "strength": string_schema(enum=FLOW_STRENGTHS),
-            "reason": string_schema("Clinical dependency or readiness reason"),
-        },
-        "required": [
-            "predecessor_activity_id",
-            "successor_activity_ids",
-            "relation",
-            "strength",
-            "reason",
-        ],
-        "additionalProperties": False,
-    }
-    return object_array_schema(
-        {
-            "step_number": {
-                "type": "integer",
-                "minimum": 1,
-                "description": (
-                    "Consecutive route-local flow position starting at 1; position "
-                    "1 is the entry step and has no entry relations"
+def _activity_edges_schema() -> JsonDict:
+    def edge_variant(relation: str, condition: JsonDict) -> JsonDict:
+        return {
+            "type": "object",
+            "properties": {
+                "from_activity_id": schema_ref("candidate_activity_id"),
+                "to_activity_id": schema_ref("candidate_activity_id"),
+                "relation": string_schema(enum=[relation]),
+                "condition": condition,
+                "reason": _non_blank_string_schema(
+                    "Why this directed activity relationship is clinically justified"
                 ),
             },
-            "route_step_id": schema_ref("route_step_id"),
-            "step_name": string_schema("Clinician-readable flow step name"),
-            "activity_groups": {
-                "type": "array",
-                "items": group,
-                "minItems": 1,
-            },
-            "entry_relations": {
-                "type": "array",
-                "description": (
-                    "Must be empty when step_number is 1. When step_number is "
-                    "greater than 1, must contain explicit entry relations whose "
-                    "successor_activity_ids collectively cover every activity in "
-                    "this flow step"
-                ),
-                "items": entry,
-            },
-            "ordering_reason": string_schema(
-                "Why this flow position follows the preceding work"
-            ),
-        },
-        min_items=1,
-    )
-
-
-def _cross_step_parallel_schema() -> JsonDict:
-    return object_array_schema(
-        {
-            "activity_ids": ref_array_schema(
-                "candidate_activity_id", min_items=2
-            ),
-            "relationship": string_schema(enum=CROSS_STEP_RELATIONSHIPS),
-            "reason": string_schema(
-                "Why background work can overlap activities in later flow steps"
-            ),
+            "required": [
+                "from_activity_id",
+                "to_activity_id",
+                "relation",
+                "condition",
+                "reason",
+            ],
+            "additionalProperties": False,
         }
+
+    required_condition = string_schema(
+        "Required relationships carry no condition",
+        enum=[""],
+    )
+    conditional_condition = _non_blank_string_schema(
+        "Exact source-grounded condition under which this path applies"
+    )
+    return {
+        "type": "array",
+        "items": {
+            "anyOf": [
+                edge_variant(ACTIVITY_FLOW_RELATIONS[0], required_condition),
+                edge_variant(ACTIVITY_FLOW_RELATIONS[1], conditional_condition),
+            ]
+        },
+        "description": (
+            "Source-grounded directed ordering relationships. required_before is a "
+            "hard prerequisite; conditional_before is a possible path only when its "
+            "condition applies"
+        ),
+    }
+
+
+def _parallel_groups_schema() -> JsonDict:
+    return object_array_schema(
+        {
+            "activity_ids": ref_array_schema("candidate_activity_id", min_items=2),
+            "reason": string_schema(
+                "Why these activities can safely overlap without a required order"
+            ),
+        },
+        description=(
+            "Explicit overlap authorisations; absence of a dependency alone does not "
+            "authorise parallel execution"
+        ),
     )
 
 
@@ -332,6 +275,12 @@ def _issues_schema() -> JsonDict:
             ),
         }
     )
+
+
+def _non_blank_string_schema(description: str) -> JsonDict:
+    schema = string_schema(description)
+    schema["pattern"] = r"\S"
+    return schema
 
 
 __all__ = [

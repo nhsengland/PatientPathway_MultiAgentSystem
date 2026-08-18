@@ -829,8 +829,7 @@ class ClinicalTreatmentPlan:
                 activation_condition=item.activation_condition,
                 activity_ids=item.activity_ids,
                 clinician_review_items=[
-                    issue.description
-                    for issue in item.unresolved_integration_issues
+                    issue.description for issue in item.unresolved_integration_issues
                 ],
             )
             for item in self.route_plans
@@ -840,11 +839,11 @@ class ClinicalTreatmentPlan:
     def primary_treatment_plan(self) -> list[JsonDict]:
         return [
             {
-                "text": step.step_name,
-                "source_activity_ids": list(step.activity_ids),
+                "text": activity.activity_name,
+                "source_activity_ids": [activity.activity_id],
             }
             for route_plan in self.route_plans
-            for step in route_plan.clinical_flow.flow_steps
+            for activity in route_plan.final_activities
         ]
 
     @property
@@ -978,9 +977,7 @@ class ClinicalTreatmentPlan:
             "clinical_requirements_for_next_layer": (
                 self.clinical_requirements_for_next_layer.to_dict()
             ),
-            "activity_integration_decisions": list(
-                self.activity_integration_decisions
-            ),
+            "activity_integration_decisions": list(self.activity_integration_decisions),
             "conflict_summaries": [],
             "hard_safety_blocks": list(self.hard_safety_blocks),
             "validation_status": self.validation_status,

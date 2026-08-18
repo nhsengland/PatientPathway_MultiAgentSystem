@@ -1,0 +1,3620 @@
+{
+  "clinical_content_hash": "9cee5a7801bc5433052155d057e67f73c1aa7fd8980772a9fd9700e58378d500",
+  "frozen_at": "2026-08-18T19:02:56.392778+00:00",
+  "handoff_id": "clinical-handoff-9cee5a7801bc54330521",
+  "pseudonymous_case_id": "case-41b056bd0df747b487ad",
+  "requires_clinician_validation": true,
+  "routes": [
+    {
+      "activation_condition": "",
+      "clinical_flow": {
+        "edges": [
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:1",
+            "relation": "required_before",
+            "to_activity_id": "route_001:100:activity:2"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:2",
+            "relation": "required_before",
+            "to_activity_id": "route_001:100:activity:5"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:3",
+            "relation": "required_before",
+            "to_activity_id": "route_001:950:activity:1"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:4",
+            "relation": "required_before",
+            "to_activity_id": "route_001:950:activity:revision:1:new:1"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:190:activity:1",
+            "relation": "required_before",
+            "to_activity_id": "route_001:190:activity:2"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:950:activity:2",
+            "relation": "required_before",
+            "to_activity_id": "route_001:100:activity:5"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:950:activity:1",
+            "relation": "required_before",
+            "to_activity_id": "route_001:100:activity:5"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:950:activity:revision:1:new:1",
+            "relation": "required_before",
+            "to_activity_id": "route_001:100:activity:5"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:5",
+            "relation": "required_before",
+            "to_activity_id": "route_001:190:activity:3"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:5",
+            "relation": "required_before",
+            "to_activity_id": "route_001:100:activity:6"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:5",
+            "relation": "required_before",
+            "to_activity_id": "route_001:100:activity:7"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:5",
+            "relation": "required_before",
+            "to_activity_id": "route_001:950:activity:3"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:190:activity:3",
+            "relation": "required_before",
+            "to_activity_id": "route_001:950:activity:3"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:7",
+            "relation": "required_before",
+            "to_activity_id": "route_001:950:activity:4"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:950:activity:3",
+            "relation": "required_before",
+            "to_activity_id": "route_001:950:activity:4"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:950:activity:3",
+            "relation": "required_before",
+            "to_activity_id": "route_001:950:activity:5"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:6",
+            "relation": "required_before",
+            "to_activity_id": "route_001:100:activity:8"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:950:activity:5",
+            "relation": "required_before",
+            "to_activity_id": "route_001:100:activity:8"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:8",
+            "relation": "required_before",
+            "to_activity_id": "route_001:100:activity:9"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:8",
+            "relation": "required_before",
+            "to_activity_id": "route_001:950:activity:6"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:100:activity:5",
+            "relation": "required_before",
+            "to_activity_id": "route_001:824:activity:1"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:824:activity:1",
+            "relation": "required_before",
+            "to_activity_id": "route_001:824:activity:2"
+          },
+          {
+            "condition": "If postoperative or preoperative recovery is atypical or abdominal symptoms respond poorly to treatment and targeted abdominal ultrasound or CT is acquired.",
+            "from_activity_id": "route_001:950:activity:3",
+            "relation": "conditional_before",
+            "to_activity_id": "route_001:812:activity:1"
+          },
+          {
+            "condition": "If postoperative or preoperative recovery is atypical or abdominal symptoms respond poorly to treatment and targeted abdominal ultrasound or CT is acquired.",
+            "from_activity_id": "route_001:100:activity:6",
+            "relation": "conditional_before",
+            "to_activity_id": "route_001:812:activity:1"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_001:812:activity:1",
+            "relation": "required_before",
+            "to_activity_id": "route_001:812:activity:2"
+          }
+        ],
+        "parallel_groups": [
+          {
+            "activity_ids": [
+              "route_001:100:activity:5",
+              "route_001:190:activity:2"
+            ],
+            "group_id": "route_001:activity-flow:parallel:001"
+          },
+          {
+            "activity_ids": [
+              "route_001:950:activity:3",
+              "route_001:824:activity:1"
+            ],
+            "group_id": "route_001:activity-flow:parallel:002"
+          }
+        ]
+      },
+      "final_activities": [
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:100:activity:1",
+          "activity_name": "Confirm suitability for appendicectomy",
+          "activity_type": "specialist_review",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Her localized right iliac fossa peritonism, inflammatory response, stable physiology and lack of current sepsis support operative management, subject to final surgical review.",
+          "clinical_timing": {
+            "clinical_window": "During the current acute surgical admission before operative treatment",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Operative suitability or an alternative management plan is documented.",
+              "Relevant risks, contraindications and changes in clinical status are recorded."
+            ],
+            "escalation_criteria": [
+              "New haemodynamic instability, generalized peritonism, rising concern for sepsis or diagnostic uncertainty requiring a change in treatment strategy."
+            ],
+            "monitoring": [
+              "Reassess abdominal findings, pain trajectory and physiological status if the clinical picture changes."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "continuous_monitoring",
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "assessment_focus": [
+              "Clinical diagnosis and extent of appendicitis",
+              "Abdominal examination and evidence of localized or generalized peritonism",
+              "Physiological stability and available laboratory results",
+              "Operative risks, medication history and allergies"
+            ],
+            "expected_decision_or_output": "Documented decision regarding suitability for appendicectomy and the immediate surgical plan."
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Review the diagnosis, examination, physiology and available investigations to confirm operative suitability",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Document the operative treatment decision and identify any contraindication or need to change strategy",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 1,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:100:activity:3",
+          "activity_name": "Prescribe perioperative symptom control and antimicrobial treatment",
+          "activity_type": "medication_prescription",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Ongoing abdominal pain and nausea remain clinically significant, and the suspected acute appendicitis requires an appropriate perioperative antimicrobial plan if indicated by operative management.",
+          "clinical_timing": {
+            "clinical_window": "During preoperative preparation in the current admission",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "A documented perioperative prescription plan is available for administration by the responsible bedside team.",
+              "Analgesic, antiemetic and antimicrobial indications and review or stop rules are recorded."
+            ],
+            "escalation_criteria": [
+              "Inadequate symptom control, suspected medication reaction, clinical deterioration or a change in operative diagnosis."
+            ],
+            "monitoring": [
+              "Monitor pain, nausea, allergy, gastrointestinal tolerance and clinical response after treatment is administered."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "medicines_administration"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "adjustment_or_stop_rules": [
+              "Adjust analgesia and antiemetic treatment to symptom response, adverse effects and renal or hepatic status.",
+              "Review antimicrobial need against operative findings and stop or modify according to the postoperative surgical plan and microbiological or clinical findings."
+            ],
+            "medicine_or_class": "Multimodal analgesia, an antiemetic, and perioperative antimicrobial therapy appropriate to acute appendicitis; exact agent and regimen to follow local prescribing practice.",
+            "therapeutic_intent": "Provide perioperative control of abdominal pain and nausea and reduce infectious risk associated with operative treatment of suspected appendicitis."
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Prescribe perioperative analgesia and antiemetic treatment appropriate to symptoms and clinical status",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Select and prescribe perioperative antimicrobial treatment according to the operative appendicitis pathway",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Record allergy, interaction and adjustment or cessation requirements",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 2,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:100:activity:4",
+          "activity_name": "Prescribe perioperative venous thromboembolism prophylaxis",
+          "activity_type": "vte_prophylaxis",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Planned abdominal surgery, temporary inpatient immobility and combined oral contraceptive exposure warrant a documented surgical VTE risk and bleeding-risk plan.",
+          "clinical_timing": {
+            "clinical_window": "During preoperative assessment before surgery",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "VTE and bleeding risk assessment is documented.",
+              "A prophylaxis plan, including perioperative adjustment or omission criteria, is available for implementation."
+            ],
+            "escalation_criteria": [
+              "Active bleeding, unexpected coagulopathy, significant postoperative haemorrhage or new VTE symptoms."
+            ],
+            "monitoring": [
+              "Review bleeding, wound status, mobility and renal function where relevant to the selected prophylaxis."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "medicines_administration"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "adjustment_or_stop_rules": [
+              "Withhold or modify pharmacological prophylaxis for operative timing, active bleeding or clinically significant bleeding risk.",
+              "Review continuation as mobility and postoperative risk change."
+            ],
+            "medicine_or_class": "Mechanical and/or pharmacological VTE prophylaxis as clinically appropriate after individual risk assessment; exact product and regimen to follow local protocol.",
+            "therapeutic_intent": "Reduce perioperative venous thromboembolism risk while balancing operative and postoperative bleeding risk."
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Assess perioperative VTE and bleeding risk and prescribe appropriate prophylaxis",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Document withholding, modification and restart considerations around surgery",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 3,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:190:activity:1",
+          "activity_name": "Preoperative anaesthetic assessment for appendicectomy",
+          "activity_type": "preoperative_assessment",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Assess this otherwise physiologically stable patient with acute appendicitis for anaesthetic suitability and identify any perioperative risks before urgent appendicectomy.",
+          "clinical_timing": {
+            "clinical_window": "Before appendicectomy",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Anaesthetic assessment is documented.",
+              "Anaesthetic suitability and a patient-specific perioperative plan are established.",
+              "Any issue requiring optimisation or altered perioperative management is identified and communicated."
+            ],
+            "escalation_criteria": [
+              "New airway concern, cardiorespiratory instability, significant abnormal investigation, or other finding that makes the planned anaesthetic approach unsuitable."
+            ],
+            "monitoring": [
+              "Review current physiological observations and symptoms during assessment.",
+              "Confirm pregnancy status, allergies, medication exposure and relevant investigation results."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": []
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "assessment_focus": [
+              "Airway assessment and anticipated airway management",
+              "Aspiration and fasting risk",
+              "Cardiovascular and respiratory status",
+              "Current pain, nausea and hydration status",
+              "Medication, allergy and pregnancy status",
+              "Relevant haematology, biochemistry and acid-base results",
+              "Anaesthetic and postoperative analgesia considerations"
+            ],
+            "expected_decision_or_output": "Documented assessment of anaesthetic suitability with an agreed anaesthetic and perioperative physiological management plan, subject to reassessment if the clinical state changes."
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Assess airway, aspiration risk, cardiorespiratory status, comorbidities, medication and allergy history, and available investigations to formulate an anaesthetic plan",
+              "responsible_personnel": [
+                "Anaesthetist"
+              ]
+            },
+            {
+              "responsibility_name": "Explain the proposed anaesthetic approach, relevant risks and perioperative expectations, and confirm questions are addressed",
+              "responsible_personnel": [
+                "Anaesthetist"
+              ]
+            }
+          ],
+          "responsible_agent_id": "190",
+          "responsible_service_code": "190",
+          "responsible_service_name": "Anaesthetics",
+          "sequence": 4,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:950:activity:2",
+          "activity_name": "Complete routine preoperative bedside preparation",
+          "activity_type": "preoperative_preparation",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "She is awaiting operative treatment for acute appendicitis and requires nursing preparation, safety checks and a clear handover before transfer.",
+          "clinical_timing": {
+            "clinical_window": "Before transfer to the operating theatre",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Preoperative nursing checklist is completed according to the valid local surgical pathway.",
+              "Patient identity, allergy status, relevant documentation and current clinical observations are checked.",
+              "A structured handover is provided before transfer."
+            ],
+            "escalation_criteria": [
+              "New physiological instability, worsening abdominal findings, uncontrolled symptoms or any safety discrepancy before transfer."
+            ],
+            "monitoring": [
+              "Pain, nausea, hydration status and physiological observations while awaiting surgery."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "care_components": [
+              "Confirm identity, allergy status, fasting or oral-intake instructions and required documentation.",
+              "Maintain privacy, dignity, warmth and comfort.",
+              "Ensure appropriate removal or securing of personal items and devices according to local policy.",
+              "Prepare and support safe transfer to the perioperative area."
+            ],
+            "frequency": "Once before operative transfer, with repeat checks if the clinical state or transfer timing changes.",
+            "handover_requirements": [
+              "Current observations and symptom status.",
+              "Recent medicines administered and response.",
+              "Allergies, relevant risks, intravenous access and any outstanding preparation requirements."
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Complete nursing preoperative checks and prepare the patient for transfer",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Communicate relevant findings and outstanding requirements to the receiving perioperative team",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 5,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:950:activity:7",
+          "activity_name": "Recognise and escalate suspected postoperative deterioration",
+          "activity_type": "clinical_monitoring",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Nursing surveillance is required to identify significant changes from the expected recovery trajectory and obtain prompt surgical reassessment if complication is suspected.",
+          "clinical_timing": {
+            "clinical_window": "Immediately when concerning deterioration is observed",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "time_critical"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Concerning change is recognised, documented and communicated using the local escalation pathway.",
+              "Immediate nursing reassessment and repeat observations are completed where clinically safe.",
+              "The patient remains under appropriate observation pending clinical review."
+            ],
+            "escalation_criteria": [
+              "New physiological instability or rapidly worsening observations.",
+              "Generalized peritonism, increasing abdominal pain or distension.",
+              "Persistent vomiting or inability to tolerate fluids.",
+              "New reduced consciousness, respiratory compromise, syncope or other acute concern.",
+              "Suspected wound haemorrhage, significant wound infection or unresolved abdominal disease."
+            ],
+            "monitoring": []
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "continuous_monitoring",
+              "resuscitation",
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "duration": "Until urgent clinical review is completed and an ongoing monitoring plan is established.",
+            "frequency": "Immediate reassessment when deterioration is suspected, followed by frequency directed by the responding clinical team.",
+            "parameters": [
+              "Heart rate, blood pressure, respiratory rate, oxygen saturation and temperature.",
+              "Consciousness, appearance and perfusion.",
+              "Pain trajectory, abdominal tenderness, distension or guarding.",
+              "Vomiting, oral tolerance, fluid balance and urine output.",
+              "Wound or dressing bleeding, swelling or discharge."
+            ],
+            "targets": [
+              "Prompt recognition of deterioration and reliable communication of the change.",
+              "Patient remains safely observed while awaiting definitive clinical assessment.",
+              "Any escalation-related observations and interventions are documented."
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Identify concerning physiological, abdominal or symptom changes",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Repeat immediate nursing assessment and communicate an urgent structured escalation",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 6,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:100:activity:2",
+          "activity_name": "Obtain informed consent for appendicectomy",
+          "activity_type": "consent_and_capacity",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "She is alert and orientated but anxious because of pain; a structured discussion is required to support an informed decision about definitive operative treatment.",
+          "clinical_timing": {
+            "clinical_window": "Before appendicectomy during the current admission",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Capacity assessment and the patient's decision are documented.",
+              "The consent discussion covers appendicectomy, relevant risks, alternatives and the possibility that operative findings may alter management."
+            ],
+            "escalation_criteria": [
+              "Uncertainty about capacity, inability to communicate an informed decision or refusal requiring further discussion of alternatives."
+            ],
+            "monitoring": [
+              "Check understanding and allow questions before proceeding."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "decision_or_consent_output": "Documented informed consent for appendicectomy, or documented alternative decision if consent is not given.",
+            "discussion_or_assessment_focus": [
+              "Indication for appendicectomy",
+              "Expected operative approach and possible findings",
+              "Material operative, anaesthetic and postoperative risks",
+              "Non-operative or alternative diagnostic and treatment options",
+              "Expected recovery, wound care and follow-up"
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Assess understanding, capacity and voluntariness for the proposed operation",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Explain the procedure, material risks, alternatives and expected postoperative course, then document the consent decision",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 7,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:190:activity:2",
+          "activity_name": "Deliver anaesthesia and immediate physiological support for appendicectomy",
+          "activity_type": "anaesthesia",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Provide anaesthesia and physiological support for definitive operative treatment of her clinically diagnosed acute appendicitis while maintaining airway, oxygenation, circulation and analgesia.",
+          "clinical_timing": {
+            "clinical_window": "For the appendicectomy procedure",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Anaesthesia is delivered for the procedure with documented airway and physiological management.",
+              "The patient is transferred to recovery with an appropriate handover of anaesthetic issues and postoperative priorities.",
+              "Emergence is completed with the patient meeting transfer criteria for the recovery environment."
+            ],
+            "escalation_criteria": [
+              "Difficult or failed airway management, refractory hypoxaemia, haemodynamic instability, significant bleeding or other anaesthetic complication requiring immediate escalation."
+            ],
+            "monitoring": [
+              "Continuous oxygenation, ventilation, circulation, depth of anaesthesia and temperature monitoring.",
+              "Assess analgesic effect, nausea risk and airway patency during emergence."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "operating_theatre",
+            "required_capabilities": [
+              "anaesthetic_support",
+              "continuous_monitoring",
+              "oxygen",
+              "medicines_administration",
+              "resuscitation"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "approach": "Deliver an anaesthetic technique appropriate to appendicectomy, with airway control, controlled ventilation or spontaneous ventilation as clinically indicated, titrated medicines and physiological support adapted to the assessment and intraoperative response.",
+            "contingencies": [
+              "Modify the anaesthetic and airway plan if unexpected airway, aspiration, haemodynamic or respiratory concerns arise.",
+              "Provide additional resuscitative or critical care support and escalate to appropriate senior anaesthetic input if physiological instability is not promptly controlled."
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Induce, maintain and emerge from the planned anaesthetic using an approach appropriate to the completed preoperative assessment",
+              "responsible_personnel": [
+                "Anaesthetist"
+              ]
+            },
+            {
+              "responsibility_name": "Manage the airway and intraoperative oxygenation, ventilation, haemodynamics, temperature and analgesia throughout the operation",
+              "responsible_personnel": [
+                "Anaesthetist"
+              ]
+            }
+          ],
+          "responsible_agent_id": "190",
+          "responsible_service_code": "190",
+          "responsible_service_name": "Anaesthetics",
+          "sequence": 8,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:950:activity:1",
+          "activity_name": "Administer prescribed preoperative treatment",
+          "activity_type": "medication_administration",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Ongoing abdominal pain and nausea require safe delivery of prescribed perioperative symptom control and any ordered antimicrobial or fluid treatment before appendicectomy.",
+          "clinical_timing": {
+            "clinical_window": "During preoperative inpatient preparation before transfer for surgery",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "All currently prescribed preoperative treatment due within the nursing remit is administered or an omitted dose is documented with the reason.",
+              "Administration and immediate patient response are recorded."
+            ],
+            "escalation_criteria": [
+              "Suspected medication allergy or adverse reaction.",
+              "Persistent or worsening pain or nausea despite prescribed treatment.",
+              "Inability to administer treatment because of clinical deterioration or loss of intravenous access."
+            ],
+            "monitoring": [
+              "Pain, nausea, allergic reaction, infusion-site condition and response to treatment."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "medicines_administration"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "administration_requirements": [
+              "Confirm prescription, patient identity, allergies, route and relevant observations before administration.",
+              "Check intravenous access and infusion safety where applicable.",
+              "Reassess symptoms after administration and report inadequate response or adverse effects."
+            ],
+            "medicine_or_class": "Prescribed perioperative analgesic, antiemetic, antimicrobial and/or intravenous fluid treatment as applicable.",
+            "therapeutic_intent": "Provide prescribed symptom control and perioperative treatment while maintaining safety before appendicectomy."
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Verify and administer prescribed perioperative medicines or fluids",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Document administration and response",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 9,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:950:activity:revision:1:new:1",
+          "activity_name": "Implement prescribed perioperative VTE prophylaxis",
+          "activity_type": "vte_prophylaxis",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Planned abdominal surgery, temporary inpatient immobility and combined oral contraceptive use increase perioperative VTE risk, requiring nursing implementation of the prescribed pharmacological or mechanical prophylaxis plan.",
+          "clinical_timing": {
+            "clinical_window": "During preoperative preparation and perioperative inpatient care according to the valid prescribed plan",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "The prescribed VTE prophylaxis plan is implemented using the ordered pharmacological or mechanical intervention.",
+              "Administration or application, patient tolerance and any omitted or delayed dose are documented with the reason."
+            ],
+            "escalation_criteria": [
+              "Active or unexpected bleeding, suspected adverse reaction, significant bruising, inability to apply or tolerate mechanical prophylaxis, or any discrepancy in the prescribed plan.",
+              "Withhold or delay only in accordance with the valid prescription or clinical instruction and escalate uncertainty to the responsible clinical team."
+            ],
+            "monitoring": [
+              "Bleeding, bruising, wound or operative-site concerns, signs of intolerance, and correct fit or application of mechanical prophylaxis where used."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "medicines_administration"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "adjustment_or_stop_rules": [
+              "Do not independently select, alter or prescribe prophylaxis.",
+              "Clarify the plan before administration or application if the order is absent, conflicting, or safety concerns arise.",
+              "Report bleeding or intolerance promptly and follow the responsible clinical team's instruction."
+            ],
+            "medicine_or_class": "Prescribed pharmacological VTE prophylaxis and/or ordered mechanical prophylaxis.",
+            "therapeutic_intent": "Reduce perioperative venous thromboembolism risk through safe implementation of the prescribed prophylaxis plan."
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Verify and administer or apply prescribed pharmacological or mechanical VTE prophylaxis",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Document implementation, omission and relevant safety observations",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 10,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:100:activity:5",
+          "activity_name": "Perform appendicectomy",
+          "activity_type": "surgery",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "The clinical presentation and examination are consistent with acute uncomplicated appendicitis, making removal of the inflamed appendix the definitive treatment in the leading operative pathway.",
+          "clinical_timing": {
+            "clinical_window": "During the current acute surgical admission after preoperative preparation",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "The appendix is removed or the operative findings and reason for any change in plan are documented.",
+              "Haemostasis, operative findings and specimen submission are documented.",
+              "A postoperative surgical plan is communicated to the inpatient team."
+            ],
+            "escalation_criteria": [
+              "Perforation, abscess, generalized contamination, uncontrolled bleeding, unexpected pathology or inability to safely complete the planned operation."
+            ],
+            "monitoring": [
+              "Monitor for operative bleeding, contamination, unexpected pathology and changes requiring modification of the planned procedure."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "operating_theatre",
+            "required_capabilities": [
+              "anaesthetic_support",
+              "continuous_monitoring",
+              "sterile_procedure",
+              "resuscitation"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "approach": "Perform laparoscopic appendicectomy where clinically appropriate, with conversion to an open approach or alternative source-control procedure if required by operative findings or safety.",
+            "contingencies": [
+              "Modify the operative plan for perforation, abscess, generalized peritonitis or an alternative diagnosis.",
+              "Escalate for additional surgical expertise or intervention if findings exceed the anticipated uncomplicated pathway."
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Perform appendicectomy using an appropriate minimally invasive or open surgical approach according to intraoperative findings",
+              "responsible_personnel": [
+                "General Surgeon",
+                "Surgical Assistant"
+              ]
+            },
+            {
+              "responsibility_name": "Inspect for perforation, abscess, alternative pathology or generalized contamination and document operative findings",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Submit the appendix specimen for histopathological examination in accordance with specimen-handling requirements",
+              "responsible_personnel": [
+                "General Surgeon",
+                "Operating Theatre Practitioner"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 11,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:100:activity:6",
+          "activity_name": "Perform postoperative surgical review and complication surveillance",
+          "activity_type": "postoperative_monitoring",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Following appendicectomy, surgical review is needed to confirm expected recovery and identify early complications in a patient who presented with localized inflammation.",
+          "clinical_timing": {
+            "clinical_window": "During the immediate postoperative inpatient recovery period",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "A postoperative surgical assessment and plan are documented.",
+              "Abdominal examination, wound status, symptom control and functional recovery are reviewed."
+            ],
+            "escalation_criteria": [
+              "Worsening or persistent abdominal pain, fever, tachycardia, hypotension, persistent vomiting, increasing abdominal tenderness, wound concerns or failure to progress."
+            ],
+            "monitoring": []
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "continuous_monitoring",
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "duration": "Throughout postoperative inpatient recovery until discharge or escalation.",
+            "frequency": "At surgical review and whenever recovery is clinically atypical or symptoms worsen.",
+            "parameters": [
+              "Heart rate, blood pressure, temperature and respiratory status",
+              "Abdominal pain, tenderness, distension and peritoneal signs",
+              "Nausea, vomiting and oral tolerance",
+              "Urine output and hydration status",
+              "Wound or port-site appearance and bleeding",
+              "Mobility and overall recovery trajectory"
+            ],
+            "targets": [
+              "Stable physiological observations",
+              "Improving abdominal symptoms without generalized peritonism",
+              "Controlled pain and nausea",
+              "Tolerated oral intake with satisfactory hydration",
+              "Clean, dry wound without concerning bleeding or infection",
+              "Progressive return toward baseline mobility"
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Review postoperative abdominal findings, pain, nausea, oral intake, urine output and wound status",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Determine whether recovery is following the expected uncomplicated course and document the ongoing surgical plan",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 12,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:100:activity:7",
+          "activity_name": "Prescribe postoperative analgesia and antiemetic treatment",
+          "activity_type": "pain_management",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Postoperative pain and nausea may limit oral intake and mobility; an individualized surgical prescription supports recovery while avoiding unnecessary treatment as symptoms improve.",
+          "clinical_timing": {
+            "clinical_window": "During postoperative recovery and before discharge",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "A postoperative symptom-control plan is documented.",
+              "Treatment can be stepped down or stopped as pain and nausea improve."
+            ],
+            "escalation_criteria": [
+              "Pain disproportionate to expected recovery, persistent vomiting, new abdominal signs, excessive sedation or suspected medication reaction."
+            ],
+            "monitoring": [
+              "Review pain score, nausea, oral intake, sedation, respiratory status, bowel function and adverse drug effects."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "medicines_administration"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "adjustment_or_stop_rules": [
+              "Reduce or stop medicines as symptoms resolve and oral intake improves.",
+              "Reassess for a surgical complication rather than escalating analgesia alone when pain is worsening or disproportionate."
+            ],
+            "medicine_or_class": "Multimodal postoperative analgesia and antiemetic therapy as clinically indicated; exact agent and regimen to follow local prescribing practice.",
+            "therapeutic_intent": "Maintain tolerable postoperative pain and nausea control to enable oral intake, mobilisation and safe discharge."
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Prescribe postoperative analgesia and antiemetic treatment matched to symptoms and recovery",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Document review, adjustment and discontinuation criteria for the postoperative medicines",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 13,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:190:activity:3",
+          "activity_name": "Post-anaesthetic recovery assessment and handover",
+          "activity_type": "post_anaesthetic_recovery",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Ensure safe recovery from anaesthesia after appendicectomy, including recognition of airway, respiratory, cardiovascular, neurological, analgesic or postoperative nausea complications before ongoing ward care.",
+          "clinical_timing": {
+            "clinical_window": "Immediately after anaesthesia until recovery criteria are met",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Airway, breathing, circulation and consciousness are adequately recovered for the intended receiving setting.",
+              "Pain and nausea are assessed with an appropriate immediate management plan communicated.",
+              "Recovery assessment and handover are documented."
+            ],
+            "escalation_criteria": [
+              "Persistent airway obstruction, hypoxaemia, hypoventilation, haemodynamic instability, delayed emergence, uncontrolled pain or nausea, hypothermia, or any suspected anaesthetic complication."
+            ],
+            "monitoring": []
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "continuous_monitoring",
+              "oxygen",
+              "resuscitation",
+              "medicines_administration"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "duration": "Immediate post-anaesthetic recovery period",
+            "frequency": "Continuous clinical observation with reassessment until recovery criteria are met",
+            "parameters": [
+              "Airway patency",
+              "Respiratory rate and oxygenation",
+              "Consciousness and neurological recovery",
+              "Heart rate and blood pressure",
+              "Temperature",
+              "Pain and nausea",
+              "Bleeding or other immediate postoperative concern"
+            ],
+            "targets": [
+              "Patent airway",
+              "Adequate spontaneous ventilation and oxygenation",
+              "Stable circulation",
+              "Appropriate recovery of consciousness",
+              "Acceptable pain and nausea control",
+              "Temperature maintained within a safe range"
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Assess recovery of airway patency, consciousness, ventilation, oxygenation, circulation, temperature, pain and nausea before transfer from anaesthetic recovery",
+              "responsible_personnel": [
+                "Anaesthetist"
+              ]
+            },
+            {
+              "responsibility_name": "Provide a structured handover of anaesthetic course, complications, analgesia and monitoring requirements to the receiving clinical team",
+              "responsible_personnel": [
+                "Anaesthetist"
+              ]
+            }
+          ],
+          "responsible_agent_id": "190",
+          "responsible_service_code": "190",
+          "responsible_service_name": "Anaesthetics",
+          "sequence": 14,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:824:activity:1",
+          "activity_name": "Process the appendicectomy specimen for histological examination",
+          "activity_type": "laboratory_test",
+          "clinical_priority": "routine",
+          "clinical_rationale": "The planned appendicectomy will generate tissue requiring pathology processing to establish the pathological findings and support postoperative documentation.",
+          "clinical_timing": {
+            "clinical_window": "Following receipt of the appendicectomy specimen in the pathology laboratory",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Specimen identity and clinical details are verified and recorded.",
+              "Appropriate tissue processing and section preparation are completed.",
+              "Processed material is available for histopathological interpretation."
+            ],
+            "escalation_criteria": [
+              "Specimen is unlabelled, inadequately identified, damaged, or otherwise unsuitable for processing.",
+              "There is a significant discrepancy between the specimen details and the clinical request."
+            ],
+            "monitoring": [
+              "Specimen integrity and traceability throughout processing."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "laboratory",
+            "required_capabilities": [
+              "laboratory_testing"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "diagnostic_subject": "Appendicectomy tissue specimen",
+            "result_action": "Prepare representative tissue sections for microscopic assessment and diagnostic reporting."
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Accession and verify the received appendicectomy specimen",
+              "responsible_personnel": [
+                "Biomedical Scientist"
+              ]
+            },
+            {
+              "responsibility_name": "Process the specimen and prepare tissue sections for histological examination",
+              "responsible_personnel": [
+                "Biomedical Scientist"
+              ]
+            }
+          ],
+          "responsible_agent_id": "824",
+          "responsible_service_code": "824",
+          "responsible_service_name": "Histopathology",
+          "sequence": 15,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:950:activity:3",
+          "activity_name": "Provide postoperative physiological and complication monitoring",
+          "activity_type": "postoperative_monitoring",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Following appendicectomy, early nursing surveillance is required to detect deterioration while pain, abdominal findings, oral intake, urine output and operative sites are recovering.",
+          "clinical_timing": {
+            "clinical_window": "From return from theatre through the immediate postoperative inpatient recovery period",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Required postoperative observations and assessments are recorded at the prescribed frequency.",
+              "Pain, nausea, abdominal status, oral intake, urine output and operative-site status are reviewed and communicated.",
+              "Any abnormal trend is escalated promptly."
+            ],
+            "escalation_criteria": [
+              "New haemodynamic or respiratory instability.",
+              "Increasing or uncontrolled abdominal pain, abdominal distension, generalized peritonism or worsening tenderness.",
+              "Persistent vomiting, inability to tolerate intake or markedly reduced urine output.",
+              "Increasing wound bleeding, discharge, swelling or other concern for operative-site complication."
+            ],
+            "monitoring": []
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "continuous_monitoring",
+              "medicines_administration"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "duration": "Immediate postoperative period until observations and clinical recovery are stable for transfer or discharge planning.",
+            "frequency": "According to the postoperative observation prescription and local inpatient pathway, with additional observations if clinically indicated.",
+            "parameters": [
+              "Temperature, heart rate, blood pressure, respiratory rate and oxygen saturation.",
+              "Level of consciousness and recovery from anaesthesia.",
+              "Pain and nausea severity and response to treatment.",
+              "Abdominal tenderness, distension or guarding.",
+              "Wound or dressing appearance, bleeding and discharge.",
+              "Oral intake, fluid balance and urine output."
+            ],
+            "targets": [
+              "Stable physiological observations without concerning trend.",
+              "Pain and nausea adequately controlled with prescribed treatment.",
+              "No new generalized peritonism or significant wound abnormality.",
+              "Adequate oral intake, hydration and urine output for the stage of recovery."
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Measure and document postoperative physiological observations and recovery parameters",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Inspect and report operative-site and abdominal changes",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Escalate concerning trends to the responsible surgical team",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 16,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:824:activity:2",
+          "activity_name": "Interpret and report the appendicectomy histology",
+          "activity_type": "diagnostic_result_review",
+          "clinical_priority": "routine",
+          "clinical_rationale": "Histological interpretation is required after appendicectomy to document the tissue diagnosis and identify any unexpected finding requiring communication to the surgical team.",
+          "clinical_timing": {
+            "clinical_window": "After completion of specimen processing and availability of the histological sections",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "The available sections are reviewed by a Histopathologist.",
+              "A final histopathology report is authorised and issued to the responsible surgical service.",
+              "Any clinically significant unexpected finding is communicated and documented."
+            ],
+            "escalation_criteria": [
+              "The specimen or sections are inadequate for a definitive interpretation.",
+              "Findings are unexpected, discordant with the clinical context, or require additional pathology assessment or ancillary testing.",
+              "A potentially urgent or clinically significant result requires direct communication with the surgical team."
+            ],
+            "monitoring": [
+              "Correlation of the specimen, request details, and microscopic findings before report authorisation."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "laboratory",
+            "required_capabilities": [
+              "laboratory_testing",
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "diagnostic_subject": "Histological sections from the appendicectomy specimen",
+            "result_action": "Issue a definitive pathology report documenting the microscopic findings and communicate any clinically significant unexpected result to inform postoperative management."
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Microscopically interpret the processed appendicectomy sections",
+              "responsible_personnel": [
+                "Histopathologist"
+              ]
+            },
+            {
+              "responsibility_name": "Authorise and issue the histopathology report",
+              "responsible_personnel": [
+                "Histopathologist"
+              ]
+            },
+            {
+              "responsibility_name": "Communicate clinically significant unexpected findings to the responsible surgical service",
+              "responsible_personnel": [
+                "Histopathologist"
+              ]
+            }
+          ],
+          "responsible_agent_id": "824",
+          "responsible_service_code": "824",
+          "responsible_service_name": "Histopathology",
+          "sequence": 17,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:950:activity:4",
+          "activity_name": "Deliver postoperative bedside recovery care",
+          "activity_type": "nursing_care",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Her normal independent mobility makes supported return to oral intake, mobility and self-care important after surgery while protecting comfort and the operative sites.",
+          "clinical_timing": {
+            "clinical_window": "Throughout postoperative inpatient recovery before discharge",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Postoperative hygiene, comfort, wound and dressing care are delivered and documented.",
+              "The patient is supported to mobilise safely and progress oral intake as tolerated and permitted.",
+              "Prescribed postoperative treatment is administered and response documented."
+            ],
+            "escalation_criteria": [
+              "Falls risk or inability to mobilise safely.",
+              "Persistent nausea or vomiting, poor intake or clinical concern for dehydration.",
+              "Worsening pain, new abdominal symptoms or wound abnormality."
+            ],
+            "monitoring": [
+              "Pain, nausea, dizziness, wound or dressing condition, oral intake, hydration, bowel function and mobility tolerance."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "medicines_administration"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "care_components": [
+              "Maintain wound and dressing care using the operative instructions.",
+              "Support comfort, positioning, hygiene and toileting.",
+              "Assist progressive mobilisation and assess tolerance.",
+              "Support oral fluids and nutrition as permitted.",
+              "Administer prescribed postoperative medicines and reinforce safe use."
+            ],
+            "frequency": "At each nursing care interaction and as required during the postoperative inpatient stay.",
+            "handover_requirements": [
+              "Mobility level and assistance required.",
+              "Pain and nausea control and recent medicines.",
+              "Oral intake, fluid balance, urine output and wound or dressing status.",
+              "Any barrier to discharge progression."
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Provide wound, hygiene, comfort and fundamental care",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Support graded mobilisation and oral intake as clinically appropriate",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Provide and document prescribed postoperative medicines within nursing scope",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 18,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:950:activity:5",
+          "activity_name": "Assess nursing postoperative recovery for discharge progression",
+          "activity_type": "clinical_assessment",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Discharge depends on documented recovery from surgery, including stable observations, improving symptoms, adequate intake, safe mobility and satisfactory wound status.",
+          "clinical_timing": {
+            "clinical_window": "During postoperative recovery when discharge planning is being considered",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Current observations, symptoms, abdominal findings, wound status, oral intake and mobility are assessed and documented.",
+              "Any unmet nursing discharge criterion is identified and communicated.",
+              "Recovery status is handed over for the discharge decision."
+            ],
+            "escalation_criteria": [
+              "Failure to progress, worsening symptoms, abnormal observations or any suspected postoperative complication.",
+              "Unresolved need for assistance with mobility, self-care or hydration."
+            ],
+            "monitoring": [
+              "Physiological observations, pain, nausea, oral intake, hydration, urine output, wound status and mobility."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "assessment_focus": [
+              "Trend in physiological observations and general wellbeing.",
+              "Pain and nausea control with oral or prescribed treatment.",
+              "Abdominal symptoms and operative-site condition.",
+              "Tolerance of oral fluids and food, urine output and hydration.",
+              "Safe mobilisation and ability to manage essential self-care.",
+              "Understanding of postoperative care needs."
+            ],
+            "expected_decision_or_output": "Documented nursing recovery assessment identifying whether nursing discharge requirements are met and any issues requiring surgical review."
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Assess and document postoperative recovery against discharge criteria",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Communicate recovery progress and barriers to the surgical team",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 19,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "If postoperative or preoperative recovery is atypical or abdominal symptoms respond poorly to treatment and targeted abdominal ultrasound or CT is acquired.",
+          "activation_status": "conditional",
+          "activity_id": "route_001:812:activity:1",
+          "activity_name": "Targeted abdominal ultrasound or CT acquisition for atypical or poorly responding abdominal symptoms",
+          "activity_type": "diagnostic_imaging",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Targeted abdominal imaging is required if her postoperative or preoperative course is atypical or her abdominal symptoms respond poorly, to reassess the appendix region and identify an alternative diagnosis or operative complication.",
+          "clinical_timing": {
+            "clinical_window": "When atypical recovery or poor response to treatment is identified",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "The clinically appropriate targeted abdominal ultrasound or CT examination is completed",
+              "Images are technically adequate for assessment or limitations are documented",
+              "The examination is made available for radiological interpretation"
+            ],
+            "escalation_criteria": [
+              "Escalate immediately to the requesting surgical team if the examination demonstrates findings suggesting perforation, abscess, significant postoperative complication or another urgent abdominal diagnosis"
+            ],
+            "monitoring": [
+              "Assess for imaging-related adverse effects where contrast is used"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "diagnostic_imaging",
+            "required_capabilities": [
+              "diagnostic_imaging"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "diagnostic_subject": "Targeted abdominal ultrasound or CT abdomen and pelvis to reassess the right iliac fossa, appendix region and postoperative abdomen when clinically indicated",
+            "result_action": "Provide diagnostic images for radiologist interpretation and communication of clinically significant findings to General Surgery"
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Select the appropriate abdominal imaging modality, protocol and contrast approach according to the clinical question and imaging safety considerations",
+              "responsible_personnel": [
+                "Radiologist"
+              ]
+            },
+            {
+              "responsibility_name": "Acquire the requested targeted abdominal ultrasound or CT examination using the approved protocol",
+              "responsible_personnel": [
+                "Diagnostic Radiographer",
+                "Sonographer"
+              ]
+            }
+          ],
+          "responsible_agent_id": "812",
+          "responsible_service_code": "812",
+          "responsible_service_name": "Diagnostic Imaging",
+          "sequence": 20,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:100:activity:8",
+          "activity_name": "Assess postoperative recovery and discharge readiness",
+          "activity_type": "clinical_assessment",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Her usual independence and uncomplicated presentation make early discharge possible if pain, abdominal findings, oral intake, mobility and wound status recover appropriately.",
+          "clinical_timing": {
+            "clinical_window": "Before discharge following appendicectomy",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Discharge readiness or the reason for continued admission is documented.",
+              "Pain and nausea are adequately controlled on the planned regimen, with acceptable abdominal and wound findings."
+            ],
+            "escalation_criteria": [
+              "Unresolved pain or vomiting, inability to tolerate oral intake, fever or physiological instability, worsening abdominal signs or wound complication."
+            ],
+            "monitoring": [
+              "Review symptom trajectory, oral intake, hydration, mobility, wound status and observations before the decision."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "assessment_focus": [
+              "Postoperative abdominal examination and symptom trajectory",
+              "Pain and nausea control",
+              "Oral intake, hydration and urine output",
+              "Mobility and ability to manage usual activities",
+              "Wound or port-site condition",
+              "Need for ongoing antimicrobial or other surgical treatment"
+            ],
+            "expected_decision_or_output": "Documented discharge readiness decision and any ongoing surgical management plan."
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Assess clinical recovery against surgical discharge criteria",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Document whether discharge is appropriate or identify ongoing inpatient treatment and review needs",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 21,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "If postoperative or preoperative recovery is atypical or abdominal symptoms respond poorly to treatment and targeted abdominal ultrasound or CT is acquired.",
+          "activation_status": "conditional",
+          "activity_id": "route_001:812:activity:2",
+          "activity_name": "Radiological interpretation and urgent reporting of targeted abdominal imaging",
+          "activity_type": "diagnostic_result_review",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Interpretation of newly acquired imaging is needed to determine whether her atypical or poorly improving course reflects an operative complication, persistent appendiceal disease or an alternative cause of abdominal symptoms.",
+          "clinical_timing": {
+            "clinical_window": "Promptly after acquisition when atypical recovery or poor response to treatment has triggered imaging",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "All available images are reviewed",
+              "A definitive radiology report is issued, including relevant limitations",
+              "Clinically significant findings are communicated to the treating surgical team"
+            ],
+            "escalation_criteria": [
+              "Immediate direct escalation for suspected perforation, abscess, bowel injury, significant haemorrhage, obstruction, generalized peritonitis or another finding requiring urgent surgical action"
+            ],
+            "monitoring": [
+              "Review for interval or evolving imaging features if additional imaging is subsequently requested"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "diagnostic_imaging",
+            "required_capabilities": [
+              "diagnostic_imaging",
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "diagnostic_subject": "Findings on targeted abdominal ultrasound or CT, including the right iliac fossa, operative site and possible alternative sources of abdominal pain",
+            "result_action": "Report whether imaging supports an operative complication, persistent or recurrent abdominal disease, alternative diagnosis or no actionable abnormality, and communicate findings to guide surgical management"
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Interpret the targeted abdominal ultrasound or CT examination in conjunction with the clinical question and available operative context",
+              "responsible_personnel": [
+                "Radiologist"
+              ]
+            },
+            {
+              "responsibility_name": "Issue the radiology report and directly communicate urgent or clinically significant findings to the General Surgery team",
+              "responsible_personnel": [
+                "Radiologist"
+              ]
+            }
+          ],
+          "responsible_agent_id": "812",
+          "responsible_service_code": "812",
+          "responsible_service_name": "Diagnostic Imaging",
+          "sequence": 22,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:100:activity:9",
+          "activity_name": "Provide surgical discharge and follow-up plan",
+          "activity_type": "discharge",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "She is normally independent and lives with family support, so a clear postoperative plan can support safe recovery at home and timely recognition of wound or abdominal complications.",
+          "clinical_timing": {
+            "clinical_window": "At discharge after satisfactory postoperative recovery",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "A documented surgical discharge summary and follow-up plan are provided.",
+              "The patient can describe key medication, wound-care, activity and escalation instructions."
+            ],
+            "escalation_criteria": [
+              "Post-discharge fever, worsening abdominal pain or distension, persistent vomiting, inability to eat or drink, wound redness or discharge, bleeding or other concern for complication."
+            ],
+            "monitoring": [
+              "Review ongoing pain, nausea, oral intake, bowel function, wound appearance and return to usual activity during follow-up."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "education_items": [
+              "How to take and stop postoperative medicines",
+              "Wound and dressing care and expected wound appearance",
+              "Gradual return to activity and work according to symptoms and surgical advice",
+              "Expected recovery and when histopathology information may be reviewed"
+            ],
+            "follow_up_actions": [
+              "Review wound healing and symptom resolution after appendicectomy.",
+              "Review histopathology when available and communicate any management implication.",
+              "Reassess return to usual activity if recovery is delayed."
+            ],
+            "readiness_criteria": [
+              "Clinically stable observations and no evidence of evolving postoperative complication",
+              "Pain and nausea controlled with the planned outpatient regimen",
+              "Tolerating oral fluids and food as appropriate",
+              "Mobilising safely",
+              "Wound or port sites satisfactory and patient understands care requirements"
+            ],
+            "safety_netting": [
+              "Seek urgent medical assessment for worsening abdominal pain, persistent vomiting, fever, faintness, increasing abdominal swelling, wound bleeding, redness or discharge, or inability to maintain oral intake."
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Provide and document patient-specific postoperative discharge instructions and safety-netting",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Arrange or document surgical follow-up for wound healing, symptom resolution and histopathology review as clinically appropriate",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 23,
+          "treatment_option_id": "route_001"
+        },
+        {
+          "activation_condition": "",
+          "activation_status": "active",
+          "activity_id": "route_001:950:activity:6",
+          "activity_name": "Deliver discharge education and postoperative safety-netting",
+          "activity_type": "discharge",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "She is normally independent and lives at home, so clear guidance is needed to support safe recovery, wound care and prompt recognition of complications after discharge.",
+          "clinical_timing": {
+            "clinical_window": "At discharge once the responsible clinical team has confirmed readiness",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Discharge education is delivered in an understandable form and understanding is checked.",
+              "Wound, activity, medication and symptom advice is documented.",
+              "The patient knows how and when to seek urgent help and receives relevant follow-up information."
+            ],
+            "escalation_criteria": [
+              "Patient is not clinically ready, cannot safely manage the planned care, lacks necessary support or does not understand safety-netting.",
+              "New or worsening symptoms before leaving the ward."
+            ],
+            "monitoring": [
+              "Understanding, confidence with self-care, pain control, mobility and ability to manage wound care at home."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "education_items": [
+              "Wound and dressing care, including keeping the site clean and observing for infection or bleeding.",
+              "Pain medicine use only as prescribed and what to do if pain is not controlled.",
+              "Gradual return to usual activity according to surgical advice and safe mobilisation.",
+              "Hydration, nutrition and expected bowel or gastrointestinal recovery.",
+              "Avoid driving or other restricted activities until safe and consistent with the surgical advice and medication effects."
+            ],
+            "follow_up_actions": [
+              "Provide the documented postoperative follow-up plan and contact route.",
+              "Ensure relevant discharge documentation is given to the patient and communicated to the appropriate care provider where required."
+            ],
+            "readiness_criteria": [
+              "Discharge decision documented by the responsible clinical team.",
+              "Stable or appropriately improving observations and symptoms.",
+              "Able to mobilise safely and tolerate the planned oral intake.",
+              "Wound or dressing plan understood and manageable at home.",
+              "Prescribed discharge medicines and follow-up arrangements available or clearly communicated."
+            ],
+            "safety_netting": [
+              "Seek urgent medical assessment for worsening or severe abdominal pain, persistent vomiting, inability to keep fluids down, faintness, breathlessness, feverish deterioration, increasing abdominal swelling, generalized abdominal tenderness, or wound bleeding or purulent discharge.",
+              "Contact the surgical service or appropriate urgent care pathway if recovery is not progressing as expected."
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_001"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Explain postoperative home-care instructions and confirm understanding",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Provide written or documented safety-netting and communicate discharge information",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 24,
+          "treatment_option_id": "route_001"
+        }
+      ],
+      "route_id": "route_001",
+      "route_status": "active"
+    },
+    {
+      "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+      "clinical_flow": {
+        "edges": [
+          {
+            "condition": "",
+            "from_activity_id": "route_002:100:activity:1",
+            "relation": "required_before",
+            "to_activity_id": "route_002:100:activity:2"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:100:activity:2",
+            "relation": "required_before",
+            "to_activity_id": "route_002:100:activity:3"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:100:activity:3",
+            "relation": "required_before",
+            "to_activity_id": "route_002:950:activity:1"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:100:activity:3",
+            "relation": "required_before",
+            "to_activity_id": "route_002:950:activity:2"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:950:activity:1",
+            "relation": "required_before",
+            "to_activity_id": "route_002:950:activity:3"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:950:activity:2",
+            "relation": "required_before",
+            "to_activity_id": "route_002:950:activity:3"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:950:activity:3",
+            "relation": "required_before",
+            "to_activity_id": "route_002:100:activity:4"
+          },
+          {
+            "condition": "If abdominal pain or systemic features persist or worsen despite conservative treatment, or if the clinical course becomes atypical and abdominal ultrasound or CT abdomen/pelvis is ordered.",
+            "from_activity_id": "route_002:100:activity:4",
+            "relation": "conditional_before",
+            "to_activity_id": "route_002:812:activity:1"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:812:activity:1",
+            "relation": "required_before",
+            "to_activity_id": "route_002:812:activity:2"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:812:activity:2",
+            "relation": "required_before",
+            "to_activity_id": "route_002:100:activity:5"
+          },
+          {
+            "condition": "If symptoms fail to improve, worsen, or new findings indicate perforation, abscess, generalized peritonitis, or sepsis.",
+            "from_activity_id": "route_002:100:activity:4",
+            "relation": "conditional_before",
+            "to_activity_id": "route_002:100:activity:6"
+          },
+          {
+            "condition": "If conservative treatment is escalated to appendicectomy.",
+            "from_activity_id": "route_002:100:activity:4",
+            "relation": "conditional_before",
+            "to_activity_id": "route_002:190:activity:1"
+          },
+          {
+            "condition": "If documented clinical improvement occurs during observation and there is no unresolved concern requiring inpatient surgical review.",
+            "from_activity_id": "route_002:100:activity:4",
+            "relation": "conditional_before",
+            "to_activity_id": "route_002:100:activity:7"
+          },
+          {
+            "condition": "If imaging evidence indicates perforation, abscess, generalized peritonitis, or another finding requiring operative escalation.",
+            "from_activity_id": "route_002:100:activity:5",
+            "relation": "conditional_before",
+            "to_activity_id": "route_002:100:activity:6"
+          },
+          {
+            "condition": "If conservative treatment is escalated to appendicectomy.",
+            "from_activity_id": "route_002:100:activity:5",
+            "relation": "conditional_before",
+            "to_activity_id": "route_002:190:activity:1"
+          },
+          {
+            "condition": "If imaging supports continued conservative treatment and the patient has documented clinical improvement sufficient for discharge.",
+            "from_activity_id": "route_002:100:activity:5",
+            "relation": "conditional_before",
+            "to_activity_id": "route_002:100:activity:7"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:100:activity:7",
+            "relation": "required_before",
+            "to_activity_id": "route_002:950:activity:4"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:950:activity:4",
+            "relation": "required_before",
+            "to_activity_id": "route_002:100:activity:8"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:190:activity:1",
+            "relation": "required_before",
+            "to_activity_id": "route_002:190:activity:2"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:190:activity:2",
+            "relation": "required_before",
+            "to_activity_id": "route_002:100:activity:6"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:100:activity:6",
+            "relation": "required_before",
+            "to_activity_id": "route_002:190:activity:3"
+          },
+          {
+            "condition": "If conservative treatment is escalated to appendicectomy and an operative appendiceal specimen is submitted for examination.",
+            "from_activity_id": "route_002:100:activity:6",
+            "relation": "conditional_before",
+            "to_activity_id": "route_002:824:activity:1"
+          },
+          {
+            "condition": "",
+            "from_activity_id": "route_002:824:activity:1",
+            "relation": "required_before",
+            "to_activity_id": "route_002:824:activity:2"
+          }
+        ],
+        "parallel_groups": []
+      },
+      "final_activities": [
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:100:activity:1",
+          "activity_name": "General surgical assessment of suitability for initial non-operative appendicitis management",
+          "activity_type": "specialist_review",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Her stable physiology, localized right iliac fossa findings, normal lactate and absence of generalized peritonitis support consideration of antibiotic-based management, subject to surgical review.",
+          "clinical_timing": {
+            "clinical_window": "During the current surgical admission before initiating the conservative pathway",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Suitability for conservative treatment is documented with relevant contraindications or escalation features considered",
+              "A management recommendation is recorded"
+            ],
+            "escalation_criteria": [
+              "Generalized peritonism, haemodynamic instability, rising lactate, suspected perforation, abscess or sepsis"
+            ],
+            "monitoring": [
+              "Abdominal examination and physiological stability remain consistent with uncomplicated disease"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "continuous_monitoring",
+              "laboratory_testing"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "assessment_focus": [
+              "Severity and distribution of abdominal tenderness or peritonism",
+              "Haemodynamic and physiological stability",
+              "Available inflammatory markers, lactate and other investigations",
+              "Factors affecting suitability for antibiotic-based treatment"
+            ],
+            "expected_decision_or_output": "Documented decision on whether initial non-operative management is clinically appropriate"
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Assess clinical suitability for initial conservative management and identify features requiring operative treatment",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 1,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:100:activity:2",
+          "activity_name": "Shared decision-making and consent discussion for appendicitis treatment options",
+          "activity_type": "shared_decision_making",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "She is alert and orientated and requires an informed choice between appendicectomy and an initial antibiotic-based approach, including the possibility of treatment failure or recurrence.",
+          "clinical_timing": {
+            "clinical_window": "Before treatment selection for the current admission",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Treatment options and material risks are discussed",
+              "Patient questions and preferences are addressed",
+              "Capacity, understanding and the agreed plan are documented"
+            ],
+            "escalation_criteria": [
+              "Inability to establish an informed decision, new clinical deterioration or a change in the risk-benefit balance"
+            ],
+            "monitoring": [
+              "Ongoing symptoms and clinical stability are considered if the decision changes"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "decision_or_consent_output": "Documented informed preference for the agreed management approach and contingency for operative escalation if required",
+            "discussion_or_assessment_focus": [
+              "Appendicectomy versus antibiotic-based treatment",
+              "Potential failure, recurrence or need for delayed surgery",
+              "Expected observation and reassessment requirements",
+              "Symptoms requiring urgent escalation"
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Explain operative and non-operative options, benefits, limitations, failure risks and possible escalation",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Confirm understanding, preferences and capacity and document the agreed treatment decision",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 2,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:100:activity:3",
+          "activity_name": "Prescribe conservative antibiotic treatment and surgical symptom-control plan",
+          "activity_type": "medication_prescription",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "She has clinically diagnosed uncomplicated appendicitis with ongoing pain and nausea, requiring a prescribed medical treatment plan while under inpatient observation.",
+          "clinical_timing": {
+            "clinical_window": "At initiation of the conservative inpatient treatment pathway",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Antibiotic and symptom-control prescriptions are documented with indication and review requirements",
+              "The prescribing plan is communicated to the administering nursing team"
+            ],
+            "escalation_criteria": [
+              "Clinical deterioration, worsening abdominal findings, suspected treatment failure or adverse drug reaction"
+            ],
+            "monitoring": [
+              "Pain, nausea, oral intake, allergy status and clinical response",
+              "Renal function and other relevant safety parameters if treatment continues"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "medicines_administration",
+              "continuous_monitoring"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "adjustment_or_stop_rules": [
+              "Review against clinical response, examination and relevant results",
+              "Stop, modify or broaden treatment if adverse effects, inadequate response or complication is identified",
+              "Escalate to operative assessment if conservative management is no longer appropriate"
+            ],
+            "medicine_or_class": "Appendicitis-directed antibiotic therapy with prescribed analgesic and antiemetic medicines",
+            "therapeutic_intent": "Treat suspected uncomplicated appendicitis non-operatively while controlling pain and nausea during observation."
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Select and prescribe an appropriate antibiotic regimen for uncomplicated appendicitis",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Prescribe analgesia and antiemetic treatment appropriate to her symptoms and clinical status",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 3,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:950:activity:1",
+          "activity_name": "Administer prescribed conservative-treatment medicines",
+          "activity_type": "medication_administration",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "She has ongoing appendicitis-related abdominal pain and nausea and requires safe delivery of the prescribed antibiotic-based treatment and symptom relief during observation.",
+          "clinical_timing": {
+            "clinical_window": "During initiation of the inpatient conservative-treatment pathway",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "All due prescribed medicines are administered or a documented reason for non-administration is recorded.",
+              "Administration and patient response are documented."
+            ],
+            "escalation_criteria": [
+              "New suspected medicine allergy or serious adverse reaction.",
+              "Persistent severe pain or nausea despite prescribed treatment.",
+              "Inability to take or retain oral treatment."
+            ],
+            "monitoring": [
+              "Pain and nausea response.",
+              "Allergy, intolerance and other medicine-related adverse effects.",
+              "Ability to retain oral medicines if prescribed orally."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "medicines_administration"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "administration_requirements": [
+              "Confirm patient identity, allergies, prescription, timing and route before administration.",
+              "Use appropriate infection-control and medicines-administration procedures.",
+              "Document administration, omissions and observed response.",
+              "Seek prescriber review rather than independently changing treatment if symptoms or tolerance are unsatisfactory."
+            ],
+            "medicine_or_class": "Prescribed antibiotics, analgesic medicines and antiemetic medicines.",
+            "therapeutic_intent": "Deliver the prescribed antibiotic-based treatment and provide symptom relief without making independent prescribing or adjustment decisions."
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Verify and administer prescribed antibiotics, analgesia and antiemetic treatment",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Record administration and report inadequate symptom control or adverse effects",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 4,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:950:activity:2",
+          "activity_name": "Provide hydration, nutrition and supportive bedside care",
+          "activity_type": "nursing_care",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Although currently hydrated with normal electrolytes, her acute abdominal pain and nausea may limit intake, so nursing support is needed to maintain comfort, hydration and safe nutritional progression.",
+          "clinical_timing": {
+            "clinical_window": "Throughout the inpatient preparation and short-stay observation period",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Hydration and nutritional support are delivered in accordance with the current clinical plan.",
+              "Intake, tolerance and relevant care provided are documented.",
+              "The patient is positioned comfortably and remains able to access required assistance."
+            ],
+            "escalation_criteria": [
+              "Persistent vomiting or inability to maintain oral intake.",
+              "Reduced urine output, clinical signs of dehydration or new fluid-balance concern.",
+              "Increasing abdominal pain, guarding or other deterioration observed during care."
+            ],
+            "monitoring": [
+              "Oral intake tolerance, nausea and vomiting.",
+              "Fluid intake and urine output as clinically indicated.",
+              "Comfort, mobility and ability to perform usual basic activities."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "medicines_administration"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "care_components": [
+              "Support prescribed hydration strategy.",
+              "Offer and document tolerated oral fluids and nutrition when permitted.",
+              "Provide comfort measures and positioning with knees bent if helpful.",
+              "Assist with toileting, hygiene and mobilisation as needed while maintaining safety.",
+              "Maintain accurate intake and output documentation when clinically indicated."
+            ],
+            "frequency": "At each nursing contact and with routine care rounds, adjusted to symptoms and the clinical plan.",
+            "handover_requirements": [
+              "Handover intake tolerance, vomiting, urine output and any hydration concerns.",
+              "Handover changes in pain, nausea, abdominal symptoms or functional ability.",
+              "Communicate concerns promptly to the responsible surgical clinician."
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Support prescribed oral or intravenous hydration and monitor tolerance of oral fluids",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Support nutritional intake as clinically permitted and provide comfort, positioning and assistance with activities of daily living",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 5,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:950:activity:3",
+          "activity_name": "Monitor physiological observations and response to conservative treatment",
+          "activity_type": "nursing_monitoring",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "She has localized right iliac fossa guarding and inflammatory marker elevation without current sepsis, so observation is required to identify response to treatment or early deterioration.",
+          "clinical_timing": {
+            "clinical_window": "Throughout the short-stay observation period and whenever symptoms change",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Observations and symptom assessments are recorded at the frequency specified in the clinical plan.",
+              "The treatment response and clinical trajectory are documented and handed over.",
+              "Any deterioration is escalated according to local clinical escalation procedures."
+            ],
+            "escalation_criteria": [
+              "New haemodynamic instability, worsening fever or other concerning physiological trend.",
+              "Increasing or generalized abdominal pain, guarding, rebound or peritonism.",
+              "Persistent or worsening nausea, new vomiting, inability to tolerate treatment or reduced urine output.",
+              "New confusion, marked weakness or other concern for systemic deterioration."
+            ],
+            "monitoring": []
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "short_stay_observation",
+            "required_capabilities": [
+              "continuous_monitoring"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "duration": "For the duration of short-stay observation until discharge, escalation or transfer of care.",
+            "frequency": "At routine observation intervals defined by the inpatient plan and additionally after clinical change or deterioration.",
+            "parameters": [
+              "Temperature",
+              "Heart rate",
+              "Blood pressure",
+              "Respiratory rate",
+              "Oxygen saturation",
+              "Pain severity and character",
+              "Nausea or vomiting",
+              "Abdominal symptom progression",
+              "Oral intake and urine output",
+              "Overall appearance and mobility"
+            ],
+            "targets": [
+              "Stable physiological observations without a worsening trend.",
+              "Improving abdominal pain and nausea.",
+              "Tolerated hydration and prescribed treatment.",
+              "No new generalized peritonism or clinical features of sepsis."
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Measure and document physiological observations and assess pain, nausea, intake and general clinical status",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Report concerning trends and changes in abdominal symptoms to the responsible surgical clinician",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 6,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:100:activity:4",
+          "activity_name": "General surgical reassessment of response to conservative appendicitis treatment",
+          "activity_type": "clinical_assessment",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Her response to antibiotic treatment is not yet known, and localized guarding with raised inflammatory markers requires serial surgical reassessment for improvement or deterioration.",
+          "clinical_timing": {
+            "clinical_window": "During the inpatient observation period and whenever symptoms or observations change",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "A repeat surgical assessment is documented",
+              "Response or failure of conservative management is recorded",
+              "A continued conservative, investigation or operative plan is specified"
+            ],
+            "escalation_criteria": [
+              "Worsening or generalized peritonism, persistent severe pain, systemic deterioration, sepsis features or failure to improve"
+            ],
+            "monitoring": [
+              "Pain and nausea trajectory, abdominal tenderness or peritonism, temperature, heart rate, blood pressure, oral intake and overall appearance"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "short_stay_observation",
+            "required_capabilities": [
+              "continuous_monitoring",
+              "laboratory_testing"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "assessment_focus": [
+              "Change in right iliac fossa tenderness, guarding or peritonism",
+              "Pain, nausea and ability to tolerate oral intake",
+              "Temperature and cardiovascular status",
+              "Evidence of treatment failure or complication"
+            ],
+            "expected_decision_or_output": "Documented continuation of conservative treatment or escalation to imaging and/or appendicectomy assessment"
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Reassess abdominal examination, symptoms, physiological trajectory and response to treatment",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Decide whether conservative management remains appropriate or requires diagnostic or operative escalation",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 7,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.; within that route: If abdominal pain or systemic features persist or worsen despite conservative treatment, or if the clinical course becomes atypical and abdominal ultrasound or CT abdomen/pelvis is ordered.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:812:activity:1",
+          "activity_name": "Select protocol and oversee abdominal ultrasound or CT abdomen/pelvis acquisition",
+          "activity_type": "diagnostic_imaging",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Persistent, worsening, or atypical symptoms during conservative treatment would require imaging because appendicitis has not yet been radiologically confirmed and complications or an alternative cause may need assessment.",
+          "clinical_timing": {
+            "clinical_window": "During reassessment of persistent, worsening, or atypical symptoms despite conservative treatment",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "The selected abdominal ultrasound or CT abdomen/pelvis has been acquired using an appropriate documented protocol.",
+              "Image quality and any technical limitations are recorded for interpretation."
+            ],
+            "escalation_criteria": [
+              "Escalate urgently if the imaging request or safety assessment identifies a contraindication, or if acquisition reveals an immediately concerning finding requiring prompt radiological communication."
+            ],
+            "monitoring": [
+              "Assess for imaging-related patient intolerance or immediate reaction if contrast is administered."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "diagnostic_imaging",
+            "required_capabilities": [
+              "diagnostic_imaging"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "diagnostic_subject": "Abdominal ultrasound or CT abdomen/pelvis focused on the appendix, right iliac fossa, surrounding bowel, and potential inflammatory or other acute abdominal pathology.",
+            "result_action": "Provide the completed study for formal radiological interpretation to determine whether appendicitis, complication, or an alternative diagnosis is present."
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Select the most appropriate imaging modality and protocol, including assessment of contrast requirements and imaging safety considerations",
+              "responsible_personnel": [
+                "Radiologist"
+              ]
+            },
+            {
+              "responsibility_name": "Perform the requested abdominal imaging acquisition according to the approved protocol and identify technically limiting factors",
+              "responsible_personnel": [
+                "Reporting Radiographer",
+                "Sonographer"
+              ]
+            }
+          ],
+          "responsible_agent_id": "812",
+          "responsible_service_code": "812",
+          "responsible_service_name": "Diagnostic Imaging",
+          "sequence": 8,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.; within that route: If abdominal pain or systemic features persist or worsen despite conservative treatment, or if the clinical course becomes atypical and abdominal ultrasound or CT abdomen/pelvis is ordered.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:812:activity:2",
+          "activity_name": "Interpret and report abdominal ultrasound or CT abdomen/pelvis",
+          "activity_type": "diagnostic_result_review",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Radiological interpretation is needed if the conservative-treatment response is poor or the course becomes atypical, to identify persistent appendiceal inflammation, complication, or an alternative explanation for the patient’s right iliac fossa symptoms.",
+          "clinical_timing": {
+            "clinical_window": "Promptly after acquisition during reassessment of persistent, worsening, or atypical symptoms",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "A formal radiology report documents the relevant positive, negative, and limited findings.",
+              "Any urgent or clinically significant result is communicated directly to the treating surgical team."
+            ],
+            "escalation_criteria": [
+              "Urgently communicate imaging evidence of perforation, abscess, generalized peritonitis, sepsis-related pathology, or another time-sensitive alternative diagnosis."
+            ],
+            "monitoring": [
+              "Verify that the report and any urgent communication are recorded in the clinical record."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "diagnostic_imaging",
+            "required_capabilities": [
+              "diagnostic_imaging",
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "diagnostic_subject": "Findings on the acquired abdominal ultrasound or CT abdomen/pelvis, including the appendix, periappendiceal tissues, bowel, pelvis, and other visualized causes of acute right iliac fossa pain.",
+            "result_action": "Communicate whether imaging supports uncomplicated appendicitis, a complication or alternative diagnosis, and any finding that requires a change in the treating team’s management."
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Interpret the acquired abdominal imaging for appendiceal inflammation, perforation, abscess, generalized inflammatory change, and alternative pathology",
+              "responsible_personnel": [
+                "Consultant Radiologist"
+              ]
+            },
+            {
+              "responsibility_name": "Finalize the radiology report and communicate any urgent or clinically significant finding to the treating surgical team",
+              "responsible_personnel": [
+                "Consultant Radiologist"
+              ]
+            }
+          ],
+          "responsible_agent_id": "812",
+          "responsible_service_code": "812",
+          "responsible_service_name": "Diagnostic Imaging",
+          "sequence": 9,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:100:activity:5",
+          "activity_name": "General surgical review of conditional abdominal imaging results",
+          "activity_type": "diagnostic_result_review",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "If poor response or an atypical or worsening course prompts ultrasound or CT, surgical interpretation is required to determine whether conservative treatment remains safe or source control is needed.",
+          "clinical_timing": {
+            "clinical_window": "When conditional abdominal imaging has been acquired for persistent, worsening or atypical symptoms",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "The imaging result is reviewed and clinically correlated",
+              "A documented decision is made regarding continued conservative treatment or operative escalation"
+            ],
+            "escalation_criteria": [
+              "Imaging evidence of perforation, abscess, generalized peritonitis or another condition requiring urgent intervention"
+            ],
+            "monitoring": [
+              "Abdominal examination and physiological status while awaiting or acting on the result"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "diagnostic_imaging",
+              "continuous_monitoring"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "diagnostic_subject": "Conditional abdominal ultrasound or CT abdomen/pelvis performed for poor response or atypical clinical progression",
+            "result_action": "Use the imaging findings with serial examination to continue conservative management, pursue additional treatment, or proceed to operative assessment."
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Review abdominal ultrasound or CT findings alongside the clinical trajectory",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Document the resulting management decision and communicate urgent escalation when indicated",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 10,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:100:activity:7",
+          "activity_name": "Surgical discharge assessment after successful conservative treatment",
+          "activity_type": "discharge",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Once her pain, abdominal findings and physiological state have improved sufficiently after observation, surgical review is needed to confirm safe discharge from the non-operative pathway.",
+          "clinical_timing": {
+            "clinical_window": "After documented clinical improvement during the current admission",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Discharge readiness is documented",
+              "The patient has a clear ongoing treatment and review plan",
+              "Safety-netting is provided and understood"
+            ],
+            "escalation_criteria": [
+              "Persistent or worsening pain, recurrent fever, vomiting, inability to tolerate intake, increasing tenderness or peritonism"
+            ],
+            "monitoring": [
+              "Pain, nausea, oral intake, abdominal examination, temperature and general clinical condition before discharge"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "education_items": [
+              "Expected recovery and completion of the prescribed treatment",
+              "Medication use and relevant adverse effects",
+              "Activity and dietary advice according to symptoms"
+            ],
+            "follow_up_actions": [
+              "Arrange or communicate general surgical follow-up as clinically indicated",
+              "Ensure the discharge plan is available to the patient and primary care team when appropriate"
+            ],
+            "readiness_criteria": [
+              "Improving abdominal pain and examination findings",
+              "Stable observations without evidence of sepsis",
+              "Able to maintain hydration and nutrition as clinically appropriate",
+              "No unresolved concern requiring inpatient surgical review"
+            ],
+            "safety_netting": [
+              "Return urgently for worsening or recurrent right-sided abdominal pain, fever, persistent vomiting, faintness, abdominal distension or inability to keep fluids down"
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Assess clinical improvement and readiness for discharge after conservative treatment",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Provide and document surgical discharge advice and escalation instructions",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 11,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.; within that route: If conservative treatment is escalated to appendicectomy.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:190:activity:1",
+          "activity_name": "Preoperative anaesthetic assessment for appendicectomy",
+          "activity_type": "preoperative_assessment",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "If appendicectomy is required, assess this otherwise independent patient with acute abdominal inflammation for anaesthetic suitability and perioperative risks before urgent surgery.",
+          "clinical_timing": {
+            "clinical_window": "Before appendicectomy if operative escalation occurs",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Anaesthetic assessment is documented",
+              "Relevant perioperative risks and optimisation needs are identified",
+              "An anaesthetic plan and contingency approach are recorded"
+            ],
+            "escalation_criteria": [
+              "New haemodynamic or respiratory instability",
+              "Evidence of sepsis, generalized peritonitis or significant clinical deterioration",
+              "Airway, aspiration or comorbidity concerns requiring altered perioperative planning"
+            ],
+            "monitoring": [
+              "Review for evolving pain, nausea, haemodynamic instability or sepsis before anaesthesia"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "continuous_monitoring",
+              "communication_support",
+              "resuscitation"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "assessment_focus": [
+              "Airway assessment and anticipated airway management",
+              "Aspiration risk, fasting status and gastro-intestinal symptoms",
+              "Cardiorespiratory examination and perioperative physiological reserve",
+              "Review of full blood count, renal function, inflammatory markers, pregnancy testing and other available investigations",
+              "Analgesia, antiemetic and fluid requirements",
+              "Need for additional optimisation or senior anaesthetic input"
+            ],
+            "expected_decision_or_output": "Document suitability for anaesthesia, risk assessment, proposed anaesthetic technique and perioperative management plan."
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Assess airway, aspiration risk, fasting status, cardiorespiratory reserve, physiological state, medication and allergy history, and available investigations",
+              "responsible_personnel": [
+                "Anaesthetist"
+              ]
+            },
+            {
+              "responsibility_name": "Agree and document an anaesthetic plan with appropriate perioperative risk discussion",
+              "responsible_personnel": [
+                "Anaesthetist"
+              ]
+            }
+          ],
+          "responsible_agent_id": "190",
+          "responsible_service_code": "190",
+          "responsible_service_name": "Anaesthetics",
+          "sequence": 12,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.; within that route: If conservative treatment is escalated to appendicectomy.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:190:activity:2",
+          "activity_name": "Deliver anaesthesia for appendicectomy",
+          "activity_type": "anaesthesia",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Provide anaesthetic care if conservative management fails or a complication prompts appendicectomy, maintaining airway protection, analgesia and physiological stability during surgery.",
+          "clinical_timing": {
+            "clinical_window": "Throughout appendicectomy once operative escalation occurs",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "time_critical"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Anaesthesia is safely concluded and the patient is transferred with an appropriate handover",
+              "Airway, ventilation, circulation, analgesia and temperature management are addressed",
+              "Intraoperative anaesthetic record is complete"
+            ],
+            "escalation_criteria": [
+              "Difficult or failed airway management",
+              "Refractory hypotension, hypoxia, arrhythmia or other major physiological instability",
+              "Unexpected evidence of severe sepsis, perforation or major intraoperative complication"
+            ],
+            "monitoring": [
+              "Continuous airway, ventilation, oxygenation, circulation, depth of anaesthesia and temperature monitoring",
+              "Assess analgesic and antiemetic response and medication-related adverse effects"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "operating_theatre",
+            "required_capabilities": [
+              "anaesthetic_support",
+              "continuous_monitoring",
+              "oxygen",
+              "medicines_administration",
+              "resuscitation"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "approach": "General anaesthesia with airway management, controlled ventilation and multimodal perioperative analgesia and antiemetic treatment as clinically appropriate.",
+            "contingencies": [
+              "Modify airway and ventilation strategy if airway difficulty or aspiration risk is encountered",
+              "Escalate haemodynamic, respiratory or metabolic support if instability develops",
+              "Adapt anaesthetic and postoperative disposition plan if significant infection or operative complication is identified"
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Induce and maintain anaesthesia with airway and ventilation management appropriate to the patient and aspiration risk",
+              "responsible_personnel": [
+                "Anaesthetist",
+                "Operating Department Practitioner"
+              ]
+            },
+            {
+              "responsibility_name": "Provide intraoperative physiological management, analgesia and symptom control throughout the procedure",
+              "responsible_personnel": [
+                "Anaesthetist"
+              ]
+            }
+          ],
+          "responsible_agent_id": "190",
+          "responsible_service_code": "190",
+          "responsible_service_name": "Anaesthetics",
+          "sequence": 13,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:950:activity:4",
+          "activity_name": "Prepare and coordinate safe discharge with nursing safety-netting",
+          "activity_type": "discharge",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "She is normally independent and has home support, but discharge after conservative treatment is safe only after documented clinical improvement, adequate symptom control and understanding of when to seek urgent help.",
+          "clinical_timing": {
+            "clinical_window": "Before discharge, once clinical improvement and the responsible surgical clinician's discharge plan are documented",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "The patient is clinically improved, able to mobilise safely and able to manage hydration and prescribed medicines as required by the discharge plan.",
+              "Discharge education, medication instructions and safety-netting are understood using teach-back and documented.",
+              "Follow-up arrangements and responsible service are communicated as specified in the discharge plan."
+            ],
+            "escalation_criteria": [
+              "Persistent or worsening abdominal pain, fever, vomiting or inability to tolerate oral intake.",
+              "New abdominal distension, generalized peritonism, collapse or other acute deterioration before discharge.",
+              "Uncertainty about medicines, follow-up, transport or ability to remain safe at home."
+            ],
+            "monitoring": [
+              "Pain and nausea control at the point of discharge.",
+              "Tolerance of oral fluids and medicines.",
+              "Mobility, support at home and understanding of the discharge plan."
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "inpatient_ward",
+            "required_capabilities": [
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "education_items": [
+              "How and when to take prescribed medicines, including completing any prescribed antibiotic course.",
+              "Expected symptom trajectory and activity guidance.",
+              "Hydration and nutritional advice while recovering.",
+              "Avoiding unapproved medicine changes and checking before taking additional anti-inflammatory medicines if relevant.",
+              "Follow-up arrangements and how to access help."
+            ],
+            "follow_up_actions": [
+              "Provide written discharge information and confirm the planned surgical follow-up pathway.",
+              "Document patient understanding and any communication or support needs.",
+              "Ensure outstanding results or instructions are handed over to the responsible service."
+            ],
+            "readiness_criteria": [
+              "Stable or improving observations and abdominal symptoms.",
+              "Adequate symptom control with the prescribed discharge regimen.",
+              "Able to drink and take required oral medicines if applicable.",
+              "Safe mobility and a practicable plan for support at home.",
+              "Responsible surgical clinician has confirmed discharge suitability."
+            ],
+            "safety_netting": [
+              "Seek urgent medical assessment for worsening or recurrent right-sided abdominal pain, increasing abdominal tenderness, persistent vomiting, inability to drink, fainting, confusion, or feverish deterioration.",
+              "Return promptly if symptoms recur or fail to improve as expected.",
+              "Use the documented urgent contact route or emergency services for severe deterioration."
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Confirm nursing discharge readiness elements and communicate unresolved concerns to the surgical clinician",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Provide and document discharge education, medication instructions and safety-netting",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Coordinate handover of discharge information to the patient and identified home support",
+              "responsible_personnel": [
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "950",
+          "responsible_service_code": "950",
+          "responsible_service_name": "Nursing",
+          "sequence": 14,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:100:activity:6",
+          "activity_name": "Conditional appendicectomy for failed conservative treatment or identified complication",
+          "activity_type": "surgery",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "If symptoms fail to improve, worsen, or reveal perforation, abscess, generalized peritonitis or sepsis, operative appendicectomy may be required for definitive source control.",
+          "clinical_timing": {
+            "clinical_window": "When conservative treatment fails or a complication requiring operative source control is identified",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "time_critical"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Appendicectomy is completed or an alternative operative decision is documented",
+              "Operative findings and postoperative surgical plan are recorded",
+              "Any appendiceal specimen is appropriately identified for pathology"
+            ],
+            "escalation_criteria": [
+              "Unexpected extensive contamination, abscess, generalized peritonitis, haemodynamic instability or inability to safely complete the planned procedure"
+            ],
+            "monitoring": [
+              "Intraoperative haemodynamic status and evidence of contamination or complication",
+              "Postoperative abdominal, wound and physiological status"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "operating_theatre",
+            "required_capabilities": [
+              "anaesthetic_support",
+              "continuous_monitoring",
+              "sterile_procedure",
+              "resuscitation"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "approach": "Perform appendicectomy using the clinically appropriate laparoscopic or open approach, informed by operative findings and patient safety.",
+            "contingencies": [
+              "Adapt the operative approach if anatomy, inflammation or contamination prevents the intended technique",
+              "Provide source-control management appropriate to operative findings",
+              "Coordinate anaesthetic support and postoperative care without representing anaesthetic delivery"
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Confirm the indication and undertake appendicectomy when escalation from conservative management is required",
+              "responsible_personnel": [
+                "General Surgeon",
+                "Surgical Assistant"
+              ]
+            },
+            {
+              "responsibility_name": "Document operative findings, specimen submission and immediate surgical plan",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 15,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:100:activity:8",
+          "activity_name": "General surgical follow-up after non-operative appendicitis treatment",
+          "activity_type": "follow_up",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "Non-operative treatment can be followed by unresolved disease or recurrence, so surgical follow-up is required to assess symptom resolution and determine whether further management is needed.",
+          "clinical_timing": {
+            "clinical_window": "At the planned post-discharge surgical review after completion of initial treatment",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Recovery and recurrence status are documented",
+              "The need for further investigation or treatment is decided",
+              "The patient receives a clear ongoing plan"
+            ],
+            "escalation_criteria": [
+              "Recurrent or persistent right iliac fossa pain, systemic symptoms, obstructive symptoms or concern for recurrent or complicated appendicitis"
+            ],
+            "monitoring": [
+              "Recurrent pain, fever, gastrointestinal symptoms, functional recovery and treatment tolerance"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "ambulatory_specialty",
+            "required_capabilities": [
+              "communication_support",
+              "diagnostic_imaging"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "education_items": [
+              "Possible recurrence or treatment failure and symptoms requiring urgent assessment"
+            ],
+            "follow_up_actions": [
+              "Review clinically and arrange further surgical investigation or intervention if symptoms persist or recur"
+            ],
+            "readiness_criteria": [
+              "Patient is available for review after discharge and has completed or is completing the prescribed conservative treatment"
+            ],
+            "safety_netting": [
+              "Seek urgent medical assessment for recurrent severe abdominal pain, fever, vomiting, abdominal distension or deterioration"
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Review recovery, residual symptoms, recurrence and functional status after discharge",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            },
+            {
+              "responsibility_name": "Decide whether no further intervention, additional investigation or interval operative management is required",
+              "responsible_personnel": [
+                "General Surgeon"
+              ]
+            }
+          ],
+          "responsible_agent_id": "100",
+          "responsible_service_code": "100",
+          "responsible_service_name": "General Surgery",
+          "sequence": 16,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.; within that route: If conservative treatment is escalated to appendicectomy.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:190:activity:3",
+          "activity_name": "Post-anaesthetic recovery and handover",
+          "activity_type": "post_anaesthetic_recovery",
+          "clinical_priority": "urgent",
+          "clinical_rationale": "After appendicectomy, ensure safe recovery from anaesthesia and identify respiratory, cardiovascular, analgesic or nausea-related complications before transfer from anaesthetic care.",
+          "clinical_timing": {
+            "clinical_window": "Immediately after anaesthesia until safe recovery and transfer",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "urgent"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Airway is patent and respiratory and cardiovascular observations are stable",
+              "Consciousness and protective reflexes are appropriately recovered",
+              "Pain and nausea are acceptably controlled or have an active management plan",
+              "A complete handover and transfer decision are documented"
+            ],
+            "escalation_criteria": [
+              "Persistent airway obstruction, hypoxia or hypoventilation",
+              "Haemodynamic instability, significant arrhythmia or delayed emergence",
+              "Uncontrolled pain, vomiting, bleeding concern or suspected anaesthetic complication"
+            ],
+            "monitoring": []
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "operating_theatre",
+            "required_capabilities": [
+              "continuous_monitoring",
+              "oxygen",
+              "medicines_administration",
+              "resuscitation",
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "duration": "Until established recovery criteria are met and safe transfer is agreed",
+            "frequency": "Continuous observation with repeated clinical review during recovery",
+            "parameters": [
+              "Airway patency and respiratory effort",
+              "Oxygen saturation and respiratory rate",
+              "Blood pressure, heart rate and rhythm",
+              "Level of consciousness and neurological recovery",
+              "Pain, nausea and vomiting",
+              "Temperature"
+            ],
+            "targets": [
+              "Patent airway and adequate spontaneous ventilation",
+              "Stable cardiovascular observations appropriate to the patient",
+              "Alert or appropriately rousable state with protective reflexes",
+              "Pain and nausea controlled to an acceptable level"
+            ]
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Supervise recovery of airway, breathing, circulation, consciousness, pain and nausea until recovery criteria are met",
+              "responsible_personnel": [
+                "Anaesthetist",
+                "Registered Nurse"
+              ]
+            },
+            {
+              "responsibility_name": "Provide structured handover of anaesthetic events, risks, analgesia, antiemetic treatment and escalation needs",
+              "responsible_personnel": [
+                "Anaesthetist",
+                "Registered Nurse"
+              ]
+            }
+          ],
+          "responsible_agent_id": "190",
+          "responsible_service_code": "190",
+          "responsible_service_name": "Anaesthetics",
+          "sequence": 17,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.; within that route: If conservative treatment is escalated to appendicectomy and an operative appendiceal specimen is submitted for examination.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:824:activity:1",
+          "activity_name": "Accession and histologically process the submitted appendix specimen",
+          "activity_type": "laboratory_test",
+          "clinical_priority": "routine",
+          "clinical_rationale": "Appendiceal tissue examination is required if definitive operative treatment produces a specimen, to assess the cause and extent of the inflammatory process and identify unexpected pathology.",
+          "clinical_timing": {
+            "clinical_window": "Following receipt of the operative appendiceal specimen in the histopathology laboratory",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "Specimen identity and clinical details are verified and accessioned",
+              "Representative tissue is processed and suitable stained sections are prepared for reporting"
+            ],
+            "escalation_criteria": [
+              "Escalate discrepancies in patient or specimen identification before processing",
+              "Escalate inadequate, fragmented or unrepresentative tissue for pathologist review"
+            ],
+            "monitoring": [
+              "Monitor specimen identification, fixation and tissue integrity throughout processing"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "laboratory",
+            "required_capabilities": [
+              "laboratory_testing"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "diagnostic_subject": "Operative appendiceal tissue specimen",
+            "result_action": "Prepare representative stained histological sections for specialist interpretation and reporting"
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Accession, orientate, sample and process the appendiceal specimen for histological examination",
+              "responsible_personnel": [
+                "Biomedical Scientist",
+                "Histopathology Laboratory Assistant"
+              ]
+            }
+          ],
+          "responsible_agent_id": "824",
+          "responsible_service_code": "824",
+          "responsible_service_name": "Histopathology",
+          "sequence": 18,
+          "treatment_option_id": "route_002"
+        },
+        {
+          "activation_condition": "If, after discussion of operative and non-operative options, she chooses an initial antibiotic-based approach and remains clinically stable without evidence of perforation or sepsis.; within that route: If conservative treatment is escalated to appendicectomy and an operative appendiceal specimen is submitted for examination.",
+          "activation_status": "conditional",
+          "activity_id": "route_002:824:activity:2",
+          "activity_name": "Histopathological interpretation and reporting of the appendix specimen",
+          "activity_type": "specialist_review",
+          "clinical_priority": "routine",
+          "clinical_rationale": "Specialist interpretation will confirm or refine the diagnosis after appendicectomy and identify complications or incidental pathology that may affect subsequent surgical follow-up.",
+          "clinical_timing": {
+            "clinical_window": "After histological sections are available for specialist review",
+            "duration": {
+              "minutes_per_occurrence": null,
+              "occurrence_count": null,
+              "status": "unknown"
+            },
+            "urgency": "routine"
+          },
+          "completion_and_safety": {
+            "completion_criteria": [
+              "A final histopathology report documents the findings and diagnosis",
+              "The report is released to the requesting surgical service"
+            ],
+            "escalation_criteria": [
+              "Escalate diagnostically challenging or unexpected findings for additional specialist review or ancillary testing",
+              "Communicate urgent clinically significant findings directly to the responsible surgical team"
+            ],
+            "monitoring": [
+              "Review the specimen adequacy and clinicopathological correlation during reporting"
+            ]
+          },
+          "decision_status": "recommended",
+          "delivery_requirements": {
+            "clinical_setting": "laboratory",
+            "required_capabilities": [
+              "laboratory_testing",
+              "communication_support"
+            ]
+          },
+          "dependencies": {
+            "clinical_prerequisites": []
+          },
+          "detail": {
+            "assessment_focus": [
+              "Acute appendiceal inflammation and its distribution",
+              "Evidence of perforation, abscess or other complication",
+              "Unexpected neoplastic, parasitic or other pathological features"
+            ],
+            "expected_decision_or_output": "Final histopathology report stating the pathological diagnosis and any clinically significant additional findings"
+          },
+          "pathway_mapping": {
+            "route_id": "route_002"
+          },
+          "responsibilities": [
+            {
+              "responsibility_name": "Examine the histological sections, formulate the pathological diagnosis and issue the report",
+              "responsible_personnel": [
+                "Consultant Histopathologist"
+              ]
+            },
+            {
+              "responsibility_name": "Communicate any clinically significant or unexpected pathological finding through the appropriate clinical reporting channel",
+              "responsible_personnel": [
+                "Consultant Histopathologist"
+              ]
+            }
+          ],
+          "responsible_agent_id": "824",
+          "responsible_service_code": "824",
+          "responsible_service_name": "Histopathology",
+          "sequence": 19,
+          "treatment_option_id": "route_002"
+        }
+      ],
+      "route_id": "route_002",
+      "route_status": "conditional"
+    }
+  ],
+  "schema_version": "integrated-clinical-plan/3.0.0",
+  "validation_status": "draft_requires_clinician_validation"
+}

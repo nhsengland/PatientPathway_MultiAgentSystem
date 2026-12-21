@@ -32,3 +32,4 @@ data/resource_data/*
 
 *.md
 !/README.md
+!/OPEN_CODE_CHECKLIST.md

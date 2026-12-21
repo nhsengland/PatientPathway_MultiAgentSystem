@@ -31,7 +31,7 @@ test = [
   "pytest>=8.0.0",
 ]
 dev = [
-  "langgraph-cli[inmem]==0.4.31",
+  "langgraph-cli[inmem]==0.4.32.dev0",
   "pytest>=8.0.0",
   "ruff>=0.16.0,<0.17.0",
 ]
